@@ -60,7 +60,7 @@ def stage(name: str, cfg: dict, args) -> object:
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["run", *BASELINE, "video", "hardware", "reconstruct",
-                                        "align", "measure", "integrate", "registry", "mapillary", "keys", "enhance", "atlas"])
+                                        "align", "measure", "integrate", "registry", "mapillary", "keys", "enhance", "atlas", "architecture"])
     ap.add_argument("action", nargs="?", help="atlas: plan | run | resume | status | health")
     ap.add_argument("--config", help="region config JSON (default config/south_campus.json)")
     ap.add_argument("--stages", help="comma separated stages for `run`")
@@ -113,6 +113,11 @@ def main(argv=None):
     if args.command == "registry":
         from registry.build import build
         return build(args.refresh)
+    if args.command == "architecture":   # python main.py architecture BSC-057 (hybrid building reconstruction)
+        from architecture.build import build as build_arch
+        for bsc in (args.action or "").split(","):
+            build_arch(bsc.strip())
+        return 0
     if args.command == "integrate":
         from reconstruction.integrate import integrate
         return integrate(args.group)
