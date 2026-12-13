@@ -9,6 +9,8 @@ import {EnvironmentVegetation} from "./environment-vegetation";
 import {qualitySettings,type Quality} from "./environment-lighting";
 import {PedestrianInfrastructure,type CollisionRecord,type CollisionKind} from "./infrastructure";
 import {isWaterMesh} from "./pedestrian-geometry";
+import {ArchitecturalMaterials} from './architectural-materials';
+import {batchArchitecture} from './architecture-batching';
 
 // Adapters own scene resources and physics. Future splat/zone renderers implement this interface.
 export interface WorldRenderer {
@@ -17,6 +19,7 @@ export interface WorldRenderer {
 }
 export class CampusWorld implements WorldRenderer {
   group = new T.Group();
+  private pathVisuals=new T.Group();
   colliders: R.Collider[] = [];
   active = true;
   ready = true;
@@ -26,6 +29,7 @@ export class CampusWorld implements WorldRenderer {
   readonly collisionRecords:CollisionRecord[]=[];
   readonly environment:EnvironmentMaterials;
   readonly vegetation:EnvironmentVegetation;
+  readonly architecture=new ArchitecturalMaterials();
   private safety?: T.Mesh;
   private safetyCollider?: R.Collider;
   private manager = new T.LoadingManager();
@@ -69,6 +73,7 @@ export class CampusWorld implements WorldRenderer {
     this.environment=new EnvironmentMaterials(data,renderer?.capabilities.getMaxAnisotropy()??8);
     this.infrastructure=new PedestrianInfrastructure(data,physics,this.environment);
     this.group.add(this.infrastructure.group);
+    this.pathVisuals.name='static-path-visuals';this.group.add(this.pathVisuals);
     this.build();
     if(!data.terrain.modelUrl)this.infrastructure.activate(undefined,undefined,(x,z)=>this.height(x,z));
     this.vegetation=new EnvironmentVegetation(data);
@@ -275,14 +280,17 @@ export class CampusWorld implements WorldRenderer {
         }
         const g = new T.BufferGeometry();
         g.setAttribute("position", new T.Float32BufferAttribute(vertices, 3));
+        g.setAttribute('uv',new T.Float32BufferAttribute(Array.from({length:(steps+1)*2},(_,i)=>[i%2,path.width]).flat(),2));
         g.setIndex(indices);
         g.computeVertexNormals();
         const pathMesh=this.mesh(g, 0xc4bba4);
         pathMesh.userData.reconstructionGround=true;
-        pathMesh.material=this.environment.surface(pathSurface(path.type));
+        pathMesh.material=this.environment.surface(pathSurface(path.type),undefined,true);
         pathMesh.castShadow=false;
+        this.pathVisuals.add(pathMesh);
       }
     });
+    batchArchitecture(this.pathVisuals);
     this.data.vegetation.forEach((v) => {
       // Trunks are physical obstacles; foliage remains passable.
       this.colliders.push(
@@ -301,6 +309,8 @@ export class CampusWorld implements WorldRenderer {
         const root = await this.glb(a.url);
         root.userData.assetId = a.id;
         root.userData.assetType = a.type;
+        if(a.type==='building')this.architecture.apply(root);
+        if(a.colliderUrl&&a.url.startsWith('models/architecture/'))batchArchitecture(root);
         this.environment.apply(root,a.type);
         root.userData.loadMs = performance.now() - start;
         root.position.set(...a.position);
@@ -374,7 +384,7 @@ export class CampusWorld implements WorldRenderer {
             }
             const id=root.userData.assetId??'terrain',kind:CollisionKind=(root.userData.assetType==='building'||root.userData.assetType==='reconstruction')?'building':root.userData.assetType==='stairs'?'staircase':'walkable';
             if(!this.infrastructure.replacesAsset(id))this.collide(root.userData.collider??root,item.colliders,kind,id);
-            if(kind==='staircase'){root.traverse(o=>{if(o instanceof T.Mesh)o.userData.reconstructionGround=true;});this.native?.registerGround(root);}
+            if(kind==='staircase'){batchArchitecture(root);root.traverse(o=>{if(o instanceof T.Mesh)o.userData.reconstructionGround=true;});this.native?.registerGround(root);}
             if (terrain) {
               this.environment.apply(root,'terrain');
               root.traverse(o=>{if(o instanceof T.Mesh&&o.name!=='sea')o.userData.reconstructionGround=true;});
@@ -444,6 +454,7 @@ export class CampusWorld implements WorldRenderer {
       );
   }
   private release(root: T.Object3D) {
+    this.architecture.releaseRoot(root);
     if (root.userData.collider) {
       this.release(root.userData.collider);
       delete root.userData.collider;
@@ -463,8 +474,8 @@ export class CampusWorld implements WorldRenderer {
   }
   guardMovement(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){return this.infrastructure.guard(from,move);}
   collisionDebugRecords(){return [...this.collisionRecords,...this.infrastructure.records].filter(r=>r.collider.isValid());}
-  setQuality(q:Quality){const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
-  environmentState(){return {materials:this.environment.snapshot(),vegetation:this.vegetation.snapshot()};}
+  setQuality(q:Quality){const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
+  environmentState(){return {materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
   reconstructionState() {
     const item = this.streamed.find(
       (i) => i.root?.userData.assetId === registration.assetId,
