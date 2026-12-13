@@ -1,0 +1,220 @@
+{
+ "_doc": "Material pass on the five historic building GLBs (geometry and alignment unchanged).\n\nFor each published model the original is kept in data/architecture/material_pass/originals/ and the pass is\nre-applied from that copy, so it can be repeated or undone (copy the original back).\n\nWhat changes\n  stone / trim  per-vertex colour (glTF COLOR_0) from the building's own stone texture: the spread of its block\n                colours (k-means of the photo-derived albedo) drives large-scale tone variation that breaks the\n                texture repeat; rising damp near the ground and faint rain streaks under the eaves. Stone faces\n                are split to <= 1.2 m edges first so the variation has vertices to live on (shape unchanged).\n  roof          tone variation between slates/tiles and lichen/soot darkening towards the eaves.\n  frames        each window frame gets a slightly different paint tone (per connected component).\n  glass         replaced 64 px flat colour with old-glass material: dark tinted base, low roughness with small\n                variation, faint waviness in the normal map; each pane a slightly different tint.\nNothing is added: no windows, doors or ornaments are created or moved.\n",
+ "buildings": {
+  "BSC-057": {
+   "addedFaces": {
+    "stone": 2688,
+    "trim": 0,
+    "roof": 288,
+    "frame": 0,
+    "glass": 0
+   },
+   "palette": {
+    "alh_stone": {
+     "tints": [
+      [
+       1.018,
+       1.021,
+       1.02
+      ],
+      [
+       1.061,
+       1.068,
+       1.075
+      ],
+      [
+       0.937,
+       0.934,
+       0.932
+      ],
+      [
+       0.984,
+       0.98,
+       0.978
+      ]
+     ],
+     "weights": [
+      0.328,
+      0.177,
+      0.19,
+      0.306
+     ]
+    }
+   },
+   "bytes": 6715220,
+   "original": "data/architecture/material_pass/originals/BSC-057.glb"
+  },
+  "BSC-050": {
+   "addedFaces": {
+    "stone": 4992,
+    "trim": 0,
+    "roof": 471,
+    "frame": 0,
+    "glass": 0
+   },
+   "palette": {
+    "and_stone": {
+     "tints": [
+      [
+       1.058,
+       1.066,
+       1.071
+      ],
+      [
+       1.017,
+       1.017,
+       1.017
+      ],
+      [
+       0.978,
+       0.975,
+       0.973
+      ],
+      [
+       0.932,
+       0.927,
+       0.924
+      ]
+     ],
+     "weights": [
+      0.185,
+      0.382,
+      0.272,
+      0.161
+     ]
+    }
+   },
+   "bytes": 11180180,
+   "original": "data/architecture/material_pass/originals/BSC-050.glb"
+  },
+  "BSC-023": {
+   "addedFaces": {
+    "stone": 8064,
+    "trim": 0,
+    "roof": 381,
+    "frame": 0,
+    "glass": 0
+   },
+   "palette": {
+    "gates_stone": {
+     "tints": [
+      [
+       0.92,
+       0.917,
+       0.914
+      ],
+      [
+       1.05,
+       1.056,
+       1.062
+      ],
+      [
+       0.966,
+       0.962,
+       0.958
+      ],
+      [
+       1.005,
+       1.004,
+       1.004
+      ]
+     ],
+     "weights": [
+      0.087,
+      0.258,
+      0.239,
+      0.417
+     ]
+    }
+   },
+   "bytes": 6332176,
+   "original": "data/architecture/material_pass/originals/BSC-023.glb"
+  },
+  "BSC-021": {
+   "addedFaces": {
+    "stone": 2511,
+    "trim": 0,
+    "roof": 504,
+    "frame": 0,
+    "glass": 0
+   },
+   "palette": {
+    "ham_stone": {
+     "tints": [
+      [
+       0.995,
+       0.992,
+       0.991
+      ],
+      [
+       1.032,
+       1.033,
+       1.032
+      ],
+      [
+       1.065,
+       1.077,
+       1.084
+      ],
+      [
+       0.941,
+       0.939,
+       0.939
+      ]
+     ],
+     "weights": [
+      0.365,
+      0.271,
+      0.118,
+      0.246
+     ]
+    }
+   },
+   "bytes": 12448144,
+   "original": "data/architecture/material_pass/originals/BSC-021.glb"
+  },
+  "BSC-018": {
+   "addedFaces": {
+    "stone": 3411,
+    "trim": 0,
+    "roof": 228,
+    "frame": 0,
+    "glass": 0
+   },
+   "palette": {
+    "wash_stone": {
+     "tints": [
+      [
+       1.064,
+       1.077,
+       1.084
+      ],
+      [
+       0.94,
+       0.934,
+       0.935
+      ],
+      [
+       1.03,
+       1.032,
+       1.032
+      ],
+      [
+       0.992,
+       0.989,
+       0.987
+      ]
+     ],
+     "weights": [
+      0.123,
+      0.221,
+      0.284,
+      0.372
+     ]
+    }
+   },
+   "bytes": 9865112,
+   "original": "data/architecture/material_pass/originals/BSC-018.glb"
+  }
+ }
+}

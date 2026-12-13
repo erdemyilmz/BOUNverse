@@ -64,6 +64,13 @@
    "usd": 0.0,
    "other_paid_services": "none",
    "decision": "No new Atlas processing: COLMAP already poses all 310 frames of t=385-500 s (Atlas posed 32); the court-side faces are only in t=385-448 s, far and oblique, so re-running images2PosedRGBD or splats2Mesh would not add facade detail, and the scale mismatch is in the footage geometry, not the processing. Orthophotos and measurements were made locally from the existing calibrated frames. Image generation was not used: it would invent window and ornament detail."
+  },
+  {
+   "task": "Güney Meydan reconstruction + historic building material pass",
+   "date": "2026-12-14",
+   "paid_api_calls": 0,
+   "cost_usd": 0.0,
+   "note": "All models and textures generated procedurally in pipeline/guney and pipeline/architecture/material_pass.py. Image-to-3D and AI texture services were considered but not used: no reference photo shows the street furniture clearly enough to justify a paid generation over a procedural model built from the frames."
   }
  ]
 }
