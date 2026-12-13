@@ -1,8 +1,8 @@
 import * as T from 'three';
 import type {Campus} from './types';
 
-export type Surface='grass'|'cobblestone'|'stone'|'asphalt'|'concrete';
-export const surfaceMeters:Record<Surface,number>={grass:1.4,cobblestone:1.5,stone:2,asphalt:3,concrete:2};
+export type Surface='grass'|'cobblestone'|'stone'|'asphalt'|'concrete'|'court';
+export const surfaceMeters:Record<Surface,number>={grass:1.4,cobblestone:1.5,stone:2,asphalt:3,concrete:2,court:2};
 export function pathSurface(type:string):Surface {
   if(['road','service','motorway','residential'].includes(type))return 'asphalt';
   if(type==='steps')return 'stone';
@@ -50,7 +50,7 @@ export class EnvironmentMaterials {
   }
   surface(surface:Surface,landcover?:T.Texture){
     const key=surface+(landcover?':'+landcover.uuid:'');if(this.cache.has(key))return this.cache.get(key)!;
-    const maps=this.set(surface),m=new T.MeshStandardMaterial({name:'environment-'+surface,color:0xffffff,map:maps.color,normalMap:maps.normal,normalScale:new T.Vector2(surface==='grass'?.65:.55,surface==='grass'?.65:.55),roughnessMap:maps.arm,aoMap:maps.ao,aoMapIntensity:.65,roughness:1,metalness:0});
+    const maps=this.set(surface==='court'?'concrete':surface),m=new T.MeshStandardMaterial({name:'environment-'+surface,color:surface==='court'?0x407868:0xffffff,map:maps.color,normalMap:maps.normal,normalScale:new T.Vector2(surface==='grass'?.65:surface==='court'?.18:.55,surface==='grass'?.65:surface==='court'?.18:.55),roughnessMap:maps.arm,aoMap:maps.ao,aoMapIntensity:.65,roughness:1,metalness:0});
     const macro=surface==='grass'?this.set('grass-macro').color:maps.color;
     const paving=surface==='grass'&&landcover?this.set('stone').color:maps.color,asphalt=surface==='grass'&&landcover?this.set('asphalt').color:maps.color;
     const meters=surfaceMeters[surface],contact=this.contact,bounds=this.contactBounds,strength=this.contactStrength;
