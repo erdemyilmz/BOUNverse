@@ -1,6 +1,6 @@
 {
   "generator": "BOUNverse geopipeline 0.1",
-  "generatedAt": "2026-12-13T15:49:21+00:00",
+  "generatedAt": "2026-12-13T21:09:50+00:00",
   "contract": {
     "schemaVersion": 1,
     "file": "campus.json"
@@ -1430,14 +1430,6 @@
       "localOrigin": "footprint centroid at baseY",
       "foundationDepthM": "see config buildings.foundation_depth_m"
     },
-    "bldg-osm-way-162767852": {
-      "url": "models/buildings/osm-way-162767852.glb",
-      "buildingId": "osm-way-162767852",
-      "status": "procedural",
-      "method": "footprint extrusion + rule-based roof",
-      "localOrigin": "footprint centroid at baseY",
-      "foundationDepthM": "see config buildings.foundation_depth_m"
-    },
     "bldg-osm-way-162767860": {
       "url": "models/buildings/osm-way-162767860.glb",
       "buildingId": "osm-way-162767860",
@@ -1457,14 +1449,6 @@
     "bldg-osm-way-162852672": {
       "url": "models/buildings/osm-way-162852672.glb",
       "buildingId": "osm-way-162852672",
-      "status": "procedural",
-      "method": "footprint extrusion + rule-based roof",
-      "localOrigin": "footprint centroid at baseY",
-      "foundationDepthM": "see config buildings.foundation_depth_m"
-    },
-    "bldg-osm-way-162852678": {
-      "url": "models/buildings/osm-way-162852678.glb",
-      "buildingId": "osm-way-162852678",
       "status": "procedural",
       "method": "footprint extrusion + rule-based roof",
       "localOrigin": "footprint centroid at baseY",
@@ -2510,14 +2494,6 @@
       "localOrigin": "footprint centroid at baseY",
       "foundationDepthM": "see config buildings.foundation_depth_m"
     },
-    "bldg-osm-way-162767850": {
-      "url": "models/buildings/osm-way-162767850.glb",
-      "buildingId": "osm-way-162767850",
-      "status": "procedural",
-      "method": "footprint extrusion + rule-based roof",
-      "localOrigin": "footprint centroid at baseY",
-      "foundationDepthM": "see config buildings.foundation_depth_m"
-    },
     "bldg-osm-way-162852660": {
       "url": "models/buildings/osm-way-162852660.glb",
       "buildingId": "osm-way-162852660",
@@ -2928,6 +2904,61 @@
         "bldg-osm-way-162852663",
         "bldg-osm-way-162852679"
       ]
+    },
+    "arch-BSC-057": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-057",
+      "buildingId": "osm-way-162767850",
+      "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; observed facades textured with the rectified frame; unseen facades with an inferred texture in the observed style; relief (plinth, string courses, cornice) as geometry",
+      "observedFaces": 6,
+      "inferredFaces": 28,
+      "details": "data/architecture/BSC-057/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-050": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-050",
+      "buildingId": "osm-way-162767852",
+      "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; the upper two storeys of the east facade textured with the rectified frame; lower storeys (hidden by trees in every frame) and the other facades use an inferred texture in the observed style; relief as geometry",
+      "observedFaces": 8,
+      "inferredFaces": 22,
+      "details": "data/architecture/BSC-050/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-023": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-023",
+      "buildingId": "osm-way-162852678",
+      "method": "inferred massing on the runtime footprint; procedural facade in the style of the official photo (rough grey stone, large multi-pane windows); no photographic texture",
+      "observedFaces": 0,
+      "inferredFaces": 9,
+      "details": "data/architecture/BSC-023/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-021": {
+      "status": "reconstructed (standalone architectural alternative)",
+      "registryId": "BSC-021",
+      "buildingId": "osm-way-162852679",
+      "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "representationGroup": "hamlin-washburn",
+      "details": "data/architecture/BSC-021/metadata.json",
+      "observedFaces": 1,
+      "inferredFaces": 3,
+      "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred."
+    },
+    "arch-BSC-018": {
+      "status": "reconstructed (standalone architectural alternative)",
+      "registryId": "BSC-018",
+      "buildingId": "osm-way-162852663",
+      "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "representationGroup": "hamlin-washburn",
+      "details": "data/architecture/BSC-018/metadata.json",
+      "observedFaces": 1,
+      "inferredFaces": 10,
+      "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style."
     }
   },
   "buildings": {
@@ -10717,9 +10748,9 @@
       "buildingType": "university",
       "insideCampus": true,
       "footprint": {
-        "status": "reported",
-        "source": "OpenStreetMap",
-        "note": "OSM footprint, simplified to 0.15 m tolerance"
+        "status": "official",
+        "source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "note": "university GIS polygon (no published licence; see config/registry_integration.json)"
       },
       "height": {
         "value": 12.0,
@@ -10733,17 +10764,17 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -14.499,
+        "y": -14.272,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 2.02,
+      "groundRangeM": 1.8,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
       },
       "reconstructionMethod": "procedural_extrusion",
-      "license": "ODbL-1.0 (derived from OpenStreetMap)",
+      "license": "footprint: Boğaziçi University GIS (terms not published); other data ODbL-1.0",
       "tags": {
         "building": "university",
         "name": "Albert Long Hall"

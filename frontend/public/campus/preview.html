@@ -41,7 +41,8 @@ const loader = new GLTFLoader();
 const load = (u) => new Promise((res, rej) => loader.load(u, (g) => res(g.scene), undefined, rej));
 if (data.terrain.modelUrl) scene.add(await load(data.terrain.modelUrl));
 let n = 0;
-await Promise.all(data.assets.map(async (a) => {
+const hide = new Set((params.get("hide") || "").split(",").filter(Boolean));
+await Promise.all(data.assets.filter((a) => !hide.has(a.id)).map(async (a) => {
   const o = await load(a.url);
   o.position.fromArray(a.position); o.rotation.set(...a.rotation); o.scale.fromArray(a.scale);
   scene.add(o); n++;
@@ -55,12 +56,13 @@ const tree = new THREE.InstancedMesh(new THREE.ConeGeometry(3, 9, 6), new THREE.
 const m = new THREE.Matrix4();
 data.vegetation.forEach((v, i) => { m.makeTranslation(v.position[0], v.position[1] + 4.5, v.position[2]); tree.setMatrixAt(i, m); });
 scene.add(tree);
-for (const l of data.landmarks) {
+const markers = params.get("markers") !== "0";
+for (const l of (markers ? data.landmarks : [])) {
   const s = new THREE.Mesh(new THREE.SphereGeometry(1.5), new THREE.MeshBasicMaterial({ color: 0xff3355 }));
   s.position.set(l.position[0], l.position[1] + 25, l.position[2]); scene.add(s);
 }
 const sp = new THREE.Mesh(new THREE.SphereGeometry(3), new THREE.MeshBasicMaterial({ color: 0x00ffff }));
-sp.position.set(data.spawn.x, data.spawn.y + 3, data.spawn.z); scene.add(sp);
+sp.position.set(data.spawn.x, data.spawn.y + 3, data.spawn.z); if (markers) scene.add(sp);
 document.getElementById("info").innerHTML += `<br>${data.buildings.length} buildings, ${data.paths.length} paths, ${data.vegetation.length} trees, ${n} assets loaded. Cyan = spawn, red = landmarks.`;
 window.__ready = true;
 (function loop() { controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); })();
