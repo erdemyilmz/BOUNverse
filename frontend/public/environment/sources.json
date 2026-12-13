@@ -1,0 +1,419 @@
+[
+  {
+    "name": "grass",
+    "id": "leafy_grass",
+    "type": "PBR material",
+    "meters": 2,
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/grass/color.jpg",
+        "bytes": 1195394,
+        "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg"
+      },
+      {
+        "file": "materials/grass/normal.jpg",
+        "bytes": 1466049,
+        "sha256": "832328216adc0a7e1f70a31d5ee48c9ab7f2152d83816122736cf42ac4b2ebd6",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/grass/arm.jpg",
+        "bytes": 1010081,
+        "sha256": "95432451cb2693794459fe7ea339ea9ffdb5959c40373740f80a4aa1703f089d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "grass-macro",
+    "id": "aerial_grass_rock",
+    "type": "PBR material",
+    "meters": 15,
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/grass-macro/color.jpg",
+        "bytes": 666655,
+        "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg"
+      },
+      {
+        "file": "materials/grass-macro/normal.jpg",
+        "bytes": 904956,
+        "sha256": "1aa3e23bff453f152e089b9f83aa36b4901651e019f7e2ca01d5331a9bbbda78",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/grass-macro/arm.jpg",
+        "bytes": 216829,
+        "sha256": "95d8f5180bafaab3f76c394cee3dca9b4f8ca6531281c00c4a06e4485d0ab956",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "cobblestone",
+    "id": "cobblestone_floor_01",
+    "type": "PBR material",
+    "meters": 1.5,
+    "source": "https://polyhaven.com/a/cobblestone_floor_01",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/cobblestone/color.jpg",
+        "bytes": 459525,
+        "sha256": "7630d6a59501cab4d2295b2be47bad892b8dae49895b4bee6bc26fd45c423e05",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_01/cobblestone_floor_01_diff_1k.jpg"
+      },
+      {
+        "file": "materials/cobblestone/normal.jpg",
+        "bytes": 785399,
+        "sha256": "e8a07bd38fdaeb92a419bc4829631847df7c03fd657dd32b44f19e2550a4fb35",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_01/cobblestone_floor_01_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/cobblestone/arm.jpg",
+        "bytes": 169480,
+        "sha256": "bc90fd0bd5cc268501874bcf287314c869512e820085d82be9e994d4788be53d",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_01/cobblestone_floor_01_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "stone",
+    "id": "stone_tiles_02",
+    "type": "PBR material",
+    "meters": 2,
+    "source": "https://polyhaven.com/a/stone_tiles_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/stone/color.jpg",
+        "bytes": 817710,
+        "sha256": "687ef4a6cc07fb680352cf26b0a2a6256d4c18d8084dcd59ac739bc509296e18",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_diff_1k.jpg"
+      },
+      {
+        "file": "materials/stone/normal.jpg",
+        "bytes": 873564,
+        "sha256": "ab19cc9baacb0bc30a219f841254beb6837412ddad9bfc9c052b5aa805d1c3f0",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/stone/arm.jpg",
+        "bytes": 623281,
+        "sha256": "5f19b8f986ec3fcabf29b125e225140066beb8f3bc687d62364968ac540514a9",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "asphalt",
+    "id": "asphalt_02",
+    "type": "PBR material",
+    "meters": 3,
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/asphalt/color.jpg",
+        "bytes": 731707,
+        "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg"
+      },
+      {
+        "file": "materials/asphalt/normal.jpg",
+        "bytes": 1240122,
+        "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/asphalt/arm.jpg",
+        "bytes": 296770,
+        "sha256": "56bd8e591a3db579846fcb5185f60b0651e0bd4ea85c3529c339e6746243c9cf",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "concrete",
+    "id": "concrete_floor_02",
+    "type": "PBR material",
+    "meters": 2,
+    "source": "https://polyhaven.com/a/concrete_floor_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "maps": [
+      {
+        "file": "materials/concrete/color.jpg",
+        "bytes": 776097,
+        "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg"
+      },
+      {
+        "file": "materials/concrete/normal.jpg",
+        "bytes": 192757,
+        "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg"
+      },
+      {
+        "file": "materials/concrete/arm.jpg",
+        "bytes": 146483,
+        "sha256": "01d80e4cb4eb4605902d1c1362da1c309fdba5907039acddd9226d893bbd8946",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "daylight sky",
+    "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "sky/daylight.hdr",
+        "bytes": 1435119,
+        "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798",
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+      }
+    ]
+  },
+  {
+    "name": "oak foliage texture (appearance only)",
+    "source": "https://github.com/dgreenheck/ez-tree/tree/main/src/app/public/textures/leaves",
+    "license": "MIT",
+    "licenseFile": "licenses/ez-tree-MIT.txt",
+    "files": [
+      {
+        "file": "vegetation/oak.png",
+        "bytes": 238115,
+        "sha256": "24451223cf396d22910a4932b8bb996a7274e63d81e24128c96a430ab67822b1",
+        "url": "https://media.githubusercontent.com/media/dgreenheck/ez-tree/main/src/app/public/textures/leaves/oak.png"
+      }
+    ]
+  },
+  {
+    "name": "ash foliage texture (appearance only)",
+    "source": "https://github.com/dgreenheck/ez-tree/tree/main/src/app/public/textures/leaves",
+    "license": "MIT",
+    "licenseFile": "licenses/ez-tree-MIT.txt",
+    "files": [
+      {
+        "file": "vegetation/ash.png",
+        "bytes": 181423,
+        "sha256": "5ec987db3829a839856c32c79b18a33a78f209e911cad55c65abfb77f30e2d29",
+        "url": "https://media.githubusercontent.com/media/dgreenheck/ez-tree/main/src/app/public/textures/leaves/ash.png"
+      }
+    ]
+  },
+  {
+    "name": "pine foliage texture (appearance only)",
+    "source": "https://github.com/dgreenheck/ez-tree/tree/main/src/app/public/textures/leaves",
+    "license": "MIT",
+    "licenseFile": "licenses/ez-tree-MIT.txt",
+    "files": [
+      {
+        "file": "vegetation/pine.png",
+        "bytes": 303684,
+        "sha256": "88be36a2387554ac4b7c7d1549eae454a37ad896e8e33a7d6ae5956bd169ab08",
+        "url": "https://media.githubusercontent.com/media/dgreenheck/ez-tree/main/src/app/public/textures/leaves/pine.png"
+      }
+    ]
+  },
+  {
+    "name": "bark",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "files": [
+      {
+        "file": "vegetation/bark-color.jpg",
+        "bytes": 659592,
+        "sha256": "920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg"
+      },
+      {
+        "file": "vegetation/bark-normal.jpg",
+        "bytes": 1015623,
+        "sha256": "0d5e691e8ad8bcd093a3587887fda2a6b4a948b5708a4f256f7919584c6eb857",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_nor_gl_1k.jpg"
+      },
+      {
+        "file": "vegetation/bark-arm.jpg",
+        "bytes": 232742,
+        "sha256": "6bd86d37b3b9b40cc30a4b661e382ec41fa7463a8b1144ff44708b19fa675af1",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_arm_1k.jpg"
+      }
+    ]
+  },
+  {
+    "name": "maintained lawn (runtime grass)",
+    "id": "Grass004",
+    "source": "https://ambientcg.com/view?id=Grass004",
+    "download": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://docs.ambientcg.com/license/",
+    "author": "Lennart Demes / ambientCG",
+    "meters": 1.4,
+    "files": [
+      {
+        "file": "materials/lawn/Grass004.png",
+        "bytes": 546989,
+        "sha256": "2cb26c75238d3b2dc71867d66c85603b211344965d80c9f9c8020cd1ac8a23d2"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG.blend",
+        "bytes": 1109012,
+        "sha256": "8d3f6b255d8ac9282497c19db3deb8b270166ecca9530b459ab533ded0295eaf"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG.mtlx",
+        "bytes": 2257,
+        "sha256": "8a0c46f14ab87606d71108b4150f42c0d8660fe61922edd5428932516e5de03b"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG.tres",
+        "bytes": 1015,
+        "sha256": "d25b89ced1e367e96ede81d4da6218458dae3252e49c00725046e1831bd21e25"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG.usdc",
+        "bytes": 2969,
+        "sha256": "ef745454ba939013574c84dd64fe299f19fe6e90ec7cfba600ea00e900e6dd7b"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_AmbientOcclusion.jpg",
+        "bytes": 904824,
+        "sha256": "04dde15209751196f5d0fc84507e6e2fbd7876a766ba3ab158e061dd9b756b95"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_Color.jpg",
+        "bytes": 1985561,
+        "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_Displacement.jpg",
+        "bytes": 918011,
+        "sha256": "8268bbb7075ea22714913ab3f38a9ff35a2c759cb7d4961a2e87d0ef29b1b849"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_NormalDX.jpg",
+        "bytes": 2339065,
+        "sha256": "c375ab178faa4df0b0e0b13dabc5594ab8e8e8220a9d40e8815ff8e602ec058c"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_NormalGL.jpg",
+        "bytes": 2339612,
+        "sha256": "8014a81d896a5c589b60612a769bc39eb1213e48d96f6146f485ea36e9e9610f"
+      },
+      {
+        "file": "materials/lawn/Grass004_1K-JPG_Roughness.jpg",
+        "bytes": 851664,
+        "sha256": "706580983860f942e141acdd68c4128dd683be50fcc5d85b7c67a9a3a8c7bac0"
+      }
+    ]
+  },
+  {
+    "name": "offline authored tree models and eight-view impostors",
+    "source": "https://github.com/dgreenheck/ez-tree",
+    "version": "1.1.0",
+    "license": "MIT",
+    "licenseFile": "licenses/ez-tree-MIT.txt",
+    "recipe": "frontend/scripts/build-environment-trees.mjs",
+    "notes": "Branching geometry and alpha-tested foliage, two variants each for broadleaf, umbrella-pine-like and conifer appearances. Appearance does not identify actual campus species. Derived assets are authored locally without APIs.",
+    "files": [
+      {
+        "file": "vegetation/broadleaf-0-atlas.png",
+        "bytes": 1096990,
+        "sha256": "eadb04b2d8eed9b2939539c9b492115e6fdab1c2a738176187d18c91ddc45a02"
+      },
+      {
+        "file": "vegetation/broadleaf-0.glb",
+        "bytes": 948196,
+        "sha256": "e6331de21f349e3725aab981ef698f874a8fe10aaa51bad0b10675fc5daeb3d2"
+      },
+      {
+        "file": "vegetation/broadleaf-1-atlas.png",
+        "bytes": 971245,
+        "sha256": "9c0a55e42fd47872add9c5e5a5ab36d1f008ee0573d57d448571f1e289887327"
+      },
+      {
+        "file": "vegetation/broadleaf-1.glb",
+        "bytes": 948200,
+        "sha256": "df28972e7980eb83486c31c383b2c71f651a19ba7634176becb8eb0dad879b97"
+      },
+      {
+        "file": "vegetation/conifer-0-atlas.png",
+        "bytes": 541012,
+        "sha256": "211343fb4f757e64ed46da37e3c5760ce939e715adebf903e4069529bb69be55"
+      },
+      {
+        "file": "vegetation/conifer-0.glb",
+        "bytes": 437120,
+        "sha256": "1c8f14b07609e138d8f4949f7bde30d2ca708bea8fd0e4ba6fa69e7594367d68"
+      },
+      {
+        "file": "vegetation/conifer-1-atlas.png",
+        "bytes": 527730,
+        "sha256": "9920f13f28e834457f32b937937b52e7e53881d535e77be1e3066c61a3cf11c0"
+      },
+      {
+        "file": "vegetation/conifer-1.glb",
+        "bytes": 437124,
+        "sha256": "b341d8bcdf85bd1f9244208e90c73277408cf9c4eb990284943a950fe41765a4"
+      },
+      {
+        "file": "vegetation/models.json",
+        "bytes": 2488,
+        "sha256": "cdd9334a8324ece64e480638568ad82f04eaceea30c1893a4171250a4c3b73c5"
+      },
+      {
+        "file": "vegetation/umbrella-0-atlas.png",
+        "bytes": 1032981,
+        "sha256": "6655042672e6e4a950c4107cfb5bb106d42d56cd877518fb13bab8048fda59d9"
+      },
+      {
+        "file": "vegetation/umbrella-0.glb",
+        "bytes": 948224,
+        "sha256": "cf4134f2ee6a37dd6855510d700455c4bae01734be267e9220b6c228b0c869be"
+      },
+      {
+        "file": "vegetation/umbrella-1-atlas.png",
+        "bytes": 1030557,
+        "sha256": "e1c213e516887bec9fd99129186af9a27505dcd358cbf723a005b45515e7f249"
+      },
+      {
+        "file": "vegetation/umbrella-1.glb",
+        "bytes": 948224,
+        "sha256": "e3350f88ba950b788abc2b425c2b31262363dbf9e38d69cf8e845d6d6ec58536"
+      }
+    ]
+  }
+]
