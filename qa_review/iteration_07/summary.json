@@ -1,0 +1,43 @@
+{
+  "continuousWalks": 36,
+  "passed": 36,
+  "unexpectedPositionJumps": [],
+  "fixtureChecks": 18,
+  "fixturePasses": 18,
+  "developerChecks": [
+    "Normal interface hides developer tools; architecture is the default; no automatic SPZ activation.",
+    "Settings toggles work; continuous W + Space flies; disabling fly safely restores walking position.",
+    "Registered building destinations reach grounded, playable exterior paths for all three new architectural models.",
+    "Validated complete-group fixture selects architectural visuals; all four modes preserve identical collision counts; hybrid shader compiles."
+  ],
+  "missingGround": {
+    "enabled": true,
+    "missingGround": 0,
+    "groundSamples": 490,
+    "contacts": [
+      {
+        "point": {
+          "x": 199.25416564941406,
+          "y": -15.223881721496582,
+          "z": 81.07573699951172
+        },
+        "normal": {
+          "x": 0.052127912640571594,
+          "y": 0.9977899789810181,
+          "z": 0.0412050262093544
+        },
+        "collider": 6.63e-321
+      }
+    ]
+  },
+  "sourceReconstructionUnchanged": true,
+  "terrainGeometryUnchanged": true,
+  "unitTests": 25,
+  "commands": [
+    "npm test",
+    "npm run build",
+    "npm run test:browser",
+    "npm run test:campus",
+    "npm run test:splats"
+  ]
+}

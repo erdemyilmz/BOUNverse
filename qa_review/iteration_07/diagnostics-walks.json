@@ -1,0 +1,1025 @@
+{
+  "phase": "diagnostics",
+  "started": "2026-12-13T17:23:46.862Z",
+  "dataset": "Live campus export at time of run; no archived request interception.",
+  "captures": [],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "failures": [],
+  "routes": [],
+  "passage": {
+    "position": {
+      "x": 199.27235412597656,
+      "y": -14.349566459655762,
+      "z": 81.08894348144531
+    },
+    "grounded": true,
+    "isDemo": false,
+    "colliders": 1461,
+    "source": 1,
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "spawn": {
+      "x": 142.69,
+      "y": -14.01,
+      "z": 111.6
+    },
+    "respawnBelow": -132.61841583251953,
+    "reconstruction": {
+      "available": true,
+      "mode": "splat",
+      "state": "ready",
+      "error": "",
+      "loadMs": 1492.2000000178814,
+      "splats": 524288,
+      "bytes": 8798369,
+      "splatVisible": true,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        200.052,
+        -19.031,
+        80.545,
+        1
+      ],
+      "rawToAsset": {
+        "position": [
+          2.8990511485918375,
+          5.682162006623347,
+          2.915615237488865
+        ],
+        "rotation": [
+          0,
+          2.6627281907601756,
+          0
+        ],
+        "scale": [
+          0.856524110862381,
+          0.856524110862381,
+          0.856524110862381
+        ]
+      },
+      "region": {
+        "id": "hamlin-washburn",
+        "opacity": 0.9976047076769159,
+        "target": 1,
+        "viewDistance": 0.0706721713722477,
+        "worldBounds": {
+          "min": [
+            164,
+            -25,
+            35
+          ],
+          "max": [
+            235,
+            4,
+            133
+          ]
+        }
+      },
+      "resourceDistance": 0.2453230300225276,
+      "filtersEnabled": true,
+      "filterStats": {
+        "total": 524288,
+        "clipped": 112571,
+        "outliers": 1152,
+        "retained": 410565
+      },
+      "groundMaskEnabled": true,
+      "groundCells": 1438,
+      "cleanFallbackVisible": true,
+      "damagedMeshVisible": false,
+      "meshVisible": true,
+      "meshLoadMs": 5993.5
+    },
+    "infrastructure": {
+      "active": true,
+      "binding": "matched",
+      "areas": 6,
+      "connections": 37,
+      "structures": 0,
+      "walkableColliders": 43,
+      "boundaryColliders": 79,
+      "waterIsNonWalkable": true,
+      "deferred": [
+        {
+          "id": "osm-way-498371227",
+          "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-498371228",
+          "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-746783188",
+          "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+        },
+        {
+          "id": "osm-way-746783190",
+          "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+        },
+        {
+          "id": "lc-001",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "lc-002",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-003",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-004",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "node/7881101137",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101144",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101146",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101163",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103072",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103074",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103075",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103076",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783201",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783203",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746942597",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709452",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709453",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "rail-video-451.0",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        },
+        {
+          "id": "rail-video-465.3",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        }
+      ]
+    },
+    "collisionDebug": {
+      "enabled": true,
+      "missingGround": 0,
+      "groundSamples": 490,
+      "contacts": [
+        {
+          "point": {
+            "x": 199.25416564941406,
+            "y": -15.223881721496582,
+            "z": 81.07573699951172
+          },
+          "normal": {
+            "x": 0.052127912640571594,
+            "y": 0.9977899789810181,
+            "z": 0.0412050262093544
+          },
+          "collider": 6.63e-321
+        }
+      ]
+    },
+    "navigation": {
+      "inside": true
+    },
+    "environment": {
+      "materials": {
+        "textures": 20,
+        "materials": 5,
+        "pending": 0,
+        "failed": [],
+        "contactOcclusion": true
+      },
+      "vegetation": {
+        "ready": true,
+        "error": "",
+        "loadMs": 3551.4000000059605,
+        "plants": 1242,
+        "appearances": [
+          "broadleaf",
+          "umbrella",
+          "conifer"
+        ],
+        "nearDistance": 42,
+        "farDistance": 130,
+        "batches": 11,
+        "instancesByTier": [
+          0,
+          7,
+          1237
+        ]
+      },
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 2728.800000011921,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 55,
+        "exposure": 1,
+        "ambientOcclusion": "material AO + localized footprint contact occlusion",
+        "fogDensity": 0.00095
+      },
+      "render": {
+        "calls": 88,
+        "triangles": 881101,
+        "textures": 62,
+        "geometries": 2336
+      }
+    },
+    "camera": {
+      "position": [
+        199.27210885620119,
+        -13.629621322631836,
+        81.0887498474121
+      ],
+      "rotation": [
+        -0.08,
+        -2.1953679862560054,
+        0
+      ],
+      "fov": 70
+    },
+    "performance": {
+      "fps": 25.117012704287795,
+      "samples": 293
+    }
+  },
+  "missingProbeDetails": [],
+  "coastStart": {
+    "position": {
+      "x": 366.3111267089844,
+      "y": -47.035945892333984,
+      "z": 1.5891740322113037
+    },
+    "grounded": true,
+    "isDemo": false,
+    "colliders": 1427,
+    "source": 1,
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "spawn": {
+      "x": 142.69,
+      "y": -14.01,
+      "z": 111.6
+    },
+    "respawnBelow": -132.61841583251953,
+    "reconstruction": {
+      "available": true,
+      "mode": "splat",
+      "state": "ready",
+      "error": "",
+      "loadMs": 1492.2000000178814,
+      "splats": 524288,
+      "bytes": 8798369,
+      "splatVisible": true,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        200.052,
+        -19.031,
+        80.545,
+        1
+      ],
+      "rawToAsset": {
+        "position": [
+          2.8990511485918375,
+          5.682162006623347,
+          2.915615237488865
+        ],
+        "rotation": [
+          0,
+          2.6627281907601756,
+          0
+        ],
+        "scale": [
+          0.856524110862381,
+          0.856524110862381,
+          0.856524110862381
+        ]
+      },
+      "region": {
+        "id": "hamlin-washburn",
+        "opacity": 0.006418954660532504,
+        "target": 0,
+        "viewDistance": 175.2306285523635,
+        "worldBounds": {
+          "min": [
+            164,
+            -25,
+            35
+          ],
+          "max": [
+            235,
+            4,
+            133
+          ]
+        }
+      },
+      "resourceDistance": 177.97541389573416,
+      "filtersEnabled": true,
+      "filterStats": {
+        "total": 524288,
+        "clipped": 112571,
+        "outliers": 1152,
+        "retained": 410565
+      },
+      "groundMaskEnabled": true,
+      "groundCells": 1438,
+      "cleanFallbackVisible": true,
+      "damagedMeshVisible": false,
+      "meshVisible": true,
+      "meshLoadMs": 5993.5
+    },
+    "infrastructure": {
+      "active": true,
+      "binding": "matched",
+      "areas": 6,
+      "connections": 37,
+      "structures": 0,
+      "walkableColliders": 43,
+      "boundaryColliders": 79,
+      "waterIsNonWalkable": true,
+      "deferred": [
+        {
+          "id": "osm-way-498371227",
+          "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-498371228",
+          "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-746783188",
+          "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+        },
+        {
+          "id": "osm-way-746783190",
+          "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+        },
+        {
+          "id": "lc-001",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "lc-002",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-003",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-004",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "node/7881101137",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101144",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101146",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101163",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103072",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103074",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103075",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103076",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783201",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783203",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746942597",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709452",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709453",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "rail-video-451.0",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        },
+        {
+          "id": "rail-video-465.3",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        }
+      ]
+    },
+    "collisionDebug": {
+      "enabled": false,
+      "missingGround": 0,
+      "groundSamples": 490,
+      "contacts": [
+        {
+          "point": {
+            "x": 366.2939453125,
+            "y": -47.90748596191406,
+            "z": 1.6261001825332642
+          },
+          "normal": {
+            "x": 0.05512411519885063,
+            "y": 0.9922104477882385,
+            "z": -0.11171258240938187
+          },
+          "collider": 5.30498954367e-313
+        }
+      ]
+    },
+    "navigation": {
+      "inside": true
+    },
+    "environment": {
+      "materials": {
+        "textures": 20,
+        "materials": 5,
+        "pending": 0,
+        "failed": [],
+        "contactOcclusion": true
+      },
+      "vegetation": {
+        "ready": true,
+        "error": "",
+        "loadMs": 3551.4000000059605,
+        "plants": 1242,
+        "appearances": [
+          "broadleaf",
+          "umbrella",
+          "conifer"
+        ],
+        "nearDistance": 42,
+        "farDistance": 130,
+        "batches": 19,
+        "instancesByTier": [
+          2,
+          88,
+          1178
+        ]
+      },
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 2728.800000011921,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 55,
+        "exposure": 1,
+        "ambientOcclusion": "material AO + localized footprint contact occlusion",
+        "fogDensity": 0.00095
+      },
+      "render": {
+        "calls": 2,
+        "triangles": 508301,
+        "textures": 56,
+        "geometries": 2243
+      }
+    },
+    "camera": {
+      "position": [
+        366.3111267089844,
+        -46.31602880859375,
+        1.5891834001541139
+      ],
+      "rotation": [
+        -0.08,
+        -2.159558843825517,
+        0
+      ],
+      "fov": 70
+    },
+    "performance": {
+      "fps": 184.2978252856617,
+      "samples": 300
+    }
+  },
+  "coastEnd": {
+    "position": {
+      "x": 368.47467041015625,
+      "y": -46.970584869384766,
+      "z": 2.9778892993927
+    },
+    "grounded": true,
+    "isDemo": false,
+    "colliders": 1427,
+    "source": 1,
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "spawn": {
+      "x": 142.69,
+      "y": -14.01,
+      "z": 111.6
+    },
+    "respawnBelow": -132.61841583251953,
+    "reconstruction": {
+      "available": true,
+      "mode": "splat",
+      "state": "idle",
+      "error": "",
+      "loadMs": 1492.2000000178814,
+      "splats": 524288,
+      "bytes": 8798369,
+      "splatVisible": false,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        200.052,
+        -19.031,
+        80.545,
+        1
+      ],
+      "rawToAsset": {
+        "position": [
+          2.8990511485918375,
+          5.682162006623347,
+          2.915615237488865
+        ],
+        "rotation": [
+          0,
+          2.6627281907601756,
+          0
+        ],
+        "scale": [
+          0.856524110862381,
+          0.856524110862381,
+          0.856524110862381
+        ]
+      },
+      "region": {
+        "id": "hamlin-washburn",
+        "opacity": 0,
+        "target": 0,
+        "viewDistance": 176.29291296976322,
+        "worldBounds": {
+          "min": [
+            164,
+            -25,
+            35
+          ],
+          "max": [
+            235,
+            4,
+            133
+          ]
+        }
+      },
+      "resourceDistance": 179.0100555593329,
+      "filtersEnabled": true,
+      "filterStats": {
+        "total": 524288,
+        "clipped": 112571,
+        "outliers": 1152,
+        "retained": 410565
+      },
+      "groundMaskEnabled": true,
+      "groundCells": 1438,
+      "cleanFallbackVisible": true,
+      "damagedMeshVisible": false,
+      "meshVisible": true,
+      "meshLoadMs": 5993.5
+    },
+    "infrastructure": {
+      "active": true,
+      "binding": "matched",
+      "areas": 6,
+      "connections": 37,
+      "structures": 0,
+      "walkableColliders": 43,
+      "boundaryColliders": 79,
+      "waterIsNonWalkable": true,
+      "deferred": [
+        {
+          "id": "osm-way-498371227",
+          "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-498371228",
+          "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-746783188",
+          "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+        },
+        {
+          "id": "osm-way-746783190",
+          "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+        },
+        {
+          "id": "lc-001",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "lc-002",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-003",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-004",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "node/7881101137",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101144",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101146",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101163",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103072",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103074",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103075",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103076",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783201",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783203",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746942597",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709452",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709453",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "rail-video-451.0",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        },
+        {
+          "id": "rail-video-465.3",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        }
+      ]
+    },
+    "collisionDebug": {
+      "enabled": false,
+      "missingGround": 0,
+      "groundSamples": 490,
+      "contacts": [
+        {
+          "point": {
+            "x": 368.7425537109375,
+            "y": -46.90534973144531,
+            "z": 3.135432004928589
+          },
+          "normal": {
+            "x": -0.8361364006996155,
+            "y": 0.0012750773457810283,
+            "z": -0.5485202074050903
+          },
+          "collider": 7.04e-321
+        },
+        {
+          "point": {
+            "x": 368.4582214355469,
+            "y": -47.84275436401367,
+            "z": 3.0170488357543945
+          },
+          "normal": {
+            "x": 0.04240133613348007,
+            "y": 0.9913650751113892,
+            "z": -0.12408626824617386
+          },
+          "collider": 5.30498954367e-313
+        }
+      ]
+    },
+    "navigation": {
+      "inside": true
+    },
+    "environment": {
+      "materials": {
+        "textures": 20,
+        "materials": 5,
+        "pending": 0,
+        "failed": [],
+        "contactOcclusion": true
+      },
+      "vegetation": {
+        "ready": true,
+        "error": "",
+        "loadMs": 3551.4000000059605,
+        "plants": 1242,
+        "appearances": [
+          "broadleaf",
+          "umbrella",
+          "conifer"
+        ],
+        "nearDistance": 42,
+        "farDistance": 130,
+        "batches": 19,
+        "instancesByTier": [
+          2,
+          87,
+          1182
+        ]
+      },
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 2728.800000011921,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 55,
+        "exposure": 1,
+        "ambientOcclusion": "material AO + localized footprint contact occlusion",
+        "fogDensity": 0.00095
+      },
+      "render": {
+        "calls": 32,
+        "triangles": 1192629,
+        "textures": 50,
+        "geometries": 2241
+      }
+    },
+    "camera": {
+      "position": [
+        368.4746748046875,
+        -46.25058322143555,
+        2.9778906769752505
+      ],
+      "rotation": [
+        -0.08,
+        -2.159558843825517,
+        0
+      ],
+      "fov": 70
+    },
+    "performance": {
+      "fps": 272.03482045701867,
+      "samples": 300
+    }
+  },
+  "seaSamples": [
+    {
+      "x": 550,
+      "z": 400,
+      "allowed": false,
+      "water": true
+    },
+    {
+      "x": 550,
+      "z": 200,
+      "allowed": false,
+      "water": true
+    },
+    {
+      "x": 500,
+      "z": 0,
+      "allowed": false,
+      "water": false
+    }
+  ],
+  "debugWithoutOptIn": false,
+  "finished": "2026-12-13T17:24:13.564Z"
+}
