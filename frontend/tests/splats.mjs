@@ -3,8 +3,9 @@ import assert from "node:assert/strict";
 import { mkdir, readFile, writeFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
+import {campusTestRoot,serveCampusSnapshot} from './campus-snapshot.mjs';
 async function hashes() {
-  const root = path.resolve("public/campus");
+  const root = campusTestRoot;
   const hash = createHash("sha256");
   for (const entry of (
     await readdir(root, { recursive: true, withFileTypes: true })
@@ -31,6 +32,7 @@ const page = await browser.newPage({
   deviceScaleFactor: 1,
 });
 const errors = [];
+await serveCampusSnapshot(page);
 page.on("pageerror", (e) => errors.push(e.message));
 page.on("console", (m) => {
   if (m.type() === "error") console.log("BROWSER:", m.text().slice(0, 600));

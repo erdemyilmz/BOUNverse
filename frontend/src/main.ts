@@ -10,6 +10,7 @@ import { registration } from "./native-splats";
 import {CollisionDebug,type PlayerContact} from "./collision-debug";
 import {buildingDestination,WireframeInspection} from './developer-inspection';
 import type {RepresentationMode} from './representation-policy';
+import {EnvironmentPost} from './environment-post';
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
@@ -48,7 +49,7 @@ async function start() {
   await R.init();
   const renderer = new T.WebGLRenderer({
     canvas,
-    antialias: false,
+    antialias: true,
     powerPreference: "high-performance",
   });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
@@ -61,13 +62,15 @@ async function start() {
   scene.background = new T.Color(0xb8d2dc);
   scene.fog = new T.FogExp2(0xb8d2dc, 0.0028);
   const camera = new T.PerspectiveCamera(
-    70,
+    62,
     innerWidth / innerHeight,
     0.1,
     1600,
   );
   camera.rotation.order = "YXZ";
   const lighting=new EnvironmentLighting(renderer,scene);
+  const post=new EnvironmentPost(renderer,scene,camera);
+  dialog.insertAdjacentHTML('beforeend','<section><h3>Rendering effects</h3><label class="check">Screen-space contact occlusion<input id="contact-ao" type="checkbox"/></label><label class="check">Subtle foliage wind<input id="foliage-wind" type="checkbox" checked/></label><p class="settings-help">Contact occlusion defaults on for Balanced/High. Native reconstruction comparisons bypass it.</p></section>');
   const sun=lighting.sun;
   let currentQuality:Quality='medium';
   const physics = new R.World({ x: 0, y: -20, z: 0 });
@@ -145,6 +148,8 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
+    post.setQuality(currentQuality);
+    $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
     $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
     $("reconstruction-controls").hidden = !world.native?.available;
     $("reconstruction-panel").hidden = !world.native?.available;
@@ -349,7 +354,10 @@ async function start() {
     currentQuality=(e.target as HTMLSelectElement).value as Quality;
     lighting.setQuality(currentQuality);
     world.setQuality(currentQuality);
+    post.setQuality(currentQuality);$<HTMLInputElement>('contact-ao').checked=post.enabled;
   };
+  $<HTMLInputElement>('contact-ao').onchange=e=>post.enabled=(e.target as HTMLInputElement).checked;
+  $<HTMLInputElement>('foliage-wind').onchange=e=>world.vegetation.setWind((e.target as HTMLInputElement).checked);
   window.addEventListener("resize", () => {
     camera.aspect = innerWidth / innerHeight;
     camera.updateProjectionMatrix();
@@ -511,21 +519,23 @@ async function start() {
     camera.position.y += 0.72;
     camera.rotation.set(pitch, yaw, 0);
     lighting.update(camera);
+    world.vegetation.sunDirection.value.copy(lighting.direction);
     world.update(current, dt);
     wireframe.update(world.group);
     collisionDebug.update(current,dt);
-    renderer.render(scene, camera);
+    post.render(!!world.native&&(world.native.visuallyActive||world.native.mode!=='architecture'),[world.vegetation.group,collisionDebug.group]);
     elapsed += realDt;
     frames++;
     uiTimer += dt;
     if (uiTimer > 0.15) {
       const reconstruction = world.reconstructionState();
       $("reconstruction-status").textContent = reconstruction.available
-        ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
+        ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : reconstruction.representation?.architectureReady ? "ARCHITECTURAL MODELS" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.mode==='architecture' ? 'READY' : reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
         : "";
       map();
       $('developer-position').textContent=`X ${current.x.toFixed(2)} · Z ${current.z.toFixed(2)} · feet Y ${(current.y-.85).toFixed(2)} m · elevation ${(campus.origin.elevation+current.y-.85).toFixed(2)} m${fly?' · FLY':''}`;
       const representation=world.native?.snapshot().representation;
+      $('representation-help').textContent=representation?.architectureReady?'Validated standalone models are the normal representation. Gaussian comparison is exclusive; hybrid stays disabled until alignment is validated.':'Clean geometry remains until standalone models are validated. Collision geometry stays independent of the visual mode.';
       $<HTMLOptionElement>('reconstruction-mode').querySelector<HTMLOptionElement>('option[value="hybrid"]')!.disabled=!representation?.hybridReady;
       $("coordinates").textContent = debug
         ? `E ${current.x.toFixed(1)} · Y ${(current.y - 0.9).toFixed(1)} · S ${current.z.toFixed(1)} · ${grounded ? "GROUNDED" : "AIRBORNE"}`
@@ -559,7 +569,7 @@ async function start() {
         collisionDebug:collisionDebug.snapshot(),
         navigation:{inside:world.infrastructure.allows(current.x,current.z)},
         developer:{enabled:developerMode,fly,wireframe:wireframe.enabled,buildingDestinations:campus.buildings.length},
-        environment:{...world.environmentState(),lighting:lighting.snapshot(),render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries}},
+        environment:{...world.environmentState(),lighting:lighting.snapshot(),post:post.snapshot(),render:{calls:post.sceneCalls,triangles:post.sceneTriangles,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries}},
         camera: {
           position: camera.position.toArray(),
           rotation: [pitch, yaw, 0],

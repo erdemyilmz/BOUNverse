@@ -15,6 +15,7 @@ export class NativeSplats {
   mode: ReconstructionMode = "architecture";
   private representation?:BuildingRepresentation;
   private representationStatus=representationPolicy('architecture',undefined,new Set());
+  private architectureFallbackVisible=false;
   state: "idle" | "loading" | "ready" | "error" = "idle";
   error = "";
   loadMs = 0;
@@ -56,6 +57,7 @@ export class NativeSplats {
   get available() {
     return !!this.asset;
   }
+  get visuallyActive(){return this.splat?.visible??false;}
   async load() {
     if (!this.asset || this.state === "loading" || this.state === "ready")
       return;
@@ -124,6 +126,7 @@ export class NativeSplats {
     }
   }
   setMode(mode: ReconstructionMode) {
+    if(mode==='hybrid'&&!this.representation?.hybridValidated)mode='architecture';
     this.mode = mode;
     if((mode==='splat'||mode==='hybrid')&&this.state==='error')this.state='idle';
   }
@@ -153,7 +156,13 @@ export class NativeSplats {
     effects.architectureHybrid.value=Number(this.mode==='hybrid'&&policy.hybridReady);
     for(const root of architectureRoots){root.visible=policy.architectureVisible;root.traverse(o=>{if(o instanceof T.Mesh)effects.registerArchitecture(o);});}
     if(this.resourceDistance<region.config.transition.prefetchDistance&&policy.splatRequested&&this.state==='idle')void this.load();
-    const alpha=region.update(position,dt,policy.splatRequested&&this.state==='ready');
+    const requested=policy.splatRequested&&this.state==='ready';
+    let alpha=region.update(position,dt,requested);
+    const exclusive=policy.architectureReady&&!this.representation?.hybridValidated;
+    // Misregistered photographic/model surfaces must never blend. Comparison is
+    // an exclusive, explicit mode; continuous normal exploration uses architecture.
+    if(exclusive){alpha=requested&&desired>=.5?1:0;region.opacity=alpha;for(const root of architectureRoots)root.visible=policy.architectureVisible&&alpha===0;}
+    this.architectureFallbackVisible=architectureRoots.some(root=>root.visible)&&alpha===0;
     effects.blend.value=alpha;
     effects.meshBlend.value=T.MathUtils.damp(effects.meshBlend.value,this.mode==='mesh'?desired:0,1/region.config.transition.seconds,Math.min(dt,.1));
     if(effects.meshBlend.value<.0001)effects.meshBlend.value=0;
@@ -179,6 +188,7 @@ export class NativeSplats {
     return {
       available: this.available,
       mode: this.mode,
+      exclusiveArchitectureComparison:!!this.representationStatus.architectureReady&&!this.representation?.hybridValidated,
       representation:{...this.representationStatus,configuredAssetIds:this.representation?.assetIds??[],fallbackReason:this.representationStatus.architectureReady?'':'Validated standalone Hamlin–Washburn models are not yet available.'},
       state: this.state,
       error: this.error,
@@ -194,7 +204,7 @@ export class NativeSplats {
       filterStats:this.effects?.filterStats,
       groundMaskEnabled:!!this.effects?.groundEnabled.value,
       groundCells:this.effects?.groundCells??0,
-      cleanFallbackVisible:[...this.visualRoots].some(([root,parts])=>root.visible&&parts.cores.some(m=>m.visible)),
+      cleanFallbackVisible:this.architectureFallbackVisible||[...this.visualRoots].some(([root,parts])=>root.visible&&parts.cores.some(m=>m.visible)),
       damagedMeshVisible:[...this.visualRoots].some(([root,parts])=>root.visible&&parts.facades.some(m=>m.visible)),
     };
   }

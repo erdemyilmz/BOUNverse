@@ -3,9 +3,10 @@ import assert from "node:assert/strict";
 import { readFile, readdir, mkdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
+import {campusTestRoot,serveCampusSnapshot} from './campus-snapshot.mjs';
 
 // Read the actual pipeline output. Never replace, rename, or write its files.
-const campusRoot = path.resolve("public/campus");
+const campusRoot = campusTestRoot;
 async function fingerprint() {
   const entries = (
     await readdir(campusRoot, { recursive: true, withFileTypes: true })
@@ -30,6 +31,7 @@ const browser = await chromium.launch({
   args: ["--enable-unsafe-swiftshader"],
 });
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+await serveCampusSnapshot(page);
 const errors = [],
   failed = [],
   loaded = new Set();
