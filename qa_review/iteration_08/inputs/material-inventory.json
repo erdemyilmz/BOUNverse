@@ -1,0 +1,767 @@
+{
+  "BSC-018.glb": {
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "name": "wash_stone",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 4
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 7
+          }
+        },
+        "name": "wash_trim",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 5
+        },
+        "occlusionTexture": {
+          "index": 6
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 8
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 11
+          }
+        },
+        "name": "hw_slate",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 9
+        },
+        "occlusionTexture": {
+          "index": 10
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 12
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 15
+          }
+        },
+        "name": "hw_frame",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 13
+        },
+        "occlusionTexture": {
+          "index": 14
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 16
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 19
+          }
+        },
+        "name": "alh_glass",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 17
+        },
+        "occlusionTexture": {
+          "index": 18
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 20
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 23
+          }
+        },
+        "name": "dark_recess",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 21
+        },
+        "occlusionTexture": {
+          "index": 22
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 24
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 27
+          }
+        },
+        "name": "hw_fascia",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 25
+        },
+        "occlusionTexture": {
+          "index": 26
+        }
+      }
+    ],
+    "meshes": [
+      "BSC-018_stone",
+      "BSC-018_trim",
+      "BSC-018_roof",
+      "BSC-018_frame",
+      "BSC-018_glass",
+      "BSC-018_recess",
+      "BSC-018_fascia"
+    ]
+  },
+  "BSC-021.glb": {
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "name": "ham_stone",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 4
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 7
+          }
+        },
+        "name": "ham_trim",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 5
+        },
+        "occlusionTexture": {
+          "index": 6
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 8
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 11
+          }
+        },
+        "name": "hw_slate",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 9
+        },
+        "occlusionTexture": {
+          "index": 10
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 12
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 15
+          }
+        },
+        "name": "hw_frame",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 13
+        },
+        "occlusionTexture": {
+          "index": 14
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 16
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 19
+          }
+        },
+        "name": "alh_glass",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 17
+        },
+        "occlusionTexture": {
+          "index": 18
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 20
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 23
+          }
+        },
+        "name": "dark_recess",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 21
+        },
+        "occlusionTexture": {
+          "index": 22
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 24
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 27
+          }
+        },
+        "name": "hw_fascia",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 25
+        },
+        "occlusionTexture": {
+          "index": 26
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 28
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 31
+          }
+        },
+        "name": "hw_iron",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 29
+        },
+        "occlusionTexture": {
+          "index": 30
+        }
+      }
+    ],
+    "meshes": [
+      "BSC-021_stone",
+      "BSC-021_trim",
+      "BSC-021_roof",
+      "BSC-021_frame",
+      "BSC-021_glass",
+      "BSC-021_recess",
+      "BSC-021_fascia",
+      "BSC-021_iron"
+    ]
+  },
+  "BSC-023.glb": {
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "name": "gates_stone",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 4
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 7
+          }
+        },
+        "name": "gates_trim",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 5
+        },
+        "occlusionTexture": {
+          "index": 6
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 8
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 11
+          }
+        },
+        "name": "gates_roof",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 9
+        },
+        "occlusionTexture": {
+          "index": 10
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 12
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 15
+          }
+        },
+        "name": "gates_frame",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 13
+        },
+        "occlusionTexture": {
+          "index": 14
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 16
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 19
+          }
+        },
+        "name": "alh_glass",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 17
+        },
+        "occlusionTexture": {
+          "index": 18
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 20
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 23
+          }
+        },
+        "name": "alh_fascia",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 21
+        },
+        "occlusionTexture": {
+          "index": 22
+        }
+      }
+    ],
+    "meshes": [
+      "BSC-023_stone",
+      "BSC-023_trim",
+      "BSC-023_roof",
+      "BSC-023_frame",
+      "BSC-023_glass",
+      "BSC-023_fascia"
+    ]
+  },
+  "BSC-050.glb": {
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "name": "and_stone",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 4
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 7
+          }
+        },
+        "name": "and_trim",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 5
+        },
+        "occlusionTexture": {
+          "index": 6
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 8
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 11
+          }
+        },
+        "name": "and_roof",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 9
+        },
+        "occlusionTexture": {
+          "index": 10
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 12
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 15
+          }
+        },
+        "name": "alh_frame",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 13
+        },
+        "occlusionTexture": {
+          "index": 14
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 16
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 19
+          }
+        },
+        "name": "alh_glass",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 17
+        },
+        "occlusionTexture": {
+          "index": 18
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 20
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 23
+          }
+        },
+        "name": "alh_fascia",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 21
+        },
+        "occlusionTexture": {
+          "index": 22
+        }
+      }
+    ],
+    "meshes": [
+      "BSC-050_stone",
+      "BSC-050_trim",
+      "BSC-050_roof",
+      "BSC-050_frame",
+      "BSC-050_glass",
+      "BSC-050_fascia"
+    ]
+  },
+  "BSC-057.glb": {
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 3
+          }
+        },
+        "name": "alh_stone",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 1
+        },
+        "occlusionTexture": {
+          "index": 2
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 4
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 7
+          }
+        },
+        "name": "alh_trim",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 5
+        },
+        "occlusionTexture": {
+          "index": 6
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 8
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 11
+          }
+        },
+        "name": "alh_roof",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 9
+        },
+        "occlusionTexture": {
+          "index": 10
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 12
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 15
+          }
+        },
+        "name": "alh_frame",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 13
+        },
+        "occlusionTexture": {
+          "index": 14
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 16
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 19
+          }
+        },
+        "name": "alh_glass",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 17
+        },
+        "occlusionTexture": {
+          "index": 18
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 20
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 23
+          }
+        },
+        "name": "dark_recess",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 21
+        },
+        "occlusionTexture": {
+          "index": 22
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 24
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 27
+          }
+        },
+        "name": "alh_fascia",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 25
+        },
+        "occlusionTexture": {
+          "index": 26
+        }
+      },
+      {
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 28
+          },
+          "roughnessFactor": 1.0,
+          "metallicFactor": 1.0,
+          "metallicRoughnessTexture": {
+            "index": 31
+          }
+        },
+        "name": "alh_clock",
+        "doubleSided": false,
+        "normalTexture": {
+          "index": 29
+        },
+        "occlusionTexture": {
+          "index": 30
+        }
+      }
+    ],
+    "meshes": [
+      "BSC-057_stone",
+      "BSC-057_trim",
+      "BSC-057_roof",
+      "BSC-057_frame",
+      "BSC-057_glass",
+      "BSC-057_recess",
+      "BSC-057_fascia",
+      "BSC-057_clock"
+    ]
+  }
+}
