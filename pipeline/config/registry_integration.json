@@ -16,5 +16,9 @@
     "SOYUNMA": "shed",
     "DEPO": "shed",
     "LOJMAN": "house"
-  }
+  },
+  "adopt_official_footprint_for": [
+    "BSC-057"
+  ],
+  "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon)."
 }

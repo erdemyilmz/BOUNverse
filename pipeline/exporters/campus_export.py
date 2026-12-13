@@ -179,7 +179,7 @@ def export(cfg: dict) -> dict:
     campus = build_campus(scene, gen, cfg)
     meta = build_metadata(scene, gen, extra)
     # carry forward reconstruction / enhancement entries written by later stages
-    for name in ("reconstruction_assets.json", "enhancement_assets.json"):
+    for name in ("reconstruction_assets.json", "architecture_assets.json", "enhancement_assets.json"):
         p = PROCESSED_DIR / name
         if p.exists():
             add = read_json(p)
@@ -190,6 +190,9 @@ def export(cfg: dict) -> dict:
                     meta["assets"].pop(aid, None)
             campus["assets"].extend(add.get("campusAssets", []))
             meta["assets"].update(add.get("metadata", {}))
+            if add.get("representations"):   # contracts/BUILDING_REPRESENTATIONS.md
+                have = {r["id"] for r in campus.get("representations", [])}
+                campus.setdefault("representations", []).extend(r for r in add["representations"] if r["id"] not in have)
     write_json(CAMPUS_DIR / "campus.json", campus, indent=None)
     write_json(CAMPUS_DIR / "metadata.json", meta)
     (CAMPUS_DIR / "ATTRIBUTION.txt").write_text(

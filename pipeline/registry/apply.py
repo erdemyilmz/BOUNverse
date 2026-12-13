@@ -69,6 +69,8 @@ def apply_registry(buildings, paths, hf, frame, bc_cfg) -> list:
     reg = read_json(reg_path)["buildings"]
     mism = read_json(PROCESSED_DIR / "building_registry_mismatches.json")["mismatches"]
     flagged = {m["id"] for m in mism if m["type"] == "footprint_differs"}
+    forced = set(cfg.get("adopt_official_footprint_for", []))   # e.g. buildings rebuilt from the official polygon
+    flagged |= forced
     from registry.build import OFFICIAL
     from shapely.geometry import shape
     gis = {}
@@ -167,7 +169,8 @@ def apply_registry(buildings, paths, hf, frame, bc_cfg) -> list:
             restamp(b, new)
             b["footprintSource"] = "university GIS (cbs.bogazici.edu.tr ykr_yapi)"
             b["footprintStatus"] = "official"
-            entry.update(applied=True, reason="registry footprint_differs; official GIS polygon adopted")
+            entry.update(applied=True, reason=("official GIS polygon adopted for the architectural reconstruction"
+                                               if r["id"] in forced else "registry footprint_differs; official GIS polygon adopted"))
         changes.append(entry)
 
     # ---- missing official buildings ---------------------------------------------------------
