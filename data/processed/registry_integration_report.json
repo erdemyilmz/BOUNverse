@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:49:15+00:00",
+  "generated_at": "2026-12-13T17:04:52+00:00",
   "policy": {
     "_doc": "Policy for applying data/processed/building_registry.json to the runtime campus (registry/apply.py). Official footprints come from the university GIS (cbs.bogazici.edu.tr); no licence or terms of use are published for it, so set enabled=false or adopt_official_footprints=false to revert to OSM geometry.",
     "enabled": true,
@@ -18,7 +18,11 @@
       "SOYUNMA": "shed",
       "DEPO": "shed",
       "LOJMAN": "house"
-    }
+    },
+    "adopt_official_footprint_for": [
+      "BSC-057"
+    ],
+    "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon)."
   },
   "protected": [
     "osm-way-162852663",
@@ -27,7 +31,7 @@
   "summary": {
     "rename": 37,
     "registry_id": 20,
-    "footprint": 14,
+    "footprint": 15,
     "add": 17
   },
   "rejected": [
@@ -989,6 +993,36 @@
       "name": "Albert Long Hall"
     },
     {
+      "type": "footprint",
+      "registryId": "BSC-057",
+      "runtimeId": "osm-way-162767850",
+      "name": "Albert Long Hall",
+      "before": {
+        "area_m2": 683.9,
+        "centroid": [
+          154.08,
+          122.63
+        ]
+      },
+      "after": {
+        "area_m2": 552.1,
+        "centroid": [
+          153.37,
+          122.25
+        ]
+      },
+      "iou_before_after": 0.792,
+      "centroid_shift_m": 0.81,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "official GIS polygon adopted for the architectural reconstruction"
+    },
+    {
       "type": "rename",
       "registryId": "BSC-058",
       "runtimeId": "osm-way-738177370",
@@ -1372,6 +1406,11 @@
     },
     {
       "runtimeId": "osm-way-1322132545",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-162767850",
       "overlaps": [],
       "path_inside_m": 0.0
     },

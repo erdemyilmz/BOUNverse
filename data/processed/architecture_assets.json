@@ -1,0 +1,189 @@
+{
+ "campusAssets": [
+  {
+   "id": "arch-BSC-057",
+   "type": "building",
+   "url": "models/architecture/BSC-057.glb",
+   "position": [
+    153.366,
+    -14.272,
+    122.247
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-057_collider.glb"
+  },
+  {
+   "id": "arch-BSC-050",
+   "type": "building",
+   "url": "models/architecture/BSC-050.glb",
+   "position": [
+    43.458,
+    -9.896,
+    46.773
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-050_collider.glb"
+  },
+  {
+   "id": "arch-BSC-023",
+   "type": "building",
+   "url": "models/architecture/BSC-023.glb",
+   "position": [
+    79.121,
+    -25.248,
+    146.177
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-023_collider.glb"
+  },
+  {
+   "id": "arch-BSC-021",
+   "type": "building",
+   "url": "models/architecture/BSC-021.glb",
+   "position": [
+    191.555,
+    -17.288,
+    102.269
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-021_collider.glb"
+  },
+  {
+   "id": "arch-BSC-018",
+   "type": "building",
+   "url": "models/architecture/BSC-018.glb",
+   "position": [
+    208.548,
+    -18.545,
+    58.821
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-018_collider.glb"
+  }
+ ],
+ "metadata": {
+  "arch-BSC-057": {
+   "status": "reconstructed (detailed v2)",
+   "registryId": "BSC-057",
+   "buildingId": "osm-way-162767850",
+   "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; observed facades textured with the rectified frame; unseen facades with an inferred texture in the observed style; relief (plinth, string courses, cornice) as geometry",
+   "observedFaces": 6,
+   "inferredFaces": 28,
+   "details": "data/architecture/BSC-057/metadata.json",
+   "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+   "version": 2
+  },
+  "arch-BSC-050": {
+   "status": "reconstructed (detailed v2)",
+   "registryId": "BSC-050",
+   "buildingId": "osm-way-162767852",
+   "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; the upper two storeys of the east facade textured with the rectified frame; lower storeys (hidden by trees in every frame) and the other facades use an inferred texture in the observed style; relief as geometry",
+   "observedFaces": 8,
+   "inferredFaces": 22,
+   "details": "data/architecture/BSC-050/metadata.json",
+   "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+   "version": 2
+  },
+  "arch-BSC-023": {
+   "status": "reconstructed (detailed v2)",
+   "registryId": "BSC-023",
+   "buildingId": "osm-way-162852678",
+   "method": "inferred massing on the runtime footprint; procedural facade in the style of the official photo (rough grey stone, large multi-pane windows); no photographic texture",
+   "observedFaces": 0,
+   "inferredFaces": 9,
+   "details": "data/architecture/BSC-023/metadata.json",
+   "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+   "version": 2
+  },
+  "arch-BSC-021": {
+   "status": "reconstructed (standalone architectural alternative)",
+   "registryId": "BSC-021",
+   "buildingId": "osm-way-162852679",
+   "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
+   "representationGroup": "hamlin-washburn",
+   "details": "data/architecture/BSC-021/metadata.json",
+   "observedFaces": 1,
+   "inferredFaces": 3,
+   "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred."
+  },
+  "arch-BSC-018": {
+   "status": "reconstructed (standalone architectural alternative)",
+   "registryId": "BSC-018",
+   "buildingId": "osm-way-162852663",
+   "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
+   "representationGroup": "hamlin-washburn",
+   "details": "data/architecture/BSC-018/metadata.json",
+   "observedFaces": 1,
+   "inferredFaces": 10,
+   "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style."
+  }
+ },
+ "replacesAssets": [
+  "bldg-osm-way-162767850",
+  "bldg-osm-way-162767852",
+  "bldg-osm-way-162852678"
+ ],
+ "representations": [
+  {
+   "id": "hamlin-washburn",
+   "splatAssetId": "recon-seg_TMsyf4WBJ9Q_385-500s",
+   "assetIds": [
+    "arch-BSC-021",
+    "arch-BSC-018"
+   ],
+   "validated": true,
+   "hybridValidated": false,
+   "validation": {
+    "report": "data/processed/HAMLIN_WASHBURN_MODELS.md",
+    "checks": "data/architecture/hw/validation.json",
+    "summary": "colliders are the runtime footprints extruded (0.0 m deviation, watertight); visuals stay within 0.8 m of the footprints; passage gap 9.09 m unchanged; all faces closed; reconstruction files unchanged",
+    "hybrid_note": "not validated for hybrid: the photographic reconstruction is ~0.82x the footprints along the passage, so splat and model surfaces do not coincide"
+   }
+  }
+ ]
+}
