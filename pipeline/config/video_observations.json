@@ -1,0 +1,25 @@
+{
+  "_doc": "Building sightings in the four supplied campus videos. Only entries with an identification basis are listed: the project owner's identification, or an on-screen caption in the video. Timestamps are seconds from the start of the video; caption sightings are accurate to about +-5 s (frame sampling). Unidentified exterior sequences are listed under 'unidentified' for later labelling.",
+  "observations": [
+    {"gis_objectid": 113, "osm_id": "osm-way-162852663", "video": "TMsyf4WBJ9Q", "url": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+     "t_start_s": 448, "t_end_s": 500, "view": "exterior, passage facade at walking height", "basis": "identified by Erdem from the official South Campus map (building 7)", "confidence": "high"},
+    {"gis_objectid": 1, "osm_id": "osm-way-162852679", "video": "TMsyf4WBJ9Q", "url": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+     "t_start_s": 448, "t_end_s": 500, "view": "exterior, passage facade at walking height", "basis": "identified by Erdem from the official South Campus map (building 6)", "confidence": "high"},
+    {"gis_objectid": 2, "video": "VVJPXdi_8Rc", "url": "https://www.youtube.com/watch?v=VVJPXdi_8Rc",
+     "t_start_s": 37, "t_end_s": 47, "view": "interior (lecture hall)", "basis": "on-screen caption 'Temel Bilimler Binası'", "confidence": "high"},
+    {"gis_objectid": 113, "video": "VVJPXdi_8Rc", "url": "https://www.youtube.com/watch?v=VVJPXdi_8Rc",
+     "t_start_s": 47, "t_end_s": 55, "view": "interior (classroom)", "basis": "on-screen caption 'İİBF'", "confidence": "high"}
+  ],
+  "unidentified": [
+    {"video": "TMsyf4WBJ9Q", "t_start_s": 0, "t_end_s": 20, "note": "campus gate at start of walk"},
+    {"video": "TMsyf4WBJ9Q", "t_start_s": 369, "t_end_s": 445, "note": "historic stone buildings around a large lawn, roundabout and steps; several facades in clear daylight"},
+    {"video": "TMsyf4WBJ9Q", "t_start_s": 500, "t_end_s": 616, "note": "Bosphorus-view terrace and a stone building at the end"},
+    {"video": "HWS0S5J4CrM", "t_start_s": 340, "t_end_s": 360, "note": "brick/concrete modern building beside the road (snow)"},
+    {"video": "HWS0S5J4CrM", "t_start_s": 620, "t_end_s": 800, "note": "large lawn with historic stone buildings, roundabout and fountain area (snow)"},
+    {"video": "HWS0S5J4CrM", "t_start_s": 1095, "t_end_s": 1135, "note": "stone facade close-up and stairs beside a fenced court (possibly the Washburn-Hamlin passage; unconfirmed)"},
+    {"video": "HWS0S5J4CrM", "t_start_s": 1445, "t_end_s": 1460, "note": "stone building with a tower"},
+    {"video": "kmAyQmmXuNQ", "t_start_s": 0, "t_end_s": 1100, "note": "mostly North Campus (New Hall sign visible ~217 s) - outside South Campus"},
+    {"video": "kmAyQmmXuNQ", "t_start_s": 1141, "t_end_s": 1560, "note": "lawn with historic stone buildings and stairs"},
+    {"video": "VVJPXdi_8Rc", "t_start_s": 0, "t_end_s": 35, "note": "interiors captioned 'Study', 'Dodge Gym', 'Güzel Sanatlar Kulübü' (building not named)"}
+  ]
+}

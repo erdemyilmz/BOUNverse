@@ -1,0 +1,17 @@
+# Baseline (no paid services) -- tested on Python 3.14 / Windows 11
+requests>=2.31
+numpy>=2.0
+scipy>=1.13
+shapely>=2.0
+pyproj>=3.6
+trimesh>=4.4
+mapbox_earcut>=1.0
+tifffile>=2024.1
+imagecodecs>=2024.1   # needed to decode the compressed Copernicus GeoTIFF
+opencv-python-headless>=4.9
+pillow>=10
+jsonschema>=4.21
+python-dotenv>=1.0
+pytest>=8
+# optional: Overture Maps buildings via GeoParquet on S3
+duckdb>=1.0
