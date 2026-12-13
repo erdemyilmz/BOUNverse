@@ -6,11 +6,15 @@ import type { SplatMesh, SparkRenderer } from "@sparkjsdev/spark";
 import regionConfig from './reconstructions/hamlin-washburn-region.json';
 import {ReconstructionRegion,nearestPath} from './reconstruction-region';
 import {ReconstructionEffects,splatRegionModifier} from './reconstruction-effects';
+import {representationPolicy,type RepresentationMode} from './representation-policy';
+import type {BuildingRepresentation} from './types';
 
-export type ReconstructionMode = "mesh" | "splat";
+export type ReconstructionMode = RepresentationMode;
 export { registration };
 export class NativeSplats {
-  mode: ReconstructionMode = "splat";
+  mode: ReconstructionMode = "architecture";
+  private representation?:BuildingRepresentation;
+  private representationStatus=representationPolicy('architecture',undefined,new Set());
   state: "idle" | "loading" | "ready" | "error" = "idle";
   error = "";
   loadMs = 0;
@@ -33,6 +37,7 @@ export class NativeSplats {
     private renderer: T.WebGLRenderer,
     private warn: (message: string) => void,
   ) {
+    this.representation=data.representations?.find(r=>r.splatAssetId===registration.assetId);
     this.asset = data.assets.find(
       (a) =>
         a.id === registration.assetId &&
@@ -120,7 +125,7 @@ export class NativeSplats {
   }
   setMode(mode: ReconstructionMode) {
     this.mode = mode;
-    if(mode==='splat'&&this.state==='error')this.state='idle';
+    if((mode==='splat'||mode==='hybrid')&&this.state==='error')this.state='idle';
   }
   registerGround(root:T.Object3D){this.effects?.registerGround(root);}
   releaseRoot(root:T.Object3D){this.effects?.releaseRoot(root);this.visualRoots.delete(root);}
@@ -138,20 +143,23 @@ export class NativeSplats {
     cores.forEach(mesh=>this.effects!.registerCore(mesh));facades.forEach(mesh=>this.effects!.registerComparison(mesh));
     this.visualRoots.set(root,{cores,facades});
   }
-  update(position: T.Vector3, meshRoots: T.Object3D[],dt:number) {
+  update(position: T.Vector3, meshRoots: T.Object3D[],dt:number,architectureRoots:T.Object3D[]=[] ) {
     if (!this.asset||!this.region||!this.effects) return;
     const region=this.region,effects=this.effects;region.updateAnchor(this.parent);
     const p=region.referencePoint(position),near=nearestPath(p,region.config.validViews.path);
     this.resourceDistance=Math.hypot(near.distance,p.y-near.height);
     const desired=region.viewWeight(position);
-    if(this.resourceDistance<region.config.transition.prefetchDistance&&this.mode==='splat'&&this.state==='idle')void this.load();
-    const alpha=region.update(position,dt,this.mode==='splat'&&this.state==='ready');
+    const policy=this.representationStatus=representationPolicy(this.mode,this.representation,new Set(architectureRoots.map(r=>r.userData.assetId)));
+    effects.architectureHybrid.value=Number(this.mode==='hybrid'&&policy.hybridReady);
+    for(const root of architectureRoots){root.visible=policy.architectureVisible;root.traverse(o=>{if(o instanceof T.Mesh)effects.registerArchitecture(o);});}
+    if(this.resourceDistance<region.config.transition.prefetchDistance&&policy.splatRequested&&this.state==='idle')void this.load();
+    const alpha=region.update(position,dt,policy.splatRequested&&this.state==='ready');
     effects.blend.value=alpha;
     effects.meshBlend.value=T.MathUtils.damp(effects.meshBlend.value,this.mode==='mesh'?desired:0,1/region.config.transition.seconds,Math.min(dt,.1));
     if(effects.meshBlend.value<.0001)effects.meshBlend.value=0;
     if(this.splat){this.splat.visible=alpha>0;this.splat.opacity=alpha;}
     if(this.spark)this.spark.visible=alpha>0;
-    for(const root of meshRoots){this.prepareRoot(root);const parts=this.visualRoots.get(root)!;root.visible=alpha<1||effects.meshBlend.value>0;parts.cores.forEach(mesh=>mesh.visible=alpha<1);parts.facades.forEach(mesh=>mesh.visible=this.mode==='mesh'&&effects.meshBlend.value>0);}
+    for(const root of meshRoots){this.prepareRoot(root);const parts=this.visualRoots.get(root)!;root.visible=(!policy.architectureVisible&&alpha<1)||effects.meshBlend.value>0;parts.cores.forEach(mesh=>mesh.visible=!policy.architectureVisible&&alpha<1);parts.facades.forEach(mesh=>mesh.visible=this.mode==='mesh'&&effects.meshBlend.value>0);}
     if(this.resourceDistance>region.config.transition.releaseDistance&&alpha===0&&this.state==='ready')this.unload();
   }
   setOverrides(options:{filtersEnabled?:boolean;groundMaskEnabled?:boolean}){
@@ -171,6 +179,7 @@ export class NativeSplats {
     return {
       available: this.available,
       mode: this.mode,
+      representation:{...this.representationStatus,configuredAssetIds:this.representation?.assetIds??[],fallbackReason:this.representationStatus.architectureReady?'':'Validated standalone Hamlin–Washburn models are not yet available.'},
       state: this.state,
       error: this.error,
       loadMs: this.loadMs,

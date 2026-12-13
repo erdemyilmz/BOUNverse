@@ -37,7 +37,7 @@ page.on("console", (m) => {
 });
 const state = () => page.evaluate(() => window.bounverse.getState());
 try {
-  await page.goto(process.env.BOUNVERSE_URL || "http://127.0.0.1:5173/", {
+  await page.goto(process.env.BOUNVERSE_URL || "http://127.0.0.1:5173/?dev=1", {
     waitUntil: "domcontentloaded",
   });
   await page.waitForFunction(
@@ -110,7 +110,7 @@ try {
   );
   await page.reload({ waitUntil: "domcontentloaded" });
   await page.waitForFunction(()=>window.bounverse?.getState().grounded,null,{timeout:60000});
-  await page.evaluate(()=>window.bounverse.visitPassage());
+  await page.evaluate(()=>{window.bounverse.setReconstructionMode('splat');window.bounverse.visitPassage();});
   await page.waitForFunction(
     () =>
       window.bounverse?.getState().reconstruction.state === "error" &&

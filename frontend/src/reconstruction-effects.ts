@@ -51,19 +51,20 @@ export class ReconstructionEffects {
   }
   const texture=new T.DataTexture(bytes,w,h);texture.minFilter=T.LinearFilter;texture.magFilter=T.LinearFilter;texture.needsUpdate=true;this.groundTexture.value.dispose();this.groundTexture.value=texture;
  }
- private attach(mesh:T.Mesh,kind:'ground'|'core'|'comparison'){
+ readonly architectureHybrid={value:0};
+ private attach(mesh:T.Mesh,kind:'ground'|'core'|'comparison'|'architecture'){
   if(this.materials.has(mesh))return;
   const original=mesh.material;const clones=(Array.isArray(original)?original:[original]).map(material=>{
    const clone=material.clone();const previous=material.onBeforeCompile.bind(clone),key=material.customProgramCacheKey();
    clone.onBeforeCompile=(shader,renderer)=>{
-    previous(shader,renderer);Object.assign(shader.uniforms,{bounverseBlend:this.blend,bounverseMeshBlend:this.meshBlend,bounverseGroundEnabled:this.groundEnabled,bounverseGroundMask:this.groundTexture,bounverseWorldToReference:{value:this.region.worldToReference}});
+    previous(shader,renderer);Object.assign(shader.uniforms,{bounverseArchitectureHybrid:this.architectureHybrid,bounverseBlend:this.blend,bounverseMeshBlend:this.meshBlend,bounverseGroundEnabled:this.groundEnabled,bounverseGroundMask:this.groundTexture,bounverseWorldToReference:{value:this.region.worldToReference}});
     shader.vertexShader='varying vec3 bounverseReferencePosition;\nuniform mat4 bounverseWorldToReference;\n'+shader.vertexShader;
     shader.vertexShader=shader.vertexShader.replace('#include <worldpos_vertex>','#include <worldpos_vertex>\nbounverseReferencePosition=(bounverseWorldToReference*modelMatrix*vec4(transformed,1.0)).xyz;');
     const b=this.region.config.bounds;
-    shader.fragmentShader=`uniform float bounverseBlend;uniform float bounverseMeshBlend;uniform float bounverseGroundEnabled;uniform sampler2D bounverseGroundMask;varying vec3 bounverseReferencePosition;
-    ${kind==='comparison'?regionGlsl(this.region.config):''}
+    shader.fragmentShader=`uniform float bounverseArchitectureHybrid;uniform float bounverseBlend;uniform float bounverseMeshBlend;uniform float bounverseGroundEnabled;uniform sampler2D bounverseGroundMask;varying vec3 bounverseReferencePosition;
+    ${kind==='comparison'||kind==='architecture'?regionGlsl(this.region.config):''}
     float bounverseNoise(vec2 p){return fract(52.9829189*fract(dot(p,vec2(0.06711056,0.00583715))));}\n`+shader.fragmentShader;
-    const mask=kind==='comparison'?'(1.0-bounverseMeshBlend*bounverseRegionClip(bounverseReferencePosition))':kind==='core'?'bounverseBlend':`(smoothstep(0.45,0.98,bounverseBlend)*bounverseGroundEnabled * ((all(greaterThanEqual(uvMask,vec2(0.0)))&&all(lessThanEqual(uvMask,vec2(1.0)))&&abs(bounverseReferencePosition.y-groundY)<0.85)?maskSample.r:0.0))`;
+    const mask=kind==='comparison'?'(1.0-bounverseMeshBlend*bounverseRegionClip(bounverseReferencePosition))':kind==='architecture'?'(bounverseBlend*mix(1.0,bounverseRegionClip(bounverseReferencePosition),bounverseArchitectureHybrid))':kind==='core'?'bounverseBlend':`(smoothstep(0.45,0.98,bounverseBlend)*bounverseGroundEnabled * ((all(greaterThanEqual(uvMask,vec2(0.0)))&&all(lessThanEqual(uvMask,vec2(1.0)))&&abs(bounverseReferencePosition.y-groundY)<0.85)?maskSample.r:0.0))`;
     const setup=kind==='ground'?`vec2 uvMask=(bounverseReferencePosition.xz-vec2(${b.min[0].toFixed(6)},${b.min[2].toFixed(6)}))/vec2(${(b.max[0]-b.min[0]).toFixed(6)},${(b.max[2]-b.min[2]).toFixed(6)});vec4 maskSample=texture2D(bounverseGroundMask,uvMask);float groundY=mix(${b.min[1].toFixed(6)},${b.max[1].toFixed(6)},maskSample.g);`:'';
     const discard=`${setup}\nif(${mask}>bounverseNoise(gl_FragCoord.xy))discard;`;
     // Outside the active passage, do not pay for a terrain texture lookup.
@@ -76,6 +77,7 @@ export class ReconstructionEffects {
  }
  registerGround(root:T.Object3D){root.traverse(o=>{if(o instanceof T.Mesh&&o.userData.reconstructionGround)this.attach(o,'ground');});}
  registerCore(mesh:T.Mesh){this.attach(mesh,'core');}
+ registerArchitecture(mesh:T.Mesh){this.attach(mesh,'architecture');}
  registerComparison(mesh:T.Mesh){this.attach(mesh,'comparison');}
  releaseRoot(root:T.Object3D){root.traverse(o=>{if(!(o instanceof T.Mesh))return;const record=this.materials.get(o);if(record){o.material=record.original;record.clones.forEach(m=>m.dispose());this.materials.delete(o);}});}
  dispose(){for(const [mesh,record]of this.materials){mesh.material=record.original;record.clones.forEach(m=>m.dispose());}this.materials.clear();this.groundTexture.value.dispose();}
