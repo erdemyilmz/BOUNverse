@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Pipeline-side transcription of the campus.json v1 contract as given to both agents. The authoritative schema is contracts/campus.schema.json (owned by Codex); this file is only used for self-checks and is never written to contracts/.",
+  "type": "object",
+  "required": ["schemaVersion", "origin", "spawn", "terrain", "buildings", "paths", "vegetation", "landmarks", "assets"],
+  "$defs": {
+    "vec3": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+    "vec2": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+    "url": {"type": "string", "pattern": "^(?!/)(?![a-z]+://)[^\\\\]+$"}
+  },
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "origin": {"type": "object", "required": ["lat", "lon", "elevation"],
+      "properties": {"lat": {"type": "number", "minimum": -90, "maximum": 90},
+                     "lon": {"type": "number", "minimum": -180, "maximum": 180},
+                     "elevation": {"type": "number"}}},
+    "spawn": {"type": "object", "required": ["x", "y", "z"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "z": {"type": "number"}}},
+    "terrain": {"type": "object", "properties": {"modelUrl": {"$ref": "#/$defs/url"}}},
+    "buildings": {"type": "array", "items": {"type": "object",
+      "required": ["id", "name", "footprint", "height"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"},
+        "footprint": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/vec2"}},
+        "height": {"type": "number", "exclusiveMinimum": 0},
+        "modelUrl": {"$ref": "#/$defs/url"}}}},
+    "paths": {"type": "array", "items": {"type": "object",
+      "required": ["id", "type", "points", "width"],
+      "properties": {"id": {"type": "string"}, "type": {"type": "string"},
+        "points": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/vec3"}},
+        "width": {"type": "number", "exclusiveMinimum": 0}}}},
+    "vegetation": {"type": "array", "items": {"type": "object",
+      "required": ["id", "position", "type"],
+      "properties": {"id": {"type": "string"}, "position": {"$ref": "#/$defs/vec3"}, "type": {"type": "string"}}}},
+    "landmarks": {"type": "array", "items": {"type": "object",
+      "required": ["id", "name", "position"],
+      "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "position": {"$ref": "#/$defs/vec3"}}}},
+    "assets": {"type": "array", "items": {"type": "object",
+      "required": ["id", "type", "url", "position", "rotation", "scale"],
+      "properties": {"id": {"type": "string"}, "type": {"type": "string"}, "url": {"$ref": "#/$defs/url"},
+        "position": {"$ref": "#/$defs/vec3"}, "rotation": {"$ref": "#/$defs/vec3"},
+        "scale": {"$ref": "#/$defs/vec3"}, "colliderUrl": {"$ref": "#/$defs/url"}}}}
+  }
+}
