@@ -1,6 +1,6 @@
 {
   "generator": "BOUNverse geopipeline 0.1",
-  "generatedAt": "2026-12-13T21:09:50+00:00",
+  "generatedAt": "2026-12-13T22:21:50+00:00",
   "contract": {
     "schemaVersion": 1,
     "file": "campus.json"
@@ -2959,6 +2959,24 @@
       "observedFaces": 1,
       "inferredFaces": 10,
       "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style."
+    },
+    "guney-plants": {
+      "status": "mixed (observed / measured / estimated per object)",
+      "evidence": "data/guney_meydan/placements.json",
+      "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+      "textures": "pipeline/guney/textures.py (procedural)"
+    },
+    "guney-furniture": {
+      "status": "mixed (observed / measured / estimated per object)",
+      "evidence": "data/guney_meydan/placements.json",
+      "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+      "textures": "pipeline/guney/textures.py (procedural)"
+    },
+    "guney-hardscape": {
+      "status": "mixed (observed / measured / estimated per object)",
+      "evidence": "data/guney_meydan/placements.json",
+      "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+      "textures": "pipeline/guney/textures.py (procedural)"
     }
   },
   "buildings": {
@@ -23169,5 +23187,27 @@
         -770.67
       ]
     ]
-  ]
+  ],
+  "topography": {
+    "adapter": "frontend/public/infrastructure/topography.json",
+    "adapterSha256": "2e3f1d945b237cdd1a50718b1a491ac69d3cc2af066b742116c1e87cc2d04839",
+    "added": {
+      "areas": [
+        "gm-footways-0",
+        "gm-footways-1",
+        "gm-footways-2",
+        "gm-footways-3",
+        "gm-footways-4",
+        "gm-footways-5",
+        "gm-plaza-centre",
+        "gm-plaza-terrace",
+        "gm-roundabout-island"
+      ],
+      "connections": [],
+      "structures": [
+        "gm-court-fence",
+        "gm-rail-162852684-r"
+      ]
+    }
+  }
 }

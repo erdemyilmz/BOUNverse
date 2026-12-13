@@ -166,6 +166,34 @@ def build_metadata(scene, gen, extra_sources=None) -> dict:
     }
 
 
+def merge_topography(campus: dict, extra: dict, meta: dict) -> None:
+    """Publish pedestrian infrastructure in campus.json root (contracts/PEDESTRIAN_INFRASTRUCTURE.md).
+
+    Once campus.json carries root areas/connections/structures the frontend stops loading its own adapter
+    (frontend/public/infrastructure/topography.json), so the adapter's content is copied in unchanged, read-only,
+    and only after its binding matches this export's terrain. Our additions are appended after it."""
+    import hashlib
+    adapter_path = CAMPUS_DIR.parent / "infrastructure" / "topography.json"
+    adapter = read_json(adapter_path) if adapter_path.exists() else {}
+    binding = adapter.get("binding", {})
+    terrain = CAMPUS_DIR / campus["terrain"]["modelUrl"]
+    sha = hashlib.sha256(terrain.read_bytes()).hexdigest() if terrain.exists() else None
+    ok = bool(adapter) and binding.get("terrainSha256") == sha and binding.get("origin", {}).get("lat") == campus["origin"]["lat"]
+    if adapter and not ok:
+        log.warning("Infrastructure adapter binding does not match this terrain; its content is not copied")
+    for key in ("areas", "connections", "structures"):
+        campus[key] = (list(adapter.get(key, [])) if ok else []) + list(extra.get(key, []))
+    if ok:
+        if adapter.get("playableBoundary"):
+            campus["playableBoundary"] = adapter["playableBoundary"]
+        campus["topographyBinding"] = binding
+        if adapter.get("deferred"):
+            campus["topographyDeferred"] = adapter["deferred"]
+    meta["topography"] = {"adapter": "frontend/public/infrastructure/topography.json" if ok else None,
+                          "adapterSha256": hashlib.sha256(adapter_path.read_bytes()).hexdigest() if ok else None,
+                          "added": {k: [x["id"] for x in extra.get(k, [])] for k in ("areas", "connections", "structures")}}
+
+
 def export(cfg: dict) -> dict:
     scene, _ = load_scene()
     gen = read_json(PROCESSED_DIR / "generation_report.json")
@@ -179,7 +207,7 @@ def export(cfg: dict) -> dict:
     campus = build_campus(scene, gen, cfg)
     meta = build_metadata(scene, gen, extra)
     # carry forward reconstruction / enhancement entries written by later stages
-    for name in ("reconstruction_assets.json", "architecture_assets.json", "enhancement_assets.json"):
+    for name in ("reconstruction_assets.json", "architecture_assets.json", "enhancement_assets.json", "guney_meydan_assets.json"):
         p = PROCESSED_DIR / name
         if p.exists():
             add = read_json(p)
@@ -193,6 +221,10 @@ def export(cfg: dict) -> dict:
             if add.get("representations"):   # contracts/BUILDING_REPRESENTATIONS.md
                 have = {r["id"] for r in campus.get("representations", [])}
                 campus.setdefault("representations", []).extend(r for r in add["representations"] if r["id"] not in have)
+            if add.get("vegetation"):     # evidence-placed plants (guney_meydan_assets.json)
+                campus["vegetation"].extend(add["vegetation"])
+            if add.get("topography"):
+                merge_topography(campus, add["topography"], meta)
     write_json(CAMPUS_DIR / "campus.json", campus, indent=None)
     write_json(CAMPUS_DIR / "metadata.json", meta)
     (CAMPUS_DIR / "ATTRIBUTION.txt").write_text(
