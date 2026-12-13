@@ -1,0 +1,17 @@
+from pathlib import Path
+p=Path('frontend/src/main.ts');s=p.read_text();s=s.replace('import { registration } from "./native-splats";', 'import { registration } from "./native-splats";\nimport {CollisionDebug,type PlayerContact} from "./collision-debug";')
+s=s.replace('  install(campus, isDemo);','  install(campus, isDemo);\n  const developerMode=import.meta.env.DEV&&new URLSearchParams(location.search).has("dev");\n  const collisionDebug=new CollisionDebug(scene,physics,()=>world);\n  const playerContacts:PlayerContact[]=[];')
+s=s.replace('    if (e.code === "KeyR") respawn();','    if (e.code === "KeyR") respawn();\n    if(developerMode&&e.code===\'F8\'&&!e.repeat)collisionDebug.set(!collisionDebug.enabled);')
+s=s.replace('      const w = minimap.width,','      const w = minimap.width,')
+# Match canvas backing pixels to its actual CSS aspect ratio, including responsive sizes/DPR.
+s=s.replace('  function map() {\n    const w = minimap.width,', '  function map() {\n    const rect=minimap.getBoundingClientRect(),ratio=Math.min(devicePixelRatio,2);\n    const desiredW=Math.round(rect.width*ratio),desiredH=Math.round(rect.height*ratio);\n    if(minimap.width!==desiredW||minimap.height!==desiredH){minimap.width=desiredW;minimap.height=desiredH;}\n    const w = minimap.width,')
+s=s.replace('      scale = 0.72;', '      scale = 0.72*Math.min(devicePixelRatio,2);')
+s=s.replace('    campus.buildings.forEach((b) => {', '    (campus.areas??[]).filter(a=>a.enabled!==false).forEach(a=>{ctx.beginPath();a.polygon.forEach((p,i)=>i?ctx.lineTo(mx(p[0]),mz(p[1])):ctx.moveTo(mx(p[0]),mz(p[1])));ctx.closePath();ctx.fillStyle=a.kind===\'court\'?\'#74968a\':\'#b4ada0\';ctx.fill();});\n    campus.buildings.forEach((b) => {',1)
+s=s.replace('      const move = controller.computedMovement(),','      const move = world.guardMovement(body.translation(),controller.computedMovement()),')
+s=s.replace('      grounded = controller.computedGrounded();', '      playerContacts.length=0;\n      for(let i=0;i<controller.numComputedCollisions();i++){const c=controller.computedCollision(i);playerContacts.push({point:{...c.witness1},normal:{...c.normal1},collider:c.collider?.handle??-1});}\n      collisionDebug.setContacts(playerContacts);\n      grounded = controller.computedGrounded();')
+s=s.replace('      if (current.y < world.respawnBelow) respawn();','      if (current.y < world.respawnBelow||!world.infrastructure.allows(current.x,current.z)) respawn();')
+s=s.replace('    renderer.render(scene, camera);','    collisionDebug.update(current,dt);\n    renderer.render(scene, camera);')
+s=s.replace('        reconstruction: world.reconstructionState(),','        reconstruction: world.reconstructionState(),\n        infrastructure:world.infrastructure.snapshot(),\n        collisionDebug:collisionDebug.snapshot(),\n        navigation:{inside:world.infrastructure.allows(current.x,current.z)},')
+s=s.replace('      setReconstructionOverrides:', '      setCollisionDebug:(enabled:boolean)=>developerMode?collisionDebug.set(enabled):false,\n      setReconstructionOverrides:')
+p.write_text(s,encoding='utf8')
+p=Path('frontend/src/world.ts');s=p.read_text().replace('      this.collide(building);', "      this.collide(building,this.colliders,'building',b.id);").replace("root.userData.assetType==='building'?'building'", "(root.userData.assetType==='building'||root.userData.assetType==='reconstruction')?'building'");p.write_text(s,encoding='utf8')
