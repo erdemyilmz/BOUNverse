@@ -1,0 +1,3067 @@
+{
+  "version": 1,
+  "binding": {
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "terrainUrl": "models/terrain/terrain.glb",
+    "terrainSha256": "3313f808090c86e67e402fb04885bf5fc21db437f3e04a192b2e4b1f9ea7f9b2"
+  },
+  "areas": [
+    {
+      "id": "osm-way-162767835",
+      "kind": "courtyard",
+      "polygon": [
+        [
+          4.603,
+          52.358
+        ],
+        [
+          -43.705,
+          42.607
+        ],
+        [
+          -45.865,
+          53.768
+        ],
+        [
+          -47.445,
+          61.653
+        ],
+        [
+          -36.462,
+          63.841
+        ],
+        [
+          -25.572,
+          66.051
+        ],
+        [
+          8.468,
+          72.881
+        ],
+        [
+          9.434,
+          68.028
+        ],
+        [
+          11.09,
+          54.024
+        ]
+      ],
+      "holes": [],
+      "material": "stone",
+      "enabled": true,
+      "status": "mapped",
+      "source": "way/162767835",
+      "evidence": "Mapped paved surface; draped on the supplied refined terrain, not assumed level."
+    },
+    {
+      "id": "osm-way-162767843",
+      "kind": "courtyard",
+      "polygon": [
+        [
+          -54.25,
+          -77.122
+        ],
+        [
+          -36.949,
+          -25.248
+        ],
+        [
+          -29.126,
+          -14.187
+        ],
+        [
+          -14.631,
+          -9.544
+        ],
+        [
+          -6.439,
+          -9.167
+        ],
+        [
+          0.847,
+          -10.366
+        ],
+        [
+          8.25,
+          -14.886
+        ],
+        [
+          8.863,
+          -20.861
+        ],
+        [
+          -11.783,
+          -78.199
+        ],
+        [
+          -14.287,
+          -82.053
+        ],
+        [
+          -17.975,
+          -84.14
+        ],
+        [
+          -22.874,
+          -85.273
+        ],
+        [
+          -44.553,
+          -80.52
+        ],
+        [
+          -48.939,
+          -79.288
+        ]
+      ],
+      "holes": [],
+      "material": "stone",
+      "enabled": true,
+      "status": "mapped",
+      "source": "way/162767843",
+      "evidence": "Mapped paved surface; draped on the supplied refined terrain, not assumed level."
+    },
+    {
+      "id": "osm-way-498371227",
+      "kind": "court",
+      "polygon": [
+        [
+          72.144,
+          -32.367
+        ],
+        [
+          68.892,
+          -15.853
+        ],
+        [
+          99.697,
+          -9.823
+        ],
+        [
+          102.957,
+          -26.326
+        ]
+      ],
+      "holes": [],
+      "material": "court",
+      "enabled": false,
+      "status": "unresolved",
+      "source": "way/498371227",
+      "evidence": "OSM leisure=pitch polygon (pitches are level by construction)"
+    },
+    {
+      "id": "osm-way-498371228",
+      "kind": "court",
+      "polygon": [
+        [
+          72.144,
+          -32.367
+        ],
+        [
+          102.957,
+          -26.326
+        ],
+        [
+          106.545,
+          -44.539
+        ],
+        [
+          75.74,
+          -50.569
+        ]
+      ],
+      "holes": [],
+      "material": "court",
+      "enabled": false,
+      "status": "unresolved",
+      "source": "way/498371228",
+      "evidence": "OSM leisure=pitch polygon (pitches are level by construction)"
+    },
+    {
+      "id": "osm-way-501597267",
+      "kind": "courtyard",
+      "polygon": [
+        [
+          75.934,
+          -51.779
+        ],
+        [
+          104.444,
+          -46.06
+        ],
+        [
+          106.923,
+          -59.642
+        ],
+        [
+          78.295,
+          -65.028
+        ]
+      ],
+      "holes": [],
+      "material": "stone",
+      "enabled": true,
+      "status": "mapped",
+      "source": "way/501597267",
+      "evidence": "Mapped paved surface; draped on the supplied refined terrain, not assumed level."
+    },
+    {
+      "id": "osm-way-162852693",
+      "kind": "court",
+      "polygon": [
+        [
+          223.163,
+          94.533
+        ],
+        [
+          243.564,
+          72.644
+        ],
+        [
+          230.472,
+          60.539
+        ],
+        [
+          210.071,
+          82.418
+        ]
+      ],
+      "holes": [],
+      "material": "court",
+      "levelY": -17.22,
+      "sport": "basketball",
+      "enabled": true,
+      "status": "estimated",
+      "source": "way/162852693",
+      "evidence": "OSM leisure=pitch polygon (pitches are level by construction); level from Atlas reconstruction ground; video TMsyf4WBJ9Q 481 s shows the court at walkway level"
+    },
+    {
+      "id": "osm-way-501597265",
+      "kind": "courtyard",
+      "polygon": [
+        [
+          134.871,
+          -32.134
+        ],
+        [
+          155.827,
+          -31.802
+        ],
+        [
+          157.289,
+          -49.537
+        ],
+        [
+          135.997,
+          -49.648
+        ]
+      ],
+      "holes": [],
+      "material": "stone",
+      "enabled": true,
+      "status": "mapped",
+      "source": "way/501597265",
+      "evidence": "Mapped paved surface; draped on the supplied refined terrain, not assumed level."
+    },
+    {
+      "id": "osm-way-501672769",
+      "kind": "courtyard",
+      "polygon": [
+        [
+          105.226,
+          -11.033
+        ],
+        [
+          112.327,
+          -9.801
+        ],
+        [
+          117.628,
+          -34.155
+        ],
+        [
+          110.184,
+          -35.277
+        ]
+      ],
+      "holes": [],
+      "material": "stone",
+      "enabled": true,
+      "status": "mapped",
+      "source": "way/501672769",
+      "evidence": "Mapped paved surface; draped on the supplied refined terrain, not assumed level."
+    }
+  ],
+  "connections": [
+    {
+      "id": "stair-osm-way-162767834",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162767834",
+      "assetId": "stairs-osm-way-162767834",
+      "points": [
+        [
+          11.098,
+          -1.612,
+          -4.081
+        ],
+        [
+          12.286,
+          -1.547,
+          -1.65
+        ],
+        [
+          13.473,
+          -1.469,
+          0.78
+        ],
+        [
+          14.661,
+          -1.391,
+          3.21
+        ],
+        [
+          15.849,
+          -1.349,
+          5.641
+        ],
+        [
+          17.036,
+          -1.339,
+          8.071
+        ],
+        [
+          18.224,
+          -1.356,
+          10.501
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 2,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162767834",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-162767842",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162767842",
+      "assetId": "stairs-osm-way-162767842",
+      "points": [
+        [
+          92.909,
+          -17.138,
+          127.808
+        ],
+        [
+          94.611,
+          -17.096,
+          125.802
+        ],
+        [
+          96.313,
+          -17.038,
+          123.796
+        ],
+        [
+          98.014,
+          -16.965,
+          121.791
+        ],
+        [
+          99.716,
+          -16.884,
+          119.785
+        ],
+        [
+          101.417,
+          -16.808,
+          117.779
+        ],
+        [
+          103.119,
+          -16.747,
+          115.773
+        ],
+        [
+          104.82,
+          -16.707,
+          113.767
+        ],
+        [
+          106.522,
+          -16.686,
+          111.761
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 3,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162767842",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-162767847",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162767847",
+      "assetId": "stairs-osm-way-162767847",
+      "points": [
+        [
+          84.713,
+          -16.378,
+          121.274
+        ],
+        [
+          82.881,
+          -16.542,
+          123.459
+        ],
+        [
+          81.048,
+          -16.799,
+          125.645
+        ],
+        [
+          79.215,
+          -17.138,
+          127.831
+        ],
+        [
+          77.382,
+          -17.525,
+          130.016
+        ],
+        [
+          75.549,
+          -17.938,
+          132.202
+        ],
+        [
+          73.716,
+          -18.357,
+          134.387
+        ],
+        [
+          71.883,
+          -18.776,
+          136.573
+        ],
+        [
+          70.05,
+          -19.228,
+          138.759
+        ],
+        [
+          68.217,
+          -19.757,
+          140.944
+        ],
+        [
+          66.384,
+          -20.336,
+          143.13
+        ],
+        [
+          64.551,
+          -20.939,
+          145.315
+        ],
+        [
+          62.718,
+          -21.548,
+          147.501
+        ],
+        [
+          60.885,
+          -22.151,
+          149.686
+        ],
+        [
+          59.052,
+          -22.74,
+          151.872
+        ],
+        [
+          57.219,
+          -23.305,
+          154.058
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 43,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162767847",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-162852665",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162852665",
+      "assetId": "stairs-osm-way-162852665",
+      "points": [
+        [
+          60.322,
+          -9.997,
+          38.909
+        ],
+        [
+          63.215,
+          -10.315,
+          39.301
+        ],
+        [
+          66.108,
+          -10.874,
+          39.692
+        ],
+        [
+          69.001,
+          -11.64,
+          40.084
+        ],
+        [
+          71.894,
+          -12.454,
+          40.476
+        ],
+        [
+          74.787,
+          -13.188,
+          40.868
+        ],
+        [
+          77.68,
+          -13.689,
+          41.26
+        ],
+        [
+          80.573,
+          -14.065,
+          41.652
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 25,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162852665",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-162852674",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162852674",
+      "assetId": "stairs-osm-way-162852674",
+      "points": [
+        [
+          57.474,
+          -10.85,
+          58.643
+        ],
+        [
+          60.017,
+          -11.167,
+          59.373
+        ],
+        [
+          62.56,
+          -11.755,
+          60.102
+        ],
+        [
+          65.104,
+          -12.568,
+          60.831
+        ],
+        [
+          67.647,
+          -13.412,
+          61.56
+        ],
+        [
+          70.19,
+          -14.036,
+          62.29
+        ],
+        [
+          72.733,
+          -14.395,
+          63.019
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 22,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162852674",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-162852687",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162852687",
+      "assetId": "stairs-osm-way-162852687",
+      "points": [
+        [
+          31.778,
+          -6.701,
+          72.181
+        ],
+        [
+          28.837,
+          -6.216,
+          71.688
+        ],
+        [
+          25.896,
+          -5.703,
+          71.194
+        ],
+        [
+          22.955,
+          -5.178,
+          70.701
+        ],
+        [
+          20.014,
+          -4.642,
+          70.208
+        ],
+        [
+          17.073,
+          -4.118,
+          69.714
+        ],
+        [
+          14.132,
+          -3.641,
+          69.221
+        ],
+        [
+          11.191,
+          -3.292,
+          68.727
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 21,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162852687",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167447113",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167447113",
+      "assetId": "stairs-osm-way-167447113",
+      "points": [
+        [
+          -25.572,
+          -1.46,
+          66.051
+        ],
+        [
+          -26.44,
+          -1.951,
+          68.72
+        ],
+        [
+          -27.309,
+          -2.455,
+          71.389
+        ],
+        [
+          -28.177,
+          -2.975,
+          74.058
+        ],
+        [
+          -29.045,
+          -3.498,
+          76.727
+        ],
+        [
+          -29.914,
+          -3.967,
+          79.396
+        ],
+        [
+          -30.782,
+          -4.293,
+          82.065
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 18,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167447113",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167447114",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167447114",
+      "assetId": "stairs-osm-way-167447114",
+      "points": [
+        [
+          61.977,
+          -8.964,
+          23.739
+        ],
+        [
+          59.25,
+          -8.701,
+          23.219
+        ],
+        [
+          56.523,
+          -8.28,
+          22.699
+        ],
+        [
+          53.796,
+          -7.691,
+          22.179
+        ],
+        [
+          51.069,
+          -7.014,
+          21.659
+        ],
+        [
+          48.342,
+          -6.334,
+          21.139
+        ],
+        [
+          45.615,
+          -5.692,
+          20.619
+        ],
+        [
+          42.888,
+          -5.094,
+          20.099
+        ],
+        [
+          40.16,
+          -4.517,
+          19.579
+        ],
+        [
+          37.433,
+          -3.944,
+          19.059
+        ],
+        [
+          34.706,
+          -3.361,
+          18.539
+        ],
+        [
+          31.979,
+          -2.766,
+          18.019
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 39,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167447114",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167449848",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167449848",
+      "assetId": "stairs-osm-way-167449848",
+      "points": [
+        [
+          19.241,
+          -1.104,
+          51.047
+        ],
+        [
+          16.367,
+          -0.834,
+          50.548
+        ],
+        [
+          13.493,
+          -0.538,
+          50.048
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 4,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167449848",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167449852",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167449852",
+      "assetId": "stairs-osm-way-167449852",
+      "points": [
+        [
+          -19.371,
+          -6.259,
+          87.052
+        ],
+        [
+          -16.556,
+          -6.653,
+          88.022
+        ],
+        [
+          -13.741,
+          -7.051,
+          88.992
+        ],
+        [
+          -10.927,
+          -7.443,
+          89.962
+        ],
+        [
+          -8.112,
+          -7.822,
+          90.933
+        ],
+        [
+          -5.297,
+          -8.205,
+          91.903
+        ],
+        [
+          -2.338,
+          -8.563,
+          91.937
+        ],
+        [
+          0.638,
+          -8.916,
+          91.862
+        ],
+        [
+          3.569,
+          -9.269,
+          91.952
+        ],
+        [
+          6.088,
+          -9.826,
+          93.54
+        ],
+        [
+          8.607,
+          -10.374,
+          95.127
+        ],
+        [
+          11.126,
+          -10.852,
+          96.714
+        ],
+        [
+          13.644,
+          -11.207,
+          98.302
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 31,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167449852",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167449855",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167449855",
+      "assetId": "stairs-osm-way-167449855",
+      "points": [
+        [
+          13.644,
+          -11.207,
+          98.302
+        ],
+        [
+          14.405,
+          -11.574,
+          100.866
+        ],
+        [
+          15.166,
+          -12.162,
+          103.431
+        ],
+        [
+          16.58,
+          -12.785,
+          105.571
+        ],
+        [
+          18.612,
+          -13.309,
+          107.312
+        ],
+        [
+          20.644,
+          -13.733,
+          109.052
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 16,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167449855",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-215083940",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-215083940",
+      "assetId": "stairs-osm-way-215083940",
+      "points": [
+        [
+          -68.048,
+          6.146,
+          15.965
+        ],
+        [
+          -68.484,
+          5.993,
+          18.713
+        ],
+        [
+          -68.92,
+          5.822,
+          21.462
+        ],
+        [
+          -69.357,
+          5.53,
+          24.211
+        ],
+        [
+          -69.793,
+          5.255,
+          26.959
+        ],
+        [
+          -70.229,
+          4.944,
+          29.708
+        ],
+        [
+          -70.665,
+          4.485,
+          32.456
+        ],
+        [
+          -71.101,
+          4.055,
+          35.205
+        ],
+        [
+          -71.537,
+          3.593,
+          37.954
+        ],
+        [
+          -71.973,
+          3.042,
+          40.702
+        ],
+        [
+          -72.409,
+          2.516,
+          43.451
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 23,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-215083940",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-708770134",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-708770134",
+      "assetId": "stairs-osm-way-708770134",
+      "points": [
+        [
+          -428.965,
+          19.214,
+          -150.909
+        ],
+        [
+          -427.142,
+          19.213,
+          -148.739
+        ],
+        [
+          -425.319,
+          19.193,
+          -146.57
+        ],
+        [
+          -423.495,
+          19.165,
+          -144.4
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 2,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-708770134",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-708770143",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-708770143",
+      "assetId": "stairs-osm-way-708770143",
+      "points": [
+        [
+          82.169,
+          -12.598,
+          18.541
+        ],
+        [
+          79.298,
+          -12.324,
+          17.986
+        ],
+        [
+          76.426,
+          -11.833,
+          17.431
+        ],
+        [
+          73.554,
+          -11.185,
+          16.875
+        ],
+        [
+          70.683,
+          -10.468,
+          16.32
+        ],
+        [
+          67.811,
+          -9.767,
+          15.765
+        ],
+        [
+          64.939,
+          -9.198,
+          15.21
+        ],
+        [
+          62.068,
+          -8.8,
+          14.654
+        ],
+        [
+          59.196,
+          -8.578,
+          14.099
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 25,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-708770143",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-746788632",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746788632",
+      "assetId": "stairs-osm-way-746788632",
+      "points": [
+        [
+          46.231,
+          -27.238,
+          168.178
+        ],
+        [
+          44.264,
+          -27.556,
+          170.278
+        ],
+        [
+          42.296,
+          -28.127,
+          172.379
+        ],
+        [
+          40.329,
+          -28.88,
+          174.479
+        ],
+        [
+          38.361,
+          -29.728,
+          176.58
+        ],
+        [
+          36.394,
+          -30.599,
+          178.68
+        ],
+        [
+          34.426,
+          -31.446,
+          180.781
+        ],
+        [
+          32.459,
+          -32.464,
+          182.881
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 33,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746788632",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-746788634",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746788634",
+      "assetId": "stairs-osm-way-746788634",
+      "points": [
+        [
+          -28.287,
+          -56.989,
+          240.83
+        ],
+        [
+          -26.759,
+          -57.719,
+          243.167
+        ],
+        [
+          -25.231,
+          -58.463,
+          245.503
+        ],
+        [
+          -23.704,
+          -59.144,
+          247.84
+        ],
+        [
+          -22.176,
+          -59.855,
+          250.177
+        ],
+        [
+          -20.648,
+          -60.577,
+          252.513
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 22,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746788634",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-746788635",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746788635",
+      "assetId": "stairs-osm-way-746788635",
+      "points": [
+        [
+          -3.346,
+          -59.967,
+          253.957
+        ],
+        [
+          -3.669,
+          -60.849,
+          256.63
+        ],
+        [
+          -3.991,
+          -61.73,
+          259.302
+        ],
+        [
+          -4.313,
+          -62.587,
+          261.975
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 16,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746788635",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-746788636",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746788636",
+      "assetId": "stairs-osm-way-746788636",
+      "points": [
+        [
+          -4.313,
+          -62.587,
+          261.975
+        ],
+        [
+          -4.792,
+          -63.423,
+          264.682
+        ],
+        [
+          -5.271,
+          -64.258,
+          267.389
+        ],
+        [
+          -5.75,
+          -65.047,
+          270.096
+        ],
+        [
+          -6.229,
+          -65.751,
+          272.803
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 20,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746788636",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-746788641",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746788641",
+      "assetId": "stairs-osm-way-746788641",
+      "points": [
+        [
+          73.692,
+          -29.241,
+          184.058
+        ],
+        [
+          71.653,
+          -29.836,
+          186.046
+        ],
+        [
+          69.613,
+          -30.431,
+          188.034
+        ],
+        [
+          67.573,
+          -31.042,
+          190.022
+        ],
+        [
+          65.533,
+          -31.694,
+          192.01
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 15,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746788641",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-844759891",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-844759891",
+      "assetId": "stairs-osm-way-844759891",
+      "points": [
+        [
+          -440.295,
+          17.93,
+          -105.388
+        ],
+        [
+          -439.32,
+          18.133,
+          -102.979
+        ],
+        [
+          -438.345,
+          18.317,
+          -100.571
+        ],
+        [
+          -437.371,
+          18.503,
+          -98.163
+        ],
+        [
+          -436.396,
+          18.672,
+          -95.755
+        ],
+        [
+          -435.422,
+          18.819,
+          -93.347
+        ],
+        [
+          -434.447,
+          18.936,
+          -90.939
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 6,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-844759891",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "walk-osm-way-162767832",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-162767832",
+      "points": [
+        [
+          230.289,
+          -18.772,
+          108.882
+        ],
+        [
+          228.273,
+          -17.419,
+          106.972
+        ],
+        [
+          226.258,
+          -16.977,
+          105.063
+        ],
+        [
+          224.243,
+          -16.963,
+          103.153
+        ],
+        [
+          222.227,
+          -16.921,
+          101.244
+        ],
+        [
+          220.21,
+          -16.896,
+          99.336
+        ],
+        [
+          218.19,
+          -16.883,
+          97.431
+        ],
+        [
+          216.171,
+          -16.915,
+          95.526
+        ],
+        [
+          214.152,
+          -16.943,
+          93.621
+        ],
+        [
+          212.132,
+          -16.976,
+          91.715
+        ],
+        [
+          210.113,
+          -17.002,
+          89.81
+        ],
+        [
+          208.093,
+          -17.008,
+          87.905
+        ],
+        [
+          206.074,
+          -17.005,
+          86.0
+        ],
+        [
+          204.054,
+          -16.971,
+          84.095
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-162767832",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "walk-osm-way-162852652",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-162852652",
+      "points": [
+        [
+          200.365,
+          -15.207,
+          80.263
+        ],
+        [
+          202.21,
+          -16.085,
+          82.179
+        ],
+        [
+          204.054,
+          -16.971,
+          84.095
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-162852652",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "stair-osm-way-162852654",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162852654",
+      "assetId": "stairs-osm-way-162852654",
+      "points": [
+        [
+          183.013,
+          -13.29,
+          65.216
+        ],
+        [
+          184.87,
+          -13.242,
+          66.904
+        ],
+        [
+          186.727,
+          -13.191,
+          68.592
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 1,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162852654",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "walk-osm-way-162852667",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-162852667",
+      "points": [
+        [
+          162.491,
+          -13.469,
+          64.229
+        ],
+        [
+          165.286,
+          -13.421,
+          64.789
+        ],
+        [
+          167.689,
+          -13.441,
+          66.424
+        ],
+        [
+          170.092,
+          -13.454,
+          68.058
+        ],
+        [
+          172.494,
+          -13.392,
+          69.693
+        ],
+        [
+          174.897,
+          -13.359,
+          71.327
+        ],
+        [
+          177.146,
+          -13.331,
+          71.664
+        ],
+        [
+          179.102,
+          -13.361,
+          69.515
+        ],
+        [
+          181.057,
+          -13.394,
+          67.365
+        ],
+        [
+          183.013,
+          -13.49,
+          65.216
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-162852667",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "stair-osm-way-162852684",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-162852684",
+      "assetId": "stairs-osm-way-162852684",
+      "points": [
+        [
+          186.727,
+          -13.191,
+          68.592
+        ],
+        [
+          189.0,
+          -13.681,
+          70.537
+        ],
+        [
+          191.273,
+          -14.529,
+          72.482
+        ],
+        [
+          193.546,
+          -14.678,
+          74.428
+        ],
+        [
+          195.819,
+          -14.652,
+          76.373
+        ],
+        [
+          198.092,
+          -14.775,
+          78.318
+        ],
+        [
+          200.365,
+          -15.007,
+          80.263
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 11,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-162852684",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167447110",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167447110",
+      "assetId": "stairs-osm-way-167447110",
+      "points": [
+        [
+          148.051,
+          -21.556,
+          173.74
+        ],
+        [
+          149.975,
+          -22.076,
+          176.035
+        ],
+        [
+          151.899,
+          -22.739,
+          178.33
+        ],
+        [
+          153.823,
+          -23.465,
+          180.625
+        ],
+        [
+          155.862,
+          -24.363,
+          182.817
+        ],
+        [
+          157.944,
+          -25.169,
+          184.97
+        ],
+        [
+          160.025,
+          -26.03,
+          187.124
+        ],
+        [
+          162.107,
+          -26.951,
+          189.277
+        ],
+        [
+          164.188,
+          -27.902,
+          191.43
+        ],
+        [
+          165.575,
+          -28.814,
+          193.522
+        ],
+        [
+          163.166,
+          -29.021,
+          195.3
+        ],
+        [
+          160.467,
+          -28.775,
+          195.734
+        ],
+        [
+          157.53,
+          -28.176,
+          195.146
+        ],
+        [
+          154.594,
+          -27.689,
+          194.558
+        ],
+        [
+          151.652,
+          -27.255,
+          194.082
+        ],
+        [
+          148.677,
+          -27.128,
+          194.423
+        ],
+        [
+          145.814,
+          -27.2,
+          195.174
+        ],
+        [
+          143.085,
+          -27.425,
+          196.407
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 37,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167447110",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-167449858",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-167449858",
+      "assetId": "stairs-osm-way-167449858",
+      "points": [
+        [
+          186.063,
+          -13.305,
+          61.94
+        ],
+        [
+          187.878,
+          -13.303,
+          59.754
+        ],
+        [
+          189.693,
+          -13.422,
+          57.568
+        ],
+        [
+          191.508,
+          -13.647,
+          55.383
+        ],
+        [
+          193.323,
+          -13.873,
+          53.197
+        ],
+        [
+          195.138,
+          -14.106,
+          51.012
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 5,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-167449858",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "walk-osm-way-167449875",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-167449875",
+      "points": [
+        [
+          204.054,
+          -16.971,
+          84.095
+        ],
+        [
+          206.088,
+          -17.084,
+          82.0
+        ],
+        [
+          208.121,
+          -17.023,
+          79.905
+        ],
+        [
+          210.154,
+          -16.876,
+          77.811
+        ],
+        [
+          212.188,
+          -16.886,
+          75.716
+        ],
+        [
+          214.221,
+          -17.033,
+          73.622
+        ],
+        [
+          216.255,
+          -17.19,
+          71.527
+        ],
+        [
+          218.288,
+          -17.291,
+          69.432
+        ],
+        [
+          220.322,
+          -17.366,
+          67.338
+        ],
+        [
+          222.355,
+          -17.434,
+          65.243
+        ],
+        [
+          224.388,
+          -17.502,
+          63.148
+        ],
+        [
+          226.422,
+          -17.582,
+          61.054
+        ],
+        [
+          228.455,
+          -17.738,
+          58.959
+        ],
+        [
+          230.414,
+          -17.928,
+          56.8
+        ],
+        [
+          231.204,
+          -18.393,
+          54.102
+        ],
+        [
+          229.116,
+          -18.725,
+          52.062
+        ],
+        [
+          227.028,
+          -18.733,
+          50.022
+        ],
+        [
+          224.896,
+          -18.682,
+          48.029
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-167449875",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "walk-osm-way-215083939",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-215083939",
+      "points": [
+        [
+          166.771,
+          -13.352,
+          85.451
+        ],
+        [
+          168.388,
+          -13.222,
+          83.276
+        ],
+        [
+          170.006,
+          -13.156,
+          81.101
+        ],
+        [
+          171.623,
+          -13.143,
+          78.926
+        ],
+        [
+          173.241,
+          -13.179,
+          76.751
+        ],
+        [
+          174.858,
+          -13.253,
+          74.576
+        ],
+        [
+          176.476,
+          -13.324,
+          72.401
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-215083939",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "stair-osm-way-710082946",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-710082946",
+      "assetId": "stairs-osm-way-710082946",
+      "points": [
+        [
+          163.654,
+          -13.088,
+          106.262
+        ],
+        [
+          165.598,
+          -12.912,
+          108.008
+        ],
+        [
+          167.542,
+          -12.752,
+          109.754
+        ],
+        [
+          169.487,
+          -12.609,
+          111.5
+        ],
+        [
+          171.431,
+          -12.486,
+          113.245
+        ],
+        [
+          173.376,
+          -12.38,
+          114.991
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 4,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-710082946",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "walk-osm-way-710082947",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-710082947",
+      "points": [
+        [
+          221.087,
+          -16.917,
+          100.164
+        ],
+        [
+          219.102,
+          -16.811,
+          102.296
+        ],
+        [
+          217.116,
+          -16.809,
+          104.428
+        ],
+        [
+          215.13,
+          -16.852,
+          106.56
+        ],
+        [
+          213.144,
+          -17.035,
+          108.692
+        ],
+        [
+          211.158,
+          -17.203,
+          110.824
+        ],
+        [
+          209.173,
+          -17.271,
+          112.956
+        ],
+        [
+          207.187,
+          -17.169,
+          115.088
+        ],
+        [
+          205.201,
+          -16.95,
+          117.221
+        ],
+        [
+          203.215,
+          -16.668,
+          119.353
+        ],
+        [
+          201.229,
+          -16.397,
+          121.485
+        ],
+        [
+          199.244,
+          -16.177,
+          123.617
+        ],
+        [
+          197.258,
+          -16.012,
+          125.749
+        ],
+        [
+          195.272,
+          -15.932,
+          127.881
+        ],
+        [
+          193.286,
+          -15.924,
+          130.013
+        ],
+        [
+          191.175,
+          -15.913,
+          130.041
+        ],
+        [
+          188.95,
+          -15.427,
+          128.159
+        ],
+        [
+          186.725,
+          -14.495,
+          126.278
+        ],
+        [
+          184.5,
+          -13.771,
+          124.397
+        ],
+        [
+          182.276,
+          -13.284,
+          122.516
+        ],
+        [
+          180.051,
+          -12.936,
+          120.635
+        ],
+        [
+          177.826,
+          -12.671,
+          118.754
+        ],
+        [
+          175.601,
+          -12.506,
+          116.872
+        ],
+        [
+          173.376,
+          -12.58,
+          114.991
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-710082947",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "walk-osm-way-744178319",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-744178319",
+      "points": [
+        [
+          221.087,
+          -16.917,
+          100.164
+        ],
+        [
+          223.039,
+          -17.04,
+          98.066
+        ],
+        [
+          224.99,
+          -17.101,
+          95.968
+        ],
+        [
+          226.941,
+          -17.055,
+          93.87
+        ],
+        [
+          228.893,
+          -17.122,
+          91.772
+        ],
+        [
+          230.844,
+          -17.652,
+          89.674
+        ],
+        [
+          232.795,
+          -18.318,
+          87.576
+        ],
+        [
+          234.746,
+          -18.592,
+          85.478
+        ],
+        [
+          236.698,
+          -18.712,
+          83.38
+        ],
+        [
+          238.649,
+          -18.965,
+          81.282
+        ],
+        [
+          240.6,
+          -19.664,
+          79.184
+        ],
+        [
+          242.552,
+          -20.064,
+          77.086
+        ],
+        [
+          244.502,
+          -19.607,
+          74.988
+        ],
+        [
+          246.355,
+          -20.837,
+          72.835
+        ],
+        [
+          245.017,
+          -19.807,
+          70.648
+        ],
+        [
+          242.836,
+          -18.868,
+          68.789
+        ],
+        [
+          240.656,
+          -18.362,
+          66.93
+        ],
+        [
+          238.482,
+          -18.179,
+          65.064
+        ],
+        [
+          236.33,
+          -17.999,
+          63.172
+        ],
+        [
+          234.179,
+          -17.902,
+          61.28
+        ],
+        [
+          232.027,
+          -17.83,
+          59.388
+        ],
+        [
+          229.875,
+          -17.884,
+          57.496
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-744178319",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "stair-osm-way-746783196",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-746783196",
+      "assetId": "stairs-osm-way-746783196",
+      "points": [
+        [
+          136.367,
+          -19.879,
+          8.69
+        ],
+        [
+          136.308,
+          -20.106,
+          5.921
+        ],
+        [
+          136.25,
+          -20.332,
+          3.152
+        ],
+        [
+          136.191,
+          -20.491,
+          0.383
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 4,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-746783196",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-748974020",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-748974020",
+      "assetId": "stairs-osm-way-748974020",
+      "points": [
+        [
+          167.328,
+          -30.164,
+          196.562
+        ],
+        [
+          169.873,
+          -30.166,
+          195.212
+        ],
+        [
+          172.419,
+          -30.174,
+          193.862
+        ],
+        [
+          174.973,
+          -30.223,
+          192.53
+        ],
+        [
+          177.587,
+          -30.327,
+          191.317
+        ],
+        [
+          180.253,
+          -30.541,
+          190.309
+        ],
+        [
+          183.103,
+          -31.265,
+          190.444
+        ],
+        [
+          185.8,
+          -32.249,
+          191.376
+        ],
+        [
+          188.344,
+          -33.385,
+          192.73
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 20,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-748974020",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "stair-osm-way-783830284",
+      "kind": "staircase",
+      "sourcePathId": "osm-way-783830284",
+      "assetId": "stairs-osm-way-783830284",
+      "points": [
+        [
+          126.656,
+          -15.352,
+          128.552
+        ],
+        [
+          124.984,
+          -15.57,
+          130.633
+        ],
+        [
+          123.311,
+          -15.891,
+          132.714
+        ],
+        [
+          121.639,
+          -16.298,
+          134.795
+        ],
+        [
+          119.967,
+          -16.752,
+          136.876
+        ],
+        [
+          118.295,
+          -17.205,
+          138.957
+        ],
+        [
+          116.623,
+          -17.602,
+          141.038
+        ],
+        [
+          114.951,
+          -17.899,
+          143.118
+        ],
+        [
+          113.279,
+          -18.092,
+          145.199
+        ]
+      ],
+      "width": 2.5,
+      "stepCount": 17,
+      "material": "stone",
+      "collisionMode": "ramp",
+      "status": "estimated",
+      "source": "osm-way-783830284",
+      "evidence": "Existing mapped staircase and published step GLB; smooth independent collision. Landing positions remain unknown."
+    },
+    {
+      "id": "walk-osm-way-167447111",
+      "kind": "walkway",
+      "sourcePathId": "osm-way-167447111",
+      "points": [
+        [
+          183.013,
+          -13.49,
+          65.216
+        ],
+        [
+          185.023,
+          -13.513,
+          63.057
+        ],
+        [
+          185.054,
+          -13.509,
+          60.935
+        ],
+        [
+          182.964,
+          -13.499,
+          58.853
+        ],
+        [
+          180.873,
+          -13.519,
+          56.771
+        ],
+        [
+          178.783,
+          -13.605,
+          54.69
+        ],
+        [
+          176.693,
+          -13.771,
+          52.608
+        ],
+        [
+          174.941,
+          -13.976,
+          50.287
+        ]
+      ],
+      "width": 2.2,
+      "visible": false,
+      "material": "stone",
+      "status": "inferred",
+      "source": "osm-way-167447111",
+      "evidence": "Mapped real pedestrian path and exported profile; physical support under its existing visual ribbon."
+    },
+    {
+      "id": "recorded-passage",
+      "kind": "walkway",
+      "points": [
+        [
+          171.24237923675085,
+          -13.47893876726684,
+          72.33909560864893
+        ],
+        [
+          173.4664790753406,
+          -13.441265056904328,
+          71.68897317288693
+        ],
+        [
+          175.64875759536537,
+          -13.402759594073814,
+          71.13212661889001
+        ],
+        [
+          177.77432986146346,
+          -13.370311649892521,
+          70.6176502951492
+        ],
+        [
+          179.93454676789116,
+          -13.347700868493519,
+          70.16152294222982
+        ],
+        [
+          182.18072714064755,
+          -13.34387823788991,
+          69.9002679256442
+        ],
+        [
+          184.45817818765502,
+          -13.337487650673218,
+          69.79090043625564
+        ],
+        [
+          186.4740178989344,
+          -13.26808134817837,
+          70.36570051786937
+        ],
+        [
+          187.83760916264515,
+          -13.348677610957168,
+          71.08368627054593
+        ],
+        [
+          188.751764380158,
+          -13.815388001118475,
+          71.84687317992667
+        ],
+        [
+          189.5673044139069,
+          -14.225913466118843,
+          72.60457050746639
+        ],
+        [
+          190.25300423751585,
+          -14.594768908475206,
+          73.3525140611953
+        ],
+        [
+          191.22743465439413,
+          -14.966331043470419,
+          74.3170418541496
+        ],
+        [
+          192.97113883436592,
+          -14.905294747949771,
+          75.61019173829978
+        ],
+        [
+          194.57779991399354,
+          -14.872069039652732,
+          76.91940139629843
+        ],
+        [
+          196.12572441467648,
+          -14.87712319179509,
+          78.24473531370252
+        ],
+        [
+          197.87979970331355,
+          -15.132303848342325,
+          79.92876033648214
+        ],
+        [
+          199.3551918419582,
+          -15.26116774014815,
+          81.25876708497474
+        ],
+        [
+          200.59966968429816,
+          -15.392659677730752,
+          82.21699308800275
+        ],
+        [
+          201.42699111906134,
+          -15.951803895917767,
+          82.93738902109298
+        ],
+        [
+          202.31496737114207,
+          -16.508351567915092,
+          83.5624371781951
+        ],
+        [
+          203.29771640614987,
+          -17.048254082094974,
+          84.3319238479338
+        ],
+        [
+          204.9088790246758,
+          -17.098309325452163,
+          85.79770341603466
+        ],
+        [
+          206.49610887256787,
+          -17.079953183580425,
+          87.26972604330733
+        ],
+        [
+          208.1383622661502,
+          -17.05881629696114,
+          88.69028949933463
+        ],
+        [
+          209.95111390191914,
+          -17.091846243237644,
+          89.85585895123255
+        ],
+        [
+          211.65817318940546,
+          -17.084984744851983,
+          91.08763961152212
+        ],
+        [
+          213.405620418194,
+          -17.08728334681118,
+          92.37161378590193
+        ],
+        [
+          215.15603803432558,
+          -17.07223358947403,
+          93.66994853592834
+        ],
+        [
+          216.77160904767132,
+          -17.047047193539637,
+          95.02398315303542
+        ],
+        [
+          218.37909776107833,
+          -17.058435442958483,
+          96.3819738672296
+        ],
+        [
+          219.8203098203075,
+          -17.03471222071258,
+          97.7464085501847
+        ]
+      ],
+      "width": 1.8,
+      "material": "cobblestone",
+      "priority": 100,
+      "status": "estimated",
+      "source": "Accepted Atlas camera walk + camera height in georef.json",
+      "evidence": "Continuous real camera walk through the passage, including two stair descents and the cafe approach. Width is a conservative runtime support envelope, not a surveyed path width."
+    }
+  ],
+  "structures": [],
+  "playableBoundary": {
+    "polygon": [
+      [
+        -290.248,
+        113.877
+      ],
+      [
+        -214.429,
+        141.443
+      ],
+      [
+        -209.11,
+        130.927
+      ],
+      [
+        -192.875,
+        131.838
+      ],
+      [
+        -190.178,
+        143.51
+      ],
+      [
+        -123.408,
+        150.286
+      ],
+      [
+        -92.805,
+        153.384
+      ],
+      [
+        -86.494,
+        190.199
+      ],
+      [
+        -108.133,
+        239.597
+      ],
+      [
+        -110.839,
+        268.349
+      ],
+      [
+        -99.117,
+        306.064
+      ],
+      [
+        -96.421,
+        380.604
+      ],
+      [
+        -50.447,
+        380.604
+      ],
+      [
+        -48.632,
+        427.303
+      ],
+      [
+        -63.96,
+        434.5
+      ],
+      [
+        -56.077,
+        461.775
+      ],
+      [
+        -11.666,
+        447.96
+      ],
+      [
+        -16.187,
+        380.605
+      ],
+      [
+        -2.657,
+        374.319
+      ],
+      [
+        -3.565,
+        338.392
+      ],
+      [
+        15.367,
+        247.693
+      ],
+      [
+        18.081,
+        219.852
+      ],
+      [
+        29.804,
+        216.242
+      ],
+      [
+        90.197,
+        228.836
+      ],
+      [
+        96.39,
+        238.842
+      ],
+      [
+        97.777,
+        262.93
+      ],
+      [
+        120.658,
+        259.764
+      ],
+      [
+        119.725,
+        237.52
+      ],
+      [
+        165.69,
+        218.073
+      ],
+      [
+        186.084,
+        230.322
+      ],
+      [
+        207.982,
+        206.467
+      ],
+      [
+        182.218,
+        185.389
+      ],
+      [
+        183.99,
+        164.644
+      ],
+      [
+        201.232,
+        145.186
+      ],
+      [
+        258.723,
+        77.707
+      ],
+      [
+        281.487,
+        72.531
+      ],
+      [
+        319.191,
+        77.927
+      ],
+      [
+        336.323,
+        56.381
+      ],
+      [
+        343.6,
+        59.413
+      ],
+      [
+        350.523,
+        28.084
+      ],
+      [
+        360.496,
+        15.701
+      ],
+      [
+        377.116,
+        -9.188
+      ],
+      [
+        376.216,
+        -16.639
+      ],
+      [
+        314.714,
+        -77.506
+      ],
+      [
+        294.151,
+        -98.528
+      ],
+      [
+        289.831,
+        -119.151
+      ],
+      [
+        263.269,
+        -151.456
+      ],
+      [
+        241.615,
+        -162.239
+      ],
+      [
+        220.474,
+        -177.042
+      ],
+      [
+        180.671,
+        -167.69
+      ],
+      [
+        191.165,
+        -199.574
+      ],
+      [
+        187.661,
+        -216.554
+      ],
+      [
+        183.946,
+        -234.59
+      ],
+      [
+        149.689,
+        -231.901
+      ],
+      [
+        135.278,
+        -276.779
+      ],
+      [
+        84.788,
+        -270.503
+      ],
+      [
+        47.833,
+        -289.371
+      ],
+      [
+        -84.262,
+        -271.503
+      ],
+      [
+        -118.226,
+        -248.337
+      ],
+      [
+        -184.195,
+        -207.203
+      ],
+      [
+        -224.763,
+        -182.783
+      ],
+      [
+        -246.972,
+        -166.326
+      ],
+      [
+        -265.886,
+        -155.754
+      ],
+      [
+        -281.238,
+        -145.737
+      ],
+      [
+        -308.262,
+        -129.513
+      ],
+      [
+        -320.337,
+        -114.688
+      ],
+      [
+        -321.732,
+        -108.124
+      ],
+      [
+        -318.783,
+        -100.306
+      ],
+      [
+        -303.105,
+        -86.923
+      ],
+      [
+        -308.382,
+        -81.515
+      ],
+      [
+        -318.793,
+        -70.843
+      ],
+      [
+        -334.581,
+        -81.25
+      ],
+      [
+        -336.615,
+        -80.994
+      ],
+      [
+        -340.245,
+        -76.541
+      ],
+      [
+        -345.657,
+        -58.573
+      ],
+      [
+        -345.659,
+        -28.488
+      ],
+      [
+        -341.955,
+        4.429
+      ],
+      [
+        -340.595,
+        49.662
+      ],
+      [
+        -302.867,
+        48.309
+      ]
+    ],
+    "source": "way/41731417"
+  },
+  "deferred": [
+    {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+    },
+    {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+    },
+    {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+    },
+    {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+    },
+    {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+    },
+    {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+    },
+    {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+    },
+    {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+    },
+    {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+    },
+    {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+    },
+    {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+    }
+  ],
+  "provenance": {
+    "source": "data/processed/topo_features.geojson + scene.json + accepted Atlas camera walk",
+    "note": "Generated read-only; unknown dimensions are not invented."
+  }
+}

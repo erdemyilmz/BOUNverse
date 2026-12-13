@@ -1,0 +1,452 @@
+[
+  {
+    "file": "screenshots/03-guney-meydan-native-ground.png",
+    "description": "Same central quadrangle camera, native reconstruction extending into procedural surroundings.",
+    "instrumented": false,
+    "snapshot": {
+      "position": {
+        "x": 114.00000762939453,
+        "y": -18.251163482666016,
+        "z": 79.00000762939453
+      },
+      "grounded": true,
+      "isDemo": false,
+      "colliders": 1368,
+      "source": 1,
+      "origin": {
+        "lat": 41.08413696,
+        "lon": 29.05080132,
+        "elevation": 101.118
+      },
+      "spawn": {
+        "x": 142.69,
+        "y": -14.07,
+        "z": 111.6
+      },
+      "respawnBelow": -132.61841583251953,
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "camera": {
+        "position": [
+          114.00000762939453,
+          -17.531163482666017,
+          79.00000762939453
+        ],
+        "rotation": [
+          0,
+          -1.3649621486907715,
+          0
+        ],
+        "fov": 70
+      },
+      "performance": {
+        "fps": 99.54210631096944,
+        "samples": 300
+      }
+    },
+    "runtime": {
+      "drawCalls": 976,
+      "triangles": 1112784,
+      "geometries": 4498,
+      "textures": 14,
+      "loadedAssets": 74,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadows": true
+    }
+  },
+  {
+    "file": "screenshots/05-anderson-hall-ground.png",
+    "description": "Anderson Hall and its east-facing slope/paths.",
+    "instrumented": false,
+    "snapshot": {
+      "position": {
+        "x": 75.00093841552734,
+        "y": -13.1007080078125,
+        "z": 49.00034713745117
+      },
+      "grounded": true,
+      "isDemo": false,
+      "colliders": 1376,
+      "source": 1,
+      "origin": {
+        "lat": 41.08413696,
+        "lon": 29.05080132,
+        "elevation": 101.118
+      },
+      "spawn": {
+        "x": 142.69,
+        "y": -14.07,
+        "z": 111.6
+      },
+      "respawnBelow": -132.61841583251953,
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": true,
+        "meshLoadMs": 794.1999999880791
+      },
+      "camera": {
+        "position": [
+          75.00093841552734,
+          -12.3807080078125,
+          49.00034713745117
+        ],
+        "rotation": [
+          0,
+          1.442473099109102,
+          0
+        ],
+        "fov": 70
+      },
+      "performance": {
+        "fps": 84.18217021634807,
+        "samples": 300
+      }
+    },
+    "runtime": {
+      "drawCalls": 2226,
+      "triangles": 72818,
+      "geometries": 4555,
+      "textures": 14,
+      "loadedAssets": 78,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadows": true
+    }
+  },
+  {
+    "file": "screenshots/07-hamlin-washburn-native-ground.png",
+    "description": "Identical passage camera, native 524,288-Gaussian SPZ.",
+    "instrumented": false,
+    "snapshot": {
+      "position": {
+        "x": 197.8784637451172,
+        "y": -14.331127166748047,
+        "z": 79.93041229248047
+      },
+      "grounded": true,
+      "isDemo": false,
+      "colliders": 1366,
+      "source": 1,
+      "origin": {
+        "lat": 41.08413696,
+        "lon": 29.05080132,
+        "elevation": 101.118
+      },
+      "spawn": {
+        "x": 142.69,
+        "y": -14.07,
+        "z": 111.6
+      },
+      "respawnBelow": -132.61841583251953,
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "camera": {
+        "position": [
+          197.8784637451172,
+          -13.611127166748046,
+          79.93041229248047
+        ],
+        "rotation": [
+          0,
+          -2.27422822559605,
+          0
+        ],
+        "fov": 70
+      },
+      "performance": {
+        "fps": 139.35340022296526,
+        "samples": 300
+      }
+    },
+    "runtime": {
+      "drawCalls": 355,
+      "triangles": 1109412,
+      "geometries": 4545,
+      "textures": 14,
+      "loadedAssets": 73,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadows": true
+    }
+  },
+  {
+    "file": "screenshots/11-staircase-lower-ground.png",
+    "description": "Foot of the long stair route west of the quadrangle.",
+    "instrumented": false,
+    "snapshot": {
+      "position": {
+        "x": 54.32362747192383,
+        "y": -24.038537979125977,
+        "z": 159.4683380126953
+      },
+      "grounded": true,
+      "isDemo": false,
+      "colliders": 1394,
+      "source": 1,
+      "origin": {
+        "lat": 41.08413696,
+        "lon": 29.05080132,
+        "elevation": 101.118
+      },
+      "spawn": {
+        "x": 142.69,
+        "y": -14.07,
+        "z": 111.6
+      },
+      "respawnBelow": -132.61841583251953,
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": true,
+        "meshLoadMs": 794.1999999880791
+      },
+      "camera": {
+        "position": [
+          54.32391586303711,
+          -23.318324356079103,
+          159.46749420166014
+        ],
+        "rotation": [
+          0,
+          2.443730266590053,
+          0
+        ],
+        "fov": 70
+      },
+      "performance": {
+        "fps": 91.06362311801861,
+        "samples": 300
+      }
+    },
+    "runtime": {
+      "drawCalls": 1351,
+      "triangles": 70618,
+      "geometries": 5738,
+      "textures": 14,
+      "loadedAssets": 87,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadows": true
+    }
+  },
+  {
+    "file": "court-terrace-oblique.png",
+    "description": "Infrastructure inspection camera",
+    "snapshot": {
+      "camera": {
+        "position": [
+          248,
+          -10,
+          108
+        ],
+        "rotation": [
+          -0.19198370371588663,
+          0.6074176394498854,
+          0
+        ],
+        "fov": 70
+      }
+    }
+  },
+  {
+    "file": "court-terrace-above.png",
+    "description": "Infrastructure inspection camera",
+    "snapshot": {
+      "camera": {
+        "position": [
+          228,
+          48,
+          80
+        ],
+        "rotation": [
+          -1.5707809940748731,
+          -3.141592653589793,
+          0
+        ],
+        "fov": 70
+      }
+    }
+  }
+]

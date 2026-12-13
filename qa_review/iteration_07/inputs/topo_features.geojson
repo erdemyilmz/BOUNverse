@@ -1,0 +1,3068 @@
+{
+  "type": "FeatureCollection",
+  "name": "south_campus_topography_features",
+  "meta": {
+    "detail_terrain": "data/processed/terrain_detail.npz (1 m grid: y, y_dem, provenance 0-4)",
+    "provenance_codes": {
+      "0": "dem_interpolated",
+      "1": "photogrammetric",
+      "2": "constructed_level",
+      "3": "bank",
+      "4": "level_change"
+    },
+    "patch_extent_xz": [
+      -51.97721074946253,
+      -74.80164259880985,
+      276.02278925053747,
+      181.19835740119015
+    ],
+    "frame": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118,
+      "proj": "+proj=tmerc +lat_0=41.084136956784 +lon_0=29.05080132390033 +k=1 +x_0=0 +y_0=0 +ellps=WGS84 +units=m +no_defs",
+      "elevation_source": "GEDTM30 global 30 m digital terrain model (bare earth), via OpenTopography sample at origin"
+    },
+    "note": "Absolute heights derive from the 30 m GEDTM30 terrain model (accuracy several metres). Nothing here is survey data."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.050933398832136,
+            41.08417370408884
+          ],
+          [
+            29.050947536918333,
+            41.08415181412275
+          ],
+          [
+            29.050961663094384,
+            41.08412993315937
+          ],
+          [
+            29.050975801161847,
+            41.08410805219414
+          ],
+          [
+            29.050989939219896,
+            41.084086162222604
+          ],
+          [
+            29.051004065367827,
+            41.08406428125377
+          ],
+          [
+            29.05101820340715,
+            41.0840424002831
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162767834",
+        "osm": "way/162767834",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 16.2,
+        "rise_m": 0.26,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 2,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          11.1,
+          -1.61,
+          -4.08
+        ],
+        "end_xyz": [
+          18.22,
+          -1.36,
+          10.5
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051906994195654,
+            41.082986103722604
+          ],
+          [
+            29.05192724927842,
+            41.083004166565
+          ],
+          [
+            29.05194750437228,
+            41.083022229403774
+          ],
+          [
+            29.051967747576487,
+            41.08304028323453
+          ],
+          [
+            29.05198800269252,
+            41.083058346066075
+          ],
+          [
+            29.052008245919065,
+            41.08307640889412
+          ],
+          [
+            29.05202850105728,
+            41.083094471718425
+          ],
+          [
+            29.05204874430599,
+            41.08311253453925
+          ],
+          [
+            29.052068999466385,
+            41.08313059735631
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162767842",
+        "osm": "way/162767842",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 21.0,
+        "rise_m": 0.45,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 3,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          92.91,
+          -17.14,
+          127.81
+        ],
+        "end_xyz": [
+          106.52,
+          -16.69,
+          111.76
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051809458002122,
+            41.08304494005754
+          ],
+          [
+            29.051787655839604,
+            41.083025265401304
+          ],
+          [
+            29.05176584178938,
+            41.08300558173648
+          ],
+          [
+            29.05174402775217,
+            41.082985898067456
+          ],
+          [
+            29.051722213728112,
+            41.082966223398735
+          ],
+          [
+            29.051700399716932,
+            41.08294653972131
+          ],
+          [
+            29.051678585718896,
+            41.08292686504419
+          ],
+          [
+            29.051656771733754,
+            41.08290718135837
+          ],
+          [
+            29.05163495776163,
+            41.08288749766835
+          ],
+          [
+            29.051613143802633,
+            41.082867822978656
+          ],
+          [
+            29.05159132985654,
+            41.08284813928023
+          ],
+          [
+            29.051569515923564,
+            41.08282846458214
+          ],
+          [
+            29.051547702003504,
+            41.08280878087534
+          ],
+          [
+            29.051525888096556,
+            41.082789106168846
+          ],
+          [
+            29.051504074202523,
+            41.08276942245365
+          ],
+          [
+            29.051482260321514,
+            41.08274973873425
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162767847",
+        "osm": "way/162767847",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 42.8,
+        "rise_m": -6.93,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 43,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": {
+          "path": "osm-way-162767847",
+          "buildings": [
+            "osm-way-162852678"
+          ],
+          "shift_m": 1.2,
+          "width_before_m": 2.5,
+          "width_after_m": 2.5,
+          "before": {
+            "overlap_m2": 13.22,
+            "min_clearance_m": -0.82
+          },
+          "after_min_clearance_m": 0.38,
+          "resolved": true,
+          "note": "OSM stair line shifted sideways within mapping uncertainty to clear the building wall (QA-03 class of snag)"
+        },
+        "start_xyz": [
+          84.71,
+          -16.38,
+          121.27
+        ],
+        "end_xyz": [
+          57.22,
+          -23.3,
+          154.06
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051519198948736,
+            41.08378659829279
+          ],
+          [
+            29.05155362768264,
+            41.08378306830737
+          ],
+          [
+            29.05158805641297,
+            41.08377954731619
+          ],
+          [
+            29.051622485139518,
+            41.083776017310214
+          ],
+          [
+            29.051656913862374,
+            41.083772487293956
+          ],
+          [
+            29.051691342581545,
+            41.08376895726739
+          ],
+          [
+            29.051725771297036,
+            41.08376542723055
+          ],
+          [
+            29.051760200008836,
+            41.08376189718342
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162852665",
+        "osm": "way/162852665",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 20.4,
+        "rise_m": -4.07,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 25,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          60.32,
+          -10.0,
+          38.91
+        ],
+        "end_xyz": [
+          80.57,
+          -14.06,
+          41.65
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.05148530386445,
+            41.08360890360433
+          ],
+          [
+            29.051515567234986,
+            41.08360233013222
+          ],
+          [
+            29.051545830599597,
+            41.08359576565667
+          ],
+          [
+            29.051576105858864,
+            41.08358920117307
+          ],
+          [
+            29.051606369211427,
+            41.083582636681605
+          ],
+          [
+            29.051636632557855,
+            41.083576063177674
+          ],
+          [
+            29.051666895898364,
+            41.08356949867028
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162852674",
+        "osm": "way/162852674",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 15.9,
+        "rise_m": -3.54,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 22,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          57.47,
+          -10.85,
+          58.64
+        ],
+        "end_xyz": [
+          72.73,
+          -14.4,
+          63.02
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051179503166345,
+            41.083487002026686
+          ],
+          [
+            29.051144503339806,
+            41.08349144135719
+          ],
+          [
+            29.051109503508606,
+            41.08349588968156
+          ],
+          [
+            29.05107450367265,
+            41.08350032899079
+          ],
+          [
+            29.051039503831976,
+            41.083504768289394
+          ],
+          [
+            29.05100450398663,
+            41.08350921658187
+          ],
+          [
+            29.050969504136532,
+            41.0835136558592
+          ],
+          [
+            29.050934504281745,
+            41.0835181041304
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162852687",
+        "osm": "way/162852687",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 20.9,
+        "rise_m": 3.41,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 21,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          31.78,
+          -6.7,
+          72.18
+        ],
+        "end_xyz": [
+          11.19,
+          -3.29,
+          68.73
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.050496999893653,
+            41.08354219986064
+          ],
+          [
+            29.05048667022423,
+            41.083518166809284
+          ],
+          [
+            29.050476328661674,
+            41.0834941337569
+          ],
+          [
+            29.050465999007308,
+            41.0834701007035
+          ],
+          [
+            29.050455669360474,
+            41.08344606764909
+          ],
+          [
+            29.050445327820505,
+            41.08342203459361
+          ],
+          [
+            29.050434998188727,
+            41.08339800153713
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167447113",
+        "osm": "way/167447113",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 16.8,
+        "rise_m": -2.83,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 18,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          -25.57,
+          -1.46,
+          66.05
+        ],
+        "end_xyz": [
+          -30.78,
+          -4.29,
+          82.06
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051538896162565,
+            41.08392319650008
+          ],
+          [
+            29.05150644289027,
+            41.08392787904547
+          ],
+          [
+            29.05147398961336,
+            41.08393256158172
+          ],
+          [
+            29.051441536331843,
+            41.083937244108824
+          ],
+          [
+            29.051409083045726,
+            41.08394192662678
+          ],
+          [
+            29.051376629755,
+            41.08394660913559
+          ],
+          [
+            29.05134417645967,
+            41.08395129163526
+          ],
+          [
+            29.051311723159728,
+            41.083955974125786
+          ],
+          [
+            29.051279257954427,
+            41.08396065660721
+          ],
+          [
+            29.051246804645274,
+            41.08396533907945
+          ],
+          [
+            29.05121435133151,
+            41.083970021542534
+          ],
+          [
+            29.05118189801314,
+            41.08397470399648
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167447114",
+        "osm": "way/167447114",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 30.5,
+        "rise_m": 6.2,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 39,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          61.98,
+          -8.96,
+          23.74
+        ],
+        "end_xyz": [
+          31.98,
+          -2.77,
+          18.02
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051030305215946,
+            41.08367730362472
+          ],
+          [
+            29.050996102625337,
+            41.08368179693545
+          ],
+          [
+            29.05096190003009,
+            41.083686299240505
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167449848",
+        "osm": "way/167449848",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 5.8,
+        "rise_m": 0.57,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 4,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          19.24,
+          -1.1,
+          51.05
+        ],
+        "end_xyz": [
+          13.49,
+          -0.54,
+          50.05
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.050570796626936,
+            41.08335309642165
+          ],
+          [
+            29.05060429695112,
+            41.083344362113756
+          ],
+          [
+            29.050637797266443,
+            41.08333562779613
+          ],
+          [
+            29.05067128567225,
+            41.083326893468715
+          ],
+          [
+            29.05070478596984,
+            41.08331815012708
+          ],
+          [
+            29.05073828625854,
+            41.083309415780185
+          ],
+          [
+            29.050773500225436,
+            41.08330910964089
+          ],
+          [
+            29.050808916502838,
+            41.08330978498189
+          ],
+          [
+            29.050843797251613,
+            41.083308974568844
+          ],
+          [
+            29.050873774924888,
+            41.083294675399536
+          ],
+          [
+            29.050903752585178,
+            41.08328038522689
+          ],
+          [
+            29.050933730232487,
+            41.083266095046426
+          ],
+          [
+            29.05096369596616,
+            41.083251795853634
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167449852",
+        "osm": "way/167449852",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 35.7,
+        "rise_m": -4.95,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 31,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          -19.37,
+          -6.26,
+          87.05
+        ],
+        "end_xyz": [
+          13.64,
+          -11.21,
+          98.3
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.05096369596616,
+            41.083251795853634
+          ],
+          [
+            29.050972752278355,
+            41.08322870828878
+          ],
+          [
+            29.050981808584183,
+            41.0832056117186
+          ],
+          [
+            29.05099863599213,
+            41.083186342049395
+          ],
+          [
+            29.05102281797632,
+            41.08317066516143
+          ],
+          [
+            29.051046999949058,
+            41.083154997272885
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167449855",
+        "osm": "way/167449855",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 13.3,
+        "rise_m": -2.53,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 16,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          13.64,
+          -11.21,
+          98.3
+        ],
+        "end_xyz": [
+          20.64,
+          -13.73,
+          109.05
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051779196630775,
+            41.083970000124495
+          ],
+          [
+            29.05174502964889,
+            41.083974997909216
+          ],
+          [
+            29.051710850761083,
+            41.0839799956839
+          ],
+          [
+            29.051676671868208,
+            41.083985002452934
+          ],
+          [
+            29.051642504870784,
+            41.08399000020725
+          ],
+          [
+            29.051608325967432,
+            41.08399499795151
+          ],
+          [
+            29.051574147058897,
+            41.08399999568562
+          ],
+          [
+            29.05153998004604,
+            41.084005002414024
+          ],
+          [
+            29.05150580112715,
+            41.08401000012787
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-708770143",
+        "osm": "way/708770143",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 23.4,
+        "rise_m": 4.02,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 25,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          82.17,
+          -12.6,
+          18.54
+        ],
+        "end_xyz": [
+          59.2,
+          -8.58,
+          14.1
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051351496238485,
+            41.08262259580483
+          ],
+          [
+            29.05132808779027,
+            41.082603686450895
+          ],
+          [
+            29.051304667454904,
+            41.08258476808768
+          ],
+          [
+            29.051281259033534,
+            41.08256585872412
+          ],
+          [
+            29.051257838725025,
+            41.082546940351264
+          ],
+          [
+            29.0512344303305,
+            41.08252803097806
+          ],
+          [
+            29.051211010048846,
+            41.08250911259557
+          ],
+          [
+            29.05118760168117,
+            41.08249020321272
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-746788632",
+        "osm": "way/746788632",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 20.1,
+        "rise_m": -5.23,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 33,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          46.23,
+          -27.24,
+          168.18
+        ],
+        "end_xyz": [
+          32.46,
+          -32.46,
+          182.88
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.052979301991833,
+            41.08354969844087
+          ],
+          [
+            29.053001401036944,
+            41.083534498416796
+          ],
+          [
+            29.053023500071863,
+            41.08351929838845
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162852654",
+        "osm": "way/162852654",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 5.0,
+        "rise_m": 0.1,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 1,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          183.01,
+          -13.29,
+          65.22
+        ],
+        "end_xyz": [
+          186.73,
+          -13.19,
+          68.59
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.053023500071863,
+            41.08351929838845
+          ],
+          [
+            29.053050549694756,
+            41.083501784101536
+          ],
+          [
+            29.053077599303283,
+            41.08348426980821
+          ],
+          [
+            29.05310464889713,
+            41.08346674650398
+          ],
+          [
+            29.053131698476925,
+            41.08344923219785
+          ],
+          [
+            29.053158748042364,
+            41.08343171788531
+          ],
+          [
+            29.053185797593432,
+            41.08341420356638
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-162852684",
+        "osm": "way/162852684",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 18.0,
+        "rise_m": -1.82,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 11,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          186.73,
+          -13.19,
+          68.59
+        ],
+        "end_xyz": [
+          200.36,
+          -15.01,
+          80.26
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.052563204521263,
+            41.08257250058415
+          ],
+          [
+            29.05258610052022,
+            41.08255183488956
+          ],
+          [
+            29.05260899650483,
+            41.082531169190325
+          ],
+          [
+            29.052631892475095,
+            41.08251050348648
+          ],
+          [
+            29.052656157012642,
+            41.08249076522016
+          ],
+          [
+            29.0526809332663,
+            41.082471378116075
+          ],
+          [
+            29.052705697604654,
+            41.08245198200229
+          ],
+          [
+            29.05273047382919,
+            41.08243259488742
+          ],
+          [
+            29.05275523813869,
+            41.08241320776737
+          ],
+          [
+            29.052771743526844,
+            41.08239437005836
+          ],
+          [
+            29.0527430748335,
+            41.082378360532104
+          ],
+          [
+            29.052710955370973,
+            41.08237445311296
+          ],
+          [
+            29.052676003863912,
+            41.082379748336834
+          ],
+          [
+            29.052641064251706,
+            41.08238504354992
+          ],
+          [
+            29.052606053203508,
+            41.082389330248766
+          ],
+          [
+            29.052570649238092,
+            41.08238626026104
+          ],
+          [
+            29.05253657803081,
+            41.08237949839463
+          ],
+          [
+            29.05250410138038,
+            41.08236839632234
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167447110",
+        "osm": "way/167447110",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 50.1,
+        "rise_m": -5.87,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 37,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          148.05,
+          -21.56,
+          173.74
+        ],
+        "end_xyz": [
+          143.08,
+          -27.42,
+          196.41
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.053015600038325,
+            41.08357919650697
+          ],
+          [
+            29.053037200438823,
+            41.08359887993739
+          ],
+          [
+            29.05305880085221,
+            41.083618563363686
+          ],
+          [
+            29.053080401278176,
+            41.08363823778137
+          ],
+          [
+            29.05310200171735,
+            41.08365792119943
+          ],
+          [
+            29.05312360216908,
+            41.08367759560887
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-167449858",
+        "osm": "way/167449858",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 14.2,
+        "rise_m": -0.8,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 5,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          186.06,
+          -13.3,
+          61.94
+        ],
+        "end_xyz": [
+          195.14,
+          -14.11,
+          51.01
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.05274890592819,
+            41.083180103646306
+          ],
+          [
+            29.052772040239603,
+            41.08316438138644
+          ],
+          [
+            29.052795174539977,
+            41.083148659121875
+          ],
+          [
+            29.052818320729923,
+            41.083132936852415
+          ],
+          [
+            29.052841455008522,
+            41.08311722358297
+          ],
+          [
+            29.052864601176417,
+            41.08310150130412
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-710082946",
+        "osm": "way/710082946",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 13.1,
+        "rise_m": 0.71,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 4,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          163.65,
+          -13.09,
+          106.26
+        ],
+        "end_xyz": [
+          173.38,
+          -12.38,
+          114.99
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.052424195663722,
+            41.08405869621597
+          ],
+          [
+            29.052423494131645,
+            41.08408362969759
+          ],
+          [
+            29.052422804499816,
+            41.08410856317892
+          ],
+          [
+            29.05242210296668,
+            41.08413349666031
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-746783196",
+        "osm": "way/746783196",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 8.3,
+        "rise_m": -0.61,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 4,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          136.37,
+          -19.88,
+          8.69
+        ],
+        "end_xyz": [
+          136.19,
+          -20.49,
+          0.38
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.052308602664432,
+            41.082979399816885
+          ],
+          [
+            29.052288704486674,
+            41.08296066169891
+          ],
+          [
+            29.052268794419653,
+            41.082941923577586
+          ],
+          [
+            29.052248896264505,
+            41.08292318545263
+          ],
+          [
+            29.052228998120658,
+            41.08290444732416
+          ],
+          [
+            29.052209099988122,
+            41.08288570919218
+          ],
+          [
+            29.052189201866884,
+            41.082866971056724
+          ],
+          [
+            29.052169303757132,
+            41.08284824192227
+          ],
+          [
+            29.0521494056585,
+            41.08282950377981
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stair_flight",
+        "id": "osm-way-783830284",
+        "osm": "way/783830284",
+        "width_m": 2.5,
+        "width_status": "estimated",
+        "length_m": 21.4,
+        "rise_m": -2.74,
+        "rise_status": "inferred (difference of the 30 m terrain model at the ends)",
+        "step_count": null,
+        "step_count_status": "estimated (rise / 0.16 m riser)",
+        "estimated_steps": 17,
+        "landings": null,
+        "landings_status": "unknown (no source records landing positions)",
+        "incline": null,
+        "handrail": null,
+        "geometry_adjusted": null,
+        "start_xyz": [
+          126.66,
+          -15.35,
+          128.55
+        ],
+        "end_xyz": [
+          113.28,
+          -18.09,
+          145.2
+        ],
+        "status": "inferred",
+        "evidence": "OSM highway=steps centre line; flight profile straight between DEM end heights"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.051659897577697,
+              41.084428402357496
+            ],
+            [
+              29.051621194221504,
+              41.08427970226669
+            ],
+            [
+              29.051987797571126,
+              41.08422540191733
+            ],
+            [
+              29.052026596926574,
+              41.08437400283585
+            ],
+            [
+              29.051659897577697,
+              41.084428402357496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_area",
+        "subtype": "pitch",
+        "id": "osm-way-498371227",
+        "class": "pitch",
+        "name": "",
+        "area_m2": 528.3,
+        "applied": false,
+        "dem_range_inside_m": 9.05,
+        "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM",
+        "status": "unresolved",
+        "evidence": "OSM leisure=pitch polygon (pitches are level by construction)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.051659897577697,
+              41.084428402357496
+            ],
+            [
+              29.052026596926574,
+              41.08437400283585
+            ],
+            [
+              29.05206930023152,
+              41.08453800139526
+            ],
+            [
+              29.051702695211763,
+              41.08459230200098
+            ],
+            [
+              29.051659897577697,
+              41.084428402357496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_area",
+        "subtype": "pitch",
+        "id": "osm-way-498371228",
+        "class": "pitch",
+        "name": "Bubble Kort",
+        "area_m2": 582.6,
+        "applied": false,
+        "dem_range_inside_m": 8.75,
+        "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM",
+        "status": "unresolved",
+        "evidence": "OSM leisure=pitch polygon (pitches are level by construction)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.053457103433963,
+              41.083285703343776
+            ],
+            [
+              29.053699896777093,
+              41.08348279710502
+            ],
+            [
+              29.053544097840184,
+              41.08359180045053
+            ],
+            [
+              29.05330130456473,
+              41.08339479640978
+            ],
+            [
+              29.053457103433963,
+              41.083285703343776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_area",
+        "subtype": "pitch",
+        "id": "osm-way-162852693",
+        "class": "pitch",
+        "name": "",
+        "area_m2": 533.6,
+        "level_y": -17.22,
+        "level_source": "median of 10 photogrammetric ground samples inside the area (estimated)",
+        "applied": true,
+        "dem_range_inside_m": 8.21,
+        "max_fill_m": 7.99,
+        "max_cut_m": 0.22,
+        "status": "estimated",
+        "evidence": "OSM leisure=pitch polygon (pitches are level by construction); level from Atlas reconstruction ground; video TMsyf4WBJ9Q 481 s shows the court at walkway level"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.053711277759817,
+              41.08357233761498
+            ],
+            [
+              29.053711277362616,
+              41.083563333110156
+            ],
+            [
+              29.05368747600928,
+              41.08356333370876
+            ],
+            [
+              29.053687475615337,
+              41.08355432920391
+            ],
+            [
+              29.053699376290375,
+              41.08355432890522
+            ],
+            [
+              29.053699375894805,
+              41.083545324400355
+            ],
+            [
+              29.053723176842823,
+              41.0835363192944
+            ],
+            [
+              29.053723176045185,
+              41.0835183102846
+            ],
+            [
+              29.05373507671373,
+              41.083518309982225
+            ],
+            [
+              29.05373507591284,
+              41.08350030097238
+            ],
+            [
+              29.053746976578136,
+              41.083500300668774
+            ],
+            [
+              29.05374697496986,
+              41.0834642826489
+            ],
+            [
+              29.053735074311064,
+              41.08346428295251
+            ],
+            [
+              29.053735073109735,
+              41.083437269437454
+            ],
+            [
+              29.053746973763662,
+              41.083437269133846
+            ],
+            [
+              29.053746973361587,
+              41.0834282646288
+            ],
+            [
+              29.053758874013894,
+              41.083428264323956
+            ],
+            [
+              29.05375887320651,
+              41.08341025531382
+            ],
+            [
+              29.053770773855565,
+              41.083410255007756
+            ],
+            [
+              29.053770774260876,
+              41.08341925951284
+            ],
+            [
+              29.053782674911552,
+              41.08341925920555
+            ],
+            [
+              29.053782675725436,
+              41.08343726821565
+            ],
+            [
+              29.053794576379357,
+              41.08343726790713
+            ],
+            [
+              29.053794577605053,
+              41.083464281422195
+            ],
+            [
+              29.053806478263855,
+              41.08346428111244
+            ],
+            [
+              29.053806479904612,
+              41.08350029913231
+            ],
+            [
+              29.05379457923932,
+              41.083500299442065
+            ],
+            [
+              29.053794580056447,
+              41.08351830845191
+            ],
+            [
+              29.053806480724994,
+              41.08351830814215
+            ],
+            [
+              29.053806481135183,
+              41.083527312647064
+            ],
+            [
+              29.05378267979485,
+              41.083527313265336
+            ],
+            [
+              29.05379458128215,
+              41.08354532196658
+            ],
+            [
+              29.053770779935316,
+              41.083545322582395
+            ],
+            [
+              29.05377078074595,
+              41.08356333159211
+            ],
+            [
+              29.05374697939262,
+              41.08356333220301
+            ],
+            [
+              29.05374697979469,
+              41.08357233670785
+            ],
+            [
+              29.053711277759817,
+              41.08357233761498
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_change",
+        "subtype": "retaining_wall_or_steep_bank",
+        "id": "lc-001",
+        "length_m": 30.2,
+        "level_change_m": 7.52,
+        "cells": 86,
+        "status": "unresolved",
+        "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.05349704531311,
+              41.08307709503848
+            ],
+            [
+              29.053485144724156,
+              41.08307709531628
+            ],
+            [
+              29.05348514435783,
+              41.083068090810656
+            ],
+            [
+              29.053461342820096,
+              41.083059086856935
+            ],
+            [
+              29.053461342093943,
+              41.083041077845635
+            ],
+            [
+              29.05344944151149,
+              41.08304107811974
+            ],
+            [
+              29.053449440788587,
+              41.08302306910838
+            ],
+            [
+              29.053437540209377,
+              41.083023069381255
+            ],
+            [
+              29.053437539489728,
+              41.08300506036984
+            ],
+            [
+              29.05342563891377,
+              41.08300506064148
+            ],
+            [
+              29.05342563819736,
+              41.08298705163001
+            ],
+            [
+              29.053413737624652,
+              41.08298705190043
+            ],
+            [
+              29.053413737268073,
+              41.08297804739467
+            ],
+            [
+              29.053437538410254,
+              41.08297804685262
+            ],
+            [
+              29.053437538770076,
+              41.082987051358366
+            ],
+            [
+              29.053461339915497,
+              41.08298705081139
+            ],
+            [
+              29.053473241217603,
+              41.08300505954753
+            ],
+            [
+              29.05349704236953,
+              41.08300505899318
+            ],
+            [
+              29.05350894368463,
+              41.08302306772556
+            ],
+            [
+              29.053532744843046,
+              41.083023067163836
+            ],
+            [
+              29.053532745215865,
+              41.08303207166953
+            ],
+            [
+              29.0535446457967,
+              41.083032071386825
+            ],
+            [
+              29.053544646171144,
+              41.08304107589249
+            ],
+            [
+              29.053556546753597,
+              41.08304107560855
+            ],
+            [
+              29.053556547129666,
+              41.08305008011421
+            ],
+            [
+              29.053568447713747,
+              41.08305007982905
+            ],
+            [
+              29.053568448091447,
+              41.083059084334685
+            ],
+            [
+              29.05358034867715,
+              41.083059084048294
+            ],
+            [
+              29.05358034905647,
+              41.083068088553915
+            ],
+            [
+              29.053592249643795,
+              41.083068088266295
+            ],
+            [
+              29.05360415099626,
+              41.083086096988666
+            ],
+            [
+              29.053627952177415,
+              41.08308609640726
+            ],
+            [
+              29.05362795256323,
+              41.08309510091284
+            ],
+            [
+              29.053639853155435,
+              41.083095100620305
+            ],
+            [
+              29.053639853542872,
+              41.08310410512587
+            ],
+            [
+              29.053663655121213,
+              41.083113109042664
+            ],
+            [
+              29.05367555728592,
+              41.08314912676851
+            ],
+            [
+              29.05368745788787,
+              41.08314912647105
+            ],
+            [
+              29.05368745828181,
+              41.08315813097654
+            ],
+            [
+              29.053699358885382,
+              41.083158130677866
+            ],
+            [
+              29.053699359280948,
+              41.083167135183324
+            ],
+            [
+              29.053723160890147,
+              41.08317613908772
+            ],
+            [
+              29.053723161687774,
+              41.0831941480986
+            ],
+            [
+              29.05373506229784,
+              41.08319414779622
+            ],
+            [
+              29.053735063098717,
+              41.08321215680703
+            ],
+            [
+              29.053746963712033,
+              41.08321215650343
+            ],
+            [
+              29.0537588659401,
+              41.08324817422005
+            ],
+            [
+              29.053782667586663,
+              41.083257178112035
+            ],
+            [
+              29.053794569842346,
+              41.083293195824695
+            ],
+            [
+              29.05380647047028,
+              41.08329319551494
+            ],
+            [
+              29.05380647088047,
+              41.0833022000202
+            ],
+            [
+              29.053818371510026,
+              41.08330219970921
+            ],
+            [
+              29.05381837192184,
+              41.08331120421446
+            ],
+            [
+              29.053830272553018,
+              41.083311203902255
+            ],
+            [
+              29.053830272966454,
+              41.08332020840748
+            ],
+            [
+              29.05384217359926,
+              41.083320208094044
+            ],
+            [
+              29.053842174014324,
+              41.08332921259927
+            ],
+            [
+              29.0538659757015,
+              41.083338216473905
+            ],
+            [
+              29.05386597653811,
+              41.083356225484266
+            ],
+            [
+              29.05387787717742,
+              41.08335622516714
+            ],
+            [
+              29.053877878017282,
+              41.08337423417745
+            ],
+            [
+              29.053889778659837,
+              41.083374233859104
+            ],
+            [
+              29.053889779502956,
+              41.08339224286934
+            ],
+            [
+              29.053901680148755,
+              41.08339224254975
+            ],
+            [
+              29.053901682264677,
+              41.083437265075126
+            ],
+            [
+              29.05388978161075,
+              41.08343726539471
+            ],
+            [
+              29.05388978118919,
+              41.083428260889654
+            ],
+            [
+              29.053877880536895,
+              41.08342826120801
+            ],
+            [
+              29.053877880116957,
+              41.08341925670296
+            ],
+            [
+              29.05386597946628,
+              41.08341925702008
+            ],
+            [
+              29.053865979047977,
+              41.08341025251501
+            ],
+            [
+              29.05385407839892,
+              41.08341025283091
+            ],
+            [
+              29.053854077982237,
+              41.08340124832581
+            ],
+            [
+              29.05384217733481,
+              41.083401248640484
+            ],
+            [
+              29.053842176919748,
+              41.08339224413538
+            ],
+            [
+              29.053830276273946,
+              41.08339224444882
+            ],
+            [
+              29.05383027586051,
+              41.0833832399437
+            ],
+            [
+              29.053806474161963,
+              41.08337423606176
+            ],
+            [
+              29.053806473341588,
+              41.083356227051446
+            ],
+            [
+              29.053794572702287,
+              41.08335622736121
+            ],
+            [
+              29.053794571885156,
+              41.08333821835084
+            ],
+            [
+              29.05377077020773,
+              41.08332921446145
+            ],
+            [
+              29.0537707693971,
+              41.083311205451
+            ],
+            [
+              29.05375886876592,
+              41.08331120575706
+            ],
+            [
+              29.053758868362234,
+              41.08330220125182
+            ],
+            [
+              29.053735067103112,
+              41.08330220186025
+            ],
+            [
+              29.05373506670267,
+              41.08329319735499
+            ],
+            [
+              29.053723166074736,
+              41.08329319765737
+            ],
+            [
+              29.053723165675923,
+              41.083284193152096
+            ],
+            [
+              29.05369936402773,
+              41.08327518924787
+            ],
+            [
+              29.053699363236596,
+              41.08325718023726
+            ],
+            [
+              29.053687462615155,
+              41.083257180535945
+            ],
+            [
+              29.05368746222122,
+              41.083248176030615
+            ],
+            [
+              29.053675561601402,
+              41.08324817632808
+            ],
+            [
+              29.053675561209086,
+              41.08323917182273
+            ],
+            [
+              29.053651759583634,
+              41.0832301679086
+            ],
+            [
+              29.053651758805497,
+              41.08321215889784
+            ],
+            [
+              29.05363985819218,
+              41.08321215919161
+            ],
+            [
+              29.053639857804736,
+              41.08320315468621
+            ],
+            [
+              29.053627957193044,
+              41.083203154978754
+            ],
+            [
+              29.05362795680723,
+              41.08319415047333
+            ],
+            [
+              29.053616056197153,
+              41.08319415076465
+            ],
+            [
+              29.053616055812963,
+              41.08318514625921
+            ],
+            [
+              29.053592254215125,
+              41.08317614233272
+            ],
+            [
+              29.053592253453235,
+              41.08315813332178
+            ],
+            [
+              29.053580352849664,
+              41.08315813360941
+            ],
+            [
+              29.053580352470345,
+              41.08314912910393
+            ],
+            [
+              29.053568451868394,
+              41.08314912939032
+            ],
+            [
+              29.0535684514907,
+              41.08314012488482
+            ],
+            [
+              29.053556550890374,
+              41.08314012516999
+            ],
+            [
+              29.053556550514305,
+              41.08313112066447
+            ],
+            [
+              29.053544649915604,
+              41.08313112094841
+            ],
+            [
+              29.05354464954116,
+              41.08312211644289
+            ],
+            [
+              29.053520847975808,
+              41.08311311250153
+            ],
+            [
+              29.053520847233415,
+              41.0830951034904
+            ],
+            [
+              29.05350894664121,
+              41.08309510377065
+            ],
+            [
+              29.05349704531311,
+              41.08307709503848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_change",
+        "subtype": "retaining_wall_or_steep_bank",
+        "id": "lc-002",
+        "length_m": 85.0,
+        "level_change_m": 9.09,
+        "cells": 357,
+        "status": "inferred",
+        "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.053616062728487,
+              41.083347227354786
+            ],
+            [
+              29.0536041620908,
+              41.083347227644865
+            ],
+            [
+              29.053604161325655,
+              41.08332921863448
+            ],
+            [
+              29.053592260691225,
+              41.08332921892334
+            ],
+            [
+              29.05359225954838,
+              41.083302205407634
+            ],
+            [
+              29.053604160177937,
+              41.08330220511878
+            ],
+            [
+              29.05360415864765,
+              41.08326618709766
+            ],
+            [
+              29.053627959893785,
+              41.08326618651626
+            ],
+            [
+              29.05362796066542,
+              41.08328419552685
+            ],
+            [
+              29.05363986129173,
+              41.083284195234306
+            ],
+            [
+              29.05363986167918,
+              41.08329319973958
+            ],
+            [
+              29.053627961051244,
+              41.083293200032124
+            ],
+            [
+              29.053627962208708,
+              41.08332021354787
+            ],
+            [
+              29.053639862841514,
+              41.08332021325532
+            ],
+            [
+              29.053639862066625,
+              41.08330220424484
+            ],
+            [
+              29.053651762696187,
+              41.083302203951064
+            ],
+            [
+              29.05365176308526,
+              41.083311208456315
+            ],
+            [
+              29.05366366371644,
+              41.08331120816132
+            ],
+            [
+              29.05366366449783,
+              41.08332921717177
+            ],
+            [
+              29.053687466160643,
+              41.083338221083274
+            ],
+            [
+              29.053699368378968,
+              41.08337423880526
+            ],
+            [
+              29.05371126902153,
+              41.08337423850535
+            ],
+            [
+              29.053711269418724,
+              41.08338324301047
+            ],
+            [
+              29.053735071107518,
+              41.08339224691207
+            ],
+            [
+              29.053735071507962,
+              41.08340125141717
+            ],
+            [
+              29.053723170860536,
+              41.08340125171955
+            ],
+            [
+              29.05372317165817,
+              41.08341926072972
+            ],
+            [
+              29.053699370752387,
+              41.083428265835835
+            ],
+            [
+              29.053699370356817,
+              41.08341926133078
+            ],
+            [
+              29.05368746970614,
+              41.08341926162946
+            ],
+            [
+              29.053687469312194,
+              41.0834102571244
+            ],
+            [
+              29.05367556866314,
+              41.08341025742185
+            ],
+            [
+              29.05367556827082,
+              41.083401252916765
+            ],
+            [
+              29.053663667623393,
+              41.083401253213
+            ],
+            [
+              29.053663667232694,
+              41.083392248707895
+            ],
+            [
+              29.053639865553638,
+              41.08338324479154
+            ],
+            [
+              29.053639864778745,
+              41.08336523578127
+            ],
+            [
+              29.053627964137814,
+              41.08336523607382
+            ],
+            [
+              29.053616062728487,
+              41.083347227354786
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_change",
+        "subtype": "retaining_wall_or_steep_bank",
+        "id": "lc-003",
+        "length_m": 30.7,
+        "level_change_m": 9.06,
+        "cells": 80,
+        "status": "inferred",
+        "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.053639844244334,
+              41.08288799698828
+            ],
+            [
+              29.053639843469455,
+              41.08286998797646
+            ],
+            [
+              29.053627942917867,
+              41.08286998826899
+            ],
+            [
+              29.05362794214624,
+              41.082851979257114
+            ],
+            [
+              29.0536160415979,
+              41.082851979548415
+            ],
+            [
+              29.05361604082952,
+              41.08283397053647
+            ],
+            [
+              29.053604140284428,
+              41.08283397082655
+            ],
+            [
+              29.0536041395193,
+              41.082815961814546
+            ],
+            [
+              29.05361604006115,
+              41.08281596152448
+            ],
+            [
+              29.05361603967696,
+              41.08280695701844
+            ],
+            [
+              29.05363984114484,
+              41.08281596094063
+            ],
+            [
+              29.05365174324293,
+              41.08285197867081
+            ],
+            [
+              29.053675544731924,
+              41.08286098258552
+            ],
+            [
+              29.053675545516548,
+              41.08287899159739
+            ],
+            [
+              29.053699347018537,
+              41.08288799550717
+            ],
+            [
+              29.053699347809655,
+              41.08290600451894
+            ],
+            [
+              29.053711248367744,
+              41.082906004219026
+            ],
+            [
+              29.053723150521062,
+              41.082942021941264
+            ],
+            [
+              29.053746952052293,
+              41.0829510258411
+            ],
+            [
+              29.053746952856407,
+              41.08296903485267
+            ],
+            [
+              29.053758853425865,
+              41.082969034547844
+            ],
+            [
+              29.05375885423323,
+              41.08298704355937
+            ],
+            [
+              29.05377075480594,
+              41.08298704325331
+            ],
+            [
+              29.05377075602186,
+              41.08301405677049
+            ],
+            [
+              29.053782656599438,
+              41.08301405646319
+            ],
+            [
+              29.053782657413304,
+              41.083032065474576
+            ],
+            [
+              29.05379455799413,
+              41.08303206516605
+            ],
+            [
+              29.05379455840269,
+              41.08304106967174
+            ],
+            [
+              29.0538183599794,
+              41.08305007355666
+            ],
+            [
+              29.053818360803007,
+              41.08306808256791
+            ],
+            [
+              29.053830261390335,
+              41.08306808225572
+            ],
+            [
+              29.053830261803768,
+              41.083077086761335
+            ],
+            [
+              29.053842162392716,
+              41.08307708644789
+            ],
+            [
+              29.05385406381502,
+              41.08309509514441
+            ],
+            [
+              29.05383026263063,
+              41.083095095772514
+            ],
+            [
+              29.053830262217197,
+              41.08308609126692
+            ],
+            [
+              29.053818361626618,
+              41.08308609157913
+            ],
+            [
+              29.053818361214812,
+              41.083077087073534
+            ],
+            [
+              29.053806460625864,
+              41.0830770873845
+            ],
+            [
+              29.053806460215682,
+              41.083068082878896
+            ],
+            [
+              29.05379455962836,
+              41.08306808318864
+            ],
+            [
+              29.0537945592198,
+              41.083059078683014
+            ],
+            [
+              29.053782658634102,
+              41.08305907899154
+            ],
+            [
+              29.05378265822717,
+              41.0830500744859
+            ],
+            [
+              29.053770757643086,
+              41.083050074793185
+            ],
+            [
+              29.053770757237782,
+              41.08304107028753
+            ],
+            [
+              29.053746955670817,
+              41.08303206639275
+            ],
+            [
+              29.053746954866703,
+              41.08301405738136
+            ],
+            [
+              29.05373505428912,
+              41.08301405768498
+            ],
+            [
+              29.053735053888683,
+              41.083005053179264
+            ],
+            [
+              29.05372315331273,
+              41.08300505348163
+            ],
+            [
+              29.05372315251511,
+              41.082987044470165
+            ],
+            [
+              29.053699350974135,
+              41.082978040565465
+            ],
+            [
+              29.05369935018301,
+              41.08296003155393
+            ],
+            [
+              29.05368744961518,
+              41.082960031852615
+            ],
+            [
+              29.053687448827304,
+              41.082942022841
+            ],
+            [
+              29.05367554826272,
+              41.082942023138465
+            ],
+            [
+              29.053675547478097,
+              41.08292401412679
+            ],
+            [
+              29.05366364691676,
+              41.08292401442303
+            ],
+            [
+              29.053663646135387,
+              41.08290600541131
+            ],
+            [
+              29.053651745577298,
+              41.0829060057063
+            ],
+            [
+              29.053651744799176,
+              41.08288799669452
+            ],
+            [
+              29.053639844244334,
+              41.08288799698828
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "level_change",
+        "subtype": "retaining_wall_or_steep_bank",
+        "id": "lc-004",
+        "length_m": 49.1,
+        "level_change_m": 4.57,
+        "cells": 107,
+        "status": "unresolved",
+        "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0456487,
+          41.0852354
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/7881101137",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0456603,
+          41.0851494
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/7881101144",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0456771,
+          41.0851205
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/7881101146",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0450951,
+          41.0852857
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/7881101163",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0550082,
+          41.0814342
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/10136103072",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0550957,
+          41.0814766
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/10136103074",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0551214,
+          41.0814409
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/10136103075",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0550449,
+          41.0813986
+        ]
+      },
+      "properties": {
+        "kind": "elevator",
+        "osm": "node/10136103076",
+        "level": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM highway=elevator: a vertical connection between levels; level heights unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.051902,
+            41.0839078
+          ],
+          [
+            29.0519893,
+            41.0839163
+          ],
+          [
+            29.0520623,
+            41.0839371
+          ],
+          [
+            29.0522924,
+            41.0840377
+          ],
+          [
+            29.0523915,
+            41.0840818
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "wall",
+        "osm": "way/746783201",
+        "height": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.0517067,
+            41.0839193
+          ],
+          [
+            29.0515691,
+            41.0839365
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "wall",
+        "osm": "way/746783203",
+        "height": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.0535733,
+            41.0841688
+          ],
+          [
+            29.0533369,
+            41.0841925
+          ],
+          [
+            29.0532297,
+            41.0841982
+          ],
+          [
+            29.0529452,
+            41.0842075
+          ],
+          [
+            29.0527783,
+            41.0842104
+          ],
+          [
+            29.0526825,
+            41.0841911
+          ],
+          [
+            29.0526038,
+            41.0841675
+          ],
+          [
+            29.0525119,
+            41.0841317
+          ],
+          [
+            29.0524559,
+            41.0841053
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "wall",
+        "osm": "way/746942597",
+        "height": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.0455819,
+            41.0850929
+          ],
+          [
+            29.0456198,
+            41.0850161
+          ],
+          [
+            29.0455666,
+            41.0850011
+          ],
+          [
+            29.0455279,
+            41.0850796
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "wall",
+        "osm": "way/1095709452",
+        "height": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.0454182,
+            41.0850354
+          ],
+          [
+            29.0455427,
+            41.0849944
+          ],
+          [
+            29.0455666,
+            41.0850011
+          ],
+          [
+            29.0456198,
+            41.0850161
+          ],
+          [
+            29.0457859,
+            41.0850623
+          ],
+          [
+            29.0457325,
+            41.0851592
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "wall",
+        "osm": "way/1095709453",
+        "height": null,
+        "status": "reported (OSM)",
+        "evidence": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "kind": "video_observation",
+        "video": "TMsyf4WBJ9Q",
+        "t_s": 451.0,
+        "frame": "frontend/public/campus/review/frames/TMsyf4WBJ9Q_451_000.jpg",
+        "observation": "cobbled forecourt west of Washburn Hall with a railing along its downhill edge (a terrace edge)",
+        "status": "observed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "kind": "video_observation",
+        "video": "TMsyf4WBJ9Q",
+        "t_s": 465.3,
+        "frame": "frontend/public/campus/review/frames/TMsyf4WBJ9Q_465_333.jpg",
+        "observation": "the Hamlin-Washburn passage steps down eastwards: railings and a short flight beside Washburn Hall",
+        "status": "observed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "kind": "video_observation",
+        "video": "TMsyf4WBJ9Q",
+        "t_s": 471.7,
+        "frame": "frontend/public/campus/review/frames/TMsyf4WBJ9Q_471_666.jpg",
+        "observation": "stair with handrails descending east at the end of the passage; Bosphorus visible below",
+        "status": "observed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "kind": "video_observation",
+        "video": "TMsyf4WBJ9Q",
+        "t_s": 481.0,
+        "frame": "frontend/public/campus/review/frames/TMsyf4WBJ9Q_481_000.jpg",
+        "observation": "fenced basketball court beside the cafe walkway along Hamlin Hall, at about the walkway level; tree crowns beyond the court at eye level, so the ground falls away east of the court (terrace edge)",
+        "status": "observed"
+      }
+    }
+  ]
+}
