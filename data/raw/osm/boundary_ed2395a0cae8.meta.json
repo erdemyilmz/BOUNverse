@@ -1,0 +1,9 @@
+{
+  "query": "[out:json][timeout:60];way(41731417);out body geom;",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "retrieved_at": "2026-12-13T10:23:18+00:00",
+  "osm_base_timestamp": "2026-12-13T10:21:20Z",
+  "element_count": 1,
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors"
+}

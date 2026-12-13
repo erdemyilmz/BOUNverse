@@ -1,0 +1,105 @@
+{
+  "id": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+  "group": "seg_TMsyf4WBJ9Q_385-500s",
+  "footage": [
+    "ground"
+  ],
+  "undistorted": true,
+  "created_at": "2026-12-13T12:20:29+00:00",
+  "steps": [
+    {
+      "name": "pose",
+      "task": "images2PosedRGBD",
+      "frames": [
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00448000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00449666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00451333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00453000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00454666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00456333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00458000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00459666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00461333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00463000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00464666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00466333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00468000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00469666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00471333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00473000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00475000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00476666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00478333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00480000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00481666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00483333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00485000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00486666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00488333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00490000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00491666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00493333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00495000.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00496666.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00498333.jpg",
+        "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\dense\\images\\TMsyf4WBJ9Q_t00500000.jpg"
+      ],
+      "params": {
+        "targetResolution": [
+          1280,
+          720
+        ],
+        "refinePoses": true
+      }
+    },
+    {
+      "name": "splats",
+      "task": "posedImages2Splats",
+      "refine": false,
+      "params": {}
+    },
+    {
+      "name": "mesh",
+      "task": "splats2Mesh",
+      "params": {
+        "textureMode": "image_texture",
+        "textureSize": 4096,
+        "targetFaces": 300000,
+        "colliderBoxes": {
+          "targetBoxes": 400
+        }
+      }
+    }
+  ],
+  "state": {
+    "pose": {
+      "idempotencyKey": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029-pose",
+      "operationId": "83e4e19b2605417c9f7b2d686c11e1a6",
+      "submittedAt": "2026-12-13T12:33:31+00:00",
+      "status": "done"
+    },
+    "splats": {
+      "idempotencyKey": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029-splats",
+      "operationId": "de8b53ed0a924663b2344e850c5ec64a",
+      "submittedAt": "2026-12-13T12:36:21+00:00",
+      "status": "done"
+    },
+    "mesh": {
+      "idempotencyKey": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029-mesh",
+      "operationId": "8386bad60d9541838ed4ea2f836a62aa",
+      "submittedAt": "2026-12-13T12:37:21+00:00",
+      "status": "done"
+    }
+  },
+  "purge": false,
+  "estimate": {
+    "known_credits": 500.0,
+    "known_usd": 0.5,
+    "unknown_price_tasks": [
+      "images2PosedRGBD",
+      "splats2Mesh"
+    ],
+    "note": "Prices from public docs/config; confirm against the Atlas rate card."
+  },
+  "finished_at": "2026-12-13T12:38:11+00:00"
+}

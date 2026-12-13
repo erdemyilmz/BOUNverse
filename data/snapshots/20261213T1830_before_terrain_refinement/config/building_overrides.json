@@ -1,0 +1,25 @@
+{
+  "_doc": "Manual, sourced corrections keyed by building id (osm-way-<id>). Only add values you can cite (survey, drawing, official publication). Each entry: height (m), optional roofShape, source (required citation), confidence.",
+  "_example": {
+    "osm-way-000000": {
+      "height": 14.5,
+      "roofShape": "hipped",
+      "source": "Campus facilities drawing #12, 2024",
+      "confidence": "high"
+    }
+  },
+  "buildings": {
+    "osm-way-162852663": {
+      "height": 19.5,
+      "status": "estimated",
+      "confidence": "medium",
+      "source": "Atlas reconstruction atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029 aligned to OSM (see recon-seg_TMsyf4WBJ9Q_385-500s); provisional until verified in game"
+    },
+    "osm-way-162852679": {
+      "height": 17.8,
+      "status": "estimated",
+      "confidence": "medium",
+      "source": "Atlas reconstruction atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029 aligned to OSM (see recon-seg_TMsyf4WBJ9Q_385-500s); provisional until verified in game"
+    }
+  }
+}

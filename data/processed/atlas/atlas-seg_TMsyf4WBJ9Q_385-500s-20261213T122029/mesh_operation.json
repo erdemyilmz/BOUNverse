@@ -1,0 +1,57 @@
+{
+  "id": "8386bad60d9541838ed4ea2f836a62aa",
+  "ownerId": "acct_579ac01c00a9489d99af80c0f326466b",
+  "metadata": {
+    "@type": "type.worldlabs.ai/wlt.marble.v2.splats2Mesh.metadata",
+    "state": "SUCCEEDED",
+    "status": "SUCCEEDED",
+    "surface": "DEVELOPER_API",
+    "task": "splats2Mesh",
+    "taskVersion": "v1"
+  },
+  "done": true,
+  "error": null,
+  "expiresAtSecs": null,
+  "createdAtSecs": 1797165441,
+  "response": {
+    "anchorPositions": [
+      [
+        0.06914520263671875,
+        36.48069381713867,
+        8.610633850097656
+      ],
+      [
+        -17.49152374267578,
+        26.268482208251953,
+        25.020641326904297
+      ],
+      [
+        22.377639770507812,
+        32.56294631958008,
+        6.256988525390625
+      ],
+      [
+        21.90185546875,
+        19.831260681152344,
+        -12.105690002441406
+      ]
+    ],
+    "colliderBoxes": {
+      "assetId": "asset_6e1d04f8172fb899361dc23ee1d37f04",
+      "url": "https://storage.googleapis.com/wlt-marble-outputs-prod/us1/acct_579ac01c00a9489d99af80c0f326466b/proj_dab04fe00a1a4205938ecd9bdedb1fff/asset_6e1d04f8172fb899361dc23ee1d37f04?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=marble-api-server-prod%40wlt-marble.iam.gserviceaccount.com%2F20261213%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261213T123808Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22asset_6e1d04f8172fb899361dc23ee1d37f04.glb%22&X-Goog-Signature=6316cd639cfa5e6b5d06c5050447c9c0dbd17b29063e5aa97640e010449edaec12f4ce033f2fb9d5eeee50c4923b9881821d1145fb32a158a89fe2b5333efa0f8428da149706826f51bfe6b357485809addd9c1508fb179cd20f94de59bbc41e3618857eb9dd4d89f9a9091682470c86d08177992320ae40c50b1b54252af8f5809bdf0fbbac409e3aa8bb34f11f7fdc38308a811a8ec61384c52cc6ef8ad5da05d8fdd5a2d7751f6dc236754ac36a0fa88c27729b825e72cd7fbff7b3d8eb209bf354d27e4c782db25f12b288263a8c5c3bf2b7566a71fce2297fd858886a09e49a4c7e28ff9ee1582f51bc1324f158e6aca9a69e29890b0c34d11e6fbdd0ec"
+    },
+    "mesh": {
+      "assetId": "asset_f5cc60de6dc71ae6986f0d6b01f972ed",
+      "url": "https://storage.googleapis.com/wlt-marble-outputs-prod/us1/acct_579ac01c00a9489d99af80c0f326466b/proj_dab04fe00a1a4205938ecd9bdedb1fff/asset_f5cc60de6dc71ae6986f0d6b01f972ed?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=marble-api-server-prod%40wlt-marble.iam.gserviceaccount.com%2F20261213%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261213T123808Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22asset_f5cc60de6dc71ae6986f0d6b01f972ed.glb%22&X-Goog-Signature=441075322deebcd77c02659f772476522df8caa554218e468e32e08a8a2f1fed7ed670867e4cce7816596d57177d346ae83d710f86084b78a97bc7927bd567b96f803097c20d432e5e593ed3da602eb5660cc2e765e7ef8404f1dd2fc7df0f8ba1aa6b27a25c1786c8bf7224b37f650136eef267bb3186eede6841e86132349187e27646b8632b21ed78b8d4d9f16e28f43048f72d62ae5e9c1c5d8db44555107c0e3d916fa1cea7b6fc8051dd69678b5a07284e958e13b60ffe423c24a9d3d68a6cc716277ec53ac93745702d0e4eeeb2a1de12b1439ba9cceefc2e036084b976768d5a4533aa044c85fb1c9107383a5c3447809d8f85fb94ee3457ef43a5fd"
+    },
+    "metadata": {
+      "inference_s": "38.14",
+      "input_load_s": "0.63",
+      "num_collider_boxes": "400",
+      "num_faces": "300000",
+      "num_vertices": "163856",
+      "total_s": "43.22"
+    }
+  },
+  "name": "accounts/acct_579ac01c00a9489d99af80c0f326466b/projects/proj_dab04fe00a1a4205938ecd9bdedb1fff/operations/8386bad60d9541838ed4ea2f836a62aa"
+}

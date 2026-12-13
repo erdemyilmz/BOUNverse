@@ -1,0 +1,19 @@
+{
+  "_doc": "Local video ingestion. Place copies obtained with the creators' permission in data/videos/. A file is matched to an entry when its file name contains the entry id (e.g. data/videos/TMsyf4WBJ9Q.mp4). Any other video file in data/videos/ is processed too, with its file stem as id. The pipeline never downloads from YouTube.",
+  "videos": [
+    {"id": "TMsyf4WBJ9Q", "source_url": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q", "permission": "Use permitted by creator per project owner (stated 2026-12-13)", "footage_override": null},
+    {"id": "HWS0S5J4CrM", "source_url": "https://www.youtube.com/watch?v=HWS0S5J4CrM", "permission": "Use permitted by creator per project owner (stated 2026-12-13)", "footage_override": null},
+    {"id": "VVJPXdi_8Rc", "source_url": "https://www.youtube.com/watch?v=VVJPXdi_8Rc", "permission": "Use permitted by creator per project owner (stated 2026-12-13)", "footage_override": null},
+    {"id": "kmAyQmmXuNQ", "source_url": "https://www.youtube.com/watch?v=kmAyQmmXuNQ", "permission": "Use permitted by creator per project owner (stated 2026-12-13)", "footage_override": null}
+  ],
+  "extensions": [".mp4", ".mkv", ".webm", ".mov", ".avi", ".m4v"],
+  "sampling": {"fps": 1.0, "analysis_width": 640, "save_max_side": 1920, "jpeg_quality": 95},
+  "scenes": {"hist_correlation_min": 0.55, "hash_jump": 26, "hash_jump_max_corr": 0.8, "min_shot_s": 0.75},
+  "blur": {"abs_min_laplacian_var": 35.0, "relative_to_shot_median": 0.45},
+  "dedupe": {"min_hash_distance": 10, "max_gap_s": 4.0, "max_frames_per_shot": 120},
+  "people": {"max_face_fraction": 0.01},
+  "classification": {"aerial_threshold": 0.6, "ground_threshold": 0.4, "shot_overrides": {"_example_TMsyf4WBJ9Q:3": "aerial"}},
+  "overlap": {"orb_features": 3000, "ratio": 0.75, "min_inliers": 40, "neighbors_in_shot": 3, "cross_shot_topk": 4},
+  "candidates": {"min_frames": 15},
+  "landmarks": {"reference_dir": "data/raw/reference_images", "min_inliers": 60, "max_frames_tested_per_shot": 6}
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://portal.opentopography.org/API/globaldem",
+  "params": {
+    "demtype": "GEDTM30",
+    "south": 41.077733122062526,
+    "north": 41.088988377937476,
+    "west": 29.043708208464544,
+    "east": 29.058268791535454,
+    "outputFormat": "GTiff"
+  },
+  "retrieved_at": "2026-12-13T12:18:09+00:00",
+  "sha256": "2b688e4d1adc54ad717ab9dba908fae253911bdcbfb75a6abe1bb7a77662c7bd",
+  "name": "GEDTM30 global 30 m digital terrain model (bare earth), via OpenTopography",
+  "kind": "dtm",
+  "license": "CC BY 4.0 (see OpenTopography dataset page)",
+  "attribution": "GEDTM30 (OpenLandMap / Ho et al. 2025), distributed by OpenTopography"
+}

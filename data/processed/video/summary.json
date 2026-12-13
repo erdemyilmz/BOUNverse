@@ -1,0 +1,278 @@
+{
+  "generated_at": "2026-12-13T11:16:20+00:00",
+  "videos_dir": "data/videos",
+  "expected": [
+    "TMsyf4WBJ9Q",
+    "HWS0S5J4CrM",
+    "VVJPXdi_8Rc",
+    "kmAyQmmXuNQ"
+  ],
+  "processed": [
+    {
+      "id": "TMsyf4WBJ9Q",
+      "file": "data/videos/TMsyf4WBJ9Q.mp4",
+      "sha256": "f9345f550509fdd5fd8368239f60077515e4eb942fde466df37d4bc84f1fc787",
+      "source_url": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "permission": "Use permitted by creator per project owner (stated 2026-12-13)",
+      "info": {
+        "fps": 30.0,
+        "frames": 18556,
+        "width": 1280,
+        "height": 720,
+        "duration_s": 618.5333333333333,
+        "sample_step": 30
+      },
+      "sampled": 619,
+      "kept": 292,
+      "shots": 6,
+      "rejected": {
+        "rejected_people": 0,
+        "rejected_blur": 32,
+        "rejected_near_duplicate": 91,
+        "rejected_shot_cap": 204
+      },
+      "footage": {
+        "aerial": 0,
+        "ground": 4,
+        "uncertain": 2
+      }
+    },
+    {
+      "id": "HWS0S5J4CrM",
+      "file": "data/videos/HWS0S5J4CrM.mp4",
+      "sha256": "104f382252ac4eeb26525b46ca00409b0cc77d743ad69b1e76c5df7e6762d279",
+      "source_url": "https://www.youtube.com/watch?v=HWS0S5J4CrM",
+      "permission": "Use permitted by creator per project owner (stated 2026-12-13)",
+      "info": {
+        "fps": 30.0,
+        "frames": 52400,
+        "width": 1280,
+        "height": 720,
+        "duration_s": 1746.6666666666667,
+        "sample_step": 30
+      },
+      "sampled": 1747,
+      "kept": 382,
+      "shots": 462,
+      "rejected": {
+        "rejected_people": 1325,
+        "rejected_blur": 22,
+        "rejected_near_duplicate": 18,
+        "rejected_shot_cap": 0
+      },
+      "footage": {
+        "aerial": 96,
+        "ground": 205,
+        "uncertain": 161
+      }
+    },
+    {
+      "id": "VVJPXdi_8Rc",
+      "file": "data/videos/VVJPXdi_8Rc.mp4",
+      "sha256": "0994140232af4dfb236313bd7a3855dbcadeae6f72fdbfa557ad22b75db6e5d0",
+      "source_url": "https://www.youtube.com/watch?v=VVJPXdi_8Rc",
+      "permission": "Use permitted by creator per project owner (stated 2026-12-13)",
+      "info": {
+        "fps": 30.0,
+        "frames": 1800,
+        "width": 640,
+        "height": 360,
+        "duration_s": 60.0,
+        "sample_step": 30
+      },
+      "sampled": 60,
+      "kept": 55,
+      "shots": 28,
+      "rejected": {
+        "rejected_people": 3,
+        "rejected_blur": 1,
+        "rejected_near_duplicate": 1,
+        "rejected_shot_cap": 0
+      },
+      "footage": {
+        "aerial": 12,
+        "ground": 8,
+        "uncertain": 8
+      }
+    },
+    {
+      "id": "kmAyQmmXuNQ",
+      "file": "data/videos/kmAyQmmXuNQ.mp4",
+      "sha256": "6c3adec7291fa186ae6cf250b85d4f2d850174c4be224f916aa4ec7a3cf4031d",
+      "source_url": "https://www.youtube.com/watch?v=kmAyQmmXuNQ",
+      "permission": "Use permitted by creator per project owner (stated 2026-12-13)",
+      "info": {
+        "fps": 30.0,
+        "frames": 76344,
+        "width": 640,
+        "height": 360,
+        "duration_s": 2544.8,
+        "sample_step": 30
+      },
+      "sampled": 2545,
+      "kept": 1036,
+      "shots": 517,
+      "rejected": {
+        "rejected_people": 1364,
+        "rejected_blur": 49,
+        "rejected_near_duplicate": 96,
+        "rejected_shot_cap": 0
+      },
+      "footage": {
+        "aerial": 138,
+        "ground": 217,
+        "uncertain": 162
+      }
+    }
+  ],
+  "missing": [],
+  "candidate_groups": [
+    {
+      "id": "group000_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "promising",
+      "frames": 63
+    },
+    {
+      "id": "group001_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "TMsyf4WBJ9Q"
+      ],
+      "assessment": "promising",
+      "frames": 50
+    },
+    {
+      "id": "group002_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "HWS0S5J4CrM"
+      ],
+      "assessment": "weak",
+      "frames": 35
+    },
+    {
+      "id": "group003_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "TMsyf4WBJ9Q"
+      ],
+      "assessment": "weak",
+      "frames": 31
+    },
+    {
+      "id": "group004_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 30
+    },
+    {
+      "id": "group005_uncertain",
+      "footage": [
+        "uncertain"
+      ],
+      "videos": [
+        "TMsyf4WBJ9Q"
+      ],
+      "assessment": "weak",
+      "frames": 25
+    },
+    {
+      "id": "group006_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 24
+    },
+    {
+      "id": "group007_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ],
+      "assessment": "weak",
+      "frames": 21
+    },
+    {
+      "id": "group008_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 16
+    },
+    {
+      "id": "group009_uncertain",
+      "footage": [
+        "uncertain"
+      ],
+      "videos": [
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 16
+    },
+    {
+      "id": "group010_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "HWS0S5J4CrM"
+      ],
+      "assessment": "weak",
+      "frames": 15
+    },
+    {
+      "id": "group011_ground",
+      "footage": [
+        "ground"
+      ],
+      "videos": [
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 15
+    },
+    {
+      "id": "group012_ground-uncertain",
+      "footage": [
+        "ground",
+        "uncertain"
+      ],
+      "videos": [
+        "kmAyQmmXuNQ"
+      ],
+      "assessment": "weak",
+      "frames": 15
+    }
+  ]
+}

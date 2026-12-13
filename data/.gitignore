@@ -1,0 +1,7 @@
+# Large or reproducible pipeline data (owned by the geodata pipeline)
+videos/*
+!videos/README.md
+frames/
+reconstructions/
+raw/dem/*.tif
+processed/enhancement/

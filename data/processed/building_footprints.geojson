@@ -1,0 +1,7014 @@
+{
+  "type": "FeatureCollection",
+  "name": "south_campus_buildings",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0503993,
+              41.0803518
+            ],
+            [
+              29.0505918,
+              41.0803667
+            ],
+            [
+              29.0505203,
+              41.080958
+            ],
+            [
+              29.050323,
+              41.0809413
+            ],
+            [
+              29.0503993,
+              41.0803518
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-001",
+        "name_en": null,
+        "name_tr": "BEBEK AÇIK HAVUZ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0528643,
+              41.0853507
+            ],
+            [
+              29.0528289,
+              41.0853418
+            ],
+            [
+              29.0528074,
+              41.085303
+            ],
+            [
+              29.0527746,
+              41.0853134
+            ],
+            [
+              29.052782,
+              41.0853301
+            ],
+            [
+              29.0527642,
+              41.0853376
+            ],
+            [
+              29.0528188,
+              41.0854342
+            ],
+            [
+              29.0528732,
+              41.0854174
+            ],
+            [
+              29.0528494,
+              41.085375
+            ],
+            [
+              29.0528643,
+              41.0853507
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-002",
+        "name_en": null,
+        "name_tr": "LOJMANLAR GÜVENLİK KULÜBESİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0521929,
+              41.0821853
+            ],
+            [
+              29.0522198,
+              41.0821946
+            ],
+            [
+              29.0522242,
+              41.0822032
+            ],
+            [
+              29.0522709,
+              41.0822183
+            ],
+            [
+              29.0522807,
+              41.0822148
+            ],
+            [
+              29.0523658,
+              41.0822416
+            ],
+            [
+              29.0523682,
+              41.0822424
+            ],
+            [
+              29.0524002,
+              41.0822525
+            ],
+            [
+              29.0524026,
+              41.0822533
+            ],
+            [
+              29.052577,
+              41.0823093
+            ],
+            [
+              29.0526358,
+              41.0822077
+            ],
+            [
+              29.0526326,
+              41.0822066
+            ],
+            [
+              29.0526043,
+              41.0821971
+            ],
+            [
+              29.0526098,
+              41.082187
+            ],
+            [
+              29.0526063,
+              41.0821858
+            ],
+            [
+              29.0524693,
+              41.082141
+            ],
+            [
+              29.0524675,
+              41.0821403
+            ],
+            [
+              29.0524326,
+              41.0821293
+            ],
+            [
+              29.0524291,
+              41.0821283
+            ],
+            [
+              29.052255,
+              41.0820742
+            ],
+            [
+              29.0522298,
+              41.0821192
+            ],
+            [
+              29.052228,
+              41.0821225
+            ],
+            [
+              29.0522219,
+              41.0821334
+            ],
+            [
+              29.0522207,
+              41.0821356
+            ],
+            [
+              29.0521929,
+              41.0821853
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-003",
+        "name_en": "Sloane Hall",
+        "name_tr": "Psikoloji-Sosyoloji Binası (Sloane Hall)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0521916,
+              41.0821994
+            ],
+            [
+              29.0525944,
+              41.082327
+            ],
+            [
+              29.0526639,
+              41.0822025
+            ],
+            [
+              29.052261,
+              41.0820749
+            ],
+            [
+              29.0521916,
+              41.0821994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-003",
+        "role": "osm_playable",
+        "osm": "way/167449883",
+        "iou_with_gis": 0.846
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0471663,
+              41.0848453
+            ],
+            [
+              29.0471679,
+              41.0848468
+            ],
+            [
+              29.0472061,
+              41.08488
+            ],
+            [
+              29.0471714,
+              41.0849026
+            ],
+            [
+              29.0471368,
+              41.0848731
+            ],
+            [
+              29.0471321,
+              41.0848693
+            ],
+            [
+              29.0471663,
+              41.0848453
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-004",
+        "name_en": null,
+        "name_tr": "ETİLER KAPI GÜVENLİK PERSONEL OFİSİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0494706,
+              41.082862
+            ],
+            [
+              29.0496223,
+              41.0828805
+            ],
+            [
+              29.0496011,
+              41.0829875
+            ],
+            [
+              29.0494497,
+              41.0829702
+            ],
+            [
+              29.0494706,
+              41.082862
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-005",
+        "name_en": null,
+        "name_tr": "MATEMATİKSEL BİLİMLER MERKEZİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.049567,
+              41.0829785
+            ],
+            [
+              29.0494112,
+              41.0829571
+            ],
+            [
+              29.0494364,
+              41.0828696
+            ],
+            [
+              29.0495884,
+              41.0828921
+            ],
+            [
+              29.049567,
+              41.0829785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-005",
+        "role": "osm_playable",
+        "osm": "way/1322131206",
+        "iou_with_gis": 0.533
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0529831,
+              41.0821429
+            ],
+            [
+              29.0529897,
+              41.0821384
+            ],
+            [
+              29.0529983,
+              41.0821328
+            ],
+            [
+              29.0530099,
+              41.0821426
+            ],
+            [
+              29.0530105,
+              41.0821438
+            ],
+            [
+              29.0530594,
+              41.0821122
+            ],
+            [
+              29.0531709,
+              41.0822189
+            ],
+            [
+              29.0531432,
+              41.0822386
+            ],
+            [
+              29.0531027,
+              41.0822648
+            ],
+            [
+              29.0530389,
+              41.0823086
+            ],
+            [
+              29.0529812,
+              41.0822449
+            ],
+            [
+              29.0529819,
+              41.0822439
+            ],
+            [
+              29.0529193,
+              41.0821813
+            ],
+            [
+              29.0529831,
+              41.0821429
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-006",
+        "name_en": "Atatürk Institute",
+        "name_tr": "Atatürk Enstitüsü",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0530513,
+              41.0823192
+            ],
+            [
+              29.0529202,
+              41.0822116
+            ],
+            [
+              29.053051,
+              41.082121
+            ],
+            [
+              29.0531822,
+              41.0822286
+            ],
+            [
+              29.0530513,
+              41.0823192
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-006",
+        "role": "osm_playable",
+        "osm": "way/746912646",
+        "iou_with_gis": 0.749
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0483372,
+              41.0850935
+            ],
+            [
+              29.0484489,
+              41.0850778
+            ],
+            [
+              29.0484648,
+              41.0851656
+            ],
+            [
+              29.0483572,
+              41.0851838
+            ],
+            [
+              29.0483372,
+              41.0850935
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-007",
+        "name_en": null,
+        "name_tr": "NAFİ BABA LOJMANI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0516807,
+              41.0833128
+            ],
+            [
+              29.0516766,
+              41.0833159
+            ],
+            [
+              29.0516739,
+              41.083314
+            ],
+            [
+              29.0516652,
+              41.0833213
+            ],
+            [
+              29.0516625,
+              41.0833195
+            ],
+            [
+              29.0516423,
+              41.0833358
+            ],
+            [
+              29.0516506,
+              41.0833531
+            ],
+            [
+              29.0516623,
+              41.0833501
+            ],
+            [
+              29.0516789,
+              41.0833561
+            ],
+            [
+              29.051691,
+              41.0833467
+            ],
+            [
+              29.0516841,
+              41.0833344
+            ],
+            [
+              29.0516972,
+              41.0833239
+            ],
+            [
+              29.0516807,
+              41.0833128
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-008",
+        "name_en": null,
+        "name_tr": "GÜNEY MEYDAN GÜVENLİK KULÜBESİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0522296,
+              41.085425
+            ],
+            [
+              29.0522768,
+              41.0855074
+            ],
+            [
+              29.0523656,
+              41.0854776
+            ],
+            [
+              29.0523596,
+              41.085466
+            ],
+            [
+              29.0524172,
+              41.0854496
+            ],
+            [
+              29.0523737,
+              41.0853746
+            ],
+            [
+              29.0522296,
+              41.085425
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-009",
+        "name_en": null,
+        "name_tr": "LOJMAN-2",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0512528,
+              41.0842347
+            ],
+            [
+              29.0512552,
+              41.0842513
+            ],
+            [
+              29.0511984,
+              41.0842578
+            ],
+            [
+              29.0512045,
+              41.0842975
+            ],
+            [
+              29.051262,
+              41.0842919
+            ],
+            [
+              29.0512648,
+              41.0843145
+            ],
+            [
+              29.0510808,
+              41.0843324
+            ],
+            [
+              29.0511066,
+              41.0844963
+            ],
+            [
+              29.0514949,
+              41.0844608
+            ],
+            [
+              29.0514673,
+              41.084296
+            ],
+            [
+              29.0513235,
+              41.084309
+            ],
+            [
+              29.0513114,
+              41.0842291
+            ],
+            [
+              29.0513748,
+              41.0842247
+            ],
+            [
+              29.0513596,
+              41.084082
+            ],
+            [
+              29.0511653,
+              41.0840988
+            ],
+            [
+              29.0511869,
+              41.0842389
+            ],
+            [
+              29.0512528,
+              41.0842347
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-010",
+        "name_en": "John Freely Hall",
+        "name_tr": "John Freely Binası",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0511326,
+              41.0841043
+            ],
+            [
+              29.0513529,
+              41.0840779
+            ],
+            [
+              29.0513803,
+              41.0842076
+            ],
+            [
+              29.0513286,
+              41.0842138
+            ],
+            [
+              29.0513486,
+              41.0843085
+            ],
+            [
+              29.0514985,
+              41.0842905
+            ],
+            [
+              29.0515337,
+              41.084457
+            ],
+            [
+              29.0511138,
+              41.0845073
+            ],
+            [
+              29.0510772,
+              41.0843344
+            ],
+            [
+              29.0512733,
+              41.0843109
+            ],
+            [
+              29.05127,
+              41.0842952
+            ],
+            [
+              29.0512151,
+              41.0843017
+            ],
+            [
+              29.0512055,
+              41.0842563
+            ],
+            [
+              29.0512644,
+              41.0842492
+            ],
+            [
+              29.0512591,
+              41.0842239
+            ],
+            [
+              29.0511603,
+              41.0842357
+            ],
+            [
+              29.0511326,
+              41.0841043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-010",
+        "role": "osm_playable",
+        "osm": "way/162852688",
+        "iou_with_gis": 0.845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0470822,
+              41.0847751
+            ],
+            [
+              29.0470404,
+              41.0847402
+            ],
+            [
+              29.0470077,
+              41.0847634
+            ],
+            [
+              29.0470424,
+              41.0847943
+            ],
+            [
+              29.0470474,
+              41.0847988
+            ],
+            [
+              29.0470822,
+              41.0847751
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-011",
+        "name_en": null,
+        "name_tr": "ETİLER KAPI GÜVENLİK YAYA GİRİŞİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0503017,
+              41.0850052
+            ],
+            [
+              29.0503964,
+              41.0849814
+            ],
+            [
+              29.0503627,
+              41.0849029
+            ],
+            [
+              29.0502689,
+              41.0849268
+            ],
+            [
+              29.0503017,
+              41.0850052
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-012",
+        "name_en": null,
+        "name_tr": "TRAFİK KONTROL",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0503151,
+              41.0850348
+            ],
+            [
+              29.050425,
+              41.0850109
+            ],
+            [
+              29.050393,
+              41.0849275
+            ],
+            [
+              29.0502831,
+              41.0849514
+            ],
+            [
+              29.0503151,
+              41.0850348
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-012",
+        "role": "osm_playable",
+        "osm": "way/746914012",
+        "iou_with_gis": 0.405
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0497482,
+              41.085172
+            ],
+            [
+              29.0498235,
+              41.0852368
+            ],
+            [
+              29.049898,
+              41.0851849
+            ],
+            [
+              29.0498219,
+              41.0851201
+            ],
+            [
+              29.0497482,
+              41.085172
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-013",
+        "name_en": null,
+        "name_tr": "GÜNEY OTOPARK LOJMAN-2",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0519551,
+              41.0840193
+            ],
+            [
+              29.0518902,
+              41.0840284
+            ],
+            [
+              29.0518937,
+              41.0840432
+            ],
+            [
+              29.0518001,
+              41.0840544
+            ],
+            [
+              29.0517959,
+              41.0840302
+            ],
+            [
+              29.0517386,
+              41.0840362
+            ],
+            [
+              29.0517439,
+              41.0840609
+            ],
+            [
+              29.0516851,
+              41.0840667
+            ],
+            [
+              29.0516524,
+              41.0840719
+            ],
+            [
+              29.0516499,
+              41.084059
+            ],
+            [
+              29.0515908,
+              41.0840645
+            ],
+            [
+              29.0515633,
+              41.0840695
+            ],
+            [
+              29.0516017,
+              41.0842457
+            ],
+            [
+              29.0516882,
+              41.0842354
+            ],
+            [
+              29.0516851,
+              41.0842217
+            ],
+            [
+              29.0517757,
+              41.0842105
+            ],
+            [
+              29.0517797,
+              41.0842313
+            ],
+            [
+              29.0517836,
+              41.0842306
+            ],
+            [
+              29.0517839,
+              41.084232
+            ],
+            [
+              29.0518358,
+              41.0842252
+            ],
+            [
+              29.0518354,
+              41.0842232
+            ],
+            [
+              29.0518484,
+              41.0842226
+            ],
+            [
+              29.0518452,
+              41.0842028
+            ],
+            [
+              29.051927,
+              41.0841918
+            ],
+            [
+              29.0519292,
+              41.0842045
+            ],
+            [
+              29.0520151,
+              41.0841945
+            ],
+            [
+              29.0520082,
+              41.0841527
+            ],
+            [
+              29.0520025,
+              41.0841335
+            ],
+            [
+              29.0519921,
+              41.0840784
+            ],
+            [
+              29.0519904,
+              41.0840781
+            ],
+            [
+              29.0519857,
+              41.0840606
+            ],
+            [
+              29.051983,
+              41.0840404
+            ],
+            [
+              29.0519819,
+              41.0840406
+            ],
+            [
+              29.0519767,
+              41.0840179
+            ],
+            [
+              29.0519551,
+              41.0840193
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-014",
+        "name_en": "Theodorus Hall",
+        "name_tr": "Theodorus Hall Yurdu",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0515649,
+              41.0840476
+            ],
+            [
+              29.0516014,
+              41.0842416
+            ],
+            [
+              29.0520313,
+              41.0841958
+            ],
+            [
+              29.0519948,
+              41.0840017
+            ],
+            [
+              29.0515649,
+              41.0840476
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-014",
+        "role": "osm_playable",
+        "osm": "way/162852683",
+        "iou_with_gis": 0.809
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0548393,
+              41.084045
+            ],
+            [
+              29.0548449,
+              41.0841721
+            ],
+            [
+              29.0549993,
+              41.0841677
+            ],
+            [
+              29.0549911,
+              41.0840399
+            ],
+            [
+              29.0548393,
+              41.084045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-015",
+        "name_en": null,
+        "name_tr": "LOJMAN-12",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0551314,
+              41.0841753
+            ],
+            [
+              29.0548548,
+              41.084192
+            ],
+            [
+              29.0548427,
+              41.0840775
+            ],
+            [
+              29.0551193,
+              41.0840609
+            ],
+            [
+              29.0551314,
+              41.0841753
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-015",
+        "role": "osm_playable",
+        "osm": "way/746907535",
+        "iou_with_gis": 0.39
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0537144,
+              41.0851214
+            ],
+            [
+              29.0536772,
+              41.0851432
+            ],
+            [
+              29.0537065,
+              41.085172
+            ],
+            [
+              29.0536929,
+              41.0851801
+            ],
+            [
+              29.0537326,
+              41.0852194
+            ],
+            [
+              29.0537533,
+              41.0852082
+            ],
+            [
+              29.0538052,
+              41.0852574
+            ],
+            [
+              29.0538376,
+              41.0852382
+            ],
+            [
+              29.0538479,
+              41.0852496
+            ],
+            [
+              29.0539006,
+              41.0852189
+            ],
+            [
+              29.0538894,
+              41.0852077
+            ],
+            [
+              29.053913,
+              41.085194
+            ],
+            [
+              29.053924,
+              41.085205
+            ],
+            [
+              29.0539751,
+              41.0851745
+            ],
+            [
+              29.0539659,
+              41.0851636
+            ],
+            [
+              29.0539882,
+              41.0851503
+            ],
+            [
+              29.0539989,
+              41.0851607
+            ],
+            [
+              29.0540498,
+              41.0851303
+            ],
+            [
+              29.0540388,
+              41.0851194
+            ],
+            [
+              29.0540714,
+              41.0851008
+            ],
+            [
+              29.0540209,
+              41.0850506
+            ],
+            [
+              29.05404,
+              41.0850391
+            ],
+            [
+              29.054,
+              41.0849994
+            ],
+            [
+              29.0539833,
+              41.0850081
+            ],
+            [
+              29.0539545,
+              41.0849798
+            ],
+            [
+              29.0539133,
+              41.0849996
+            ],
+            [
+              29.0539024,
+              41.0849889
+            ],
+            [
+              29.0537005,
+              41.085107
+            ],
+            [
+              29.0537144,
+              41.0851214
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-016",
+        "name_en": null,
+        "name_tr": "BÜMED SOSYAL TESİS",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0538002,
+              41.0852911
+            ],
+            [
+              29.0540566,
+              41.0851368
+            ],
+            [
+              29.0539392,
+              41.0850095
+            ],
+            [
+              29.053677,
+              41.0851601
+            ],
+            [
+              29.0538002,
+              41.0852911
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-016",
+        "role": "osm_playable",
+        "osm": "way/277633764",
+        "iou_with_gis": 0.663
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052729,
+              41.0847578
+            ],
+            [
+              29.0527042,
+              41.0847625
+            ],
+            [
+              29.0526809,
+              41.0847913
+            ],
+            [
+              29.0526857,
+              41.0848105
+            ],
+            [
+              29.0526535,
+              41.0848515
+            ],
+            [
+              29.0527761,
+              41.084911
+            ],
+            [
+              29.0527981,
+              41.0848829
+            ],
+            [
+              29.0528052,
+              41.0848869
+            ],
+            [
+              29.0528329,
+              41.0848538
+            ],
+            [
+              29.0528259,
+              41.0848499
+            ],
+            [
+              29.0528652,
+              41.0848048
+            ],
+            [
+              29.0528388,
+              41.0847918
+            ],
+            [
+              29.0528362,
+              41.0847789
+            ],
+            [
+              29.0528098,
+              41.0847655
+            ],
+            [
+              29.0527928,
+              41.0847692
+            ],
+            [
+              29.0527874,
+              41.0847666
+            ],
+            [
+              29.0527749,
+              41.0847809
+            ],
+            [
+              29.052729,
+              41.0847578
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-017",
+        "name_en": null,
+        "name_tr": "LOJMAN-8",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0527812,
+              41.0849436
+            ],
+            [
+              29.0526523,
+              41.0848861
+            ],
+            [
+              29.0527375,
+              41.0847776
+            ],
+            [
+              29.0528663,
+              41.0848352
+            ],
+            [
+              29.0527812,
+              41.0849436
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-017",
+        "role": "osm_playable",
+        "osm": "way/738177377",
+        "iou_with_gis": 0.492
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0532031,
+              41.0834588
+            ],
+            [
+              29.0532018,
+              41.0834596
+            ],
+            [
+              29.0531817,
+              41.0834732
+            ],
+            [
+              29.0531691,
+              41.0834626
+            ],
+            [
+              29.0531585,
+              41.0834697
+            ],
+            [
+              29.0531559,
+              41.0834717
+            ],
+            [
+              29.0531613,
+              41.0834763
+            ],
+            [
+              29.0531442,
+              41.083488
+            ],
+            [
+              29.0531387,
+              41.0834837
+            ],
+            [
+              29.0531257,
+              41.0834925
+            ],
+            [
+              29.0531377,
+              41.0835024
+            ],
+            [
+              29.0531077,
+              41.083523
+            ],
+            [
+              29.0531087,
+              41.0835238
+            ],
+            [
+              29.0530768,
+              41.083546
+            ],
+            [
+              29.0531362,
+              41.0835948
+            ],
+            [
+              29.0531401,
+              41.0835979
+            ],
+            [
+              29.0531535,
+              41.0835897
+            ],
+            [
+              29.0532729,
+              41.0836938
+            ],
+            [
+              29.0532385,
+              41.0837173
+            ],
+            [
+              29.0532981,
+              41.0837677
+            ],
+            [
+              29.0533527,
+              41.0837317
+            ],
+            [
+              29.0533621,
+              41.0837398
+            ],
+            [
+              29.0534663,
+              41.0836698
+            ],
+            [
+              29.0534575,
+              41.0836616
+            ],
+            [
+              29.0535112,
+              41.0836253
+            ],
+            [
+              29.0534519,
+              41.0835744
+            ],
+            [
+              29.0534175,
+              41.0835982
+            ],
+            [
+              29.0532959,
+              41.0834947
+            ],
+            [
+              29.0533085,
+              41.0834847
+            ],
+            [
+              29.0532462,
+              41.0834308
+            ],
+            [
+              29.0532031,
+              41.0834588
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-018",
+        "name_en": "Washburn Hall",
+        "name_tr": "İktisadi ve İdari Bilimler Fakültesi (Washburn Hall)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "reconstructed_atlas_estimated",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0530531,
+              41.0835579
+            ],
+            [
+              29.0532368,
+              41.0834356
+            ],
+            [
+              29.0533206,
+              41.0835072
+            ],
+            [
+              29.053299,
+              41.0835215
+            ],
+            [
+              29.0534216,
+              41.0836261
+            ],
+            [
+              29.0534779,
+              41.0835887
+            ],
+            [
+              29.0535316,
+              41.0836345
+            ],
+            [
+              29.0533066,
+              41.0837842
+            ],
+            [
+              29.0532474,
+              41.0837337
+            ],
+            [
+              29.053284,
+              41.0837094
+            ],
+            [
+              29.0531696,
+              41.0836118
+            ],
+            [
+              29.0531397,
+              41.0836317
+            ],
+            [
+              29.0530531,
+              41.0835579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-018",
+        "role": "osm_playable",
+        "osm": "way/162852663",
+        "iou_with_gis": 0.798
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500373,
+              41.0840828
+            ],
+            [
+              29.0510386,
+              41.0839487
+            ],
+            [
+              29.0509894,
+              41.0837341
+            ],
+            [
+              29.0503187,
+              41.0838268
+            ],
+            [
+              29.0503256,
+              41.0838753
+            ],
+            [
+              29.050246,
+              41.0838902
+            ],
+            [
+              29.0502374,
+              41.0838387
+            ],
+            [
+              29.0499858,
+              41.0838727
+            ],
+            [
+              29.0500373,
+              41.0840828
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-019",
+        "name_en": "Perkins Hall",
+        "name_tr": "Mühendislik Binası (Perkins Hall)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.050051,
+              41.0840997
+            ],
+            [
+              29.0510858,
+              41.0839615
+            ],
+            [
+              29.0510363,
+              41.0837506
+            ],
+            [
+              29.0503541,
+              41.0838416
+            ],
+            [
+              29.050365,
+              41.0838879
+            ],
+            [
+              29.0502724,
+              41.0839003
+            ],
+            [
+              29.0502609,
+              41.0838513
+            ],
+            [
+              29.0500008,
+              41.083886
+            ],
+            [
+              29.050051,
+              41.0840997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-019",
+        "role": "osm_playable",
+        "osm": "way/162767860",
+        "iou_with_gis": 0.789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0471301,
+              41.084816
+            ],
+            [
+              29.0471179,
+              41.0848058
+            ],
+            [
+              29.0470849,
+              41.0848278
+            ],
+            [
+              29.0470974,
+              41.0848383
+            ],
+            [
+              29.0471301,
+              41.084816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-020",
+        "name_en": null,
+        "name_tr": "ETİLER KAPI GÜVENLİK ARAÇ GEÇİŞİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052906,
+              41.0832686
+            ],
+            [
+              29.0528465,
+              41.0832183
+            ],
+            [
+              29.0528431,
+              41.0832205
+            ],
+            [
+              29.0528076,
+              41.0831904
+            ],
+            [
+              29.0528465,
+              41.083164
+            ],
+            [
+              29.0528505,
+              41.0831672
+            ],
+            [
+              29.0530494,
+              41.0830322
+            ],
+            [
+              29.0530458,
+              41.083029
+            ],
+            [
+              29.0530854,
+              41.0830016
+            ],
+            [
+              29.0531216,
+              41.0830326
+            ],
+            [
+              29.0531174,
+              41.0830354
+            ],
+            [
+              29.0531434,
+              41.0830578
+            ],
+            [
+              29.0531828,
+              41.0830912
+            ],
+            [
+              29.0531975,
+              41.0831041
+            ],
+            [
+              29.0532204,
+              41.0830877
+            ],
+            [
+              29.0532209,
+              41.0830872
+            ],
+            [
+              29.0532621,
+              41.0831219
+            ],
+            [
+              29.0532616,
+              41.0831222
+            ],
+            [
+              29.0532385,
+              41.0831373
+            ],
+            [
+              29.0532527,
+              41.0831491
+            ],
+            [
+              29.0533186,
+              41.0832041
+            ],
+            [
+              29.0533229,
+              41.0832015
+            ],
+            [
+              29.0533589,
+              41.0832317
+            ],
+            [
+              29.0533197,
+              41.0832579
+            ],
+            [
+              29.0533163,
+              41.0832548
+            ],
+            [
+              29.0532238,
+              41.0833174
+            ],
+            [
+              29.053219,
+              41.0833138
+            ],
+            [
+              29.0532027,
+              41.0833249
+            ],
+            [
+              29.0532062,
+              41.0833286
+            ],
+            [
+              29.0531148,
+              41.0833909
+            ],
+            [
+              29.0531187,
+              41.0833945
+            ],
+            [
+              29.0530783,
+              41.083422
+            ],
+            [
+              29.0530447,
+              41.0833923
+            ],
+            [
+              29.0530484,
+              41.0833898
+            ],
+            [
+              29.052906,
+              41.0832686
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-021",
+        "name_en": "Hamlin Hall",
+        "name_tr": "Hamlin Hall",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "reconstructed_atlas_estimated",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0527796,
+              41.0831998
+            ],
+            [
+              29.0530598,
+              41.0834432
+            ],
+            [
+              29.0533823,
+              41.0832323
+            ],
+            [
+              29.0531021,
+              41.0829889
+            ],
+            [
+              29.0527796,
+              41.0831998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-021",
+        "role": "osm_playable",
+        "osm": "way/162852679",
+        "iou_with_gis": 0.813
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0524761,
+              41.0827997
+            ],
+            [
+              29.0525177,
+              41.0827834
+            ],
+            [
+              29.0525276,
+              41.0827791
+            ],
+            [
+              29.052483,
+              41.0827199
+            ],
+            [
+              29.052475,
+              41.0827235
+            ],
+            [
+              29.0524656,
+              41.0827276
+            ],
+            [
+              29.0524579,
+              41.0827308
+            ],
+            [
+              29.0524556,
+              41.082737
+            ],
+            [
+              29.0524391,
+              41.082734
+            ],
+            [
+              29.0524414,
+              41.0827278
+            ],
+            [
+              29.052437,
+              41.0827219
+            ],
+            [
+              29.0524312,
+              41.0827146
+            ],
+            [
+              29.0524272,
+              41.0827086
+            ],
+            [
+              29.0522725,
+              41.0827735
+            ],
+            [
+              29.05227,
+              41.0827746
+            ],
+            [
+              29.0522668,
+              41.0827759
+            ],
+            [
+              29.0522629,
+              41.0827777
+            ],
+            [
+              29.0522642,
+              41.0827799
+            ],
+            [
+              29.0522484,
+              41.0827862
+            ],
+            [
+              29.0522366,
+              41.0828213
+            ],
+            [
+              29.0522461,
+              41.082833
+            ],
+            [
+              29.0522435,
+              41.0828342
+            ],
+            [
+              29.0522467,
+              41.0828384
+            ],
+            [
+              29.0522399,
+              41.0828419
+            ],
+            [
+              29.0522611,
+              41.0828697
+            ],
+            [
+              29.0522635,
+              41.0828685
+            ],
+            [
+              29.0522758,
+              41.0828853
+            ],
+            [
+              29.0522785,
+              41.0828891
+            ],
+            [
+              29.0524787,
+              41.0828033
+            ],
+            [
+              29.0524761,
+              41.0827997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-022",
+        "name_en": "Institute of Social Sciences",
+        "name_tr": "Sosyal Bilimler Enstitüsü",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0522654,
+              41.0828728
+            ],
+            [
+              29.0525563,
+              41.0827736
+            ],
+            [
+              29.052515,
+              41.0827047
+            ],
+            [
+              29.0522241,
+              41.082804
+            ],
+            [
+              29.0522654,
+              41.0828728
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-022",
+        "role": "osm_playable",
+        "osm": "way/167449861",
+        "iou_with_gis": 0.688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.051666,
+              41.0826287
+            ],
+            [
+              29.0519655,
+              41.0828833
+            ],
+            [
+              29.0517934,
+              41.0830107
+            ],
+            [
+              29.0514917,
+              41.0827581
+            ],
+            [
+              29.051666,
+              41.0826287
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-023",
+        "name_en": "Gates Hall",
+        "name_tr": "Yönetim Binası (Gates Hall)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0519792,
+              41.0828925
+            ],
+            [
+              29.0518073,
+              41.0830065
+            ],
+            [
+              29.0515066,
+              41.0827489
+            ],
+            [
+              29.0516785,
+              41.0826349
+            ],
+            [
+              29.0519792,
+              41.0828925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-023",
+        "role": "osm_playable",
+        "osm": "way/162852678",
+        "iou_with_gis": 0.882
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.050355,
+              41.0800275
+            ],
+            [
+              29.050336,
+              41.080074
+            ],
+            [
+              29.0502215,
+              41.0800394
+            ],
+            [
+              29.0501613,
+              41.0801759
+            ],
+            [
+              29.0500808,
+              41.0801527
+            ],
+            [
+              29.0501667,
+              41.0799697
+            ],
+            [
+              29.050355,
+              41.0800275
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-024",
+        "name_en": null,
+        "name_tr": "BEBEK CAFE",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0534479,
+              41.0849864
+            ],
+            [
+              29.0533292,
+              41.0850384
+            ],
+            [
+              29.0534073,
+              41.0851414
+            ],
+            [
+              29.0535267,
+              41.0850872
+            ],
+            [
+              29.0535003,
+              41.0850528
+            ],
+            [
+              29.0535142,
+              41.0850479
+            ],
+            [
+              29.0534797,
+              41.0850044
+            ],
+            [
+              29.0534665,
+              41.0850094
+            ],
+            [
+              29.0534479,
+              41.0849864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-025",
+        "name_en": null,
+        "name_tr": "BÜMED ANA BİNA",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0535493,
+              41.0851111
+            ],
+            [
+              29.0534214,
+              41.0851664
+            ],
+            [
+              29.0533488,
+              41.0850711
+            ],
+            [
+              29.0534766,
+              41.0850158
+            ],
+            [
+              29.0535493,
+              41.0851111
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-025",
+        "role": "osm_playable",
+        "osm": "way/738177374",
+        "iou_with_gis": 0.531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0532387,
+              41.0846533
+            ],
+            [
+              29.0531585,
+              41.0847628
+            ],
+            [
+              29.0532817,
+              41.0848191
+            ],
+            [
+              29.0533146,
+              41.0847779
+            ],
+            [
+              29.0533426,
+              41.0847741
+            ],
+            [
+              29.0533648,
+              41.0847455
+            ],
+            [
+              29.0533588,
+              41.0847261
+            ],
+            [
+              29.0533121,
+              41.0847051
+            ],
+            [
+              29.0533254,
+              41.0846882
+            ],
+            [
+              29.0533171,
+              41.0846849
+            ],
+            [
+              29.0533146,
+              41.0846721
+            ],
+            [
+              29.0532875,
+              41.0846601
+            ],
+            [
+              29.0532671,
+              41.0846648
+            ],
+            [
+              29.0532387,
+              41.0846533
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-026",
+        "name_en": null,
+        "name_tr": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0533043,
+              41.0848544
+            ],
+            [
+              29.0531776,
+              41.0847925
+            ],
+            [
+              29.0532766,
+              41.0846772
+            ],
+            [
+              29.0534033,
+              41.0847391
+            ],
+            [
+              29.0533043,
+              41.0848544
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-026",
+        "role": "osm_playable",
+        "osm": "way/738177373",
+        "iou_with_gis": 0.475
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052586,
+              41.0854553
+            ],
+            [
+              29.0525948,
+              41.0854658
+            ],
+            [
+              29.0525179,
+              41.0854974
+            ],
+            [
+              29.0525363,
+              41.0855237
+            ],
+            [
+              29.0525308,
+              41.0855266
+            ],
+            [
+              29.0525695,
+              41.0855743
+            ],
+            [
+              29.0525995,
+              41.0855603
+            ],
+            [
+              29.0525964,
+              41.0855573
+            ],
+            [
+              29.0526971,
+              41.085513
+            ],
+            [
+              29.052637,
+              41.0854322
+            ],
+            [
+              29.052586,
+              41.0854553
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-027",
+        "name_en": null,
+        "name_tr": "LOJMAN-4",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0498219,
+              41.0851201
+            ],
+            [
+              29.049898,
+              41.0851849
+            ],
+            [
+              29.0500249,
+              41.0851035
+            ],
+            [
+              29.0500796,
+              41.0850638
+            ],
+            [
+              29.0499935,
+              41.0849936
+            ],
+            [
+              29.0498157,
+              41.0851147
+            ],
+            [
+              29.0498219,
+              41.0851201
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-028",
+        "name_en": null,
+        "name_tr": "PREFABRIK DERSLIK",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0497902,
+              41.0851372
+            ],
+            [
+              29.0498753,
+              41.0852136
+            ],
+            [
+              29.0500917,
+              41.0850766
+            ],
+            [
+              29.0500066,
+              41.0850002
+            ],
+            [
+              29.0497902,
+              41.0851372
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-028",
+        "role": "osm_playable",
+        "osm": "way/167449860",
+        "iou_with_gis": 0.701
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500613,
+              41.0850392
+            ],
+            [
+              29.0501088,
+              41.0850759
+            ],
+            [
+              29.0501341,
+              41.0850576
+            ],
+            [
+              29.0500865,
+              41.0850207
+            ],
+            [
+              29.0500613,
+              41.0850392
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-029",
+        "name_en": null,
+        "name_tr": "VETERİNERLİK",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0502927,
+              41.0842793
+            ],
+            [
+              29.0502678,
+              41.0843416
+            ],
+            [
+              29.050339,
+              41.0843581
+            ],
+            [
+              29.0503622,
+              41.0842973
+            ],
+            [
+              29.0503506,
+              41.0842942
+            ],
+            [
+              29.050363,
+              41.0842591
+            ],
+            [
+              29.0503062,
+              41.0842456
+            ],
+            [
+              29.0502927,
+              41.0842793
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-030",
+        "name_en": null,
+        "name_tr": "GÜNEY OTOPARK LOJMANI 1",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0514992,
+              41.0846124
+            ],
+            [
+              29.0514262,
+              41.0846221
+            ],
+            [
+              29.0514282,
+              41.0846342
+            ],
+            [
+              29.0514162,
+              41.0846361
+            ],
+            [
+              29.0514217,
+              41.0846708
+            ],
+            [
+              29.0513947,
+              41.0846739
+            ],
+            [
+              29.0514028,
+              41.0847153
+            ],
+            [
+              29.0514101,
+              41.0847145
+            ],
+            [
+              29.0514173,
+              41.0847436
+            ],
+            [
+              29.0515702,
+              41.0847248
+            ],
+            [
+              29.0515492,
+              41.0846181
+            ],
+            [
+              29.0515004,
+              41.0846247
+            ],
+            [
+              29.0514992,
+              41.0846124
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-031",
+        "name_en": null,
+        "name_tr": "TESTİNG OFİS VE LOJMAN",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.051433,
+              41.0847493
+            ],
+            [
+              29.051604,
+              41.0847255
+            ],
+            [
+              29.0515779,
+              41.084619
+            ],
+            [
+              29.0514069,
+              41.0846428
+            ],
+            [
+              29.051433,
+              41.0847493
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-031",
+        "role": "osm_playable",
+        "osm": "way/167449877",
+        "iou_with_gis": 0.66
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0537881,
+              41.0843283
+            ],
+            [
+              29.0538103,
+              41.0843076
+            ],
+            [
+              29.0538071,
+              41.0842746
+            ],
+            [
+              29.0536234,
+              41.0842827
+            ],
+            [
+              29.0536291,
+              41.0843785
+            ],
+            [
+              29.0536654,
+              41.0843774
+            ],
+            [
+              29.053678,
+              41.0843864
+            ],
+            [
+              29.0537097,
+              41.0843846
+            ],
+            [
+              29.0537203,
+              41.0843731
+            ],
+            [
+              29.0537828,
+              41.0843689
+            ],
+            [
+              29.0537785,
+              41.0843284
+            ],
+            [
+              29.0537881,
+              41.0843283
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-032",
+        "name_en": null,
+        "name_tr": "EXECUTIVE MBA BİNASI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0537887,
+              41.0843951
+            ],
+            [
+              29.0536323,
+              41.0844131
+            ],
+            [
+              29.053606,
+              41.0842834
+            ],
+            [
+              29.0537624,
+              41.0842654
+            ],
+            [
+              29.0537887,
+              41.0843951
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-032",
+        "role": "osm_playable",
+        "osm": "way/738177372",
+        "iou_with_gis": 0.641
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0502028,
+              41.0826247
+            ],
+            [
+              29.0501693,
+              41.0826053
+            ],
+            [
+              29.050229,
+              41.0825457
+            ],
+            [
+              29.0502916,
+              41.082582
+            ],
+            [
+              29.0502687,
+              41.0826041
+            ],
+            [
+              29.0502547,
+              41.0825957
+            ],
+            [
+              29.0502335,
+              41.0826172
+            ],
+            [
+              29.0502191,
+              41.0826085
+            ],
+            [
+              29.0502028,
+              41.0826247
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-033",
+        "name_en": null,
+        "name_tr": "LOJMAN 16/A",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0501226,
+              41.0826149
+            ],
+            [
+              29.0501806,
+              41.0825463
+            ],
+            [
+              29.0502584,
+              41.0825836
+            ],
+            [
+              29.0502191,
+              41.0826337
+            ],
+            [
+              29.0501861,
+              41.0826208
+            ],
+            [
+              29.0501678,
+              41.0826397
+            ],
+            [
+              29.0501226,
+              41.0826149
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-033",
+        "role": "osm_playable",
+        "osm": "way/1322132545",
+        "iou_with_gis": 0.336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0544283,
+              41.0842121
+            ],
+            [
+              29.0544168,
+              41.0841967
+            ],
+            [
+              29.054354,
+              41.0842246
+            ],
+            [
+              29.0543495,
+              41.0842201
+            ],
+            [
+              29.0543035,
+              41.0842393
+            ],
+            [
+              29.0543066,
+              41.0842445
+            ],
+            [
+              29.0542744,
+              41.0842586
+            ],
+            [
+              29.0543455,
+              41.0843576
+            ],
+            [
+              29.0543996,
+              41.0843347
+            ],
+            [
+              29.0544009,
+              41.0843363
+            ],
+            [
+              29.0544269,
+              41.0843403
+            ],
+            [
+              29.0544629,
+              41.084325
+            ],
+            [
+              29.0544718,
+              41.0843061
+            ],
+            [
+              29.0544453,
+              41.0842691
+            ],
+            [
+              29.0544659,
+              41.08426
+            ],
+            [
+              29.0544631,
+              41.0842559
+            ],
+            [
+              29.0544707,
+              41.0842411
+            ],
+            [
+              29.0544545,
+              41.0842192
+            ],
+            [
+              29.0544354,
+              41.0842171
+            ],
+            [
+              29.0544326,
+              41.0842109
+            ],
+            [
+              29.0544283,
+              41.0842121
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-034",
+        "name_en": null,
+        "name_tr": "LOJMAN-11",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0545115,
+              41.0843354
+            ],
+            [
+              29.0543407,
+              41.0843911
+            ],
+            [
+              29.0542847,
+              41.0842934
+            ],
+            [
+              29.0544555,
+              41.0842377
+            ],
+            [
+              29.0545115,
+              41.0843354
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-034",
+        "role": "osm_playable",
+        "osm": "way/746907534",
+        "iou_with_gis": 0.432
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0549993,
+              41.0841677
+            ],
+            [
+              29.0551488,
+              41.0841638
+            ],
+            [
+              29.0551454,
+              41.0840342
+            ],
+            [
+              29.0549925,
+              41.0840395
+            ],
+            [
+              29.0549993,
+              41.0841677
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-035",
+        "name_en": null,
+        "name_tr": "LOJMAN-13",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0526556,
+              41.0856857
+            ],
+            [
+              29.0525382,
+              41.085691
+            ],
+            [
+              29.0525384,
+              41.0856934
+            ],
+            [
+              29.0524414,
+              41.0856977
+            ],
+            [
+              29.0524484,
+              41.0858008
+            ],
+            [
+              29.0525137,
+              41.0857985
+            ],
+            [
+              29.0525122,
+              41.0857675
+            ],
+            [
+              29.0525433,
+              41.085766
+            ],
+            [
+              29.052546,
+              41.0858061
+            ],
+            [
+              29.0526855,
+              41.085801
+            ],
+            [
+              29.0526843,
+              41.0857658
+            ],
+            [
+              29.0526996,
+              41.0857659
+            ],
+            [
+              29.0526973,
+              41.0857136
+            ],
+            [
+              29.0526812,
+              41.0857145
+            ],
+            [
+              29.0526808,
+              41.0857034
+            ],
+            [
+              29.0526579,
+              41.0857033
+            ],
+            [
+              29.0526556,
+              41.0856857
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-036",
+        "name_en": null,
+        "name_tr": "LOJMAN-5",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500231,
+              41.0833438
+            ],
+            [
+              29.0501012,
+              41.0833328
+            ],
+            [
+              29.0503537,
+              41.0832985
+            ],
+            [
+              29.0503966,
+              41.0834583
+            ],
+            [
+              29.0503162,
+              41.0834698
+            ],
+            [
+              29.050329,
+              41.0835242
+            ],
+            [
+              29.0502653,
+              41.0835325
+            ],
+            [
+              29.0502628,
+              41.0835328
+            ],
+            [
+              29.0502094,
+              41.0835397
+            ],
+            [
+              29.0502052,
+              41.0835403
+            ],
+            [
+              29.0501484,
+              41.0835477
+            ],
+            [
+              29.0501358,
+              41.0834944
+            ],
+            [
+              29.0500963,
+              41.0834996
+            ],
+            [
+              29.0500603,
+              41.0835048
+            ],
+            [
+              29.0500231,
+              41.0833438
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-037",
+        "name_en": null,
+        "name_tr": "Veri Bilimi ve Yapay Zeka Enstitüsü",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500005,
+              41.0833224
+            ],
+            [
+              29.0500539,
+              41.0835313
+            ],
+            [
+              29.0501423,
+              41.0835185
+            ],
+            [
+              29.0501517,
+              41.0835553
+            ],
+            [
+              29.0503647,
+              41.0835244
+            ],
+            [
+              29.0503568,
+              41.0834934
+            ],
+            [
+              29.0504223,
+              41.0834839
+            ],
+            [
+              29.0503673,
+              41.0832691
+            ],
+            [
+              29.0500005,
+              41.0833224
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-037",
+        "role": "osm_playable",
+        "osm": "way/162852658",
+        "iou_with_gis": 0.743
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0505213,
+              41.0832487
+            ],
+            [
+              29.0505459,
+              41.0831459
+            ],
+            [
+              29.0507404,
+              41.0831973
+            ],
+            [
+              29.0507113,
+              41.0832912
+            ],
+            [
+              29.0505213,
+              41.0832487
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-038",
+        "name_en": null,
+        "name_tr": "TEKNOLOJİ TRANSFER OFİSİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0507038,
+              41.0833087
+            ],
+            [
+              29.0505539,
+              41.0832674
+            ],
+            [
+              29.0505973,
+              41.0831778
+            ],
+            [
+              29.0507472,
+              41.083219
+            ],
+            [
+              29.0507038,
+              41.0833087
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-038",
+        "role": "osm_playable",
+        "osm": "way/783829841",
+        "iou_with_gis": 0.535
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0543767,
+              41.084728
+            ],
+            [
+              29.0543236,
+              41.0847618
+            ],
+            [
+              29.0542968,
+              41.0847348
+            ],
+            [
+              29.0541945,
+              41.0847952
+            ],
+            [
+              29.0543375,
+              41.0849303
+            ],
+            [
+              29.0544376,
+              41.0848665
+            ],
+            [
+              29.0544017,
+              41.0848332
+            ],
+            [
+              29.0544534,
+              41.0848004
+            ],
+            [
+              29.0543767,
+              41.084728
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-039",
+        "name_en": null,
+        "name_tr": "LOJMAN-14",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0543447,
+              41.084963
+            ],
+            [
+              29.0542085,
+              41.0848408
+            ],
+            [
+              29.0543036,
+              41.0847806
+            ],
+            [
+              29.0543265,
+              41.0848011
+            ],
+            [
+              29.0543799,
+              41.0847673
+            ],
+            [
+              29.0544579,
+              41.0848373
+            ],
+            [
+              29.0544141,
+              41.084865
+            ],
+            [
+              29.0544494,
+              41.0848967
+            ],
+            [
+              29.0543447,
+              41.084963
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-039",
+        "role": "osm_playable",
+        "osm": "way/746790966",
+        "iou_with_gis": 0.498
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052391,
+              41.084246
+            ],
+            [
+              29.0523922,
+              41.0843128
+            ],
+            [
+              29.052386,
+              41.0843132
+            ],
+            [
+              29.0523869,
+              41.084339
+            ],
+            [
+              29.0523916,
+              41.084339
+            ],
+            [
+              29.0523925,
+              41.0844035
+            ],
+            [
+              29.0525978,
+              41.0844026
+            ],
+            [
+              29.0525983,
+              41.0843344
+            ],
+            [
+              29.0526031,
+              41.084334
+            ],
+            [
+              29.0526029,
+              41.0843105
+            ],
+            [
+              29.0525988,
+              41.0843102
+            ],
+            [
+              29.0525954,
+              41.0842454
+            ],
+            [
+              29.052391,
+              41.084246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-040",
+        "name_en": null,
+        "name_tr": "OKUL ÖNCESİ EĞİTİM MERKEZİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0524077,
+              41.0844172
+            ],
+            [
+              29.0526169,
+              41.0844122
+            ],
+            [
+              29.0526156,
+              41.0842464
+            ],
+            [
+              29.052397,
+              41.0842494
+            ],
+            [
+              29.0524077,
+              41.0844172
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-040",
+        "role": "osm_playable",
+        "osm": "way/501596224",
+        "iou_with_gis": 0.805
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0525891,
+              41.084004
+            ],
+            [
+              29.0528732,
+              41.0838137
+            ],
+            [
+              29.0528566,
+              41.0837992
+            ],
+            [
+              29.052976,
+              41.083722
+            ],
+            [
+              29.0529949,
+              41.0837351
+            ],
+            [
+              29.0530802,
+              41.083676
+            ],
+            [
+              29.053204,
+              41.0837865
+            ],
+            [
+              29.0531279,
+              41.0838391
+            ],
+            [
+              29.0531462,
+              41.083854
+            ],
+            [
+              29.0530182,
+              41.0839463
+            ],
+            [
+              29.0529975,
+              41.0839285
+            ],
+            [
+              29.0527218,
+              41.0841236
+            ],
+            [
+              29.0525891,
+              41.084004
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-041",
+        "name_en": "Henrietta Washburn Hall (Student Activities Building)",
+        "name_tr": "Öğrenci Faaliyetleri Binası",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0526116,
+              41.0840219
+            ],
+            [
+              29.05287,
+              41.0838434
+            ],
+            [
+              29.0528432,
+              41.083821
+            ],
+            [
+              29.0529788,
+              41.0837287
+            ],
+            [
+              29.0530082,
+              41.0837532
+            ],
+            [
+              29.0530751,
+              41.0837076
+            ],
+            [
+              29.0531999,
+              41.0838117
+            ],
+            [
+              29.0531347,
+              41.0838561
+            ],
+            [
+              29.0531599,
+              41.0838772
+            ],
+            [
+              29.0530231,
+              41.0839704
+            ],
+            [
+              29.0529996,
+              41.0839507
+            ],
+            [
+              29.0527371,
+              41.0841295
+            ],
+            [
+              29.0526116,
+              41.0840219
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-041",
+        "role": "osm_playable",
+        "osm": "way/162852671",
+        "iou_with_gis": 0.767
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500799,
+              41.0827176
+            ],
+            [
+              29.0501119,
+              41.0827449
+            ],
+            [
+              29.0501857,
+              41.082698
+            ],
+            [
+              29.0501529,
+              41.0826707
+            ],
+            [
+              29.050108,
+              41.0826996
+            ],
+            [
+              29.0500799,
+              41.0827176
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-042",
+        "name_en": null,
+        "name_tr": "LOJMAN 16/B",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0503386,
+              41.0802088
+            ],
+            [
+              29.0503512,
+              41.0802125
+            ],
+            [
+              29.0503633,
+              41.080216
+            ],
+            [
+              29.0504005,
+              41.0802269
+            ],
+            [
+              29.0504034,
+              41.0802277
+            ],
+            [
+              29.0504483,
+              41.0802408
+            ],
+            [
+              29.0504786,
+              41.0801105
+            ],
+            [
+              29.0504844,
+              41.0800995
+            ],
+            [
+              29.0503968,
+              41.0800774
+            ],
+            [
+              29.0503916,
+              41.0800883
+            ],
+            [
+              29.0503386,
+              41.0802088
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-043",
+        "name_en": null,
+        "name_tr": "BEBEK MİSAFİRHANE",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0504563,
+              41.0802619
+            ],
+            [
+              29.0503304,
+              41.0802322
+            ],
+            [
+              29.0504053,
+              41.0800517
+            ],
+            [
+              29.0505312,
+              41.0800814
+            ],
+            [
+              29.0504563,
+              41.0802619
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-043",
+        "role": "osm_playable",
+        "osm": "way/583786070",
+        "iou_with_gis": 0.58
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0519735,
+              41.0821262
+            ],
+            [
+              29.0517689,
+              41.0823031
+            ],
+            [
+              29.0517474,
+              41.0822884
+            ],
+            [
+              29.0517101,
+              41.0823123
+            ],
+            [
+              29.0516765,
+              41.0822899
+            ],
+            [
+              29.0516531,
+              41.0822685
+            ],
+            [
+              29.0516337,
+              41.0822463
+            ],
+            [
+              29.0516168,
+              41.0822147
+            ],
+            [
+              29.0516058,
+              41.0821814
+            ],
+            [
+              29.0516362,
+              41.0821635
+            ],
+            [
+              29.0516565,
+              41.0821696
+            ],
+            [
+              29.0516762,
+              41.0821631
+            ],
+            [
+              29.0519206,
+              41.0820826
+            ],
+            [
+              29.0519735,
+              41.0821262
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-044",
+        "name_en": "Hülya Bozkurt Fine Arts Workshop",
+        "name_tr": "Hülya Bozkurt Güzel Sanatlar Atölyesi",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0517542,
+              41.0823052
+            ],
+            [
+              29.0516464,
+              41.0822437
+            ],
+            [
+              29.0516356,
+              41.0821972
+            ],
+            [
+              29.0516833,
+              41.0821531
+            ],
+            [
+              29.0518867,
+              41.0820916
+            ],
+            [
+              29.0519853,
+              41.0821403
+            ],
+            [
+              29.0517542,
+              41.0823052
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-044",
+        "role": "osm_playable",
+        "osm": "way/583786069",
+        "iou_with_gis": 0.8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0519924,
+              41.0822903
+            ],
+            [
+              29.052013,
+              41.0823073
+            ],
+            [
+              29.0520349,
+              41.0822958
+            ],
+            [
+              29.0520449,
+              41.0823001
+            ],
+            [
+              29.0520577,
+              41.0823012
+            ],
+            [
+              29.0520686,
+              41.082305
+            ],
+            [
+              29.0520835,
+              41.0823127
+            ],
+            [
+              29.0520972,
+              41.082322
+            ],
+            [
+              29.0521099,
+              41.082335
+            ],
+            [
+              29.0521178,
+              41.0823463
+            ],
+            [
+              29.0521197,
+              41.0823629
+            ],
+            [
+              29.0521187,
+              41.0823811
+            ],
+            [
+              29.0521124,
+              41.0823935
+            ],
+            [
+              29.0520961,
+              41.0824028
+            ],
+            [
+              29.0521147,
+              41.0824191
+            ],
+            [
+              29.0521712,
+              41.0823767
+            ],
+            [
+              29.0522466,
+              41.0824435
+            ],
+            [
+              29.0521183,
+              41.0825325
+            ],
+            [
+              29.0521679,
+              41.0825847
+            ],
+            [
+              29.0518588,
+              41.0827868
+            ],
+            [
+              29.0516304,
+              41.082552
+            ],
+            [
+              29.0519924,
+              41.0822903
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-045",
+        "name_en": "Natuk Birkan Building",
+        "name_tr": "Natuk Birkan Binası",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0516353,
+              41.0825761
+            ],
+            [
+              29.051875,
+              41.0827888
+            ],
+            [
+              29.0521976,
+              41.0825928
+            ],
+            [
+              29.0521304,
+              41.082535
+            ],
+            [
+              29.0522527,
+              41.0824525
+            ],
+            [
+              29.0521855,
+              41.082395
+            ],
+            [
+              29.0521328,
+              41.0824306
+            ],
+            [
+              29.0521269,
+              41.0824256
+            ],
+            [
+              29.0521392,
+              41.0824086
+            ],
+            [
+              29.0521438,
+              41.0823895
+            ],
+            [
+              29.0521404,
+              41.0823703
+            ],
+            [
+              29.0521293,
+              41.0823529
+            ],
+            [
+              29.0521116,
+              41.0823389
+            ],
+            [
+              29.0520868,
+              41.0823292
+            ],
+            [
+              29.0520592,
+              41.0823263
+            ],
+            [
+              29.0520319,
+              41.0823306
+            ],
+            [
+              29.0520233,
+              41.0823345
+            ],
+            [
+              29.0520076,
+              41.0823196
+            ],
+            [
+              29.0516353,
+              41.0825761
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-045",
+        "role": "osm_playable",
+        "osm": "way/162852666",
+        "iou_with_gis": 0.833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0497476,
+              41.0827789
+            ],
+            [
+              29.0497903,
+              41.0828145
+            ],
+            [
+              29.049932,
+              41.0827219
+            ],
+            [
+              29.0499117,
+              41.0827047
+            ],
+            [
+              29.0499111,
+              41.0827042
+            ],
+            [
+              29.049905,
+              41.0826989
+            ],
+            [
+              29.0499046,
+              41.0826986
+            ],
+            [
+              29.0498849,
+              41.0826831
+            ],
+            [
+              29.0497476,
+              41.0827789
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-046",
+        "name_en": null,
+        "name_tr": "LOJMAN-19",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0496908,
+              41.0827655
+            ],
+            [
+              29.0498613,
+              41.0826858
+            ],
+            [
+              29.0499117,
+              41.0827561
+            ],
+            [
+              29.0497384,
+              41.0828368
+            ],
+            [
+              29.0496908,
+              41.0827655
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-046",
+        "role": "osm_playable",
+        "osm": "way/1322131457",
+        "iou_with_gis": 0.435
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0497255,
+              41.0837333
+            ],
+            [
+              29.0494026,
+              41.0837388
+            ],
+            [
+              29.0494021,
+              41.0836948
+            ],
+            [
+              29.0494413,
+              41.0836944
+            ],
+            [
+              29.04944,
+              41.0836108
+            ],
+            [
+              29.0495309,
+              41.0836075
+            ],
+            [
+              29.0495309,
+              41.0836287
+            ],
+            [
+              29.0496246,
+              41.0836262
+            ],
+            [
+              29.0496247,
+              41.0836033
+            ],
+            [
+              29.0497264,
+              41.0836013
+            ],
+            [
+              29.0497255,
+              41.0837333
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-047",
+        "name_en": null,
+        "name_tr": "REKTÖRLÜK LOJMANI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0493935,
+              41.0837692
+            ],
+            [
+              29.0495047,
+              41.0837631
+            ],
+            [
+              29.0495014,
+              41.0837286
+            ],
+            [
+              29.0496133,
+              41.0837224
+            ],
+            [
+              29.0496162,
+              41.0837523
+            ],
+            [
+              29.0497308,
+              41.083746
+            ],
+            [
+              29.0497158,
+              41.083591
+            ],
+            [
+              29.0494579,
+              41.0836052
+            ],
+            [
+              29.0494663,
+              41.0836916
+            ],
+            [
+              29.0493864,
+              41.083696
+            ],
+            [
+              29.0493935,
+              41.0837692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-047",
+        "role": "osm_playable",
+        "osm": "way/215083944",
+        "iou_with_gis": 0.721
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0529144,
+              41.0840617
+            ],
+            [
+              29.0529089,
+              41.084064
+            ],
+            [
+              29.0529056,
+              41.0840682
+            ],
+            [
+              29.0529182,
+              41.0841364
+            ],
+            [
+              29.0529216,
+              41.0841392
+            ],
+            [
+              29.0529246,
+              41.0841402
+            ],
+            [
+              29.0529304,
+              41.0841404
+            ],
+            [
+              29.0530879,
+              41.0841226
+            ],
+            [
+              29.0530889,
+              41.0841273
+            ],
+            [
+              29.0531134,
+              41.0841245
+            ],
+            [
+              29.0531124,
+              41.0841192
+            ],
+            [
+              29.0531787,
+              41.0841134
+            ],
+            [
+              29.053184,
+              41.0841127
+            ],
+            [
+              29.0534638,
+              41.084081
+            ],
+            [
+              29.0534634,
+              41.0840792
+            ],
+            [
+              29.0534365,
+              41.0839576
+            ],
+            [
+              29.0533936,
+              41.0839627
+            ],
+            [
+              29.0533898,
+              41.0839438
+            ],
+            [
+              29.0533894,
+              41.0839425
+            ],
+            [
+              29.0533629,
+              41.0839309
+            ],
+            [
+              29.0533437,
+              41.0839337
+            ],
+            [
+              29.0533586,
+              41.0840046
+            ],
+            [
+              29.0533603,
+              41.0840122
+            ],
+            [
+              29.0533272,
+              41.0840161
+            ],
+            [
+              29.0533216,
+              41.0840166
+            ],
+            [
+              29.0533241,
+              41.0840283
+            ],
+            [
+              29.0533067,
+              41.0840302
+            ],
+            [
+              29.0533041,
+              41.0840184
+            ],
+            [
+              29.053175,
+              41.0840322
+            ],
+            [
+              29.0531772,
+              41.0840446
+            ],
+            [
+              29.0531617,
+              41.0840463
+            ],
+            [
+              29.053159,
+              41.0840337
+            ],
+            [
+              29.0531188,
+              41.084038
+            ],
+            [
+              29.0531172,
+              41.0840382
+            ],
+            [
+              29.0531099,
+              41.0840391
+            ],
+            [
+              29.0531126,
+              41.0840558
+            ],
+            [
+              29.053083,
+              41.0840588
+            ],
+            [
+              29.0530802,
+              41.0840437
+            ],
+            [
+              29.0530621,
+              41.0840451
+            ],
+            [
+              29.0530645,
+              41.084061
+            ],
+            [
+              29.0530127,
+              41.0840664
+            ],
+            [
+              29.0530091,
+              41.0840501
+            ],
+            [
+              29.0529144,
+              41.0840617
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-048",
+        "name_en": "Infirmary",
+        "name_tr": "Revir",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0529594,
+              41.0840837
+            ],
+            [
+              29.0534666,
+              41.0840254
+            ],
+            [
+              29.0534831,
+              41.0841068
+            ],
+            [
+              29.0529759,
+              41.0841651
+            ],
+            [
+              29.0529594,
+              41.0840837
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-048",
+        "role": "osm_playable",
+        "osm": "way/162852660",
+        "iou_with_gis": 0.43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0504324,
+              41.0829785
+            ],
+            [
+              29.0502974,
+              41.0830059
+            ],
+            [
+              29.0502893,
+              41.0829885
+            ],
+            [
+              29.0502131,
+              41.0830066
+            ],
+            [
+              29.0502115,
+              41.0829974
+            ],
+            [
+              29.0502083,
+              41.0829871
+            ],
+            [
+              29.0502038,
+              41.08297
+            ],
+            [
+              29.0501824,
+              41.0829733
+            ],
+            [
+              29.0501781,
+              41.0829553
+            ],
+            [
+              29.0501776,
+              41.0829479
+            ],
+            [
+              29.050265,
+              41.0829279
+            ],
+            [
+              29.0504036,
+              41.0828988
+            ],
+            [
+              29.0504324,
+              41.0829785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-049",
+        "name_en": "Mithat Alam Film Center",
+        "name_tr": "Mithat Alam Film Merkezi",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0503944,
+              41.0828977
+            ],
+            [
+              29.050433,
+              41.0829752
+            ],
+            [
+              29.0503339,
+              41.0830033
+            ],
+            [
+              29.0503233,
+              41.0829819
+            ],
+            [
+              29.0502362,
+              41.0830065
+            ],
+            [
+              29.0502083,
+              41.0829504
+            ],
+            [
+              29.0503944,
+              41.0828977
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-049",
+        "role": "osm_playable",
+        "osm": "way/167449851",
+        "iou_with_gis": 0.794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0514649,
+              41.0838864
+            ],
+            [
+              29.0512702,
+              41.0839114
+            ],
+            [
+              29.0512547,
+              41.0838387
+            ],
+            [
+              29.0512545,
+              41.0838358
+            ],
+            [
+              29.0512476,
+              41.0838061
+            ],
+            [
+              29.0512472,
+              41.0838043
+            ],
+            [
+              29.0512414,
+              41.0837774
+            ],
+            [
+              29.0512413,
+              41.0837767
+            ],
+            [
+              29.0512386,
+              41.0837662
+            ],
+            [
+              29.0512385,
+              41.0837656
+            ],
+            [
+              29.0512308,
+              41.0837341
+            ],
+            [
+              29.0512084,
+              41.0837374
+            ],
+            [
+              29.0512127,
+              41.083757
+            ],
+            [
+              29.0512066,
+              41.0837578
+            ],
+            [
+              29.0511561,
+              41.0837645
+            ],
+            [
+              29.0511438,
+              41.0837098
+            ],
+            [
+              29.0511512,
+              41.0837087
+            ],
+            [
+              29.0511495,
+              41.0837005
+            ],
+            [
+              29.051161,
+              41.0836989
+            ],
+            [
+              29.0511628,
+              41.0837073
+            ],
+            [
+              29.051196,
+              41.0837026
+            ],
+            [
+              29.0511993,
+              41.0837022
+            ],
+            [
+              29.0512042,
+              41.0837229
+            ],
+            [
+              29.0512267,
+              41.0837193
+            ],
+            [
+              29.0512193,
+              41.0836879
+            ],
+            [
+              29.0512192,
+              41.0836871
+            ],
+            [
+              29.0512167,
+              41.0836767
+            ],
+            [
+              29.0512166,
+              41.0836763
+            ],
+            [
+              29.0512099,
+              41.0836484
+            ],
+            [
+              29.0512095,
+              41.0836469
+            ],
+            [
+              29.0512029,
+              41.0836184
+            ],
+            [
+              29.0512027,
+              41.0836174
+            ],
+            [
+              29.0511853,
+              41.0835436
+            ],
+            [
+              29.0513793,
+              41.0835184
+            ],
+            [
+              29.0514649,
+              41.0838864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-050",
+        "name_en": "Anderson Hall",
+        "name_tr": "Fen-Edebiyat Binası (Anderson Hall)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0514387,
+              41.0835018
+            ],
+            [
+              29.0515264,
+              41.0838782
+            ],
+            [
+              29.0513044,
+              41.0839076
+            ],
+            [
+              29.0512692,
+              41.0837564
+            ],
+            [
+              29.0511727,
+              41.0837691
+            ],
+            [
+              29.0511562,
+              41.0836982
+            ],
+            [
+              29.0512527,
+              41.0836854
+            ],
+            [
+              29.0512168,
+              41.0835312
+            ],
+            [
+              29.0514387,
+              41.0835018
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-050",
+        "role": "osm_playable",
+        "osm": "way/162767852",
+        "iou_with_gis": 0.633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0550143,
+              41.0838939
+            ],
+            [
+              29.0550076,
+              41.0838983
+            ],
+            [
+              29.0549812,
+              41.0839144
+            ],
+            [
+              29.0549732,
+              41.0839065
+            ],
+            [
+              29.0549611,
+              41.0839138
+            ],
+            [
+              29.0549415,
+              41.0838956
+            ],
+            [
+              29.0549869,
+              41.0838682
+            ],
+            [
+              29.0550143,
+              41.0838939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-051",
+        "name_en": null,
+        "name_tr": "KALE KAPI GÜVENLİK KULÜBESİ",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0486495,
+              41.0850683
+            ],
+            [
+              29.0488074,
+              41.0849908
+            ],
+            [
+              29.0488795,
+              41.0850677
+            ],
+            [
+              29.0489323,
+              41.0850387
+            ],
+            [
+              29.0490081,
+              41.0851247
+            ],
+            [
+              29.0489589,
+              41.0851559
+            ],
+            [
+              29.0490215,
+              41.0852275
+            ],
+            [
+              29.0488532,
+              41.0853079
+            ],
+            [
+              29.0486495,
+              41.0850683
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-052",
+        "name_en": null,
+        "name_tr": "NAFİ BABA BİNASI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0488772,
+              41.0853251
+            ],
+            [
+              29.0486697,
+              41.0850818
+            ],
+            [
+              29.0488384,
+              41.0850001
+            ],
+            [
+              29.0489027,
+              41.0850754
+            ],
+            [
+              29.0489536,
+              41.0850508
+            ],
+            [
+              29.0490273,
+              41.0851372
+            ],
+            [
+              29.0489716,
+              41.0851641
+            ],
+            [
+              29.0490412,
+              41.0852457
+            ],
+            [
+              29.0488772,
+              41.0853251
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-052",
+        "role": "osm_playable",
+        "osm": "way/740005758",
+        "iou_with_gis": 0.793
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0515003,
+              41.0831498
+            ],
+            [
+              29.0516551,
+              41.0832852
+            ],
+            [
+              29.0516577,
+              41.0832878
+            ],
+            [
+              29.0517164,
+              41.0832486
+            ],
+            [
+              29.0517144,
+              41.0832465
+            ],
+            [
+              29.0517291,
+              41.0832372
+            ],
+            [
+              29.0517324,
+              41.0832397
+            ],
+            [
+              29.0517893,
+              41.0832013
+            ],
+            [
+              29.0517862,
+              41.0831974
+            ],
+            [
+              29.0517028,
+              41.0831282
+            ],
+            [
+              29.0517019,
+              41.0831272
+            ],
+            [
+              29.0517007,
+              41.0831261
+            ],
+            [
+              29.0516973,
+              41.0831282
+            ],
+            [
+              29.0516909,
+              41.083122
+            ],
+            [
+              29.0516939,
+              41.0831201
+            ],
+            [
+              29.0516926,
+              41.0831191
+            ],
+            [
+              29.0516878,
+              41.0831149
+            ],
+            [
+              29.0516873,
+              41.0831146
+            ],
+            [
+              29.0516796,
+              41.0831078
+            ],
+            [
+              29.0516787,
+              41.083107
+            ],
+            [
+              29.0515861,
+              41.0830258
+            ],
+            [
+              29.0515842,
+              41.0830241
+            ],
+            [
+              29.0515692,
+              41.0830343
+            ],
+            [
+              29.0515636,
+              41.0830385
+            ],
+            [
+              29.0515674,
+              41.0830417
+            ],
+            [
+              29.0515495,
+              41.0830529
+            ],
+            [
+              29.0515454,
+              41.0830497
+            ],
+            [
+              29.0515418,
+              41.0830519
+            ],
+            [
+              29.051531,
+              41.0830589
+            ],
+            [
+              29.0515301,
+              41.0830601
+            ],
+            [
+              29.0515098,
+              41.083074
+            ],
+            [
+              29.0515061,
+              41.083076
+            ],
+            [
+              29.0515033,
+              41.0830779
+            ],
+            [
+              29.0514539,
+              41.0831097
+            ],
+            [
+              29.0515003,
+              41.0831498
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-053",
+        "name_en": "Van Millingen Library (Rectorate)",
+        "name_tr": "Rektörlük Binası (Van Millingen Kütüphanesi)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0516626,
+              41.0833045
+            ],
+            [
+              29.0518296,
+              41.0832022
+            ],
+            [
+              29.0516032,
+              41.0829924
+            ],
+            [
+              29.0514363,
+              41.0830947
+            ],
+            [
+              29.0516626,
+              41.0833045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-053",
+        "role": "osm_playable",
+        "osm": "way/162852672",
+        "iou_with_gis": 0.695
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0474507,
+              41.0853494
+            ],
+            [
+              29.0475145,
+              41.0854325
+            ],
+            [
+              29.0475761,
+              41.0854051
+            ],
+            [
+              29.0475124,
+              41.0853238
+            ],
+            [
+              29.0474507,
+              41.0853494
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-054",
+        "name_en": null,
+        "name_tr": "SOYUNMA ODALARI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0497954,
+              41.0850184
+            ],
+            [
+              29.0497269,
+              41.0850905
+            ],
+            [
+              29.0497959,
+              41.0851272
+            ],
+            [
+              29.049862,
+              41.0850547
+            ],
+            [
+              29.0497954,
+              41.0850184
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-055",
+        "name_en": null,
+        "name_tr": "MAKİNA LAB VE DEPO",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "not_in_playable_campus",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0543158,
+              41.0835876
+            ],
+            [
+              29.0543301,
+              41.0835994
+            ],
+            [
+              29.0543422,
+              41.0836082
+            ],
+            [
+              29.0543435,
+              41.0836073
+            ],
+            [
+              29.0543592,
+              41.0836193
+            ],
+            [
+              29.0543576,
+              41.0836207
+            ],
+            [
+              29.054439,
+              41.0836858
+            ],
+            [
+              29.0544403,
+              41.0836869
+            ],
+            [
+              29.0544426,
+              41.0836887
+            ],
+            [
+              29.0543973,
+              41.0837213
+            ],
+            [
+              29.0543985,
+              41.0837225
+            ],
+            [
+              29.0543917,
+              41.0837257
+            ],
+            [
+              29.0543905,
+              41.0837243
+            ],
+            [
+              29.0543873,
+              41.0837262
+            ],
+            [
+              29.0543675,
+              41.0837098
+            ],
+            [
+              29.0543394,
+              41.08373
+            ],
+            [
+              29.0543605,
+              41.0837457
+            ],
+            [
+              29.0543577,
+              41.0837478
+            ],
+            [
+              29.0543596,
+              41.0837494
+            ],
+            [
+              29.054308,
+              41.0837858
+            ],
+            [
+              29.0542589,
+              41.0837464
+            ],
+            [
+              29.0542404,
+              41.0837608
+            ],
+            [
+              29.054225,
+              41.0837612
+            ],
+            [
+              29.0542071,
+              41.0837465
+            ],
+            [
+              29.0542115,
+              41.0837346
+            ],
+            [
+              29.0542242,
+              41.0837258
+            ],
+            [
+              29.0541993,
+              41.0837058
+            ],
+            [
+              29.0542037,
+              41.0837018
+            ],
+            [
+              29.0541815,
+              41.0836838
+            ],
+            [
+              29.0542315,
+              41.0836476
+            ],
+            [
+              29.0542469,
+              41.0836594
+            ],
+            [
+              29.05428,
+              41.0836351
+            ],
+            [
+              29.054266,
+              41.0836234
+            ],
+            [
+              29.0543158,
+              41.0835876
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-056",
+        "name_en": "Kennedy Lodge (Faculty Center)",
+        "name_tr": "Kennedy Lodge (Öğretim Görevlileri Merkezi)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0543633,
+              41.0835722
+            ],
+            [
+              29.0541863,
+              41.0836876
+            ],
+            [
+              29.0543255,
+              41.0838089
+            ],
+            [
+              29.0545025,
+              41.0836935
+            ],
+            [
+              29.0543633,
+              41.0835722
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-056",
+        "role": "osm_playable",
+        "osm": "way/167449862",
+        "iou_with_gis": 0.583
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0525797,
+              41.0831053
+            ],
+            [
+              29.0525922,
+              41.0831157
+            ],
+            [
+              29.0526036,
+              41.0831261
+            ],
+            [
+              29.0526104,
+              41.0831318
+            ],
+            [
+              29.0526748,
+              41.0831899
+            ],
+            [
+              29.0527001,
+              41.0831741
+            ],
+            [
+              29.0527401,
+              41.0831452
+            ],
+            [
+              29.0527466,
+              41.0831398
+            ],
+            [
+              29.0527562,
+              41.083133
+            ],
+            [
+              29.05276,
+              41.0831308
+            ],
+            [
+              29.0528173,
+              41.0830936
+            ],
+            [
+              29.0527138,
+              41.0830045
+            ],
+            [
+              29.0527454,
+              41.0829851
+            ],
+            [
+              29.0526964,
+              41.0829346
+            ],
+            [
+              29.0526877,
+              41.0829412
+            ],
+            [
+              29.0526286,
+              41.0828874
+            ],
+            [
+              29.0525702,
+              41.0829274
+            ],
+            [
+              29.0525628,
+              41.0829214
+            ],
+            [
+              29.052524,
+              41.0829229
+            ],
+            [
+              29.0524894,
+              41.0829479
+            ],
+            [
+              29.0524838,
+              41.0829759
+            ],
+            [
+              29.0524877,
+              41.0829822
+            ],
+            [
+              29.0524465,
+              41.0830114
+            ],
+            [
+              29.0524346,
+              41.0830215
+            ],
+            [
+              29.0525029,
+              41.0830788
+            ],
+            [
+              29.0524987,
+              41.0830802
+            ],
+            [
+              29.052544,
+              41.0831187
+            ],
+            [
+              29.0525714,
+              41.0830978
+            ],
+            [
+              29.0525797,
+              41.0831053
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-057",
+        "name_en": "Albert Long Hall",
+        "name_tr": "Albert Long Hall (Toplantı Salonu)",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0524112,
+              41.0830115
+            ],
+            [
+              29.0526388,
+              41.0828617
+            ],
+            [
+              29.0527818,
+              41.0829852
+            ],
+            [
+              29.0527449,
+              41.0830095
+            ],
+            [
+              29.0528434,
+              41.0830945
+            ],
+            [
+              29.0526839,
+              41.0831994
+            ],
+            [
+              29.0525828,
+              41.0831121
+            ],
+            [
+              29.0525516,
+              41.0831327
+            ],
+            [
+              29.0524112,
+              41.0830115
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-057",
+        "role": "osm_playable",
+        "osm": "way/162767850",
+        "iou_with_gis": 0.792
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0527936,
+              41.0844134
+            ],
+            [
+              29.0528469,
+              41.0844086
+            ],
+            [
+              29.0528491,
+              41.0844219
+            ],
+            [
+              29.052903,
+              41.0844173
+            ],
+            [
+              29.0529009,
+              41.0844041
+            ],
+            [
+              29.0529548,
+              41.0843993
+            ],
+            [
+              29.0529475,
+              41.084352
+            ],
+            [
+              29.0529415,
+              41.0843525
+            ],
+            [
+              29.0529395,
+              41.08434
+            ],
+            [
+              29.0529462,
+              41.0843394
+            ],
+            [
+              29.0529399,
+              41.084296
+            ],
+            [
+              29.0529394,
+              41.0842933
+            ],
+            [
+              29.0528853,
+              41.0842983
+            ],
+            [
+              29.0528839,
+              41.0842884
+            ],
+            [
+              29.0528664,
+              41.0842899
+            ],
+            [
+              29.0528656,
+              41.0842899
+            ],
+            [
+              29.0528462,
+              41.0842916
+            ],
+            [
+              29.0528454,
+              41.0842917
+            ],
+            [
+              29.0528284,
+              41.0842931
+            ],
+            [
+              29.0528296,
+              41.0843035
+            ],
+            [
+              29.0527782,
+              41.0843082
+            ],
+            [
+              29.0527767,
+              41.0843083
+            ],
+            [
+              29.0527936,
+              41.0844134
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-058",
+        "name_en": "University Cultural Heritage Museum",
+        "name_tr": "Müze Binası",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052802,
+              41.0844432
+            ],
+            [
+              29.0529896,
+              41.0844317
+            ],
+            [
+              29.0529745,
+              41.0842918
+            ],
+            [
+              29.0527869,
+              41.0843033
+            ],
+            [
+              29.052802,
+              41.0844432
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-058",
+        "role": "osm_playable",
+        "osm": "way/738177370",
+        "iou_with_gis": 0.621
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0520932,
+              41.0846913
+            ],
+            [
+              29.051843,
+              41.0847237
+            ],
+            [
+              29.0518698,
+              41.0848291
+            ],
+            [
+              29.0521213,
+              41.0847953
+            ],
+            [
+              29.0520932,
+              41.0846913
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-059",
+        "name_en": null,
+        "name_tr": "KÜÇÜK GYM VE LOJMAN",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0518572,
+              41.0848393
+            ],
+            [
+              29.0518321,
+              41.0847288
+            ],
+            [
+              29.0521092,
+              41.0846931
+            ],
+            [
+              29.0521342,
+              41.0848036
+            ],
+            [
+              29.0518572,
+              41.0848393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-059",
+        "role": "osm_playable",
+        "osm": "way/167449866",
+        "iou_with_gis": 0.808
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0521953,
+              41.0844514
+            ],
+            [
+              29.0520857,
+              41.0844643
+            ],
+            [
+              29.0521027,
+              41.0845413
+            ],
+            [
+              29.0520914,
+              41.0845429
+            ],
+            [
+              29.0520963,
+              41.0845648
+            ],
+            [
+              29.0521069,
+              41.0845633
+            ],
+            [
+              29.0521199,
+              41.0846176
+            ],
+            [
+              29.0522291,
+              41.0846047
+            ],
+            [
+              29.0521953,
+              41.0844514
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-060",
+        "name_en": null,
+        "name_tr": "OKUL ÖNCESİ EĞİTİM BİRİMİ BEBEKLER BİNASI",
+        "role": "registry",
+        "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "status": "verified",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0521478,
+              41.0846175
+            ],
+            [
+              29.052106,
+              41.0844685
+            ],
+            [
+              29.0522197,
+              41.0844504
+            ],
+            [
+              29.0522615,
+              41.0845994
+            ],
+            [
+              29.0521478,
+              41.0846175
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-060",
+        "role": "osm_playable",
+        "osm": "way/583786068",
+        "iou_with_gis": 0.6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500204,
+              41.0807138
+            ],
+            [
+              29.0500245,
+              41.080792
+            ],
+            [
+              29.0499424,
+              41.0807862
+            ],
+            [
+              29.0499369,
+              41.0807142
+            ],
+            [
+              29.0500204,
+              41.0807138
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-061",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0499636,
+              41.0811301
+            ],
+            [
+              29.0499964,
+              41.0811223
+            ],
+            [
+              29.0500092,
+              41.0811472
+            ],
+            [
+              29.0499779,
+              41.0811579
+            ],
+            [
+              29.0499636,
+              41.0811301
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-062",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0500167,
+              41.0809668
+            ],
+            [
+              29.0499482,
+              41.080961
+            ],
+            [
+              29.0499501,
+              41.0809257
+            ],
+            [
+              29.0500238,
+              41.0809339
+            ],
+            [
+              29.0500167,
+              41.0809668
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-063",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0517037,
+              41.0838899
+            ],
+            [
+              29.0517947,
+              41.0838845
+            ],
+            [
+              29.0517977,
+              41.083914
+            ],
+            [
+              29.0517067,
+              41.0839193
+            ],
+            [
+              29.0517037,
+              41.0838899
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-064",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0515538,
+              41.0823864
+            ],
+            [
+              29.0514727,
+              41.0824355
+            ],
+            [
+              29.0514051,
+              41.082372
+            ],
+            [
+              29.0514863,
+              41.0823229
+            ],
+            [
+              29.0515538,
+              41.0823864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-065",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.052095,
+              41.0828581
+            ],
+            [
+              29.0520566,
+              41.0828819
+            ],
+            [
+              29.0520243,
+              41.0828523
+            ],
+            [
+              29.0520627,
+              41.0828285
+            ],
+            [
+              29.052095,
+              41.0828581
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-066",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0501689,
+              41.0850713
+            ],
+            [
+              29.0502788,
+              41.0850474
+            ],
+            [
+              29.0502468,
+              41.0849639
+            ],
+            [
+              29.0501369,
+              41.0849878
+            ],
+            [
+              29.0501689,
+              41.0850713
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-067",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0467998,
+              41.0838162
+            ],
+            [
+              29.0467994,
+              41.0838405
+            ],
+            [
+              29.0467671,
+              41.0838395
+            ],
+            [
+              29.0467675,
+              41.0838151
+            ],
+            [
+              29.0467998,
+              41.0838162
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-068",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0495984,
+              41.0826786
+            ],
+            [
+              29.0496299,
+              41.0826801
+            ],
+            [
+              29.0496255,
+              41.0827814
+            ],
+            [
+              29.0495935,
+              41.0827803
+            ],
+            [
+              29.0495984,
+              41.0826786
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-069",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0470948,
+              41.0837339
+            ],
+            [
+              29.0470403,
+              41.0837245
+            ],
+            [
+              29.0470489,
+              41.0836955
+            ],
+            [
+              29.0471021,
+              41.0837028
+            ],
+            [
+              29.0470948,
+              41.0837339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-070",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0489636,
+              41.0828451
+            ],
+            [
+              29.048874,
+              41.082785
+            ],
+            [
+              29.0489137,
+              41.0827501
+            ],
+            [
+              29.0490041,
+              41.0828104
+            ],
+            [
+              29.0489636,
+              41.0828451
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-071",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.048297,
+              41.0839875
+            ],
+            [
+              29.0482557,
+              41.0840079
+            ],
+            [
+              29.0482423,
+              41.0839933
+            ],
+            [
+              29.0482834,
+              41.0839727
+            ],
+            [
+              29.048297,
+              41.0839875
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-072",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.053716,
+              41.0841274
+            ],
+            [
+              29.0536976,
+              41.0840877
+            ],
+            [
+              29.05375,
+              41.0840739
+            ],
+            [
+              29.0537684,
+              41.0841136
+            ],
+            [
+              29.053716,
+              41.0841274
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-073",
+        "name_en": null,
+        "name_tr": "BÜSAS Malzeme Odası",
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0527371,
+              41.0841295
+            ],
+            [
+              29.0526116,
+              41.0840219
+            ],
+            [
+              29.05287,
+              41.0838434
+            ],
+            [
+              29.0529996,
+              41.0839507
+            ],
+            [
+              29.0527371,
+              41.0841295
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-074",
+        "name_en": null,
+        "name_tr": "Dodge Hall",
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0535733,
+              41.0841688
+            ],
+            [
+              29.0535549,
+              41.0841291
+            ],
+            [
+              29.0536073,
+              41.0841153
+            ],
+            [
+              29.0536257,
+              41.084155
+            ],
+            [
+              29.0535733,
+              41.0841688
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-075",
+        "name_en": null,
+        "name_tr": null,
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.0550112,
+              41.0839341
+            ],
+            [
+              29.054968,
+              41.0839596
+            ],
+            [
+              29.0549401,
+              41.0839327
+            ],
+            [
+              29.0549833,
+              41.0839072
+            ],
+            [
+              29.0550112,
+              41.0839341
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "BSC-076",
+        "name_en": null,
+        "name_tr": "Boğaziçi Üniversitesi Kale Kapı",
+        "role": "registry",
+        "footprint_source": "OpenStreetMap",
+        "status": "reported",
+        "reconstruction_status": "procedural_placeholder",
+        "identity_confidence": "low"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "query": "[out:json][timeout:180][bbox:41.077733,29.043708,41.088988,29.058269];(nwr[\"building\"];nwr[\"building:part\"];way[\"highway\"];relation[\"highway\"];nwr[\"area:highway\"];nwr[\"leisure\"];nwr[\"landuse\"];nwr[\"natural\"];nwr[\"amenity\"];nwr[\"historic\"];nwr[\"tourism\"];nwr[\"man_made\"];nwr[\"barrier\"];node[\"entrance\"];nwr[\"sport\"];nwr[\"waterway\"];nwr[\"memorial\"];nwr[\"place\"];way[\"natural\"=\"coastline\"];);out body geom qt;",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "retrieved_at": "2026-12-13T10:28:19+00:00",
+  "osm_base_timestamp": "2026-12-13T10:27:26Z",
+  "element_count": 1232,
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors"
+}
