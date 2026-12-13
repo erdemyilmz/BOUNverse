@@ -1,0 +1,72 @@
+{
+  "tests": [],
+  "captures": [],
+  "performance": [],
+  "notes": [],
+  "shadow": {
+    "declared": {
+      "left": -85,
+      "right": 85,
+      "top": 85,
+      "bottom": -85,
+      "near": 0.5,
+      "far": 260
+    },
+    "actualProjection": [
+      0.011764705882352941,
+      0,
+      0,
+      0,
+      0,
+      0.011764705882352941,
+      0,
+      0,
+      0,
+      0,
+      -0.007707129094412331,
+      0,
+      0,
+      0,
+      -1.0038535645472062,
+      1
+    ],
+    "expectedProjection": [
+      0.011764705882352941,
+      0,
+      0,
+      0,
+      0,
+      0.011764705882352941,
+      0,
+      0,
+      0,
+      0,
+      -0.007707129094412331,
+      0,
+      0,
+      0,
+      -1.0038535645472062,
+      1
+    ],
+    "actualWidth": 170,
+    "actualHeight": 170,
+    "expectedWidth": 170,
+    "expectedHeight": 170,
+    "AndersonMeshes": [
+      {
+        "material": "MeshStandardMaterial",
+        "castShadow": true,
+        "receiveShadow": true
+      },
+      {
+        "material": "MeshStandardMaterial",
+        "castShadow": true,
+        "receiveShadow": true
+      }
+    ],
+    "fog": {
+      "density": 0.0028
+    },
+    "shadowEnabled": true
+  }
+}

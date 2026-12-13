@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "surfaces": [
+    {
+      "surface": "grass",
+      "albedo": true,
+      "normal": true,
+      "roughness": true,
+      "ao": true
+    },
+    {
+      "surface": "cobblestone",
+      "albedo": true,
+      "normal": true,
+      "roughness": true,
+      "ao": true
+    },
+    {
+      "surface": "stone",
+      "albedo": true,
+      "normal": true,
+      "roughness": true,
+      "ao": true
+    },
+    {
+      "surface": "asphalt",
+      "albedo": true,
+      "normal": true,
+      "roughness": true,
+      "ao": true
+    },
+    {
+      "surface": "concrete",
+      "albedo": true,
+      "normal": true,
+      "roughness": true,
+      "ao": true
+    }
+  ],
+  "errors": [],
+  "notes": "Rendering-only calibration scene; no campus dataset or application geometry changed."
+}

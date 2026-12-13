@@ -1,0 +1,790 @@
+{
+  "phase": "before",
+  "started": "2026-12-13T15:05:49.406Z",
+  "dataset": "Archived pre-change dataset for paired rendering evidence; source dataset is not modified.",
+  "captures": [
+    {
+      "file": "before/01-spawn-native-ground.png",
+      "name": "01-spawn-native-ground.png",
+      "originalQA": "screenshots/01-spawn-native-ground.png",
+      "performance": {
+        "fps": 41.91407614390501,
+        "p95": 33.30000000000018,
+        "frames": 168,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 142.6862030029297,
+          "y": -13.29002571105957,
+          "z": 111.59809112548828
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1352,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            142.686205657959,
+            -12.570025802612374,
+            111.59809245300293
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 40.988086129631654,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          142.686205657959,
+          -12.570025802612374,
+          111.59809245300293
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/03-guney-meydan-native-ground.png",
+      "name": "03-guney-meydan-native-ground.png",
+      "originalQA": "screenshots/03-guney-meydan-native-ground.png",
+      "performance": {
+        "fps": 52.39390234774581,
+        "p95": 27.799999999999272,
+        "frames": 210,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1361,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 52.125866592532105,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          114.00000762939453,
+          -17.531163482666017,
+          79.00000762939453
+        ],
+        "rotation": [
+          0,
+          -1.3649621486907715,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/07-hamlin-washburn-native-ground.png",
+      "name": "07-hamlin-washburn-native-ground.png",
+      "originalQA": "screenshots/07-hamlin-washburn-native-ground.png",
+      "performance": {
+        "fps": 76.89811000424439,
+        "p95": 19.5,
+        "frames": 308,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1371,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 77.47933884297521,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          197.8784637451172,
+          -13.611127166748046,
+          79.93041229248047
+        ],
+        "rotation": [
+          0,
+          -2.27422822559605,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/08-reconstruction-procedural-transition.png",
+      "name": "08-reconstruction-procedural-transition.png",
+      "originalQA": "screenshots/08-reconstruction-procedural-transition.png",
+      "performance": {
+        "fps": 47.01960394069059,
+        "p95": 30.5,
+        "frames": 189,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 164.99998474121094,
+          "y": -13.396707534790039,
+          "z": 140.0005645751953
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1373,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            164.99998474121094,
+            -12.676707534790038,
+            140.0005645751953
+          ],
+          "rotation": [
+            0,
+            -0.5191461142465229,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 47.37016626928362,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          164.99998474121094,
+          -12.676707534790038,
+          140.0005645751953
+        ],
+        "rotation": [
+          0,
+          -0.5191461142465229,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/09-native-range-inside.png",
+      "name": "09-native-range-inside.png",
+      "originalQA": "screenshots/09-native-range-inside.png",
+      "performance": {
+        "fps": 39.561095767709205,
+        "p95": 36.299999999995634,
+        "frames": 159,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": -16.999902725219727,
+          "y": -3.9321694374084473,
+          "z": 80.0009765625
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1401,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            -16.999902725219727,
+            -3.2121694374084475,
+            80.0009765625
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 38.85104509311303,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          -16.999902725219727,
+          -3.2121694374084475,
+          80.0009765625
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/10-native-range-outside.png",
+      "name": "10-native-range-outside.png",
+      "originalQA": "screenshots/10-native-range-outside.png",
+      "performance": {
+        "fps": 42.01994082398865,
+        "p95": 36.200000000004366,
+        "frames": 169,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": -22.999771118164062,
+          "y": -3.6338675022125244,
+          "z": 80.00093841552734
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1405,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            -22.999771118164062,
+            -2.9138675022125247,
+            80.00093841552734
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 40.375763774864716,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          -22.999771118164062,
+          -2.9138675022125247,
+          80.00093841552734
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "before/17-hamlin-washburn-above-native.png",
+      "name": "17-hamlin-washburn-above-native.png",
+      "originalQA": "screenshots/17-hamlin-washburn-above-native.png",
+      "performance": {
+        "fps": 62.49066374545638,
+        "p95": 22.30000000000291,
+        "frames": 251,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 200,
+          "y": 65,
+          "z": 80
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1737,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1197,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 1681.0999999940395
+        },
+        "camera": {
+          "position": [
+            200,
+            65.72,
+            80
+          ],
+          "rotation": [
+            -1.4,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 65.69582831490202,
+          "samples": 300
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          200,
+          65.72,
+          80
+        ],
+        "rotation": [
+          -1.4,
+          0,
+          0
+        ],
+        "fov": 70
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "groundedMs": 2105,
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "dpr": 1
+  },
+  "finished": "2026-12-13T15:06:41.355Z"
+}

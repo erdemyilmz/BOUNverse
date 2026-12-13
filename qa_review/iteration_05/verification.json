@@ -1,0 +1,86 @@
+{
+  "matchedCameras": [
+    {
+      "name": "01-spawn-native-ground.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "03-guney-meydan-native-ground.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "07-hamlin-washburn-native-ground.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "08-reconstruction-procedural-transition.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "09-native-range-inside.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "10-native-range-outside.png",
+      "camera": true,
+      "parentTransform": true
+    },
+    {
+      "name": "17-hamlin-washburn-above-native.png",
+      "camera": true,
+      "parentTransform": true
+    }
+  ],
+  "registrationUnchanged": true,
+  "sourceIntegrity": {
+    "checked": 282,
+    "changed": []
+  },
+  "qaErrors": [],
+  "acceptanceChecks": [
+    {
+      "name": "Passage native visual ready and damaged fallback hidden",
+      "pass": true
+    },
+    {
+      "name": "Runtime filtering and ground masking are reversible without collider changes",
+      "pass": true
+    },
+    {
+      "name": "Warm reconstruction hidden outside valid region: 01-spawn-native-ground.png",
+      "pass": true
+    },
+    {
+      "name": "Warm reconstruction hidden outside valid region: 03-guney-meydan-native-ground.png",
+      "pass": true
+    },
+    {
+      "name": "Native passage wall collision remains independent of visuals",
+      "pass": true
+    },
+    {
+      "name": "Continuous keyboard approach/departure uses intermediate fades and no teleport",
+      "pass": true
+    },
+    {
+      "name": "No damaged mesh during normal reconstruction transition",
+      "pass": true
+    },
+    {
+      "name": "No shader or JavaScript errors",
+      "pass": true
+    }
+  ],
+  "regressionCommands": {
+    "npm test": "11 passed",
+    "npm run build": "passed",
+    "npm run test:browser": "passed",
+    "npm run test:campus": "passed",
+    "npm run test:splats": "passed"
+  }
+}

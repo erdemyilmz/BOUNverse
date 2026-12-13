@@ -1,0 +1,4333 @@
+{
+  "findings": [
+    {
+      "id": "QA-01",
+      "severity": "P1",
+      "category": "Rendering / reconstruction integration",
+      "status": "Confirmed",
+      "title": "Native capture periphery obscures the default campus view",
+      "evidence": [
+        "screenshots/00-cold-start-native.png",
+        "screenshots/01-spawn-native-ground.png",
+        "screenshots/03-guney-meydan-native-ground.png",
+        "screenshots/08-reconstruction-procedural-transition.png",
+        "screenshots/21-unrealistic-native-outside-capture.png"
+      ],
+      "detail": "Fresh spawn and the central quadrangle show very large blurred semi-transparent splats, sky-colored shells and floating photographic fragments. The passage itself looks much better. This is a valid-range/containment and source-outlier problem, not evidence of a failed SPZ decoder or a newly incorrect geographic transform.",
+      "steps": "Load the normal URL, leave Original Gaussian Splat enabled, click Start exploring and look toward the reconstruction from the spawn. Compare mesh mode at the same location.",
+      "impact": "The initial view is dominated by invalid-looking imagery and the surrounding world is difficult to read."
+    },
+    {
+      "id": "QA-02",
+      "severity": "P1",
+      "category": "Reconstruction assets",
+      "status": "Confirmed",
+      "title": "Mesh fallback contains torn facades and suspended ribbons",
+      "evidence": [
+        "screenshots/02-guney-meydan-mesh-ground.png",
+        "screenshots/06-hamlin-washburn-mesh-ground.png",
+        "screenshots/16-hamlin-washburn-above-mesh.png",
+        "screenshots/22-unrealistic-procedural-reference.png"
+      ],
+      "detail": "The texture-baked facade geometry is stretched, faceted and incomplete. Detached-looking strips protrude into the sky and procedural surroundings. The core boxes fill only some unseen regions. These defects are visible in the existing triangle asset rather than being introduced by native Gaussian rendering.",
+      "steps": "Select Textured mesh; inspect the passage and look east from Güney Meydan. The aerial mesh view also exposes the cropped facade/core boundary.",
+      "impact": "The comparison and failure-fallback mode is visually unreliable, especially when the automatic range switch exposes it."
+    },
+    {
+      "id": "QA-03",
+      "severity": "P2",
+      "category": "Physics / path and building geometry",
+      "status": "Confirmed conditional snag",
+      "title": "Uphill stair route can drift into an adjacent building collider",
+      "evidence": [
+        "screenshots/12-staircase-upper-ground.png",
+        "screenshots/29-stair-full-ascent-stall-1.png"
+      ],
+      "detail": "Two of three complete bottom-to-top trials stalled after about 24.45 m and 27.10 m; another full trial and a shorter approach passed. In the instrumented stall, W remained held, pointer lock was active, the document was visible, and contacts included bldg-osm-way-162852678 with a nearly horizontal wall normal. This is not a universal inability to climb stairs. The exact split between path clearance, slope-induced lateral drift and collider extent remains unresolved.",
+      "steps": "At path osm-way-162767847, start near [58.138,154.829] in XZ, face toward [85.632,122.045] and hold W without steering. Watch near X=74–76, Z=134–137.",
+      "impact": "A visually navigable uphill route can stop the player unless they adjust their trajectory. Do not classify this as a globally misplaced building or a proven autostep-height defect."
+    },
+    {
+      "id": "QA-04",
+      "severity": "P2",
+      "category": "Rendering / reconstruction integration",
+      "status": "Confirmed",
+      "title": "Opaque procedural ground cuts across photographic splat ground",
+      "evidence": [
+        "screenshots/07-hamlin-washburn-native-ground.png",
+        "screenshots/08-reconstruction-procedural-transition.png",
+        "screenshots/17-hamlin-washburn-above-native.png"
+      ],
+      "detail": "Beige path polygons and bright green terrain patches cover portions of the captured passage, court and ground. Hard depth/color seams remain even at the best capture viewpoint. The native and procedural lighting/material styles also differ markedly.",
+      "steps": "Visit the Hamlin–Washburn passage in native mode and inspect the lower half of the view and the court to the left.",
+      "impact": "Native facade detail improves, but the reconstructed scene does not blend convincingly into the walkable environment."
+    },
+    {
+      "id": "QA-05",
+      "severity": "P2",
+      "category": "Rendering / streaming",
+      "status": "Confirmed",
+      "title": "Hard native/mesh visibility switch near 220 m",
+      "evidence": [
+        "screenshots/09-native-range-inside.png",
+        "screenshots/10-native-range-outside.png"
+      ],
+      "detail": "At the west approach, native visibility changes between X≈-23 and X≈-17, Z≈80. A continuous walking test also records the switch. Mesh and splat visuals remain mutually exclusive, but the representation changes abruptly rather than blending. The 300 m asset-unload hysteresis does not provide a visual transition at the 220 m activation edge.",
+      "steps": "Approach eastward from [-24,80] in XZ with native mode selected. Observe the reconstruction as its visibility changes.",
+      "impact": "The scene changes appearance suddenly during otherwise continuous movement."
+    },
+    {
+      "id": "QA-06",
+      "severity": "P2",
+      "category": "Rendering / minimap UI",
+      "status": "Confirmed",
+      "title": "Minimap compresses north–south distances",
+      "evidence": [
+        "screenshots/05-anderson-hall-ground.png",
+        "screenshots/14-guney-meydan-above.png"
+      ],
+      "detail": "The drawing buffer is 220×180 but the displayed canvas is 218×151. Vertical scaling is 0.8389 versus horizontal scaling 0.9909, compressing north–south distances by about 15.34% relative to east–west. Cardinal movement and N-up heading conventions passed; this is display distortion rather than an axis/projection reversal.",
+      "steps": "Compare the intrinsic and displayed minimap dimensions, or compare its building proportions with the overhead view.",
+      "impact": "Building shapes and relative directions/distances look skewed even though the underlying coordinates are consistent."
+    },
+    {
+      "id": "QA-07",
+      "severity": "P2",
+      "category": "Geographical accuracy / vertical scale",
+      "status": "Documented uncertainty",
+      "title": "Most building heights and all roof shapes remain unvalidated estimates",
+      "evidence": [
+        "screenshots/05-anderson-hall-ground.png",
+        "screenshots/15-anderson-hall-above.png",
+        "screenshots/27-entire-campus-wide-above.png"
+      ],
+      "detail": "The supplied metadata records 210 default-derived heights, 4 OSM-tag-derived heights and 2 Atlas-based overrides among 216 buildings. All 216 roof shapes are flat/estimated. Browser geometry matches the published footprint coordinates; it does not establish the real buildings’ correct heights or roof profiles.",
+      "steps": "Inspect the massing around Anderson Hall and compare the geometry with metadata.buildings height/roof provenance.",
+      "impact": "Horizontal placement can be internally correct while the campus still has visibly generic and potentially inaccurate vertical proportions."
+    },
+    {
+      "id": "QA-08",
+      "severity": "P2",
+      "category": "Reconstruction assets / materials",
+      "status": "Confirmed fidelity limitation",
+      "title": "Procedural architecture and terrain materials remain extremely generic",
+      "evidence": [
+        "screenshots/02-guney-meydan-mesh-ground.png",
+        "screenshots/05-anderson-hall-ground.png",
+        "screenshots/13-northwest-hill-vegetation.png",
+        "screenshots/15-anderson-hall-above.png"
+      ],
+      "detail": "Most buildings are plain extrusions without readable facade, doorway, window or roof detail. Ground cover is broad raster color regions with coarse edges; paths and stairs resemble pale ribbons. Vegetation is repetitive and low-poly. This is primarily missing asset/material fidelity, not evidence that Three.js failed to load a texture.",
+      "steps": "Inspect Anderson Hall from ground level and above, then the western hillside and central lawn.",
+      "impact": "Outside the small reconstruction, the result reads as geographic blockout rather than a recognizable architectural recreation."
+    },
+    {
+      "id": "QA-09",
+      "severity": "P2",
+      "category": "Geographical accuracy / terrain",
+      "status": "Accuracy risk; not survey-certified",
+      "title": "Coarse terrain cannot resolve campus terraces and small level changes",
+      "evidence": [
+        "screenshots/11-staircase-lower-ground.png",
+        "screenshots/12-staircase-upper-ground.png",
+        "screenshots/15-anderson-hall-above.png",
+        "screenshots/27-entire-campus-wide-above.png"
+      ],
+      "detail": "GEDTM30 is a 30 m source resampled to a finer grid. Broad slopes render and collide, but lawns, path shoulders, building bases and stair surroundings show simplified grades and sharp-looking joins. No independent as-built terrain survey was available to certify which individual grades are wrong.",
+      "steps": "Inspect the Anderson slope and the stair route west of the quadrangle; distinguish the source DEM resolution from the density of rendered triangles.",
+      "impact": "Terrace/stair fidelity and architectural ground relationships remain uncertain even where terrain following works."
+    },
+    {
+      "id": "QA-10",
+      "severity": "P2",
+      "category": "Physics / world boundaries",
+      "status": "Confirmed prototype limitation",
+      "title": "Sea surface is walkable and the tile edge permits falling",
+      "evidence": [
+        "screenshots/20-water-coastline-ground.png",
+        "screenshots/26-sea-surface-walking.png"
+      ],
+      "detail": "The player remains grounded and walks across the sea plane near [550,400] XZ. Walking east beyond the terrain edge near X≈628 then causes a fall; automatic recovery returns the player to spawn after roughly 2.5 s. Recovery works, but there is no convincing water interaction or boundary cue.",
+      "steps": "Inspect the coastal/sea region, walk east across the water, then continue from [626,400] past the tile edge.",
+      "impact": "The world behaves unnaturally at water and boundaries, although the player is not permanently lost."
+    },
+    {
+      "id": "QA-11",
+      "severity": "P3",
+      "category": "Rendering / vegetation LoD",
+      "status": "Confirmed",
+      "title": "Broadleaf trees become cones and disappear abruptly with distance",
+      "evidence": [
+        "screenshots/13-northwest-hill-vegetation.png",
+        "screenshots/15-anderson-hall-above.png",
+        "screenshots/27-entire-campus-wide-above.png"
+      ],
+      "detail": "Runtime inspection shows broadleaf Cylinder+Icosahedron detail switching to ConeGeometry at 65 m and an empty level at 190 m. The silhouette/species change is noticeable. Trees absent in high aerial screenshots are largely this existing distance LoD, not proof that vegetation data is missing.",
+      "steps": "Move between the detailed western trees and their mid-distance representations; inspect the tree LoD levels.",
+      "impact": "Foliage continuity and realism suffer, especially on long views and inspection flyovers."
+    },
+    {
+      "id": "QA-12",
+      "severity": "P3",
+      "category": "Performance budget",
+      "status": "Risk, not a reproduced slow-frame failure",
+      "title": "Heavy object/draw budget and duplicated reconstruction downloads",
+      "evidence": [
+        "screenshots/01-spawn-native-ground.png",
+        "screenshots/05-anderson-hall-ground.png"
+      ],
+      "detail": "Reported ground-view draw counters reach about 2,226 at Anderson, with thousands of resident/uploaded geometries after touring. The 8.80 MB SPZ and 5.61 MB fallback GLB both download. All measured steady samples remained fast on the RTX 4080 Laptop GPU; ordinary-laptop and remote-network performance were not established.",
+      "steps": "Review capture runtime counters and local ResourceTiming entries for the SPZ and fallback GLB.",
+      "impact": "Current high-end local FPS should not be treated as evidence of adequate performance on weaker machines."
+    },
+    {
+      "id": "QA-13",
+      "severity": "P3",
+      "category": "Graphics settings / reproducibility",
+      "status": "Confirmed",
+      "title": "Initial Balanced shadows differ from reselecting Balanced",
+      "evidence": [
+        "screenshots/25-anderson-high-shadows.png"
+      ],
+      "detail": "The untouched Balanced startup uses a 2048×2048 shadow map. Selecting Balanced through settings uses 1024×1024; High uses 2048×2048. This makes the same visible preset label represent different shadow configurations.",
+      "steps": "Inspect the startup shadow map, then select Low followed by Balanced and compare the map dimensions.",
+      "impact": "Quality and benchmark comparisons are less reproducible unless the actual shadow size is recorded."
+    },
+    {
+      "id": "QA-14",
+      "severity": "P3",
+      "category": "Diagnostics",
+      "status": "Confirmed nonfatal warnings",
+      "title": "Rapier initialization and shader compilation emit warnings",
+      "evidence": [],
+      "detail": "The browser logs a deprecated initialization-parameter warning and an X3203 signed/unsigned shader warning. There were no uncaught page errors and no failed HTTP responses in the primary audit.",
+      "steps": "Inspect the browser console on a fresh load.",
+      "impact": "Diagnostic noise; no demonstrated gameplay or rendering failure was caused by these warnings."
+    }
+  ],
+  "captures": [
+    {
+      "file": "screenshots/00-cold-start-native.png",
+      "description": "Default spawn, native mode, untouched welcome overlay.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 142.68833923339844,
+          "y": -13.289021492004395,
+          "z": 111.59916687011719
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1351,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            142.68833923339844,
+            -12.569021492004465,
+            111.59916687011719
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 50.22097227826383,
+          "samples": 125
+        }
+      },
+      "runtime": {
+        "drawCalls": 2,
+        "triangles": 1047977,
+        "geometries": 2181,
+        "textures": 14,
+        "loadedAssets": 65,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/01-spawn-native-ground.png",
+      "description": "Default spawn in native mode after mouse capture.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 142.6862030029297,
+          "y": -13.290008544921875,
+          "z": 111.59809112548828
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1351,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            142.686205657959,
+            -12.570025802612374,
+            111.59809245300293
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 58.3114493084707,
+          "samples": 282
+        }
+      },
+      "runtime": {
+        "drawCalls": 1704,
+        "triangles": 1116506,
+        "geometries": 2181,
+        "textures": 14,
+        "loadedAssets": 65,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/04-anderson-wall-collision.png",
+      "description": "Player held against Anderson Hall east facade; verifies solid wall.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 57.55136489868164,
+          "y": -9.154570579528809,
+          "z": 49.76583480834961
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1372,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            57.5513642578125,
+            -8.434566734313965,
+            49.76583459472656
+          ],
+          "rotation": [
+            0,
+            1.3991160636231044,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 68.0997888906544,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 2135,
+        "triangles": 71834,
+        "geometries": 4503,
+        "textures": 14,
+        "loadedAssets": 76,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/02-guney-meydan-mesh-ground.png",
+      "description": "Güney Meydan central lawn, procedural/mesh reference.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1368,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 122.59910093992626,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 978,
+        "triangles": 98754,
+        "geometries": 4498,
+        "textures": 14,
+        "loadedAssets": 74,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/03-guney-meydan-native-ground.png",
+      "description": "Same central quadrangle camera, native reconstruction extending into procedural surroundings.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1368,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 99.54210631096944,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 976,
+        "triangles": 1112784,
+        "geometries": 4498,
+        "textures": 14,
+        "loadedAssets": 74,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/05-anderson-hall-ground.png",
+      "description": "Anderson Hall and its east-facing slope/paths.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 75.00093841552734,
+          "y": -13.1007080078125,
+          "z": 49.00034713745117
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1376,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            75.00093841552734,
+            -12.3807080078125,
+            49.00034713745117
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 84.18217021634807,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 2226,
+        "triangles": 72818,
+        "geometries": 4555,
+        "textures": 14,
+        "loadedAssets": 78,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/06-hamlin-washburn-mesh-ground.png",
+      "description": "Passage textured mesh reference, fixed camera.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1366,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 164.8895240189072,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 357,
+        "triangles": 95810,
+        "geometries": 4545,
+        "textures": 14,
+        "loadedAssets": 73,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/07-hamlin-washburn-native-ground.png",
+      "description": "Identical passage camera, native 524,288-Gaussian SPZ.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1366,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 139.35340022296526,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 355,
+        "triangles": 1109412,
+        "geometries": 4545,
+        "textures": 14,
+        "loadedAssets": 73,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/08-reconstruction-procedural-transition.png",
+      "description": "Ground-level join between native capture and procedural terrain/materials.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 164.99998474121094,
+          "y": -13.396707534790039,
+          "z": 140.0005645751953
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1366,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            164.99998474121094,
+            -12.676707534790038,
+            140.0005645751953
+          ],
+          "rotation": [
+            0,
+            -0.5191461142465229,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 106.83380221502061,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1298,
+        "triangles": 1114046,
+        "geometries": 4545,
+        "textures": 14,
+        "loadedAssets": 73,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/09-native-range-inside.png",
+      "description": "West approach on opposite sides of native visibility radius; no source edits.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": -16.999902725219727,
+          "y": -3.9321694374084473,
+          "z": 80.0009765625
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1394,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            -16.999902725219727,
+            -3.2121694374084475,
+            80.0009765625
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 75.68685823851429,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 2020,
+        "triangles": 1123672,
+        "geometries": 4695,
+        "textures": 14,
+        "loadedAssets": 87,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/10-native-range-outside.png",
+      "description": "West approach on opposite sides of native visibility radius; no source edits.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": -22.999771118164062,
+          "y": -3.6338675022125244,
+          "z": 80.00093841552734
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1398,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            -22.999771118164062,
+            -2.9138675022125247,
+            80.00093841552734
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 66.4657922722438,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 2090,
+        "triangles": 110612,
+        "geometries": 4709,
+        "textures": 14,
+        "loadedAssets": 89,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/11-staircase-lower-ground.png",
+      "description": "Foot of the long stair route west of the quadrangle.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 54.32362747192383,
+          "y": -24.038537979125977,
+          "z": 159.4683380126953
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1394,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            54.32391586303711,
+            -23.318324356079103,
+            159.46749420166014
+          ],
+          "rotation": [
+            0,
+            2.443730266590053,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 91.06362311801861,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1351,
+        "triangles": 70618,
+        "geometries": 5738,
+        "textures": 14,
+        "loadedAssets": 87,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/12-staircase-upper-ground.png",
+      "description": "Upper end after climbing the same stair route.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 74.37322998046875,
+          "y": -17.566650390625,
+          "z": 136.55357360839844
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1394,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 794.1999999880791
+        },
+        "camera": {
+          "position": [
+            74.37322998046875,
+            -16.8466706237793,
+            136.5535704345703
+          ],
+          "rotation": [
+            0,
+            -0.69786238699974,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 80.5412371134023,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1645,
+        "triangles": 103858,
+        "geometries": 5742,
+        "textures": 14,
+        "loadedAssets": 87,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/13-northwest-hill-vegetation.png",
+      "description": "Hillside and procedural vegetation, looking toward the western high ground.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": -109.99909210205078,
+          "y": 15.140313148498535,
+          "z": -50.00028610229492
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1355,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 0
+        },
+        "camera": {
+          "position": [
+            -109.99909210205078,
+            15.860313148498536,
+            -50.00028610229492
+          ],
+          "rotation": [
+            0,
+            1.9890206563741257,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 89.85533291400813,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1434,
+        "triangles": 71104,
+        "geometries": 6113,
+        "textures": 7,
+        "loadedAssets": 63,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/14-guney-meydan-above.png",
+      "description": "Central quadrangle from above. All assets made resident for inspection only.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 115,
+          "y": 180,
+          "z": 75
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            115,
+            180.72,
+            75
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 74.58604743672622,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 2136,
+        "triangles": 110048,
+        "geometries": 6246,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/15-anderson-hall-above.png",
+      "description": "Anderson footprint, building mass and surrounding terrain from above.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 50,
+          "y": 95,
+          "z": 45
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            50,
+            95.72,
+            45
+          ],
+          "rotation": [
+            -1.4,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 82.82716731087797,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 887,
+        "triangles": 101580,
+        "geometries": 6258,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/16-hamlin-washburn-above-mesh.png",
+      "description": "Hamlin–Washburn geometry and passage layout from above.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 200,
+          "y": 65,
+          "z": 80
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 1034.7000000178814,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            200,
+            65.72,
+            80
+          ],
+          "rotation": [
+            -1.4,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 121.35431414586832,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 756,
+        "triangles": 98478,
+        "geometries": 6258,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/17-hamlin-washburn-above-native.png",
+      "description": "Same aerial reconstruction view, untrimmed native SPZ.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 200,
+          "y": 65,
+          "z": 80
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 674.8000000119209,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            200,
+            65.72,
+            80
+          ],
+          "rotation": [
+            -1.4,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 124.13621881077518,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 754,
+        "triangles": 1112162,
+        "geometries": 6259,
+        "textures": 12,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/18-entire-campus-above.png",
+      "description": "High-altitude inspection attempt at Y=1080: fog/sky obscures almost all geometry. Not used to judge placement. Use image 31 for the complete South Campus overview.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 1080,
+          "z": 85
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 674.8000000119209,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            15,
+            1080.72,
+            85
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 53.9481019259473,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 5473,
+        "triangles": 131834,
+        "geometries": 6550,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/19-campus-oblique-above.png",
+      "description": "Oblique overview of campus relief and building height relationships.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 430,
+          "z": 460
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 674.8000000119209,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            15,
+            430.72,
+            460
+          ],
+          "rotation": [
+            -1,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 45.303533675626596,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 5408,
+        "triangles": 131574,
+        "geometries": 6550,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/20-water-coastline-ground.png",
+      "description": "Sea/coastline ground inspection, no swimming mechanics assumed.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 550,
+          "y": -100.2428970336914,
+          "z": 400
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 674.8000000119209,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            550,
+            -99.52289703369141,
+            400
+          ],
+          "rotation": [
+            0,
+            0.8301443948520639,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 36.1341298901522,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 5463,
+        "triangles": 131794,
+        "geometries": 6550,
+        "textures": 8,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/21-unrealistic-native-outside-capture.png",
+      "description": "Default approach outside the best capture corridor: large splat artifacts and transition quality.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 142.68946838378906,
+          "y": -13.289570808410645,
+          "z": 111.5997314453125
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 712.4000000059605,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            142.68946838378906,
+            -12.569570808410644,
+            111.5997314453125
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 43.081783585840455,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1721,
+        "triangles": 1116794,
+        "geometries": 6551,
+        "textures": 12,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/22-unrealistic-procedural-reference.png",
+      "description": "Same spawn view in mesh mode: baseline flat architecture/materials.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 142.68946838378906,
+          "y": -13.289570808410645,
+          "z": 111.5997314453125
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 712.4000000059605,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 912.7000000178814
+        },
+        "camera": {
+          "position": [
+            142.68946838378906,
+            -12.569570808410644,
+            111.5997314453125
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 66.46431973768775,
+          "samples": 300
+        }
+      },
+      "runtime": {
+        "drawCalls": 1723,
+        "triangles": 103298,
+        "geometries": 6551,
+        "textures": 12,
+        "loadedAssets": 244,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadows": true
+      }
+    },
+    {
+      "file": "screenshots/23-native-mode-wall-contact.png",
+      "description": "Native mode explicitly verified while pressing against the Hamlin–Washburn footprint collider.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 196.33326721191406,
+          "y": -14.495691299438477,
+          "z": 82.27914428710938
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1361,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 678.6999999880791
+        },
+        "camera": {
+          "position": [
+            196.33317492675766,
+            -13.775696449279794,
+            82.27903717040998
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 119.21319292668392,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/24-confirmed-stair-ascent-obstruction.png",
+      "description": "Shorter uphill retry near the staircase. Despite the initial filename, this retry did NOT reproduce the stall; see image 29 and collision diagnostics for the confirmed conditional snag.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 83.56170654296875,
+          "y": -15.794365882873535,
+          "z": 125.29081726074219
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1366,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 678.6999999880791
+        },
+        "camera": {
+          "position": [
+            83.56170263671875,
+            -15.074365882873535,
+            125.29080944824219
+          ],
+          "rotation": [
+            0,
+            -0.69786238699974,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 84.57851705666761,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/25-anderson-high-shadows.png",
+      "description": "High graphics at Anderson: material, sunlight and shadow inspection at a fixed ground camera.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 75.00098419189453,
+          "y": -13.10071849822998,
+          "z": 49.00035858154297
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1382,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 678.6999999880791
+        },
+        "camera": {
+          "position": [
+            75.00098419189453,
+            -12.38071849822998,
+            49.00035858154297
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 68.18646725913135,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/26-sea-surface-walking.png",
+      "description": "Player standing and walking on the imported sea surface with normal collision.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 555.398193359375,
+          "y": -100.24313354492188,
+          "z": 399.99908447265625
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1248,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": false,
+          "meshLoadMs": 0
+        },
+        "camera": {
+          "position": [
+            555.398193359375,
+            -99.5231668701172,
+            399.99908447265625
+          ],
+          "rotation": [
+            0,
+            -1.5707963267948966,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 298.3293556085923,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/27-entire-campus-wide-above.png",
+      "description": "Full South Campus boundary from above, 115-degree inspection camera at Y=250 m. Existing fog unchanged; all asset chunks resident only in this QA browser.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 250,
+          "z": 85
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 628.8000000119209
+        },
+        "camera": {
+          "position": [
+            15,
+            250.72,
+            85
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 115
+        },
+        "performance": {
+          "fps": 43.04778303917348,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/28-entire-campus-alternate-above.png",
+      "description": "Alternate full-campus overhead at Y=350 m/FOV 95, existing fog unchanged.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 350,
+          "z": 85
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 833.5,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 628.8000000119209
+        },
+        "camera": {
+          "position": [
+            15,
+            350.72,
+            85
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 95
+        },
+        "performance": {
+          "fps": 38.422623240564036,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/31-entire-campus-complete-boundary.png",
+      "description": "Complete South Campus overview with verified boundary coverage. Test camera at Y=300 m/FOV 120 degrees; fog unchanged; all assets resident for inspection only.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 300,
+          "z": 85
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 868,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 659.6999999880791
+        },
+        "camera": {
+          "position": [
+            15,
+            300.72,
+            85
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 120
+        },
+        "performance": {
+          "fps": 34.24798844640558,
+          "samples": 249
+        }
+      }
+    },
+    {
+      "file": "screenshots/29-stair-full-ascent-stall-1.png",
+      "description": "Full-route ascent stall with input/collision diagnostics.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 76.17254638671875,
+          "y": -17.10137176513672,
+          "z": 134.51577758789062
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1370,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 802,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 679.6999999880791
+        },
+        "camera": {
+          "position": [
+            76.17259086608887,
+            -16.38137580871582,
+            134.51579376220704
+          ],
+          "rotation": [
+            0,
+            -0.69786238699974,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 88.74689385871496,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/30-shadow-low.png",
+      "description": "Identical held ground camera at Anderson, low graphics; comparison of actual shadow output.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 75.0008316040039,
+          "y": -13.100680351257324,
+          "z": 49.00029754638672
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1376,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 802,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 679.6999999880791
+        },
+        "camera": {
+          "position": [
+            75.0008316040039,
+            -12.380680351257324,
+            49.00029754638672
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 79.70879719425041,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "file": "screenshots/30-shadow-high.png",
+      "description": "Identical held ground camera at Anderson, high graphics; comparison of actual shadow output.",
+      "instrumented": false,
+      "snapshot": {
+        "position": {
+          "x": 75.0008316040039,
+          "y": -13.100680351257324,
+          "z": 49.00029754638672
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1376,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "ready",
+          "error": "",
+          "loadMs": 802,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 679.6999999880791
+        },
+        "camera": {
+          "position": [
+            75.0008316040039,
+            -12.380680351257324,
+            49.00029754638672
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 75.74036203893051,
+          "samples": 300
+        }
+      }
+    }
+  ],
+  "sourceIntegrity": {
+    "files": 285,
+    "changed": [],
+    "pass": true
+  },
+  "screenshotDimensions": [
+    {
+      "file": "screenshots/00-cold-start-native.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2269364
+    },
+    {
+      "file": "screenshots/01-spawn-native-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2375241
+    },
+    {
+      "file": "screenshots/04-anderson-wall-collision.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 99427
+    },
+    {
+      "file": "screenshots/02-guney-meydan-mesh-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 402117
+    },
+    {
+      "file": "screenshots/03-guney-meydan-native-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 1895888
+    },
+    {
+      "file": "screenshots/05-anderson-hall-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 225605
+    },
+    {
+      "file": "screenshots/06-hamlin-washburn-mesh-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 1538007
+    },
+    {
+      "file": "screenshots/07-hamlin-washburn-native-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 4734973
+    },
+    {
+      "file": "screenshots/08-reconstruction-procedural-transition.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 1658243
+    },
+    {
+      "file": "screenshots/09-native-range-inside.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 1630724
+    },
+    {
+      "file": "screenshots/10-native-range-outside.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 398893
+    },
+    {
+      "file": "screenshots/11-staircase-lower-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 506059
+    },
+    {
+      "file": "screenshots/12-staircase-upper-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 195858
+    },
+    {
+      "file": "screenshots/13-northwest-hill-vegetation.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 477975
+    },
+    {
+      "file": "screenshots/14-guney-meydan-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 963774
+    },
+    {
+      "file": "screenshots/15-anderson-hall-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 730487
+    },
+    {
+      "file": "screenshots/16-hamlin-washburn-above-mesh.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 835473
+    },
+    {
+      "file": "screenshots/17-hamlin-washburn-above-native.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 3841154
+    },
+    {
+      "file": "screenshots/18-entire-campus-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 120679
+    },
+    {
+      "file": "screenshots/19-campus-oblique-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 504393
+    },
+    {
+      "file": "screenshots/20-water-coastline-ground.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 224814
+    },
+    {
+      "file": "screenshots/21-unrealistic-native-outside-capture.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 2376034
+    },
+    {
+      "file": "screenshots/22-unrealistic-procedural-reference.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 356098
+    },
+    {
+      "file": "screenshots/23-native-mode-wall-contact.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 4239236
+    },
+    {
+      "file": "screenshots/24-confirmed-stair-ascent-obstruction.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 311358
+    },
+    {
+      "file": "screenshots/25-anderson-high-shadows.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 225104
+    },
+    {
+      "file": "screenshots/26-sea-surface-walking.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 57425
+    },
+    {
+      "file": "screenshots/27-entire-campus-wide-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 900530
+    },
+    {
+      "file": "screenshots/28-entire-campus-alternate-above.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 799504
+    },
+    {
+      "file": "screenshots/31-entire-campus-complete-boundary.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 748357
+    },
+    {
+      "file": "screenshots/29-stair-full-ascent-stall-1.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 197787
+    },
+    {
+      "file": "screenshots/30-shadow-low.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 225176
+    },
+    {
+      "file": "screenshots/30-shadow-high.png",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 225217
+    }
+  ],
+  "geometryConsistency": {
+    "count": 214,
+    "maxXZDeviation": 0.0000018005371096307954,
+    "Anderson": {
+      "id": "osm-way-162767852",
+      "name": "Fen Edebiyat Fakültesi (Anderson Hall)",
+      "maxXZDeviation": 9.460449241771585e-7,
+      "nominalHeight": 12,
+      "totalBoundingHeight": 15.25
+    }
+  },
+  "performance": [
+    {
+      "name": "01-spawn-native-ground",
+      "fps": 74.34573260484495,
+      "frames": 298,
+      "elapsedMs": 4008.2999999999993,
+      "medianFrameMs": 13.899999999999636,
+      "p95FrameMs": 16.600000000000364,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          142.68171981811525,
+          -12.569850111007739,
+          111.59584190368653
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1351
+    },
+    {
+      "name": "02-guney-meydan-mesh-ground",
+      "fps": 102.93309348923187,
+      "frames": 412,
+      "elapsedMs": 4002.600000000006,
+      "medianFrameMs": 8.400000000001455,
+      "p95FrameMs": 11.30000000000291,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          114.00000762939453,
+          -17.531163482666017,
+          79.00000762939453
+        ],
+        "rotation": [
+          0,
+          -1.3649621486907715,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": true,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1368
+    },
+    {
+      "name": "03-guney-meydan-native-ground",
+      "fps": 98.93816364772016,
+      "frames": 396,
+      "elapsedMs": 4002.5,
+      "medianFrameMs": 11.099999999998545,
+      "p95FrameMs": 11.30000000000291,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          114.00000762939453,
+          -17.531163482666017,
+          79.00000762939453
+        ],
+        "rotation": [
+          0,
+          -1.3649621486907715,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1368
+    },
+    {
+      "name": "05-anderson-hall-ground",
+      "fps": 70.6052592186018,
+      "frames": 283,
+      "elapsedMs": 4008.2000000000044,
+      "medianFrameMs": 13.900000000001455,
+      "p95FrameMs": 16.700000000004366,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          75.00093841552734,
+          -12.3807080078125,
+          49.00034713745117
+        ],
+        "rotation": [
+          0,
+          1.442473099109102,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": true,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1376
+    },
+    {
+      "name": "06-hamlin-washburn-mesh-ground",
+      "fps": 168.40897183204015,
+      "frames": 675,
+      "elapsedMs": 4008.0999999999985,
+      "medianFrameMs": 5.599999999998545,
+      "p95FrameMs": 8.39999999999418,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          197.8784637451172,
+          -13.611127166748046,
+          79.93041229248047
+        ],
+        "rotation": [
+          0,
+          -2.27422822559605,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": true,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1366
+    },
+    {
+      "name": "07-hamlin-washburn-native-ground",
+      "fps": 144.15629840603614,
+      "frames": 577,
+      "elapsedMs": 4002.5999999999985,
+      "medianFrameMs": 5.80000000000291,
+      "p95FrameMs": 8.400000000001455,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          197.8784637451172,
+          -13.611127166748046,
+          79.93041229248047
+        ],
+        "rotation": [
+          0,
+          -2.27422822559605,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1366
+    },
+    {
+      "name": "08-reconstruction-procedural-transition",
+      "fps": 87.37985270253402,
+      "frames": 350,
+      "elapsedMs": 4005.5,
+      "medianFrameMs": 11.10000000000582,
+      "p95FrameMs": 14,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          164.99998474121094,
+          -12.676707534790038,
+          140.0005645751953
+        ],
+        "rotation": [
+          0,
+          -0.5191461142465229,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "splat",
+        "state": "ready",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": true,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 794.1999999880791
+      },
+      "colliders": 1366
+    },
+    {
+      "name": "13-northwest-hill-vegetation",
+      "fps": 95.61852452877295,
+      "frames": 383,
+      "elapsedMs": 4005.5,
+      "medianFrameMs": 11.099999999991269,
+      "p95FrameMs": 13.799999999988358,
+      "over50ms": 0,
+      "camera": {
+        "position": [
+          -109.99909210205078,
+          15.860313148498536,
+          -50.00028610229492
+        ],
+        "rotation": [
+          0,
+          1.9890206563741257,
+          0
+        ],
+        "fov": 70
+      },
+      "reconstruction": {
+        "available": true,
+        "mode": "mesh",
+        "state": "idle",
+        "error": "",
+        "loadMs": 1034.7000000178814,
+        "splats": 524288,
+        "bytes": 8798369,
+        "splatVisible": false,
+        "transform": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          200.052,
+          -19.031,
+          80.545,
+          1
+        ],
+        "rawToAsset": {
+          "position": [
+            2.8990511485918375,
+            5.682162006623347,
+            2.915615237488865
+          ],
+          "rotation": [
+            0,
+            2.6627281907601756,
+            0
+          ],
+          "scale": [
+            0.856524110862381,
+            0.856524110862381,
+            0.856524110862381
+          ]
+        },
+        "meshVisible": false,
+        "meshLoadMs": 0
+      },
+      "colliders": 1355
+    }
+  ],
+  "graphicsPerformance": [
+    {
+      "name": "Anderson low",
+      "fps": 78.26284933690023,
+      "frames": 275,
+      "elapsedMs": 3513.7999999999993,
+      "p95FrameMs": 16.5,
+      "shadowMap": [
+        1024,
+        1024
+      ],
+      "shadows": false,
+      "canvas": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "Anderson medium",
+      "fps": 68.12804652090878,
+      "frames": 239,
+      "elapsedMs": 3508.0999999999985,
+      "p95FrameMs": 16.799999999999272,
+      "shadowMap": [
+        1024,
+        1024
+      ],
+      "shadows": true,
+      "canvas": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "name": "Anderson high",
+      "fps": 69.94604162503217,
+      "frames": 245,
+      "elapsedMs": 3502.699999999997,
+      "p95FrameMs": 16.700000000004366,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadows": true,
+      "canvas": [
+        2560,
+        1440
+      ]
+    }
+  ],
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "canvas": [
+      2560,
+      1440
+    ],
+    "devicePixelRatio": 1,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "hardwareConcurrency": 20,
+    "deviceMemory": 16
+  }
+}

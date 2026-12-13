@@ -1,0 +1,26 @@
+from pathlib import Path
+p=Path('frontend/src/world.ts');s=p.read_text();s=s.replace('import { NativeSplats, registration } from "./native-splats";', 'import { NativeSplats, registration } from "./native-splats";\nimport {EnvironmentMaterials,pathSurface} from "./environment-materials";\nimport {EnvironmentVegetation} from "./environment-vegetation";\nimport {qualitySettings,type Quality} from "./environment-lighting";')
+s=s.replace('  private safety?: T.Mesh;', '  readonly environment:EnvironmentMaterials;\n  readonly vegetation:EnvironmentVegetation;\n  private safety?: T.Mesh;')
+s=s.replace('    this.build();','    this.environment=new EnvironmentMaterials(data,renderer?.capabilities.getMaxAnisotropy()??8);\n    this.build();\n    this.vegetation=new EnvironmentVegetation(data);\n    this.group.add(this.vegetation.group);',1)
+s=s.replace('      ground.userData.reconstructionGround=true;', "      ground.userData.reconstructionGround=true;\n      ground.material=this.environment.surface('grass');\n      ground.castShadow=false;")
+s=s.replace('(ground.material as T.MeshStandardMaterial).map = texture;\n            (ground.material as T.Material).needsUpdate = true;', "this.native?.releaseRoot(ground);\n            ground.material=this.environment.surface('grass',texture);\n            this.native?.registerGround(ground);")
+s=s.replace('        pathMesh.userData.reconstructionGround=true;', '        pathMesh.userData.reconstructionGround=true;\n        pathMesh.material=this.environment.surface(pathSurface(path.type));\n        pathMesh.castShadow=false;')
+start=s.index('    const trunkMat =');end=s.index('      // Trunks are physical obstacles;',start)
+s=s[:start]+'    this.data.vegetation.forEach((v) => {\n'+s[end:]
+s=s.replace('        root.userData.assetId = a.id;', '        root.userData.assetId = a.id;\n        this.environment.apply(root,a.type);')
+s=s.replace('              root.traverse(o=>{if(o instanceof T.Mesh', "              this.environment.apply(root,'terrain');\n              root.traverse(o=>{if(o instanceof T.Mesh")
+s=s.replace('    const now = performance.now();', '    const now = performance.now();\n    this.vegetation.update(position,dt);',1)
+s=s.replace('        mats.forEach((m) => {', '        mats.forEach((m) => {\n          if(this.environment.owns(m))return;')
+s=s.replace('  reconstructionState() {', '  setQuality(q:Quality){const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}\n  environmentState(){return {materials:this.environment.snapshot(),vegetation:this.vegetation.snapshot()};}\n  reconstructionState() {')
+s=s.replace('    this.native?.dispose();','    this.native?.dispose();\n    this.vegetation.dispose();')
+s=s.replace('    this.group.removeFromParent();\n  }', '    this.group.removeFromParent();\n    this.environment.dispose();\n  }')
+p.write_text(s)
+p=Path('frontend/src/main.ts');s=p.read_text().replace('import { Sky } from "three/addons/objects/Sky.js";','import {EnvironmentLighting,type Quality} from "./environment-lighting";')
+start=s.index('  scene.add(new T.HemisphereLight(');end=s.index('  const physics =',start)
+s=s[:start]+"  const lighting=new EnvironmentLighting(renderer,scene);\n  const sun=lighting.sun;\n  let currentQuality:Quality='medium';\n"+s[end:]
+s=s.replace('    $("reconstruction-controls").hidden', '    world.setQuality(currentQuality);\n    $("reconstruction-controls").hidden',1)
+start=s.index('    const q = (e.target as HTMLSelectElement).value;',s.index('$<HTMLSelectElement>("quality").onchange'));end=s.index('  };',start)
+s=s[:start]+"    currentQuality=(e.target as HTMLSelectElement).value as Quality;\n    lighting.setQuality(currentQuality);\n    world.setQuality(currentQuality);\n"+s[end:]
+s=s.replace('    sun.position.copy(camera.position).add(new T.Vector3(-55, 100, -65));\n    sun.target.position.copy(camera.position);','    lighting.update(camera);')
+s=s.replace('        reconstruction: world.reconstructionState(),','        reconstruction: world.reconstructionState(),\n        environment:{...world.environmentState(),lighting:lighting.snapshot(),render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries}},')
+p.write_text(s)

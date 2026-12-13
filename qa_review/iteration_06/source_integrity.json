@@ -1,0 +1,36 @@
+{
+  "checked": 282,
+  "unchanged": 258,
+  "externalChangesObserved": [
+    "frontend/public/campus/campus.json",
+    "frontend/public/campus/metadata.json",
+    "frontend/public/campus/models/stairs/osm-way-162767834.glb",
+    "frontend/public/campus/models/stairs/osm-way-162767842.glb",
+    "frontend/public/campus/models/stairs/osm-way-162767847.glb",
+    "frontend/public/campus/models/stairs/osm-way-162852654.glb",
+    "frontend/public/campus/models/stairs/osm-way-162852665.glb",
+    "frontend/public/campus/models/stairs/osm-way-162852674.glb",
+    "frontend/public/campus/models/stairs/osm-way-162852684.glb",
+    "frontend/public/campus/models/stairs/osm-way-162852687.glb",
+    "frontend/public/campus/models/stairs/osm-way-167447110.glb",
+    "frontend/public/campus/models/stairs/osm-way-167447113.glb",
+    "frontend/public/campus/models/stairs/osm-way-167447114.glb",
+    "frontend/public/campus/models/stairs/osm-way-167449848.glb",
+    "frontend/public/campus/models/stairs/osm-way-167449852.glb",
+    "frontend/public/campus/models/stairs/osm-way-167449855.glb",
+    "frontend/public/campus/models/stairs/osm-way-167449858.glb",
+    "frontend/public/campus/models/stairs/osm-way-708770143.glb",
+    "frontend/public/campus/models/stairs/osm-way-710082946.glb",
+    "frontend/public/campus/models/stairs/osm-way-746783196.glb",
+    "frontend/public/campus/models/stairs/osm-way-746788632.glb",
+    "frontend/public/campus/models/stairs/osm-way-783830284.glb",
+    "frontend/public/campus/models/terrain/terrain.glb",
+    "frontend/public/campus/textures/landcover.png"
+  ],
+  "reconstructionSourcesUnchanged": [
+    "frontend/public/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s.glb",
+    "frontend/public/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider.glb",
+    "frontend/public/campus/splats/seg_TMsyf4WBJ9Q_385-500s/atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029.spz"
+  ],
+  "notes": "Published geography changed during the task, as expected from concurrent Claude work. This renderer never writes to public/campus, pipeline, or data. Paired screenshots use the immutable QA archive; live-campus regression hash checks passed during their final run."
+}

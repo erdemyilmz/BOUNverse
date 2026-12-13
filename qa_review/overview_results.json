@@ -1,0 +1,112 @@
+{
+  "tests": [],
+  "captures": [
+    {
+      "file": "screenshots/31-entire-campus-complete-boundary.png",
+      "description": "Complete South Campus overview with verified boundary coverage. Test camera at Y=300 m/FOV 120 degrees; fog unchanged; all assets resident for inspection only.",
+      "instrumented": true,
+      "snapshot": {
+        "position": {
+          "x": 15,
+          "y": 300,
+          "z": 85
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1706,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "mesh",
+          "state": "idle",
+          "error": "",
+          "loadMs": 868,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "meshVisible": true,
+          "meshLoadMs": 659.6999999880791
+        },
+        "camera": {
+          "position": [
+            15,
+            300.72,
+            85
+          ],
+          "rotation": [
+            -1.5707963267948966,
+            0,
+            0
+          ],
+          "fov": 120
+        },
+        "performance": {
+          "fps": 34.24798844640558,
+          "samples": 249
+        }
+      }
+    }
+  ],
+  "performance": [],
+  "notes": [],
+  "coverage": {
+    "assumedWorstCaseElevation": 28.3,
+    "points": 79,
+    "outside": 0,
+    "xBounds": [
+      -0.42995171440720015,
+      0.43168864499229936
+    ],
+    "yBounds": [
+      -0.7985138670946386,
+      0.7934189766786188
+    ],
+    "loaded": 244
+  }
+}

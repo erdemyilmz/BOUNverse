@@ -1,0 +1,2371 @@
+{
+  "phase": "presets",
+  "started": "2026-12-13T16:08:55.732Z",
+  "dataset": "Archived pre-change dataset for paired rendering evidence; source dataset is not modified.",
+  "captures": [],
+  "errors": [],
+  "failures": [],
+  "tests": [
+    {
+      "name": "QA-13: initial Balanced equals reselected Balanced shadow settings",
+      "pass": true,
+      "initial": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 1813.7000000178814,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 55,
+        "exposure": 1,
+        "ambientOcclusion": "material AO + localized footprint contact occlusion",
+        "fogDensity": 0.00095
+      },
+      "repeated": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 1813.7000000178814,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 55,
+        "exposure": 1,
+        "ambientOcclusion": "material AO + localized footprint contact occlusion",
+        "fogDensity": 0.00095
+      }
+    },
+    {
+      "name": "Tree replacements retain every supplied plant position and use multiple appearances",
+      "pass": true,
+      "plants": 1242,
+      "matches": true,
+      "appearanceCounts": [
+        512,
+        390,
+        111,
+        112,
+        0,
+        117
+      ]
+    },
+    {
+      "name": "low retains camera and physics: 03-guney-meydan-native-ground.png",
+      "pass": true,
+      "colliders": 1361
+    },
+    {
+      "name": "medium retains camera and physics: 03-guney-meydan-native-ground.png",
+      "pass": true,
+      "colliders": 1361
+    },
+    {
+      "name": "high retains camera and physics: 03-guney-meydan-native-ground.png",
+      "pass": true,
+      "colliders": 1361
+    },
+    {
+      "name": "low retains camera and physics: 05-anderson-hall-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "medium retains camera and physics: 05-anderson-hall-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "high retains camera and physics: 05-anderson-hall-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "low retains camera and physics: 07-hamlin-washburn-native-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "low retains native photographic reconstruction",
+      "pass": true
+    },
+    {
+      "name": "medium retains camera and physics: 07-hamlin-washburn-native-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "medium retains native photographic reconstruction",
+      "pass": true
+    },
+    {
+      "name": "high retains camera and physics: 07-hamlin-washburn-native-ground.png",
+      "pass": true,
+      "colliders": 1379
+    },
+    {
+      "name": "high retains native photographic reconstruction",
+      "pass": true
+    },
+    {
+      "name": "low retains camera and physics: 13-northwest-hill-vegetation.png",
+      "pass": true,
+      "colliders": 1356
+    },
+    {
+      "name": "medium retains camera and physics: 13-northwest-hill-vegetation.png",
+      "pass": true,
+      "colliders": 1356
+    },
+    {
+      "name": "high retains camera and physics: 13-northwest-hill-vegetation.png",
+      "pass": true,
+      "colliders": 1356
+    },
+    {
+      "name": "Environment maps/models and shaders load without errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "Rendered terrain and stair positions/indices match original GLB bytes",
+      "pass": true,
+      "checked": 19,
+      "matched": 19,
+      "geometry": [
+        {
+          "asset": "terrain",
+          "name": "terrain",
+          "position": 3899138500,
+          "index": 1381171633
+        },
+        {
+          "asset": "terrain",
+          "name": "sea",
+          "position": 1778840153,
+          "index": 997302221
+        },
+        {
+          "asset": "stairs-osm-way-162767834",
+          "name": "geometry_0",
+          "position": 2317304877,
+          "index": 783385285
+        },
+        {
+          "asset": "stairs-osm-way-162767842",
+          "name": "geometry_0",
+          "position": 2378081429,
+          "index": 2589407045
+        },
+        {
+          "asset": "stairs-osm-way-162767847",
+          "name": "geometry_0",
+          "position": 3125951949,
+          "index": 163188789
+        },
+        {
+          "asset": "stairs-osm-way-162852665",
+          "name": "geometry_0",
+          "position": 640157525,
+          "index": 1815752133
+        },
+        {
+          "asset": "stairs-osm-way-162852674",
+          "name": "geometry_0",
+          "position": 1302422185,
+          "index": 1265520069
+        },
+        {
+          "asset": "stairs-osm-way-162852687",
+          "name": "geometry_0",
+          "position": 3636876997,
+          "index": 499664197
+        },
+        {
+          "asset": "stairs-osm-way-167447113",
+          "name": "geometry_0",
+          "position": 3402084133,
+          "index": 204517829
+        },
+        {
+          "asset": "stairs-osm-way-167447114",
+          "name": "geometry_0",
+          "position": 3487874921,
+          "index": 2902641253
+        },
+        {
+          "asset": "stairs-osm-way-167449848",
+          "name": "geometry_0",
+          "position": 2251665033,
+          "index": 1151053125
+        },
+        {
+          "asset": "stairs-osm-way-167449852",
+          "name": "geometry_0",
+          "position": 3919531489,
+          "index": 4184650693
+        },
+        {
+          "asset": "stairs-osm-way-167449855",
+          "name": "geometry_0",
+          "position": 978726973,
+          "index": 3615139397
+        },
+        {
+          "asset": "stairs-osm-way-215083940",
+          "name": "geometry_0",
+          "position": 3195969133,
+          "index": 430027525
+        },
+        {
+          "asset": "stairs-osm-way-708770143",
+          "name": "geometry_0",
+          "position": 1910109229,
+          "index": 1815752133
+        },
+        {
+          "asset": "stairs-osm-way-746788632",
+          "name": "geometry_0",
+          "position": 906168733,
+          "index": 3084587525
+        },
+        {
+          "asset": "stairs-osm-way-746788641",
+          "name": "geometry_0",
+          "position": 2185511625,
+          "index": 2975315461
+        },
+        {
+          "asset": "stairs-osm-way-746783196",
+          "name": "geometry_0",
+          "position": 2407819693,
+          "index": 4065892869
+        },
+        {
+          "asset": "stairs-osm-way-783830284",
+          "name": "geometry_0",
+          "position": 3680246877,
+          "index": 924713413
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "quality": "low",
+      "name": "03-guney-meydan-native-ground.png",
+      "file": "presets/low-03-guney-meydan-native-ground.png",
+      "performance": {
+        "fps": 117.42367461150246,
+        "p95": 13.799999999999272,
+        "frames": 470,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1361,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 57.62861143722609,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 57.9305964441427,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": false
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 24,
+            "farDistance": 85,
+            "batches": 15,
+            "instancesByTier": [
+              0,
+              22,
+              1234
+            ]
+          },
+          "lighting": {
+            "quality": "low",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": false,
+            "shadowMap": [
+              1024,
+              1024
+            ],
+            "shadowRadius": 40,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 984,
+            "triangles": 309050,
+            "textures": 33,
+            "geometries": 2177
+          }
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 118.81658679551676,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "medium",
+      "name": "03-guney-meydan-native-ground.png",
+      "file": "presets/medium-03-guney-meydan-native-ground.png",
+      "performance": {
+        "fps": 108.35372247465926,
+        "p95": 14,
+        "frames": 434,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1361,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 57.62861143722609,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 57.9305964441427,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 15,
+            "instancesByTier": [
+              0,
+              76,
+              1196
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 55,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 984,
+            "triangles": 893322,
+            "textures": 35,
+            "geometries": 2177
+          }
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 108.33453705041165,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "high",
+      "name": "03-guney-meydan-native-ground.png",
+      "file": "presets/high-03-guney-meydan-native-ground.png",
+      "performance": {
+        "fps": 103.39844528602745,
+        "p95": 14.10000000000582,
+        "frames": 415,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1361,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 57.62861143722609,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 57.9305964441427,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 65,
+            "farDistance": 190,
+            "batches": 21,
+            "instancesByTier": [
+              3,
+              221,
+              1118
+            ]
+          },
+          "lighting": {
+            "quality": "high",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              4096,
+              4096
+            ],
+            "shadowRadius": 85,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 990,
+            "triangles": 2516922,
+            "textures": 35,
+            "geometries": 2186
+          }
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 103.84934921074485,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "low",
+      "name": "05-anderson-hall-ground.png",
+      "file": "presets/low-05-anderson-hall-ground.png",
+      "performance": {
+        "fps": 55.311939406019555,
+        "p95": 25,
+        "frames": 222,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 75.00093841552734,
+          "y": -13.1007080078125,
+          "z": 49.00034713745117
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 99.03086443905708,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 99.03375711104775,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": false
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 24,
+            "farDistance": 85,
+            "batches": 15,
+            "instancesByTier": [
+              0,
+              34,
+              1223
+            ]
+          },
+          "lighting": {
+            "quality": "low",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": false,
+            "shadowMap": [
+              1024,
+              1024
+            ],
+            "shadowRadius": 40,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 2101,
+            "triangles": 440656,
+            "textures": 33,
+            "geometries": 3858
+          }
+        },
+        "camera": {
+          "position": [
+            75.00093841552734,
+            -12.3807080078125,
+            49.00034713745117
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 56.13667408918241,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "medium",
+      "name": "05-anderson-hall-ground.png",
+      "file": "presets/medium-05-anderson-hall-ground.png",
+      "performance": {
+        "fps": 64.32471515121293,
+        "p95": 19.599999999998545,
+        "frames": 258,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 75.00093841552734,
+          "y": -13.1007080078125,
+          "z": 49.00034713745117
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 99.03086443905708,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 99.03375711104775,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 17,
+            "instancesByTier": [
+              2,
+              86,
+              1191
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 55,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 2103,
+            "triangles": 1042264,
+            "textures": 35,
+            "geometries": 3858
+          }
+        },
+        "camera": {
+          "position": [
+            75.00093841552734,
+            -12.3807080078125,
+            49.00034713745117
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 64.2123287671233,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "high",
+      "name": "05-anderson-hall-ground.png",
+      "file": "presets/high-05-anderson-hall-ground.png",
+      "performance": {
+        "fps": 59.92060519811257,
+        "p95": 24.900000000001455,
+        "frames": 240,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 75.00093841552734,
+          "y": -13.1007080078125,
+          "z": 49.00034713745117
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 99.03086443905708,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 99.03375711104775,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "meshVisible": true,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 65,
+            "farDistance": 190,
+            "batches": 25,
+            "instancesByTier": [
+              15,
+              294,
+              1083
+            ]
+          },
+          "lighting": {
+            "quality": "high",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              4096,
+              4096
+            ],
+            "shadowRadius": 85,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 2111,
+            "triangles": 3494256,
+            "textures": 35,
+            "geometries": 3858
+          }
+        },
+        "camera": {
+          "position": [
+            75.00093841552734,
+            -12.3807080078125,
+            49.00034713745117
+          ],
+          "rotation": [
+            0,
+            1.442473099109102,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 59.802651250872124,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "low",
+      "name": "07-hamlin-washburn-native-ground.png",
+      "file": "presets/low-07-hamlin-washburn-native-ground.png",
+      "performance": {
+        "fps": 209.22800359532624,
+        "p95": 8.39999999999418,
+        "frames": 838,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 1,
+            "target": 1,
+            "viewDistance": 0.002121507111246137,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 0.33397878184880064,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": false
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 24,
+            "farDistance": 85,
+            "batches": 5,
+            "instancesByTier": [
+              0,
+              0,
+              1242
+            ]
+          },
+          "lighting": {
+            "quality": "low",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": false,
+            "shadowMap": [
+              1024,
+              1024
+            ],
+            "shadowRadius": 40,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 360,
+            "triangles": 885440,
+            "textures": 42,
+            "geometries": 3964
+          }
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 208.1021087680347,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "medium",
+      "name": "07-hamlin-washburn-native-ground.png",
+      "file": "presets/medium-07-hamlin-washburn-native-ground.png",
+      "performance": {
+        "fps": 199.63022186687945,
+        "p95": 8.39999999999418,
+        "frames": 799,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 1,
+            "target": 1,
+            "viewDistance": 0.002121507111246137,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 0.33397878184880064,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 11,
+            "instancesByTier": [
+              0,
+              7,
+              1237
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 55,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 366,
+            "triangles": 960618,
+            "textures": 44,
+            "geometries": 3964
+          }
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 205.71898786257933,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "high",
+      "name": "07-hamlin-washburn-native-ground.png",
+      "file": "presets/high-07-hamlin-washburn-native-ground.png",
+      "performance": {
+        "fps": 207.6202373516552,
+        "p95": 8.30000000000291,
+        "frames": 831,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1379,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "ready",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": true,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 1,
+            "target": 1,
+            "viewDistance": 0.002121507111246137,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 0.33397878184880064,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 2667.699999988079
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 65,
+            "farDistance": 190,
+            "batches": 15,
+            "instancesByTier": [
+              0,
+              90,
+              1206
+            ]
+          },
+          "lighting": {
+            "quality": "high",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              4096,
+              4096
+            ],
+            "shadowRadius": 85,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 370,
+            "triangles": 1864592,
+            "textures": 44,
+            "geometries": 3964
+          }
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 210.95562899936627,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "low",
+      "name": "13-northwest-hill-vegetation.png",
+      "file": "presets/low-13-northwest-hill-vegetation.png",
+      "performance": {
+        "fps": 96.35734382391746,
+        "p95": 16.59999999999127,
+        "frames": 387,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": -109.99909210205078,
+          "y": 15.140313148498535,
+          "z": -50.00028610229492
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1356,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 306.69804289924963,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 307.9270449970359,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 0
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": false
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 24,
+            "farDistance": 85,
+            "batches": 25,
+            "instancesByTier": [
+              30,
+              173,
+              1079
+            ]
+          },
+          "lighting": {
+            "quality": "low",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": false,
+            "shadowMap": [
+              1024,
+              1024
+            ],
+            "shadowRadius": 40,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 1137,
+            "triangles": 2403742,
+            "textures": 36,
+            "geometries": 3956
+          }
+        },
+        "camera": {
+          "position": [
+            -109.99909210205078,
+            15.860313148498536,
+            -50.00028610229492
+          ],
+          "rotation": [
+            0,
+            1.9890206563741257,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 94.24774590807729,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "medium",
+      "name": "13-northwest-hill-vegetation.png",
+      "file": "presets/medium-13-northwest-hill-vegetation.png",
+      "performance": {
+        "fps": 98.48163753770953,
+        "p95": 14,
+        "frames": 395,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": -109.99909210205078,
+          "y": 15.140313148498535,
+          "z": -50.00028610229492
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1356,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 306.69804289924963,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 307.9270449970359,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 0
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 25,
+            "instancesByTier": [
+              79,
+              301,
+              997
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 55,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 1137,
+            "triangles": 4526450,
+            "textures": 38,
+            "geometries": 3956
+          }
+        },
+        "camera": {
+          "position": [
+            -109.99909210205078,
+            15.860313148498536,
+            -50.00028610229492
+          ],
+          "rotation": [
+            0,
+            1.9890206563741257,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 97.12509712509703,
+          "samples": 300
+        }
+      }
+    },
+    {
+      "quality": "high",
+      "name": "13-northwest-hill-vegetation.png",
+      "file": "presets/high-13-northwest-hill-vegetation.png",
+      "performance": {
+        "fps": 88.50881348325825,
+        "p95": 16.70000000001164,
+        "frames": 355,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": -109.99909210205078,
+          "y": 15.140313148498535,
+          "z": -50.00028610229492
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1356,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.07,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "splat",
+          "state": "idle",
+          "error": "",
+          "loadMs": 914.8999999761581,
+          "splats": 524288,
+          "bytes": 8798369,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 306.69804289924963,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 307.9270449970359,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 524288,
+            "clipped": 112571,
+            "outliers": 1152,
+            "retained": 410565
+          },
+          "groundMaskEnabled": true,
+          "groundCells": 1438,
+          "cleanFallbackVisible": false,
+          "damagedMeshVisible": false,
+          "meshVisible": false,
+          "meshLoadMs": 0
+        },
+        "environment": {
+          "materials": {
+            "textures": 17,
+            "materials": 4,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2730.600000023842,
+            "plants": 1242,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "nearDistance": 65,
+            "farDistance": 190,
+            "batches": 25,
+            "instancesByTier": [
+              155,
+              597,
+              728
+            ]
+          },
+          "lighting": {
+            "quality": "high",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 1813.7000000178814,
+            "shadows": true,
+            "shadowMap": [
+              4096,
+              4096
+            ],
+            "shadowRadius": 85,
+            "exposure": 1,
+            "ambientOcclusion": "material AO + localized footprint contact occlusion",
+            "fogDensity": 0.00095
+          },
+          "render": {
+            "calls": 1137,
+            "triangles": 8901876,
+            "textures": 38,
+            "geometries": 3956
+          }
+        },
+        "camera": {
+          "position": [
+            -109.99909210205078,
+            15.860313148498536,
+            -50.00028610229492
+          ],
+          "rotation": [
+            0,
+            1.9890206563741257,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 86.82314126125075,
+          "samples": 300
+        }
+      }
+    }
+  ]
+}
