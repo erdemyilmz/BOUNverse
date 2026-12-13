@@ -538,6 +538,10 @@ dialog {
   max-height: 90vh;
   overflow-y: auto;
 }
+#developer-tools label:has(#developer-building) { display: block; }
+#developer-building { width: 100%; min-width: 0; max-width: 100%; margin-top: 8px; }
+#developer-teleport { width: 100%; }
+#developer-position { display: block; margin: 12px 0; font: 11px/1.7 monospace; overflow-wrap: anywhere; }
 @media (max-width: 700px) {
   #credits {
     right: 20px;

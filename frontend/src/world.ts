@@ -7,6 +7,8 @@ import { NativeSplats, registration } from "./native-splats";
 import {EnvironmentMaterials,pathSurface} from "./environment-materials";
 import {EnvironmentVegetation} from "./environment-vegetation";
 import {qualitySettings,type Quality} from "./environment-lighting";
+import {PedestrianInfrastructure,type CollisionRecord,type CollisionKind} from "./infrastructure";
+import {isWaterMesh} from "./pedestrian-geometry";
 
 // Adapters own scene resources and physics. Future splat/zone renderers implement this interface.
 export interface WorldRenderer {
@@ -20,6 +22,8 @@ export class CampusWorld implements WorldRenderer {
   ready = true;
   respawnBelow: number;
   native?: NativeSplats;
+  readonly infrastructure:PedestrianInfrastructure;
+  readonly collisionRecords:CollisionRecord[]=[];
   readonly environment:EnvironmentMaterials;
   readonly vegetation:EnvironmentVegetation;
   private safety?: T.Mesh;
@@ -63,7 +67,10 @@ export class CampusWorld implements WorldRenderer {
     });
     scene.add(this.group);
     this.environment=new EnvironmentMaterials(data,renderer?.capabilities.getMaxAnisotropy()??8);
+    this.infrastructure=new PedestrianInfrastructure(data,physics,this.environment);
+    this.group.add(this.infrastructure.group);
     this.build();
+    if(!data.terrain.modelUrl)this.infrastructure.activate(undefined,undefined,(x,z)=>this.height(x,z));
     this.vegetation=new EnvironmentVegetation(data);
     this.group.add(this.vegetation.group);
     if (renderer) this.native = new NativeSplats(data, scene, renderer, warn);
@@ -99,10 +106,10 @@ export class CampusWorld implements WorldRenderer {
     this.group.add(mesh);
     return mesh;
   }
-  private collide(root: T.Object3D, list = this.colliders) {
+  private collide(root: T.Object3D, list = this.colliders,kind:CollisionKind='walkable',id='terrain') {
     root.updateWorldMatrix(true, true);
     root.traverse((o) => {
-      if (!(o instanceof T.Mesh)) return;
+      if (!(o instanceof T.Mesh)||isWaterMesh(o)) return;
       const g = o.geometry.clone().applyMatrix4(o.matrixWorld);
       const p = g.getAttribute("position");
       const indices =
@@ -114,6 +121,7 @@ export class CampusWorld implements WorldRenderer {
         ),
       );
       list.push(c);
+      this.collisionRecords.push({collider:c,kind,id});
       g.dispose();
     });
   }
@@ -124,8 +132,9 @@ export class CampusWorld implements WorldRenderer {
       signal: AbortSignal.timeout(12000),
     });
     if (!response.ok) throw new Error(`Missing asset: ${url}`);
+    const bytes=await response.arrayBuffer();
     const result = await this.loader.parseAsync(
-      await response.arrayBuffer(),
+      bytes,
       new URL(".", new URL(path, location.href)).href,
     );
     result.scene.traverse((o) => {
@@ -134,6 +143,7 @@ export class CampusWorld implements WorldRenderer {
         o.receiveShadow = true;
       }
     });
+    if(url===this.data.terrain.modelUrl)result.scene.userData.sha256=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(n=>n.toString(16).padStart(2,'0')).join('');
     return result.scene;
   }
   private stream(
@@ -220,7 +230,7 @@ export class CampusWorld implements WorldRenderer {
       const base = Math.min(...b.footprint.map((p) => this.height(...p)));
       const building = this.mesh(g, [0xd7cbb5, 0xd4bca1, 0xded8c9][i % 3]);
       building.position.y = base;
-      this.collide(building);
+      this.collide(building,this.colliders,'building',b.id);
       const box = new T.Box3().setFromObject(building),
         size = box.getSize(new T.Vector3()),
         center = box.getCenter(new T.Vector3());
@@ -241,6 +251,7 @@ export class CampusWorld implements WorldRenderer {
         }
     });
     this.data.paths.forEach((path) => {
+      if(path.type==='steps'&&this.data.assets.some(a=>a.id==='stairs-'+path.id))return;
       for (let n = 1; n < path.points.length; n++) {
         const a = new T.Vector3(...path.points[n - 1]),
           b = new T.Vector3(...path.points[n]);
@@ -289,6 +300,7 @@ export class CampusWorld implements WorldRenderer {
         const start = performance.now();
         const root = await this.glb(a.url);
         root.userData.assetId = a.id;
+        root.userData.assetType = a.type;
         this.environment.apply(root,a.type);
         root.userData.loadMs = performance.now() - start;
         root.position.set(...a.position);
@@ -353,7 +365,16 @@ export class CampusWorld implements WorldRenderer {
             }
             item.root = root;
             this.group.add(root);
-            this.collide(root.userData.collider ?? root, item.colliders);
+            if(terrain){
+              this.infrastructure.activate(root,root.userData.sha256);
+              root.updateWorldMatrix(true,true);
+              root.traverse(o=>{if(o instanceof T.Mesh&&!isWaterMesh(o)){const old=o.geometry,cut=this.infrastructure.cutTerrain(old,o.matrixWorld);if(cut!==old){o.geometry=cut;old.dispose();}}});
+              for(const old of this.streamed)if(old.root&&this.infrastructure.replacesAsset(old.root.userData.assetId)){old.colliders.forEach(c=>this.physics.removeCollider(c,true));old.colliders=[];}
+              this.native?.registerGround(this.infrastructure.group);
+            }
+            const id=root.userData.assetId??'terrain',kind:CollisionKind=(root.userData.assetType==='building'||root.userData.assetType==='reconstruction')?'building':root.userData.assetType==='stairs'?'staircase':'walkable';
+            if(!this.infrastructure.replacesAsset(id))this.collide(root.userData.collider??root,item.colliders,kind,id);
+            if(kind==='staircase'){root.traverse(o=>{if(o instanceof T.Mesh)o.userData.reconstructionGround=true;});this.native?.registerGround(root);}
             if (terrain) {
               this.environment.apply(root,'terrain');
               root.traverse(o=>{if(o instanceof T.Mesh&&o.name!=='sea')o.userData.reconstructionGround=true;});
@@ -413,6 +434,7 @@ export class CampusWorld implements WorldRenderer {
           : [],
       ),
       dt,
+      this.streamed.flatMap(item=>item.root&&this.data.representations?.some(r=>r.splatAssetId===registration.assetId&&r.assetIds.includes(item.root!.userData.assetId))?[item.root]:[]),
     );
     if (this.water)
       (this.water.material as T.MeshStandardMaterial).color.setHSL(
@@ -439,6 +461,8 @@ export class CampusWorld implements WorldRenderer {
       }
     });
   }
+  guardMovement(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){return this.infrastructure.guard(from,move);}
+  collisionDebugRecords(){return [...this.collisionRecords,...this.infrastructure.records].filter(r=>r.collider.isValid());}
   setQuality(q:Quality){const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
   environmentState(){return {materials:this.environment.snapshot(),vegetation:this.vegetation.snapshot()};}
   reconstructionState() {
@@ -454,6 +478,7 @@ export class CampusWorld implements WorldRenderer {
   dispose() {
     this.active = false;
     this.native?.dispose();
+    this.infrastructure.dispose();
     this.vegetation.dispose();
     this.colliders.forEach((c) => this.physics.removeCollider(c, true));
     this.streamed.forEach((i) =>

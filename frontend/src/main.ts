@@ -7,6 +7,9 @@ import { demo } from "./fixtures/demo";
 import { fetchCampus } from "./data";
 import type { Campus } from "./types";
 import { registration } from "./native-splats";
+import {CollisionDebug,type PlayerContact} from "./collision-debug";
+import {buildingDestination,WireframeInspection} from './developer-inspection';
+import type {RepresentationMode} from './representation-policy';
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
@@ -25,10 +28,15 @@ const $ = <T extends HTMLElement = HTMLElement>(id: string) =>
 const canvas = $<HTMLCanvasElement>("world"),
   welcome = $("welcome"),
   dialog = $<HTMLDialogElement>("settings");
+const developerMode=import.meta.env.DEV&&new URLSearchParams(location.search).has('dev');
+dialog.insertAdjacentHTML('beforeend',`<section id="developer-tools" hidden><h3>Developer inspection</h3><label class="check">Collision surfaces and contacts (F8)<input id="developer-collisions" type="checkbox"/></label><label class="check">Mesh wireframe<input id="developer-wireframe" type="checkbox"/></label><label class="check">Fly · Space up / C down<input id="developer-fly" type="checkbox"/></label><label>Registered building<select id="developer-building"></select></label><button id="developer-teleport">Visit exterior pedestrian path ↗</button><output id="developer-position"></output><p class="settings-help">Exiting fly restores your last walking position. Teleports use mapped exterior paths.</p></section>`);
+$("developer-tools").hidden=!developerMode;
+$("developer-tools").appendChild($("debug").parentElement!);
 dialog.insertAdjacentHTML(
   "beforeend",
-  `<section id="reconstruction-controls" hidden><h3>Hamlin–Washburn reconstruction</h3><label>Visual representation<select id="reconstruction-mode"><option value="splat">Original Gaussian Splat</option><option value="mesh">Textured mesh</option></select></label><button id="visit-passage">Visit Hamlin–Washburn passage ↗</button><label class="check">Hold camera for comparison<input id="hold-comparison" type="checkbox"/></label><p class="settings-help">The same separate collider stays active in both modes. Moving releases the camera hold.</p></section>`,
+  `<section id="reconstruction-controls" hidden><h3>Hamlin–Washburn representation</h3><label>Visual representation<select id="reconstruction-mode"><option value="architecture">Architectural mesh · normal</option><option value="splat">Original Gaussian Splat · comparison</option><option value="hybrid">Validated hybrid</option><option value="mesh">Legacy captured mesh · comparison</option></select></label><button id="visit-passage">Visit Hamlin–Washburn passage ↗</button><label class="check">Hold camera for comparison<input id="hold-comparison" type="checkbox"/></label><p id="representation-help" class="settings-help">Clean geometry remains until standalone architectural models are validated. All modes share independent collision geometry.</p></section>`,
 );
+$("developer-tools").appendChild($("reconstruction-controls"));
 let noticeTimer: number;
 function notify(message: string) {
   $("notice").textContent = message;
@@ -97,12 +105,16 @@ async function start() {
     started = false,
     jumpBuffer = 0;
   let comparisonHeld = false;
+  let fly=false;
+  const walkingAnchor={position:new T.Vector3(),yaw:0,pitch:0};
+  const wireframe=new WireframeInspection();
   const frameTimes: number[] = [];
   const keys = new Set<string>(),
     horizontal = new T.Vector3(),
     current = new T.Vector3(),
     previous = new T.Vector3();
   function respawn() {
+    fly=false;$<HTMLInputElement>('developer-fly').checked=false;
     comparisonHeld = false;
     $<HTMLInputElement>("hold-comparison").checked = false;
     body.setTranslation(
@@ -133,8 +145,11 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
+    $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
     $("reconstruction-controls").hidden = !world.native?.available;
     $("reconstruction-panel").hidden = !world.native?.available;
+    $("reconstruction-panel").hidden = !developerMode||!world.native?.available;
+    const destinations=$<HTMLSelectElement>('developer-building');destinations.replaceChildren(...campus.buildings.filter(b=>b.name).sort((a,b)=>a.name.localeCompare(b.name)).map(b=>new Option(`${b.name} · ${b.id}`,b.id)));
     respawn();
     $("source").textContent = isDemo
       ? "SYNTHETIC CAMPUS"
@@ -168,6 +183,15 @@ async function start() {
       : "Explore the connected campus environment.<br>Walk the paths. Find your own way.";
   }
   install(campus, isDemo);
+  const collisionDebug=new CollisionDebug(scene,physics,()=>world);
+  const playerContacts:PlayerContact[]=[];
+  function placePlayer(p:T.Vector3){comparisonHeld=false;horizontal.set(0,0,0);velocityY=0;jumpBuffer=0;accumulator=0;body.setTranslation(p,true);body.setNextKinematicTranslation(p);current.copy(p);previous.copy(p);grounded=false;}
+  function setFly(value:boolean){if(!developerMode)return false;if(value&&!fly){walkingAnchor.position.copy(current);walkingAnchor.yaw=yaw;walkingAnchor.pitch=pitch;}if(!value&&fly){placePlayer(walkingAnchor.position);yaw=walkingAnchor.yaw;pitch=walkingAnchor.pitch;}fly=value;$<HTMLInputElement>('developer-fly').checked=value;return value;}
+  function teleportBuilding(id:string){if(!developerMode)return false;const p=buildingDestination(campus,id,(x,z)=>world.infrastructure.supportHeight(x,z),(x,z)=>world.infrastructure.allows(x,z));if(!p){notify('No verified exterior destination is available for this building.');return false;}if(fly)setFly(false);placePlayer(new T.Vector3(p[0],p[1]+.9,p[2]));notify('Moved to the building’s mapped exterior pedestrian path.');return true;}
+  $<HTMLInputElement>('developer-collisions').onchange=e=>collisionDebug.set((e.target as HTMLInputElement).checked);
+  $<HTMLInputElement>('developer-wireframe').onchange=e=>wireframe.set((e.target as HTMLInputElement).checked,world.group);
+  $<HTMLInputElement>('developer-fly').onchange=e=>setFly((e.target as HTMLInputElement).checked);
+  $('developer-teleport').onclick=()=>teleportBuilding($<HTMLSelectElement>('developer-building').value);
   function holdComparison(held: boolean) {
     comparisonHeld = held;
     previous.copy(current);
@@ -195,7 +219,7 @@ async function start() {
   };
   $<HTMLSelectElement>("reconstruction-mode").onchange = (e) =>
     world.native?.setMode(
-      (e.target as HTMLSelectElement).value as "mesh" | "splat",
+      (e.target as HTMLSelectElement).value as RepresentationMode,
     );
   $<HTMLInputElement>("hold-comparison").onchange = (e) =>
     holdComparison((e.target as HTMLInputElement).checked);
@@ -282,6 +306,7 @@ async function start() {
     keys.add(e.code);
     if (e.code === "Space" && !e.repeat) jumpBuffer = 0.15;
     if (e.code === "KeyR") respawn();
+    if(developerMode&&e.code==='F8'&&!e.repeat){collisionDebug.set(!collisionDebug.enabled);$<HTMLInputElement>('developer-collisions').checked=collisionDebug.enabled;}
     if (e.code === "KeyF" && !e.repeat) {
       showFps = !showFps;
       $<HTMLInputElement>("show-fps").checked = showFps;
@@ -333,9 +358,12 @@ async function start() {
   const minimap = $<HTMLCanvasElement>("minimap"),
     ctx = minimap.getContext("2d")!;
   function map() {
+    const rect=minimap.getBoundingClientRect(),ratio=Math.min(devicePixelRatio,2);
+    const desiredW=Math.round(rect.width*ratio),desiredH=Math.round(rect.height*ratio);
+    if(minimap.width!==desiredW||minimap.height!==desiredH){minimap.width=desiredW;minimap.height=desiredH;}
     const w = minimap.width,
       h = minimap.height,
-      scale = 0.72;
+      scale = 0.72*Math.min(devicePixelRatio,2);
     const mx = (x: number) => w / 2 + (x - current.x) * scale,
       mz = (z: number) => h / 2 + (z - current.z) * scale;
     ctx.fillStyle = "#e5e5d7";
@@ -363,6 +391,7 @@ async function start() {
       ctx.lineWidth = p.width * scale;
       ctx.stroke();
     });
+    (campus.areas??[]).filter(a=>a.enabled!==false).forEach(a=>{ctx.beginPath();a.polygon.forEach((p,i)=>i?ctx.lineTo(mx(p[0]),mz(p[1])):ctx.moveTo(mx(p[0]),mz(p[1])));ctx.closePath();ctx.fillStyle=a.kind==='court'?'#74968a':'#b4ada0';ctx.fill();});
     campus.buildings.forEach((b) => {
       ctx.beginPath();
       b.footprint.forEach(([x, z], i) =>
@@ -431,6 +460,7 @@ async function start() {
         continue;
       }
       const active = locked() && !document.hidden;
+      if(fly){const direction=new T.Vector3(Number(keys.has('KeyD'))-Number(keys.has('KeyA')),0,Number(keys.has('KeyS'))-Number(keys.has('KeyW')));direction.applyEuler(new T.Euler(pitch,yaw,0,'YXZ'));direction.y+=Number(keys.has('Space'))-Number(keys.has('KeyC'));if(direction.lengthSq())direction.normalize();direction.multiplyScalar(active?(keys.has('ShiftLeft')?24:12)/60:0);const p=body.translation();body.setNextKinematicTranslation({x:p.x+direction.x,y:p.y+direction.y,z:p.z+direction.z});physics.step();current.copy(body.translation());grounded=false;velocityY=0;collisionDebug.setContacts([]);accumulator-=1/60;continue;}
       const forward =
           Number(keys.has("KeyW") || keys.has("ArrowUp")) -
           Number(keys.has("KeyS") || keys.has("ArrowDown")),
@@ -460,18 +490,21 @@ async function start() {
         y: velocityY / 60,
         z: horizontal.z / 60,
       });
-      const move = controller.computedMovement(),
+      const move = world.guardMovement(body.translation(),controller.computedMovement()),
         p = body.translation();
       body.setNextKinematicTranslation({
         x: p.x + move.x,
         y: p.y + move.y,
         z: p.z + move.z,
       });
+      playerContacts.length=0;
+      for(let i=0;i<controller.numComputedCollisions();i++){const c=controller.computedCollision(i);if(c)playerContacts.push({point:{...c.witness1},normal:{...c.normal1},collider:c.collider?.handle??-1});}
+      collisionDebug.setContacts(playerContacts);
       grounded = controller.computedGrounded();
       if (grounded && velocityY < 0) velocityY = 0;
       physics.step();
       current.copy(body.translation());
-      if (current.y < world.respawnBelow) respawn();
+      if (current.y < world.respawnBelow||!world.infrastructure.allows(current.x,current.z)) respawn();
       accumulator -= 1 / 60;
     }
     camera.position.copy(previous).lerp(current, accumulator * 60);
@@ -479,6 +512,8 @@ async function start() {
     camera.rotation.set(pitch, yaw, 0);
     lighting.update(camera);
     world.update(current, dt);
+    wireframe.update(world.group);
+    collisionDebug.update(current,dt);
     renderer.render(scene, camera);
     elapsed += realDt;
     frames++;
@@ -489,6 +524,9 @@ async function start() {
         ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
         : "";
       map();
+      $('developer-position').textContent=`X ${current.x.toFixed(2)} · Z ${current.z.toFixed(2)} · feet Y ${(current.y-.85).toFixed(2)} m · elevation ${(campus.origin.elevation+current.y-.85).toFixed(2)} m${fly?' · FLY':''}`;
+      const representation=world.native?.snapshot().representation;
+      $<HTMLOptionElement>('reconstruction-mode').querySelector<HTMLOptionElement>('option[value="hybrid"]')!.disabled=!representation?.hybridReady;
       $("coordinates").textContent = debug
         ? `E ${current.x.toFixed(1)} · Y ${(current.y - 0.9).toFixed(1)} · S ${current.z.toFixed(1)} · ${grounded ? "GROUNDED" : "AIRBORNE"}`
         : "LOCAL COORDINATES · METERS";
@@ -517,6 +555,10 @@ async function start() {
         spawn: { ...campus.spawn },
         respawnBelow: world.respawnBelow,
         reconstruction: world.reconstructionState(),
+        infrastructure:world.infrastructure.snapshot(),
+        collisionDebug:collisionDebug.snapshot(),
+        navigation:{inside:world.infrastructure.allows(current.x,current.z)},
+        developer:{enabled:developerMode,fly,wireframe:wireframe.enabled,buildingDestinations:campus.buildings.length},
         environment:{...world.environmentState(),lighting:lighting.snapshot(),render:{calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries}},
         camera: {
           position: camera.position.toArray(),
@@ -532,13 +574,17 @@ async function start() {
       respawn,
       visitPassage,
       holdComparison,
-      setReconstructionMode: (mode: "mesh" | "splat") => {
+      setReconstructionMode: (mode: RepresentationMode) => {
         world.native?.setMode(mode);
         $<HTMLSelectElement>("reconstruction-mode").value = mode;
       },
       resetPerformance: () => {
         frameTimes.length = 0;
       },
+      setCollisionDebug:(enabled:boolean)=>developerMode?collisionDebug.set(enabled):false,
+      setFly,
+      setWireframe:(enabled:boolean)=>developerMode?wireframe.set(enabled,world.group):false,
+      teleportBuilding,
       setReconstructionOverrides:(options:{filtersEnabled?:boolean;groundMaskEnabled?:boolean})=>world.native?.setOverrides(options),
     },
   });

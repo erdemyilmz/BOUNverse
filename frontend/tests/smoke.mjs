@@ -41,7 +41,7 @@ async function move(key, ms) {
   await page.waitForTimeout(180);
 }
 try {
-  await page.goto("http://127.0.0.1:5173");
+  await page.goto("http://127.0.0.1:5173/?dev=1");
   await page.waitForFunction(() => window.bounverse, { timeout: 60000 });
   await page.waitForTimeout(800);
   await page.waitForFunction(()=>{const e=window.bounverse.getState().environment;return !e||(e.materials.pending===0&&e.lighting.hdrReady&&e.vegetation.ready);});
