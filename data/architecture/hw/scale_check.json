@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-13",
+ "method": "facade orthophotos of the passage faces sampled 10-12 m past the runtime footprint corners; facade ends read on the images",
+ "hamlin_passage": {
+  "runtime_length_m": 35.85,
+  "reconstruction_span_m": [
+   7.0,
+   36.2
+  ],
+  "ratio": 1.228,
+  "images": [
+   "data/architecture/ortho_ext/hamlin_pass_ext_w00.jpg"
+  ]
+ },
+ "washburn_passage": {
+  "runtime_length_m": 20.56,
+  "reconstruction_span_from_SE_m": [
+   -4.0,
+   12.8
+  ],
+  "ratio": 1.224,
+  "images": [
+   "data/architecture/ortho_ext/wash_pass_ext_w02.jpg"
+  ]
+ },
+ "camera_height_m": {
+  "georef": 1.135,
+  "scaled": 1.39
+ },
+ "sparse_points_vs_footprints": "court-side wall lines of both buildings lie 6-8 m inside the runtime footprints in the georeferenced point cloud (consistent with the 0.816 along-axis scale)",
+ "passage_gap": {
+  "runtime_m": 9.09,
+  "reconstruction_units": 10.61,
+  "note": "the georeference scale was set from this gap (0.857); building lengths suggest 1.05. Both cannot hold for an isotropic reconstruction: either the mapped gap is about 2 m too narrow, or the mapped building lengths are too long. The models keep the mapped footprints and gap as instructed."
+ },
+ "decision": "models built on the runtime footprints; measured facade layouts scaled by 1.226"
+}

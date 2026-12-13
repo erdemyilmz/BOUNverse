@@ -1,0 +1,829 @@
+{
+  "registryId": "BSC-050",
+  "runtimeId": "osm-way-162767852",
+  "name": "Anderson Hall",
+  "generated_at": "2026-12-13T18:18:00+00:00",
+  "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; the upper two storeys of the east facade textured with the rectified frame; lower storeys (hidden by trees in every frame) and the other facades use an inferred texture in the observed style; relief as geometry",
+  "position": [
+    43.458,
+    -9.896,
+    46.773
+  ],
+  "footprint": {
+    "source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+    "status": "official",
+    "area_m2": 719.0,
+    "uncovered_by_blocks_m2": 0.03
+  },
+  "ground": {
+    "min_y": -9.9,
+    "max_y": -2.54,
+    "foundation_below_base_m": 7.95
+  },
+  "blocks": [
+    {
+      "id": "north_bay",
+      "eave_m": 19.4,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 21.4,
+        "overhang": 0.1
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 670 s: bay with an arched top-floor loggia and balcony, crowned by a shaped parapet 2 m above the cornice (the parapet's curved outline is approximated by a gable); position from symmetry about the facade centre (+-0.5 m)",
+      "area_m2": 10.2
+    },
+    {
+      "id": "south_bay",
+      "eave_m": 19.4,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 21.4,
+        "overhang": 0.1
+      },
+      "status": "estimated",
+      "source": "as north_bay",
+      "area_m2": 10.2
+    },
+    {
+      "id": "main_block",
+      "eave_m": 19.4,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 23.3,
+        "overhang": 0.8
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 670 s: cornice 314 px above the (hidden) base at 16.15 px/m, four storeys of about 4.8 m (+-1.5 m overall); red-tiled low hipped roof with deep eaves observed in Commons 'Anderson Hall, Bogazici University - December 2016'; pitch (25 degrees) inferred",
+      "area_m2": 665.1
+    },
+    {
+      "id": "rear_annex",
+      "eave_m": 19.4,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 21.5
+      },
+      "status": "inferred",
+      "source": "rear projection on the official footprint (stair or service wing); not seen in any frame, height assumed equal to the main block",
+      "area_m2": 33.5
+    }
+  ],
+  "faces": [
+    {
+      "block": "north_bay",
+      "length_m": 5.1,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "north_bay",
+      "gable": "-v",
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "north_bay",
+      "gable": "+v",
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_bay",
+      "length_m": 5.1,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "south_bay",
+      "gable": "-v",
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "south_bay",
+      "gable": "+v",
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 10.06,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "main_block",
+      "length_m": 2.06,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 12.91,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "main_block",
+      "length_m": 5.57,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "main_block",
+      "length_m": 3.17,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 8.0,
+      "status": "observed",
+      "photo": "east_upper"
+    },
+    {
+      "block": "main_block",
+      "length_m": 16.55,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 19.81,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 0.1,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 0.16,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 19.97,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main_block",
+      "length_m": 16.6,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 2.21,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 1.91,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 0.16,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 1.83,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 2.33,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 3.12,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 0.94,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 0.99,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 0.92,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 0.63,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 6.15,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_annex",
+      "length_m": 4.83,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 8,
+  "inferred_face_count": 22,
+  "photo_textures": {
+    "east_upper": {
+      "frame": "HWS0S5J4CrM_t670.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 670.0,
+      "size_px": [
+        1328,
+        691
+      ],
+      "ppm": 32,
+      "occluded_fraction_replaced": 0.094,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    }
+  },
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        146,
+        144,
+        141
+      ],
+      "status": "observed",
+      "source": "grey rubble masonry as it appears in HWS0S5J4CrM 670 s (overcast light), so the inferred storeys match the photo texture"
+    },
+    "trim": {
+      "rgb": [
+        210,
+        211,
+        210
+      ],
+      "status": "observed",
+      "source": "light stone quoins, window surrounds, string courses and the bay towers"
+    },
+    "window": {
+      "rgb": [
+        52,
+        56,
+        60
+      ],
+      "status": "inferred",
+      "source": "dark glazing"
+    },
+    "roof": {
+      "rgb": [
+        138,
+        72,
+        60
+      ],
+      "status": "observed",
+      "source": "red clay tiles, Commons December 2016 photo"
+    }
+  },
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        650,
+        684
+      ],
+      "use": "identification (roundabout and terraced stairs in front), heights, east facade texture (670 s)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        377,
+        384
+      ],
+      "use": "identification (wide-angle, from the Meydan)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1166,
+        1214
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Anderson Hall, Bogazici University - December 2016.jpg",
+      "license": "CC BY-SA 2.0, MHIRM",
+      "use": "identification, roof form and colours (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-050)",
+      "use": "plan geometry"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-050.glb",
+    "collider": "models/architecture/BSC-050_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "north_bay",
+        "side": "-v",
+        "length_m": 5.1,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 7,
+        "clocks": 0
+      },
+      {
+        "block": "south_bay",
+        "side": "-v",
+        "length_m": 5.1,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 7,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-v",
+        "length_m": 10.06,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 10,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+v",
+        "length_m": 2.06,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-v",
+        "length_m": 12.91,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 16,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-v",
+        "length_m": 5.57,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 9,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+v",
+        "length_m": 3.17,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-v",
+        "length_m": 8.0,
+        "status": "observed",
+        "face": "east_front",
+        "openings": 8,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+u",
+        "length_m": 16.55,
+        "status": "inferred",
+        "face": null,
+        "openings": 20,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+v",
+        "length_m": 19.81,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+u",
+        "length_m": 0.1,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-u",
+        "length_m": 0.16,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "+v",
+        "length_m": 19.97,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "main_block",
+        "side": "-u",
+        "length_m": 16.6,
+        "status": "inferred",
+        "face": null,
+        "openings": 20,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "-v",
+        "length_m": 2.21,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "-u",
+        "length_m": 1.91,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+u",
+        "length_m": 0.16,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+u",
+        "length_m": 1.83,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "-v",
+        "length_m": 2.33,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+u",
+        "length_m": 3.12,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "-v",
+        "length_m": 0.94,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+u",
+        "length_m": 0.99,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+v",
+        "length_m": 0.92,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+u",
+        "length_m": 0.63,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "+v",
+        "length_m": 6.15,
+        "status": "inferred",
+        "face": null,
+        "openings": 8,
+        "clocks": 0
+      },
+      {
+        "block": "rear_annex",
+        "side": "-u",
+        "length_m": 4.83,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      }
+    ],
+    "triangles": 106427,
+    "materials": {
+      "stone": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 2048,
+        "block_m": 0.75,
+        "seed": 7,
+        "delight_sigma_m": 0.8,
+        "relief_mm": 14,
+        "roughness": [
+          0.7,
+          0.95
+        ],
+        "brightness_ratio": [
+          1.2372881355932204,
+          1.2413793103448276,
+          1.2589285714285714
+        ],
+        "note": "masonry pattern from Albert Long; tone from the and wall colour measured in HWS0S5J4CrM relative to Albert Long (estimated)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 16.0,
+        "source_density_px_per_m": 129.4,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                955,
+                710
+              ],
+              [
+                1285,
+                775
+              ],
+              [
+                1275,
+                1260
+              ],
+              [
+                935,
+                1225
+              ]
+            ],
+            "w_m": 2.6,
+            "h_m": 3.1,
+            "crop_px": [
+              12,
+              6,
+              310,
+              392
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T18:16:19+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          2048,
+          2048
+        ]
+      },
+      "trim": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 7,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.55,
+          0.8
+        ],
+        "brightness_ratio": [
+          1.0714285714285714,
+          1.0989583333333333,
+          1.141304347826087
+        ],
+        "note": "dressed-stone pattern from Albert Long; tone relative to Albert Long in the same video (estimated)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T18:16:23+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      },
+      "roof": {
+        "kind": "procedural (clay tile pattern)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "Anderson roof colour measured in HWS0S5J4CrM (v1 spec)",
+        "generated_at": "2026-12-13T18:16:52+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg window-frame pixels (median)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg eaves fascia and gutter (brown)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [
+      "east_front"
+    ],
+    "inferred_wall_count": 8,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}

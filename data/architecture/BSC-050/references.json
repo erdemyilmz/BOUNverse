@@ -1,0 +1,63 @@
+{
+  "registryId": "BSC-050",
+  "name": "Anderson Hall",
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        650,
+        684
+      ],
+      "use": "identification (roundabout and terraced stairs in front), heights, east facade texture (670 s)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        377,
+        384
+      ],
+      "use": "identification (wide-angle, from the Meydan)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1166,
+        1214
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Anderson Hall, Bogazici University - December 2016.jpg",
+      "license": "CC BY-SA 2.0, MHIRM",
+      "use": "identification, roof form and colours (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-050)",
+      "use": "plan geometry"
+    }
+  ],
+  "photo_textures": {
+    "east_upper": {
+      "frame": "HWS0S5J4CrM_t670.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 670.0,
+      "size_px": [
+        1328,
+        691
+      ],
+      "ppm": 32,
+      "occluded_fraction_replaced": 0.094,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    }
+  },
+  "frames_dir": "data/architecture/BSC-050/frames",
+  "api_outputs": "none (no paid or generative API used)",
+  "cleaned_textures_dir": "data/architecture/BSC-050/textures",
+  "runtime_dir": "data/architecture/BSC-050/runtime"
+}

@@ -1,0 +1,97 @@
+{
+  "registryId": "BSC-057",
+  "name": "Albert Long Hall",
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        756,
+        779
+      ],
+      "use": "identification (front, west side), heights, front facade texture (769 s)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1340,
+        1446
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        395,
+        399
+      ],
+      "use": "identification (backlit, distant)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Albert Long Hall Cultural Center.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "identification of the clock tower and gable wing; colour check (not used as texture)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Bogazici buildings 2.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "clock faces and roof tile colour (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-057)",
+      "use": "plan geometry"
+    }
+  ],
+  "photo_textures": {
+    "nw_wing": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        532,
+        580
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.207,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": [
+        "arched_doorway"
+      ]
+    },
+    "tower_front": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        231,
+        580
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.094,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    },
+    "sw_gable_front": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        340,
+        600
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.108,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    }
+  },
+  "frames_dir": "data/architecture/BSC-057/frames",
+  "api_outputs": "none (no paid or generative API used)",
+  "cleaned_textures_dir": "data/architecture/BSC-057/textures",
+  "runtime_dir": "data/architecture/BSC-057/runtime"
+}

@@ -1,0 +1,26 @@
+{
+  "registryId": "BSC-023",
+  "name": "Gates Hall",
+  "sources": [
+    {
+      "kind": "photo",
+      "id": "university GIS POI photo geopoi_176_74 (South Campus dining hall)",
+      "use": "facade style only (stone, window size); not used as texture"
+    },
+    {
+      "kind": "identification",
+      "id": "data/architecture/BSC-023/gates_identification_sheet.jpg",
+      "use": "why no video frame is used"
+    },
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 162852678 (runtime footprint)",
+      "use": "plan geometry"
+    }
+  ],
+  "photo_textures": {},
+  "frames_dir": "data/architecture/BSC-023/frames",
+  "api_outputs": "none (no paid or generative API used)",
+  "cleaned_textures_dir": "data/architecture/BSC-023/textures",
+  "runtime_dir": "data/architecture/BSC-023/runtime"
+}

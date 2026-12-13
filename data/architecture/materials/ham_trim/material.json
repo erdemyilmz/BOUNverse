@@ -1,0 +1,66 @@
+{
+  "licence": "CC BY-SA 3.0",
+  "author": "Jwslubbock",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+  "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+  "ppm": 128,
+  "tile_px": 512,
+  "block_m": 0.28,
+  "seed": 11,
+  "delight_sigma_m": 0.5,
+  "relief_mm": 3,
+  "roughness": [
+    0.55,
+    0.8
+  ],
+  "target_rgb": [
+    195,
+    175,
+    167
+  ],
+  "note": "dressed-stone grain from Albert Long; colour = Hamlin quoins measured in the video orthophoto (observed tone, estimated grain)",
+  "kind": "photo (rectified, de-lit, quilted)",
+  "tile_m": 4.0,
+  "source_density_px_per_m": 127.6,
+  "texel_density_px_per_m": 128,
+  "patches": [
+    {
+      "quad": [
+        [
+          655,
+          660
+        ],
+        [
+          708,
+          668
+        ],
+        [
+          706,
+          1060
+        ],
+        [
+          652,
+          1052
+        ]
+      ],
+      "w_m": 0.42,
+      "h_m": 3.0,
+      "crop_px": [
+        8,
+        0,
+        54,
+        384
+      ]
+    }
+  ],
+  "generated_at": "2026-12-13T20:51:07+00:00",
+  "files": [
+    "albedo.jpg",
+    "normal.jpg",
+    "orm.jpg"
+  ],
+  "size_px": [
+    512,
+    512
+  ]
+}

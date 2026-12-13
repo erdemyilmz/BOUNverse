@@ -1,0 +1,33 @@
+{
+ "arch-BSC-021": {
+  "footprint_key": "footprint",
+  "collider_watertight": true,
+  "collider_vertices_max_dev_from_footprint_m": 0.0,
+  "collider_y": [
+   -22.76,
+   3.01
+  ],
+  "visual_y": [
+   -22.76,
+   3.09
+  ],
+  "visual_vertex_share_within_footprint_plus_0.8m": 1.0,
+  "visual_triangles": 156608
+ },
+ "arch-BSC-018": {
+  "footprint_key": "footprint",
+  "collider_watertight": true,
+  "collider_vertices_max_dev_from_footprint_m": 0.0,
+  "collider_y": [
+   -24.44,
+   3.95
+  ],
+  "visual_y": [
+   -24.44,
+   4.03
+  ],
+  "visual_vertex_share_within_footprint_plus_0.8m": 1.0,
+  "visual_triangles": 90067
+ },
+ "passage_min_gap_between_footprints_m": 9.09
+}

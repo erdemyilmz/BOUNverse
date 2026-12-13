@@ -1,0 +1,66 @@
+{
+  "licence": "CC BY-SA 3.0",
+  "author": "Jwslubbock",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+  "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+  "ppm": 128,
+  "tile_px": 2048,
+  "block_m": 0.75,
+  "seed": 7,
+  "delight_sigma_m": 0.8,
+  "relief_mm": 14,
+  "roughness": [
+    0.7,
+    0.95
+  ],
+  "brightness_ratio": [
+    1.2372881355932204,
+    1.2413793103448276,
+    1.2589285714285714
+  ],
+  "note": "masonry pattern from Albert Long; tone from the and wall colour measured in HWS0S5J4CrM relative to Albert Long (estimated)",
+  "kind": "photo (rectified, de-lit, quilted)",
+  "tile_m": 16.0,
+  "source_density_px_per_m": 129.4,
+  "texel_density_px_per_m": 128,
+  "patches": [
+    {
+      "quad": [
+        [
+          955,
+          710
+        ],
+        [
+          1285,
+          775
+        ],
+        [
+          1275,
+          1260
+        ],
+        [
+          935,
+          1225
+        ]
+      ],
+      "w_m": 2.6,
+      "h_m": 3.1,
+      "crop_px": [
+        12,
+        6,
+        310,
+        392
+      ]
+    }
+  ],
+  "generated_at": "2026-12-13T18:16:19+00:00",
+  "files": [
+    "albedo.jpg",
+    "normal.jpg",
+    "orm.jpg"
+  ],
+  "size_px": [
+    2048,
+    2048
+  ]
+}

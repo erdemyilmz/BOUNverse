@@ -1,0 +1,484 @@
+{
+  "registryId": "BSC-057",
+  "runtimeId": "osm-way-162767850",
+  "name": "Albert Long Hall",
+  "generated_at": "2026-12-13T17:05:01+00:00",
+  "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; observed facades textured with the rectified frame; unseen facades with an inferred texture in the observed style; relief (plinth, string courses, cornice) as geometry",
+  "position": [
+    153.366,
+    -14.272,
+    122.247
+  ],
+  "footprint": {
+    "source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+    "status": "official",
+    "area_m2": 552.1,
+    "uncovered_by_blocks_m2": 0.0
+  },
+  "ground": {
+    "min_y": -14.27,
+    "max_y": -12.47,
+    "foundation_below_base_m": 2.4
+  },
+  "blocks": [
+    {
+      "id": "clock_tower",
+      "eave_m": 13.1,
+      "roof": {
+        "type": "pyramid",
+        "ridge_m": 13.9
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s frontal frame: tower cornice 372 px above ground vs wing eave 300 px (wing eave = 10.6 m), pyramidal cap observed; plan depth of the tower inferred (square)",
+      "area_m2": 31.7
+    },
+    {
+      "id": "south_west_gable_wing",
+      "eave_m": 10.9,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 14.7
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s: front-facing gable, eave 307 px and apex 415 px above ground at 28.2 px/m; depth of the wing (12 m) inferred",
+      "area_m2": 101.7
+    },
+    {
+      "id": "west_bay",
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 12.0
+      },
+      "status": "inferred",
+      "source": "side bay on the official footprint west of the gable wing; not seen in the frames",
+      "area_m2": 13.5
+    },
+    {
+      "id": "north_east_wing",
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 13.8
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s: wing eave 300 px above ground; vertical scale 28.2 px/m from the wing width (12.2 m official footprint over 345 px) - about +-1 m; hip roof observed from the front, ridge height inferred from a 20 degree pitch",
+      "area_m2": 220.3
+    },
+    {
+      "id": "rear_assembly_hall",
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 14.2
+      },
+      "status": "inferred",
+      "source": "not seen in any frame; the official site lists a 487-seat assembly hall; height assumed equal to the north-east wing",
+      "area_m2": 135.1
+    },
+    {
+      "id": "link",
+      "eave_m": 10.6,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "between the tower and the hall; not seen",
+      "area_m2": 47.6
+    },
+    {
+      "id": "rest",
+      "eave_m": 10.6,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "footprint remainder",
+      "area_m2": 2.1
+    }
+  ],
+  "faces": [
+    {
+      "block": "clock_tower",
+      "length_m": 4.75,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 0.23,
+      "status": "observed",
+      "photo": "sw_gable_front"
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 0.39,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 5.72,
+      "status": "observed",
+      "photo": "tower_front"
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 3.27,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 0.06,
+      "status": "observed",
+      "photo": "nw_wing"
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 2.41,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "clock_tower",
+      "length_m": 5.95,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_west_gable_wing",
+      "length_m": 5.65,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_west_gable_wing",
+      "length_m": 0.33,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_west_gable_wing",
+      "length_m": 6.24,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_west_gable_wing",
+      "length_m": 8.33,
+      "status": "observed",
+      "photo": "sw_gable_front"
+    },
+    {
+      "block": "south_west_gable_wing",
+      "length_m": 8.3,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "south_west_gable_wing",
+      "gable": "-v",
+      "status": "observed",
+      "photo": "sw_gable_front"
+    },
+    {
+      "block": "south_west_gable_wing",
+      "gable": "+v",
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "west_bay",
+      "length_m": 2.77,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "west_bay",
+      "length_m": 4.02,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "west_bay",
+      "length_m": 3.15,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "west_bay",
+      "length_m": 0.44,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "north_east_wing",
+      "length_m": 13.36,
+      "status": "observed",
+      "photo": "nw_wing"
+    },
+    {
+      "block": "north_east_wing",
+      "length_m": 2.76,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "north_east_wing",
+      "length_m": 6.56,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "north_east_wing",
+      "length_m": 6.74,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "north_east_wing",
+      "length_m": 6.05,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 0.67,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 3.42,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 6.96,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 1.03,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 7.77,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 6.62,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 0.91,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rear_assembly_hall",
+      "length_m": 0.49,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 7.12,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 0.67,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 6,
+  "inferred_face_count": 28,
+  "photo_textures": {
+    "nw_wing": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        532,
+        580
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.207,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": [
+        "arched_doorway"
+      ]
+    },
+    "tower_front": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        231,
+        580
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.094,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    },
+    "sw_gable_front": {
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "size_px": [
+        340,
+        600
+      ],
+      "ppm": 40,
+      "occluded_fraction_replaced": 0.108,
+      "occluder_fill": "thin occluders inpainted; trees and shrubs replaced by a tiled patch of the same wall from the same frame (masonry observed, what lies behind the occluder inferred)",
+      "redrawn_openings": []
+    }
+  },
+  "extras": [
+    {
+      "id": "roof_belvedere",
+      "rect_uv": [
+        13.6,
+        6.0,
+        19.4,
+        10.5
+      ],
+      "base_m": 10.6,
+      "top_m": 15.9,
+      "status": "observed shape, inferred position",
+      "source": "HWS0S5J4CrM 769 s: a rectangular lantern with a balustrade and two chimney stacks rises behind the tower, left of it; its depth position is not measurable from one frame"
+    },
+    {
+      "id": "belvedere_chimney_ne",
+      "rect_uv": [
+        18.6,
+        7.4,
+        19.4,
+        8.2
+      ],
+      "base_m": 15.9,
+      "top_m": 16.7,
+      "status": "observed shape, inferred position",
+      "source": "same frame"
+    },
+    {
+      "id": "belvedere_chimney_sw",
+      "rect_uv": [
+        13.6,
+        7.4,
+        14.4,
+        8.2
+      ],
+      "base_m": 15.9,
+      "top_m": 16.7,
+      "status": "observed shape, inferred position",
+      "source": "same frame"
+    }
+  ],
+  "materials": {
+    "stone": {
+      "rgb": [
+        118,
+        116,
+        112
+      ],
+      "status": "observed",
+      "source": "median wall colour, HWS0S5J4CrM 769 s and Commons 'Albert Long Hall Cultural Center.jpg' (grey coursed stone)"
+    },
+    "trim": {
+      "rgb": [
+        196,
+        192,
+        184
+      ],
+      "status": "observed",
+      "source": "light limestone bands, quoins and window surrounds in the same images"
+    },
+    "window": {
+      "rgb": [
+        58,
+        62,
+        66
+      ],
+      "status": "inferred",
+      "source": "dark glazing"
+    },
+    "roof": {
+      "rgb": [
+        96,
+        66,
+        60
+      ],
+      "status": "observed",
+      "source": "dark brown clay tiles, Commons 'Bogazici buildings 2.jpg' (roof edge beside the clock tower); snow-covered in the video"
+    }
+  },
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        756,
+        779
+      ],
+      "use": "identification (front, west side), heights, front facade texture (769 s)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1340,
+        1446
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        395,
+        399
+      ],
+      "use": "identification (backlit, distant)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Albert Long Hall Cultural Center.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "identification of the clock tower and gable wing; colour check (not used as texture)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Bogazici buildings 2.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "clock faces and roof tile colour (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-057)",
+      "use": "plan geometry"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-057.glb",
+    "collider": "models/architecture/BSC-057_collider.glb"
+  }
+}

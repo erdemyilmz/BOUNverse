@@ -1,0 +1,80 @@
+{
+  "BSC-057": {
+    "name": "Albert Long Hall",
+    "asset_position": [
+      153.366,
+      -14.272,
+      122.247
+    ],
+    "footprint_centroid_xz": [
+      153.366,
+      122.247
+    ],
+    "position_offset_from_centroid_m": 0.0,
+    "ground_along_footprint_y": [
+      -14.29,
+      -12.67
+    ],
+    "model_base_y": -14.27,
+    "collider_bottom_below_lowest_ground_m": 2.39,
+    "collider_top_y": 0.43,
+    "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+    "footprint_area_m2": 552.1,
+    "facade_vertices_on_footprint_edge_pct": 87.8,
+    "facade_vertices_outside_footprint": 2,
+    "note": "vertices not on the edge belong to walls where a taller block (tower, gable, bay) rises above a lower roof inside the footprint",
+    "collider_plan_iou_with_footprint": 0.9999
+  },
+  "BSC-050": {
+    "name": "Anderson Hall",
+    "asset_position": [
+      43.458,
+      -9.896,
+      46.773
+    ],
+    "footprint_centroid_xz": [
+      43.458,
+      46.773
+    ],
+    "position_offset_from_centroid_m": 0.0,
+    "ground_along_footprint_y": [
+      -9.9,
+      -2.53
+    ],
+    "model_base_y": -9.9,
+    "collider_bottom_below_lowest_ground_m": 7.95,
+    "collider_top_y": 13.4,
+    "footprint_source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+    "footprint_area_m2": 719.0,
+    "facade_vertices_on_footprint_edge_pct": 100.0,
+    "facade_vertices_outside_footprint": 0,
+    "note": "vertices not on the edge belong to walls where a taller block (tower, gable, bay) rises above a lower roof inside the footprint",
+    "collider_plan_iou_with_footprint": 1.0
+  },
+  "BSC-023": {
+    "name": "Gates Hall",
+    "asset_position": [
+      79.121,
+      -25.248,
+      146.177
+    ],
+    "footprint_centroid_xz": [
+      79.121,
+      146.177
+    ],
+    "position_offset_from_centroid_m": 0.0,
+    "ground_along_footprint_y": [
+      -25.28,
+      -16.87
+    ],
+    "model_base_y": -25.25,
+    "collider_bottom_below_lowest_ground_m": 8.94,
+    "collider_top_y": -4.75,
+    "footprint_source": "runtime",
+    "footprint_area_m2": 733.1,
+    "facade_vertices_on_footprint_edge_pct": 100.0,
+    "facade_vertices_outside_footprint": 0,
+    "note": "vertices not on the edge belong to walls where a taller block (tower, gable, bay) rises above a lower roof inside the footprint",
+    "collider_plan_iou_with_footprint": 0.9999
+  }
+}

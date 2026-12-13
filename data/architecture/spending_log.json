@@ -1,0 +1,69 @@
+{
+ "generated_at": "2026-12-13T17:08:13+00:00",
+ "this_task": {
+  "task": "architectural reconstruction of Albert Long Hall, Anderson Hall and Gates Hall",
+  "atlas_requests": 0,
+  "atlas_credits": 0,
+  "usd": 0.0,
+  "decision": {
+   "BSC-057": "No Atlas run: the only usable footage is one-sided and 40-60 m away with trees and people in front (HWS0S5J4CrM 756-779 s); a splat would cover one facade and include lawn and sky, the Hamlin-Washburn problem again. A rectified frontal frame gives a better facade for $0.",
+   "BSC-050": "No Atlas run: footage is from the roundabout 45-90 m away, lower storeys hidden by trees in every clip; same reasoning.",
+   "BSC-023": "No Atlas run: no footage of the building exists in the four videos."
+  },
+  "other_paid_services": "none (texture and image-to-3D providers stay disabled)"
+ },
+ "project_to_date": {
+  "atlas_ledger": "data/processed/atlas/ledger.json",
+  "entries": [
+   {
+    "at": "2026-12-13T12:33:31+00:00",
+    "plan": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+    "step": "pose",
+    "task": "images2PosedRGBD",
+    "operationId": "83e4e19b2605417c9f7b2d686c11e1a6",
+    "est_credits": null,
+    "est_usd": null
+   },
+   {
+    "at": "2026-12-13T12:36:21+00:00",
+    "plan": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+    "step": "splats",
+    "task": "posedImages2Splats",
+    "operationId": "de8b53ed0a924663b2344e850c5ec64a",
+    "est_credits": 500,
+    "est_usd": 0.5
+   },
+   {
+    "at": "2026-12-13T12:37:21+00:00",
+    "plan": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+    "step": "mesh",
+    "task": "splats2Mesh",
+    "operationId": "8386bad60d9541838ed4ea2f836a62aa",
+    "est_credits": null,
+    "est_usd": null
+   }
+  ],
+  "known_estimated_usd": 0.5,
+  "unknown": "pose (images2PosedRGBD) and mesh (splats2Mesh) operations have no published price and the operation records carry no cost field; check the Atlas billing page for the exact charge"
+ },
+ "entries": [
+  {
+   "date": "2026-12-13",
+   "task": "realism pass v2 (Albert Long, Anderson, Gates)",
+   "paid_api_calls": 0,
+   "cost_usd": 0.0,
+   "note": "No paid AI generation used: textures come from Wikimedia Commons photographs (free licence) and local processing; Mapillary API query returned no images (free)."
+  }
+ ],
+ "later_tasks": [
+  {
+   "at": "2026-12-14T00:10:00+00:00",
+   "task": "standalone architectural models of Hamlin Hall (BSC-021) and Washburn Hall (BSC-018)",
+   "atlas_requests": 0,
+   "atlas_credits": 0,
+   "usd": 0.0,
+   "other_paid_services": "none",
+   "decision": "No new Atlas processing: COLMAP already poses all 310 frames of t=385-500 s (Atlas posed 32); the court-side faces are only in t=385-448 s, far and oblique, so re-running images2PosedRGBD or splats2Mesh would not add facade detail, and the scale mismatch is in the footage geometry, not the processing. Orthophotos and measurements were made locally from the existing calibrated frames. Image generation was not used: it would invent window and ornament detail."
+  }
+ ]
+}
