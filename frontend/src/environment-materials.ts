@@ -26,12 +26,12 @@ export class EnvironmentMaterials {
     const points=data.buildings.flatMap(b=>b.footprint),xs=points.map(p=>p[0]),zs=points.map(p=>p[1]);
     const minX=Math.min(-320,...xs)-15,minZ=Math.min(-320,...zs)-15,maxX=Math.max(320,...xs)+15,maxZ=Math.max(320,...zs)+15;
     this.contactBounds=new T.Vector4(minX,minZ,maxX-minX,maxZ-minZ);
-    const canvas=document.createElement('canvas');canvas.width=canvas.height=1024;const ctx=canvas.getContext('2d')!;
-    ctx.fillStyle='white';ctx.fillRect(0,0,1024,1024);ctx.fillStyle='#555';ctx.shadowColor='#555';ctx.shadowBlur=2.2;
-    const x=(v:number)=>(v-minX)/(maxX-minX)*1024,z=(v:number)=>(v-minZ)/(maxZ-minZ)*1024;
+    const canvas=document.createElement('canvas');canvas.width=canvas.height=2048;const ctx=canvas.getContext('2d')!;
+    ctx.fillStyle='white';ctx.fillRect(0,0,2048,2048);ctx.fillStyle='#555';ctx.shadowColor='#555';ctx.shadowBlur=1.4;
+    const x=(v:number)=>(v-minX)/(maxX-minX)*2048,z=(v:number)=>(v-minZ)/(maxZ-minZ)*2048;
     for(const b of data.buildings){ctx.beginPath();b.footprint.forEach((p,i)=>i?ctx.lineTo(x(p[0]),z(p[1])):ctx.moveTo(x(p[0]),z(p[1])));ctx.closePath();ctx.fill();}
     ctx.fillStyle='#aaa';ctx.shadowColor='#aaa';ctx.shadowBlur=2;
-    for(const v of data.vegetation){ctx.beginPath();ctx.ellipse(x(v.position[0]),z(v.position[2]),.8,.8,0,0,Math.PI*2);ctx.fill();}
+    for(const v of data.vegetation){ctx.beginPath();ctx.ellipse(x(v.position[0]),z(v.position[2]),.55,.55,0,0,Math.PI*2);ctx.fill();}
     this.contact=new T.CanvasTexture(canvas);this.contact.flipY=false;this.textures.push(this.contact);
   }
   texture(url:string,color=false){
@@ -48,14 +48,16 @@ export class EnvironmentMaterials {
     }
     return this.maps.get(name)!;
   }
-  surface(surface:Surface,landcover?:T.Texture){
-    const key=surface+(landcover?':'+landcover.uuid:'');if(this.cache.has(key))return this.cache.get(key)!;
-    const maps=this.set(surface==='court'?'concrete':surface),m=new T.MeshStandardMaterial({name:'environment-'+surface,color:surface==='court'?0x407868:0xffffff,map:maps.color,normalMap:maps.normal,normalScale:new T.Vector2(surface==='grass'?.65:surface==='court'?.18:.55,surface==='grass'?.65:surface==='court'?.18:.55),roughnessMap:maps.arm,aoMap:maps.ao,aoMapIntensity:.65,roughness:1,metalness:0});
+  surface(surface:Surface,landcover?:T.Texture,edgeFade=false){
+    const key=surface+(landcover?':'+landcover.uuid:'')+(edgeFade?':edge':'');if(this.cache.has(key))return this.cache.get(key)!;
+    const maps=this.set(surface==='court'?'concrete':surface),m=new T.MeshStandardMaterial({name:'environment-'+surface,color:surface==='court'?0x407868:0xffffff,map:maps.color,normalMap:maps.normal,normalScale:new T.Vector2(surface==='grass'?.55:surface==='court'?.18:surface==='cobblestone'?.85:.65,surface==='grass'?.55:surface==='court'?.18:surface==='cobblestone'?.85:.65),roughnessMap:maps.arm,aoMap:maps.ao,aoMapIntensity:.8,roughness:1,metalness:0});
     const macro=surface==='grass'?this.set('grass-macro').color:maps.color;
     const paving=surface==='grass'&&landcover?this.set('stone').color:maps.color,asphalt=surface==='grass'&&landcover?this.set('asphalt').color:maps.color;
+    const pavingMaps=surface==='grass'&&landcover?this.set('stone'):maps,asphaltMaps=surface==='grass'&&landcover?this.set('asphalt'):maps;
     const meters=surfaceMeters[surface],contact=this.contact,bounds=this.contactBounds,strength=this.contactStrength;
+    const landImage=landcover?.image as {width?:number;height?:number}|undefined;
     m.onBeforeCompile=shader=>{
-      Object.assign(shader.uniforms,{envLandcover:{value:landcover??maps.color},envPaving:{value:paving},envAsphalt:{value:asphalt},envMacro:{value:macro},envContact:{value:contact},envContactBounds:{value:bounds},envContactStrength:strength});
+      Object.assign(shader.uniforms,{envLandcover:{value:landcover??maps.color},envLandTexel:{value:new T.Vector2(1/(landImage?.width??1024),1/(landImage?.height??1024))},envPavingNormal:{value:pavingMaps.normal},envAsphaltNormal:{value:asphaltMaps.normal},envPavingArm:{value:pavingMaps.arm},envAsphaltArm:{value:asphaltMaps.arm},envPaving:{value:paving},envAsphalt:{value:asphalt},envMacro:{value:macro},envContact:{value:contact},envContactBounds:{value:bounds},envContactStrength:strength});
       shader.vertexShader='varying vec3 envWorld;varying vec2 envLandUv;\n'+shader.vertexShader;
       shader.vertexShader=shader.vertexShader.replace('#include <uv_vertex>',`#include <uv_vertex>
       envWorld=(modelMatrix*vec4(position,1.0)).xyz;envLandUv=uv;
@@ -73,16 +75,28 @@ export class EnvironmentMaterials {
       #ifdef USE_AOMAP
       vAoMapUv=envUv;
       #endif`);
-      shader.fragmentShader='varying vec3 envWorld;varying vec2 envLandUv;uniform sampler2D envLandcover;uniform sampler2D envPaving;uniform sampler2D envAsphalt;uniform sampler2D envMacro;uniform sampler2D envContact;uniform vec4 envContactBounds;uniform float envContactStrength;\n'+shader.fragmentShader;
+      shader.fragmentShader=`varying vec3 envWorld;varying vec2 envLandUv;uniform sampler2D envLandcover;uniform vec2 envLandTexel;uniform sampler2D envPaving;uniform sampler2D envAsphalt;uniform sampler2D envPavingNormal;uniform sampler2D envAsphaltNormal;uniform sampler2D envPavingArm;uniform sampler2D envAsphaltArm;uniform sampler2D envMacro;uniform sampler2D envContact;uniform vec4 envContactBounds;uniform float envContactStrength;
+      float environmentMacro(vec3 p){return sin(p.x*.19+sin(p.z*.13))*sin(p.z*.23)+.35*sin(p.x*.71+p.z*.43);}
+      vec2 environmentHash(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
+      vec4 grassNoTile(sampler2D tex,vec2 uv){vec2 cell=floor(uv/4.0),f=smoothstep(0.0,1.0,fract(uv/4.0));return mix(mix(texture2D(tex,uv+environmentHash(cell)*19.0),texture2D(tex,uv+environmentHash(cell+vec2(1,0))*19.0),f.x),mix(texture2D(tex,uv+environmentHash(cell+vec2(0,1))*19.0),texture2D(tex,uv+environmentHash(cell+vec2(1,1))*19.0),f.x),f.y);}
+      `+shader.fragmentShader;
       if(surface==='grass')shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>
        vec3 envMacroColor=texture2D(envMacro,envWorld.xz/15.0).rgb;
        float envVariation=0.96+0.07*sin(envWorld.x*.085+sin(envWorld.z*.07))*sin(envWorld.z*.11);
-       vec3 envGrass=mix(sampledDiffuseColor.rgb,envMacroColor,0.12)*envVariation;
-       ${landcover?'vec3 land=texture2D(envLandcover,envLandUv).rgb;float vegetation=smoothstep(0.0,0.045,land.g-land.r)*smoothstep(0.0,0.04,land.g-land.b);float road=1.0-smoothstep(0.07,0.16,dot(land,vec3(0.2126,0.7152,0.0722)));vec3 hardSurface=mix(texture2D(envPaving,envWorld.xz/2.0).rgb,texture2D(envAsphalt,envWorld.xz/3.0).rgb,road);diffuseColor.rgb=mix(hardSurface,envGrass,vegetation);':'diffuseColor.rgb=envGrass;'}
+       vec3 envGrass=mix(grassNoTile(map,vMapUv).rgb,envMacroColor,0.14)*envVariation;
+       ${landcover?'vec3 land=(texture2D(envLandcover,envLandUv).rgb*2.0+texture2D(envLandcover,envLandUv+vec2(envLandTexel.x,0)).rgb+texture2D(envLandcover,envLandUv-vec2(envLandTexel.x,0)).rgb+texture2D(envLandcover,envLandUv+vec2(0,envLandTexel.y)).rgb+texture2D(envLandcover,envLandUv-vec2(0,envLandTexel.y)).rgb)/6.0;float envVegetation=smoothstep(0.0,0.045,land.g-land.r)*smoothstep(0.0,0.04,land.g-land.b);float envRoad=1.0-smoothstep(0.07,0.16,dot(land,vec3(0.2126,0.7152,0.0722)));vec3 hardSurface=mix(texture2D(envPaving,envWorld.xz/2.0).rgb,texture2D(envAsphalt,envWorld.xz/3.0).rgb,envRoad);diffuseColor.rgb=mix(hardSurface,envGrass,envVegetation);':'diffuseColor.rgb=envGrass;'}
       `);
+      else shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb*=1.0+.045*environmentMacro(envWorld);');
+      if(edgeFade)shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
+        float pathCoverage=smoothstep(0.0,.04,min(envLandUv.x,1.0-envLandUv.x)*envLandUv.y);
+        float pathNoise=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));if(pathCoverage<pathNoise)discard;`);
+      if(surface==='grass'&&landcover){
+        shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',T.ShaderChunk.roughnessmap_fragment.replace('texture2D( roughnessMap, vRoughnessMapUv )','mix(mix(texture2D(envPavingArm,envWorld.xz/2.0),texture2D(envAsphaltArm,envWorld.xz/3.0),envRoad),grassNoTile(roughnessMap,vRoughnessMapUv),envVegetation)'));
+        shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',T.ShaderChunk.normal_fragment_maps.replace('texture2D( normalMap, vNormalMapUv )','mix(mix(texture2D(envPavingNormal,envWorld.xz/2.0),texture2D(envAsphaltNormal,envWorld.xz/3.0),envRoad),grassNoTile(normalMap,vNormalMapUv),envVegetation)'));
+      }
       // Dry outdoor surfaces: preserve source roughness variation without
       // allowing the HDR sun to turn broad lawns/paving into glossy patches.
-      const floor=surface==='grass'?.82:surface==='asphalt'||surface==='concrete'?.8:.68;
+      const floor=surface==='grass'?.78:surface==='asphalt'||surface==='concrete'?.8:.55;
       shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>\nroughnessFactor=${floor.toFixed(3)}+${(1-floor).toFixed(3)}*roughnessFactor;`);
       shader.fragmentShader=shader.fragmentShader.replace('#include <aomap_fragment>',`#include <aomap_fragment>
        vec2 envContactUv=(envWorld.xz-envContactBounds.xy)/envContactBounds.zw;
@@ -90,8 +104,9 @@ export class EnvironmentMaterials {
         float contact=texture2D(envContact,envContactUv).r;
         reflectedLight.indirectDiffuse*=mix(1.0,contact,envContactStrength);
        }`);
+      if(surface==='grass'&&landcover)shader.fragmentShader=shader.fragmentShader.replace('#include <aomap_fragment>',T.ShaderChunk.aomap_fragment.replace('texture2D( aoMap, vAoMapUv )','mix(mix(texture2D(envPavingArm,envWorld.xz/2.0),texture2D(envAsphaltArm,envWorld.xz/3.0),envRoad),grassNoTile(aoMap,vAoMapUv),envVegetation)'));
     };
-    m.customProgramCacheKey=()=>`environment-v1-${surface}-${!!landcover}`;
+    m.customProgramCacheKey=()=>`environment-v4-${surface}-${!!landcover}-${edgeFade}`;
     this.materials.push(m);this.cache.set(key,m);return m;
   }
   /** Replace known procedural surfaces only; never touch photographic reconstruction materials. */
