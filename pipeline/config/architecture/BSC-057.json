@@ -1,0 +1,1170 @@
+{
+  "_doc": "Albert Long Hall: hybrid reconstruction spec (pipeline/architecture/build.py). Coordinates: local campus metres. Frame: u runs along the north-west (lawn) facade from its south-west corner to its north-east corner; v points into the building (south-east). Heights are metres above the lowest ground along the walls. Every number has a status: observed (read from a frame or photo), estimated (measured with a stated error) or inferred (assumed, not seen).",
+  "registryId": "BSC-057",
+  "runtimeId": "osm-way-162767850",
+  "name": "Albert Long Hall",
+  "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; observed facades textured with the rectified frame; unseen facades with an inferred texture in the observed style; relief (plinth, string courses, cornice) as geometry",
+  "frame": {
+    "origin_xz": [
+      137.244,
+      123.877
+    ],
+    "u_dir_xz": [
+      0.7335,
+      -0.6797
+    ],
+    "source": "official GIS footprint vertices (south-west and north-east ends of the lawn facade)"
+  },
+  "texture_ppm": 40,
+  "foundation_extra_m": 0.6,
+  "blocks": [
+    {
+      "id": "clock_tower",
+      "rect_uv": [
+        8.3,
+        -2.2,
+        14.25,
+        4.0
+      ],
+      "eave_m": 13.1,
+      "roof": {
+        "type": "pyramid",
+        "ridge_m": 13.9
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s frontal frame: tower cornice 372 px above ground vs wing eave 300 px (wing eave = 10.6 m), pyramidal cap observed; plan depth of the tower inferred (square)"
+    },
+    {
+      "id": "south_west_gable_wing",
+      "rect_uv": [
+        0.0,
+        -1.0,
+        8.3,
+        12.0
+      ],
+      "eave_m": 10.9,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 14.7
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s: front-facing gable, eave 307 px and apex 415 px above ground at 28.2 px/m; depth of the wing (12 m) inferred"
+    },
+    {
+      "id": "west_bay",
+      "rect_uv": [
+        -2.6,
+        0,
+        0.0,
+        16.0
+      ],
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 12.0
+      },
+      "status": "inferred",
+      "source": "side bay on the official footprint west of the gable wing; not seen in the frames"
+    },
+    {
+      "id": "north_east_wing",
+      "rect_uv": [
+        14.25,
+        -0.6,
+        29.6,
+        16.6
+      ],
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 13.8
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 769 s: wing eave 300 px above ground; vertical scale 28.2 px/m from the wing width (12.2 m official footprint over 345 px) - about +-1 m; hip roof observed from the front, ridge height inferred from a 20 degree pitch"
+    },
+    {
+      "id": "rear_assembly_hall",
+      "rect_uv": [
+        -2.6,
+        12.0,
+        16.6,
+        23.0
+      ],
+      "eave_m": 10.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 14.2
+      },
+      "status": "inferred",
+      "source": "not seen in any frame; the official site lists a 487-seat assembly hall; height assumed equal to the north-east wing"
+    },
+    {
+      "id": "link",
+      "rect_uv": [
+        8.3,
+        4.0,
+        14.25,
+        12.0
+      ],
+      "eave_m": 10.6,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "between the tower and the hall; not seen"
+    },
+    {
+      "id": "rest",
+      "is_rest": true,
+      "rect_uv": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "eave_m": 10.6,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "footprint remainder"
+    }
+  ],
+  "extras": [
+    {
+      "id": "roof_belvedere",
+      "rect_uv": [
+        13.6,
+        6.0,
+        19.4,
+        10.5
+      ],
+      "base_m": 10.6,
+      "top_m": 15.9,
+      "status": "observed shape, inferred position",
+      "source": "HWS0S5J4CrM 769 s: a rectangular lantern with a balustrade and two chimney stacks rises behind the tower, left of it; its depth position is not measurable from one frame",
+      "balustrade": true
+    },
+    {
+      "id": "belvedere_chimney_ne",
+      "rect_uv": [
+        18.6,
+        7.4,
+        19.4,
+        8.2
+      ],
+      "base_m": 15.9,
+      "top_m": 16.7,
+      "status": "observed shape, inferred position",
+      "source": "same frame"
+    },
+    {
+      "id": "belvedere_chimney_sw",
+      "rect_uv": [
+        13.6,
+        7.4,
+        14.4,
+        8.2
+      ],
+      "base_m": 15.9,
+      "top_m": 16.7,
+      "status": "observed shape, inferred position",
+      "source": "same frame"
+    }
+  ],
+  "materials": {
+    "stone": {
+      "rgb": [
+        118,
+        116,
+        112
+      ],
+      "status": "observed",
+      "source": "median wall colour, HWS0S5J4CrM 769 s and Commons 'Albert Long Hall Cultural Center.jpg' (grey coursed stone)"
+    },
+    "trim": {
+      "rgb": [
+        196,
+        192,
+        184
+      ],
+      "status": "observed",
+      "source": "light limestone bands, quoins and window surrounds in the same images"
+    },
+    "window": {
+      "rgb": [
+        58,
+        62,
+        66
+      ],
+      "status": "inferred",
+      "source": "dark glazing"
+    },
+    "roof": {
+      "rgb": [
+        96,
+        66,
+        60
+      ],
+      "status": "observed",
+      "source": "dark brown clay tiles, Commons 'Bogazici buildings 2.jpg' (roof edge beside the clock tower); snow-covered in the video"
+    }
+  },
+  "procedural_facade": {
+    "_doc": "Style of the inferred facades, copied from the observed north-west wing: rectangular paired ground-floor windows, paired round-arched upper windows, light string courses.",
+    "bay_m": 5.6,
+    "plinth_m": 0.9,
+    "string_courses_m": [
+      4.0,
+      4.7,
+      8.2
+    ],
+    "storeys": [
+      {
+        "sill_m": 1.3,
+        "head_m": 3.4,
+        "windows_per_bay": 2,
+        "window_w_m": 0.95,
+        "gap_m": 0.45,
+        "arched": false
+      },
+      {
+        "sill_m": 5.0,
+        "head_m": 8.9,
+        "windows_per_bay": 2,
+        "window_w_m": 1.0,
+        "gap_m": 0.4,
+        "arched": true
+      }
+    ],
+    "status": "inferred"
+  },
+  "photo_facades": [
+    {
+      "id": "nw_wing",
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "faces": "-v",
+      "v": 1.1,
+      "v_tol": 0.9,
+      "u_range": [
+        14.2,
+        27.5
+      ],
+      "top_m": 14.5,
+      "px": {
+        "x_at_u0": 627,
+        "x_at_u1": 267,
+        "y_ground": 567,
+        "px_per_m_vertical": 28.2
+      },
+      "status": "observed",
+      "occluders": [
+        {
+          "px": [
+            [
+              236,
+              508
+            ],
+            [
+              300,
+              500
+            ],
+            [
+              446,
+              512
+            ],
+            [
+              446,
+              570
+            ],
+            [
+              236,
+              570
+            ]
+          ],
+          "fill": "stone",
+          "what": "snow-covered shrub"
+        },
+        {
+          "px": [
+            [
+              352,
+              440
+            ],
+            [
+              382,
+              440
+            ],
+            [
+              382,
+              570
+            ],
+            [
+              352,
+              570
+            ]
+          ],
+          "what": "lamp post"
+        },
+        {
+          "px": [
+            [
+              388,
+              478
+            ],
+            [
+              430,
+              465
+            ],
+            [
+              492,
+              478
+            ],
+            [
+              495,
+              570
+            ],
+            [
+              386,
+              570
+            ]
+          ],
+          "what": "weeping tree",
+          "fill": "stone"
+        },
+        {
+          "px": [
+            [
+              496,
+              470
+            ],
+            [
+              545,
+              462
+            ],
+            [
+              600,
+              480
+            ],
+            [
+              602,
+              570
+            ],
+            [
+              494,
+              570
+            ]
+          ],
+          "what": "weeping tree (in front of the arched doorway)",
+          "fill": "stone"
+        }
+      ],
+      "redraw": [
+        {
+          "id": "arched_doorway",
+          "px": [
+            [
+              503,
+              565
+            ],
+            [
+              503,
+              500
+            ],
+            [
+              512,
+              480
+            ],
+            [
+              530,
+              468
+            ],
+            [
+              550,
+              465
+            ],
+            [
+              570,
+              468
+            ],
+            [
+              588,
+              480
+            ],
+            [
+              597,
+              500
+            ],
+            [
+              597,
+              565
+            ]
+          ],
+          "bgr": [
+            38,
+            38,
+            40
+          ],
+          "status": "observed (outline read from HWS0S5J4CrM 769 s; the opening is partly behind a tree)"
+        }
+      ],
+      "wall_patch_px": [
+        460,
+        352,
+        506,
+        424
+      ]
+    },
+    {
+      "id": "tower_front",
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "faces": "-v",
+      "v": -1.4,
+      "v_tol": 0.5,
+      "u_range": [
+        8.4,
+        14.2
+      ],
+      "top_m": 14.5,
+      "px": {
+        "x_at_u0": 810,
+        "x_at_u1": 640,
+        "y_ground": 567,
+        "px_per_m_vertical": 28.2
+      },
+      "status": "observed",
+      "occluders": [
+        {
+          "px": [
+            [
+              640,
+              520
+            ],
+            [
+              675,
+              520
+            ],
+            [
+              675,
+              570
+            ],
+            [
+              640,
+              570
+            ]
+          ],
+          "what": "pedestrians"
+        },
+        {
+          "px": [
+            [
+              768,
+              445
+            ],
+            [
+              805,
+              432
+            ],
+            [
+              830,
+              470
+            ],
+            [
+              815,
+              570
+            ],
+            [
+              778,
+              570
+            ]
+          ],
+          "what": "bare tree",
+          "fill": "stone"
+        }
+      ],
+      "wall_patch_px": [
+        677,
+        350,
+        707,
+        410
+      ]
+    },
+    {
+      "id": "sw_gable_front",
+      "frame": "HWS0S5J4CrM_t769.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 769.0,
+      "faces": "-v",
+      "v": -0.4,
+      "v_tol": 0.5,
+      "u_range": [
+        0.0,
+        8.5
+      ],
+      "top_m": 15.0,
+      "px": {
+        "x_at_u0": 1020,
+        "x_at_u1": 810,
+        "y_ground": 567,
+        "px_per_m_vertical": 28.2
+      },
+      "status": "observed",
+      "occluders": [
+        {
+          "px": [
+            [
+              768,
+              445
+            ],
+            [
+              805,
+              432
+            ],
+            [
+              830,
+              470
+            ],
+            [
+              815,
+              570
+            ],
+            [
+              778,
+              570
+            ]
+          ],
+          "what": "bare tree",
+          "fill": "stone"
+        },
+        {
+          "px": [
+            [
+              800,
+              522
+            ],
+            [
+              818,
+              522
+            ],
+            [
+              818,
+              570
+            ],
+            [
+              800,
+              570
+            ]
+          ],
+          "what": "pedestrian"
+        },
+        {
+          "px": [
+            [
+              884,
+              515
+            ],
+            [
+              930,
+              505
+            ],
+            [
+              1045,
+              512
+            ],
+            [
+              1045,
+              570
+            ],
+            [
+              884,
+              570
+            ]
+          ],
+          "fill": "stone",
+          "what": "shrubs"
+        }
+      ],
+      "wall_patch_px": [
+        969,
+        353,
+        994,
+        427
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        756,
+        779
+      ],
+      "use": "identification (front, west side), heights, front facade texture (769 s)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1340,
+        1446
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        395,
+        399
+      ],
+      "use": "identification (backlit, distant)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Albert Long Hall Cultural Center.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "identification of the clock tower and gable wing; colour check (not used as texture)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Bogazici buildings 2.jpg",
+      "license": "CC BY-SA 3.0, Jwslubbock",
+      "use": "clock faces and roof tile colour (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-057)",
+      "use": "plan geometry"
+    }
+  ],
+  "detail": {
+    "_doc": "v2 realism pass. Heights in metres above the building base (lowest ground on the footprint). Opening positions on observed faces were measured on the rectified HWS0S5J4CrM 769 s frame (metric grid overlays in data/architecture/realism/) and checked against the 3840 px Commons photograph; glazing-bar counts and the two-arch entrance, clock dials, modillion cornice and quoins come from that photograph.",
+    "materials": {
+      "stone": "alh_stone",
+      "trim": "alh_trim",
+      "roof": "alh_roof",
+      "frame": "alh_frame",
+      "glass": "alh_glass",
+      "recess": "dark_recess",
+      "fascia": "alh_fascia",
+      "clock": "alh_clock"
+    },
+    "tiles_m": {
+      "stone": 16.0,
+      "trim": 4.0,
+      "roof": 4.0,
+      "frame": 1.0,
+      "glass": 1.0,
+      "recess": 1.0,
+      "fascia": 1.0
+    },
+    "plinth": {
+      "top_m": 0.9,
+      "out_m": 0.06
+    },
+    "string_courses": [
+      {
+        "y": 4.0,
+        "h": 0.16,
+        "out": 0.1
+      },
+      {
+        "y": 4.62,
+        "h": 0.12,
+        "out": 0.06
+      },
+      {
+        "y": 7.98,
+        "h": 0.12,
+        "out": 0.05,
+        "blocks": [
+          "south_west_gable_wing",
+          "west_bay",
+          "north_east_wing",
+          "rear_assembly_hall"
+        ]
+      },
+      {
+        "y": 10.9,
+        "h": 0.2,
+        "out": 0.1,
+        "blocks": [
+          "clock_tower"
+        ]
+      }
+    ],
+    "cornice": {
+      "modillion_spacing_m": 0.6,
+      "source": "Commons 'Albert Long Hall Cultural Center' (Jwslubbock, CC BY-SA 3.0): bracketed eaves cornice under a brown gutter on the NE wing"
+    },
+    "quoins": {
+      "course_m": 0.34,
+      "long_m": 0.62,
+      "short_m": 0.36,
+      "out_m": 0.03,
+      "from_m": 0.9
+    },
+    "faces": [
+      {
+        "id": "nw_wing_front",
+        "side": "-v",
+        "along": [
+          14.2,
+          27.6
+        ],
+        "at": 0.8,
+        "tol": 1.2,
+        "status": "observed",
+        "source": "HWS0S5J4CrM 769 s (rectified) + Commons 'Albert Long Hall Cultural Center' (Jwslubbock, CC BY-SA 3.0)",
+        "groups": [
+          {
+            "id": "upper_A",
+            "lights": [
+              [
+                16.01,
+                1.0
+              ],
+              [
+                17.44,
+                0.98
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 5.5,
+                "y1": 7.6,
+                "bars": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "y0": 8.05,
+                "y1": 8.35,
+                "arch": true,
+                "bars": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "upper_B",
+            "lights": [
+              [
+                21.745,
+                1.03
+              ],
+              [
+                23.245,
+                1.03
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 5.5,
+                "y1": 7.6,
+                "bars": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "y0": 8.05,
+                "y1": 8.35,
+                "arch": true,
+                "bars": [
+                  1,
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ground_B",
+            "lights": [
+              [
+                21.745,
+                1.03
+              ],
+              [
+                23.245,
+                1.03
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.9,
+                "y1": 3.2,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "id": "entrance",
+            "kind": "door",
+            "depth": 1.0,
+            "teeth": false,
+            "surround": 0.18,
+            "sill": false,
+            "lights": [
+              [
+                16.1,
+                1.4
+              ],
+              [
+                17.75,
+                1.4
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.0,
+                "y1": 2.9,
+                "arch": true
+              }
+            ],
+            "source": "two round arches on a central column (Commons 'Albert Long Hall Cultural Center' (Jwslubbock, CC BY-SA 3.0)); the video frame shows one dark opening u 15.3-18.8, top 3.6 m"
+          }
+        ]
+      },
+      {
+        "id": "tower_front",
+        "side": "-v",
+        "along": [
+          8.3,
+          14.3
+        ],
+        "at": -1.4,
+        "tol": 0.6,
+        "status": "observed",
+        "source": "HWS0S5J4CrM 769 s; features centred on the tower axis (measured centre 11.0 m, tower centre 11.25 m; offset within measuring error)",
+        "groups": [
+          {
+            "id": "upper_pair",
+            "lights": [
+              [
+                10.8,
+                0.5
+              ],
+              [
+                11.7,
+                0.5
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 6.3,
+                "y1": 8.6,
+                "arch": true,
+                "bars": [
+                  1,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ground_triple",
+            "lights": [
+              [
+                10.62,
+                0.36
+              ],
+              [
+                11.25,
+                0.36
+              ],
+              [
+                11.88,
+                0.36
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.95,
+                "y1": 3.4,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "clocks": [
+          {
+            "c": 11.25,
+            "y": 11.95,
+            "r": 0.6,
+            "ring": 0.8
+          }
+        ]
+      },
+      {
+        "id": "tower_side_ne",
+        "side": "+u",
+        "along": [
+          -1.8,
+          1.7
+        ],
+        "at": 14.13,
+        "tol": 0.4,
+        "status": "observed",
+        "source": "Commons 'Albert Long Hall Cultural Center' (Jwslubbock, CC BY-SA 3.0): clock, paired arched lights and three narrow ground-floor lights on the tower face toward the NE wing; heights taken from the front, positions centred",
+        "groups": [
+          {
+            "id": "upper_pair",
+            "lights": [
+              [
+                -0.48,
+                0.5
+              ],
+              [
+                0.42,
+                0.5
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 6.3,
+                "y1": 8.6,
+                "arch": true,
+                "bars": [
+                  1,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ground_triple",
+            "lights": [
+              [
+                -0.66,
+                0.36
+              ],
+              [
+                -0.03,
+                0.36
+              ],
+              [
+                0.6,
+                0.36
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.95,
+                "y1": 3.4,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ]
+          }
+        ],
+        "clocks": [
+          {
+            "c": -0.03,
+            "y": 11.95,
+            "r": 0.6,
+            "ring": 0.8
+          }
+        ]
+      },
+      {
+        "id": "sw_gable_front",
+        "side": "-v",
+        "along": [
+          -0.1,
+          8.6
+        ],
+        "at": -0.4,
+        "tol": 0.8,
+        "status": "observed",
+        "source": "HWS0S5J4CrM 769 s (rectified) + Commons 'Albert Long Hall Cultural Center' (Jwslubbock, CC BY-SA 3.0)",
+        "groups": [
+          {
+            "id": "gable_triple_centre",
+            "lights": [
+              [
+                4.75,
+                0.88
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 8.9,
+                "y1": 11.9,
+                "arch": true,
+                "bars": [
+                  2,
+                  5
+                ]
+              }
+            ],
+            "teeth": false
+          },
+          {
+            "id": "gable_triple_sides",
+            "lights": [
+              [
+                3.52,
+                0.59
+              ],
+              [
+                6.0,
+                0.62
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 8.9,
+                "y1": 11.3,
+                "arch": true,
+                "bars": [
+                  1,
+                  4
+                ]
+              }
+            ],
+            "teeth": false
+          },
+          {
+            "id": "first_floor",
+            "lights": [
+              [
+                3.52,
+                0.59
+              ],
+              [
+                4.75,
+                0.88
+              ],
+              [
+                6.0,
+                0.62
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 5.56,
+                "y1": 7.6,
+                "bars": [
+                  2,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "id": "ground",
+            "lights": [
+              [
+                3.52,
+                0.59
+              ],
+              [
+                4.75,
+                0.88
+              ],
+              [
+                6.0,
+                0.62
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.12,
+                "y1": 3.37,
+                "bars": [
+                  2,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "inferred": {
+      "status": "inferred",
+      "_doc": "Unseen walls repeat the observed NE-wing bay (paired ground-floor lights, paired arched upper lights) every 5.6 m; not evidence of real windows.",
+      "bay_m": 5.6,
+      "edge_m": 1.3,
+      "min_wall_m": 4.0,
+      "storeys": [
+        {
+          "top_m": 3.2,
+          "lights": [
+            [
+              -0.72,
+              0.95
+            ],
+            [
+              0.72,
+              0.95
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 1.0,
+              "y1": 3.2,
+              "bars": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "top_m": 8.85,
+          "lights": [
+            [
+              -0.73,
+              1.0
+            ],
+            [
+              0.73,
+              1.0
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 5.5,
+              "y1": 7.6,
+              "bars": [
+                2,
+                4
+              ]
+            },
+            {
+              "y0": 8.05,
+              "y1": 8.35,
+              "arch": true,
+              "bars": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

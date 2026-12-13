@@ -1,0 +1,294 @@
+{
+  "_doc": "Gates Hall: no video frame shows this building (see data/architecture/BSC-023/gates_identification_sheet.jpg). Built on its runtime footprint with an inferred massing and a facade style read from the university GIS photo of the South Campus dining hall (reference only, not used as texture). Every number is inferred unless stated.",
+  "registryId": "BSC-023",
+  "runtimeId": "osm-way-162852678",
+  "name": "Gates Hall",
+  "method": "inferred massing on the runtime footprint; procedural facade in the style of the official photo (rough grey stone, large multi-pane windows); no photographic texture",
+  "frame": {
+    "origin_xz": [
+      59.26,
+      154.15
+    ],
+    "u_dir_xz": [
+      25.27,
+      -28.61
+    ],
+    "source": "runtime footprint: south-west corner to north-west corner (long side)"
+  },
+  "texture_ppm": 32,
+  "foundation_extra_m": 0.6,
+  "blocks": [
+    {
+      "id": "main_block",
+      "rect_uv": [
+        0,
+        0,
+        38.2,
+        19.2
+      ],
+      "eave_m": 16.5,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 20.5,
+        "overhang": 0.5
+      },
+      "status": "inferred",
+      "source": "the footprint sits on an 8.4 m slope; the official photo shows tall windows on at least three levels. Inferred: 16.5 m above the lowest ground (4 storeys downhill, 2 uphill); roof form and height not observed"
+    },
+    {
+      "id": "rest",
+      "is_rest": true,
+      "rect_uv": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "eave_m": 16.5,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "footprint remainder"
+    }
+  ],
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        116,
+        117,
+        116
+      ],
+      "status": "observed (reference photo)",
+      "source": "rough grey stone in the university GIS photo of the dining hall"
+    },
+    "trim": {
+      "rgb": [
+        160,
+        160,
+        156
+      ],
+      "status": "inferred",
+      "source": "dressed stone window surrounds"
+    },
+    "window": {
+      "rgb": [
+        70,
+        52,
+        46
+      ],
+      "status": "observed (reference photo)",
+      "source": "dark brown multi-pane window frames"
+    },
+    "roof": {
+      "rgb": [
+        92,
+        80,
+        76
+      ],
+      "status": "inferred",
+      "source": "roof not observed"
+    }
+  },
+  "procedural_facade": {
+    "bay_m": 4.2,
+    "plinth_m": 1.0,
+    "string_courses_m": [
+      4.1,
+      8.2,
+      12.3
+    ],
+    "storeys": [
+      {
+        "sill_m": 1.2,
+        "head_m": 3.5999999999999996,
+        "windows_per_bay": 1,
+        "window_w_m": 2.2,
+        "arched": false
+      },
+      {
+        "sill_m": 5.3,
+        "head_m": 7.699999999999999,
+        "windows_per_bay": 1,
+        "window_w_m": 2.2,
+        "arched": false
+      },
+      {
+        "sill_m": 9.4,
+        "head_m": 11.8,
+        "windows_per_bay": 1,
+        "window_w_m": 2.2,
+        "arched": false
+      },
+      {
+        "sill_m": 13.5,
+        "head_m": 15.9,
+        "windows_per_bay": 1,
+        "window_w_m": 2.2,
+        "arched": false
+      }
+    ],
+    "status": "inferred (style from the official photo)"
+  },
+  "photo_facades": [],
+  "footprint_note": "The official GIS polygon (770 m2) was not adopted: it would cover 23.8 m of the mapped stair osm-way-162767847 beside the building. The runtime footprint (733 m2, IoU 0.88 with the official one, centroid 1.2 m apart) is kept.",
+  "sources": [
+    {
+      "kind": "photo",
+      "id": "university GIS POI photo geopoi_176_74 (South Campus dining hall)",
+      "use": "facade style only (stone, window size); not used as texture"
+    },
+    {
+      "kind": "identification",
+      "id": "data/architecture/BSC-023/gates_identification_sheet.jpg",
+      "use": "why no video frame is used"
+    },
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 162852678 (runtime footprint)",
+      "use": "plan geometry"
+    }
+  ],
+  "detail": {
+    "_doc": "v2 realism pass. No photograph shows Gates close enough to measure; every face is inferred from the v1 storey and bay estimates. Kept deliberately plain: plain dressed surrounds, no quoins or brackets, which no source shows. Window width 2.2 m and string courses at 4.1/8.2/12.3 m follow v1 (style read from the official photo).",
+    "materials": {
+      "stone": "gates_stone",
+      "trim": "gates_trim",
+      "roof": "gates_roof",
+      "frame": "gates_frame",
+      "glass": "alh_glass",
+      "recess": "dark_recess",
+      "fascia": "alh_fascia",
+      "clock": "alh_clock"
+    },
+    "tiles_m": {
+      "stone": 16.0,
+      "trim": 4.0,
+      "roof": 4.0,
+      "frame": 1.0,
+      "glass": 1.0,
+      "recess": 1.0,
+      "fascia": 1.0
+    },
+    "plinth": {
+      "top_m": 0.9,
+      "out_m": 0.06
+    },
+    "string_courses": [
+      {
+        "y": 4.1,
+        "h": 0.18,
+        "out": 0.08
+      },
+      {
+        "y": 8.2,
+        "h": 0.18,
+        "out": 0.08
+      },
+      {
+        "y": 12.3,
+        "h": 0.18,
+        "out": 0.08
+      }
+    ],
+    "cornice": {
+      "modillion_spacing_m": 0
+    },
+    "quoins": {},
+    "faces": [],
+    "inferred": {
+      "status": "inferred",
+      "bay_m": 4.2,
+      "edge_m": 1.5,
+      "min_wall_m": 4.0,
+      "storeys": [
+        {
+          "top_m": 3.5999999999999996,
+          "lights": [
+            [
+              0.0,
+              2.2
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 1.2,
+              "y1": 3.5999999999999996,
+              "bars": [
+                3,
+                3
+              ]
+            }
+          ],
+          "surround": 0.15,
+          "teeth": false
+        },
+        {
+          "top_m": 7.699999999999999,
+          "lights": [
+            [
+              0.0,
+              2.2
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 5.3,
+              "y1": 7.699999999999999,
+              "bars": [
+                3,
+                3
+              ]
+            }
+          ],
+          "surround": 0.15,
+          "teeth": false
+        },
+        {
+          "top_m": 11.8,
+          "lights": [
+            [
+              0.0,
+              2.2
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 9.4,
+              "y1": 11.8,
+              "bars": [
+                3,
+                3
+              ]
+            }
+          ],
+          "surround": 0.15,
+          "teeth": false
+        },
+        {
+          "top_m": 15.9,
+          "lights": [
+            [
+              0.0,
+              2.2
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 13.5,
+              "y1": 15.9,
+              "bars": [
+                3,
+                3
+              ]
+            }
+          ],
+          "surround": 0.15,
+          "teeth": false
+        }
+      ]
+    }
+  }
+}

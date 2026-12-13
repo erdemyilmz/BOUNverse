@@ -1,0 +1,1611 @@
+{
+  "_doc": "Anderson Hall: hybrid reconstruction spec (pipeline/architecture/build.py). Local campus metres. Frame: u runs along the east (Meydan) facade from its north corner to its south corner; v points into the building (west). Heights are metres above the lowest ground along the walls. Status per number: observed, estimated (measured, error stated) or inferred (assumed).",
+  "registryId": "BSC-050",
+  "runtimeId": "osm-way-162767852",
+  "name": "Anderson Hall",
+  "method": "hybrid: official GIS footprint split into massing blocks with heights measured from a frontal video frame; the upper two storeys of the east facade textured with the rectified frame; lower storeys (hidden by trees in every frame) and the other facades use an inferred texture in the observed style; relief as geometry",
+  "frame": {
+    "origin_xz": [
+      55.76,
+      27.82
+    ],
+    "u_dir_xz": [
+      -7.19,
+      40.87
+    ],
+    "source": "official GIS footprint: north-east corner to south-east corner"
+  },
+  "texture_ppm": 32,
+  "foundation_extra_m": 0.6,
+  "blocks": [
+    {
+      "id": "north_bay",
+      "rect_uv": [
+        8.0,
+        0.0,
+        13.1,
+        2.0
+      ],
+      "eave_m": 19.4,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 21.4,
+        "overhang": 0.1
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 670 s: bay with an arched top-floor loggia and balcony, crowned by a shaped parapet 2 m above the cornice (the parapet's curved outline is approximated by a gable); position from symmetry about the facade centre (+-0.5 m)"
+    },
+    {
+      "id": "south_bay",
+      "rect_uv": [
+        28.4,
+        0.0,
+        33.5,
+        2.0
+      ],
+      "eave_m": 19.4,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "v",
+        "ridge_m": 21.4,
+        "overhang": 0.1
+      },
+      "status": "estimated",
+      "source": "as north_bay"
+    },
+    {
+      "id": "main_block",
+      "rect_uv": [
+        0.0,
+        0.0,
+        41.6,
+        16.6
+      ],
+      "eave_m": 19.4,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 23.3,
+        "overhang": 0.8
+      },
+      "status": "estimated",
+      "source": "HWS0S5J4CrM 670 s: cornice 314 px above the (hidden) base at 16.15 px/m, four storeys of about 4.8 m (+-1.5 m overall); red-tiled low hipped roof with deep eaves observed in Commons 'Anderson Hall, Bogazici University - December 2016'; pitch (25 degrees) inferred"
+    },
+    {
+      "id": "rear_annex",
+      "rect_uv": [
+        17.8,
+        16.4,
+        25.0,
+        23.3
+      ],
+      "eave_m": 19.4,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 21.5
+      },
+      "status": "inferred",
+      "source": "rear projection on the official footprint (stair or service wing); not seen in any frame, height assumed equal to the main block"
+    },
+    {
+      "id": "rest",
+      "is_rest": true,
+      "rect_uv": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "eave_m": 19.4,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "footprint remainder"
+    }
+  ],
+  "extras": [
+    {
+      "id": "chimney_0",
+      "rect_uv": [
+        7.6,
+        0.6,
+        8.4,
+        1.4
+      ],
+      "base_m": 18.8,
+      "top_m": 20.6,
+      "status": "observed",
+      "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/): four stacks flank the two gabled bays"
+    },
+    {
+      "id": "chimney_1",
+      "rect_uv": [
+        12.5,
+        0.6,
+        13.3,
+        1.4
+      ],
+      "base_m": 18.8,
+      "top_m": 20.6,
+      "status": "observed",
+      "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/): four stacks flank the two gabled bays"
+    },
+    {
+      "id": "chimney_2",
+      "rect_uv": [
+        28.4,
+        0.6,
+        29.2,
+        1.4
+      ],
+      "base_m": 18.8,
+      "top_m": 20.6,
+      "status": "observed",
+      "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/): four stacks flank the two gabled bays"
+    },
+    {
+      "id": "chimney_3",
+      "rect_uv": [
+        33.4,
+        0.6,
+        34.2,
+        1.4
+      ],
+      "base_m": 18.8,
+      "top_m": 20.6,
+      "status": "observed",
+      "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/): four stacks flank the two gabled bays"
+    }
+  ],
+  "materials": {
+    "stone": {
+      "rgb": [
+        146,
+        144,
+        141
+      ],
+      "status": "observed",
+      "source": "grey rubble masonry as it appears in HWS0S5J4CrM 670 s (overcast light), so the inferred storeys match the photo texture"
+    },
+    "trim": {
+      "rgb": [
+        210,
+        211,
+        210
+      ],
+      "status": "observed",
+      "source": "light stone quoins, window surrounds, string courses and the bay towers"
+    },
+    "window": {
+      "rgb": [
+        52,
+        56,
+        60
+      ],
+      "status": "inferred",
+      "source": "dark glazing"
+    },
+    "roof": {
+      "rgb": [
+        138,
+        72,
+        60
+      ],
+      "status": "observed",
+      "source": "red clay tiles, Commons December 2016 photo"
+    }
+  },
+  "procedural_facade": {
+    "_doc": "Inferred facades copied from the observed east facade: one rectangular window per 3 m bay on each storey, round-arched windows on the third storey, light quoined pilasters between bays.",
+    "bay_m": 3.0,
+    "plinth_m": 1.0,
+    "string_courses_m": [
+      5.4,
+      10.4,
+      15.1
+    ],
+    "storeys": [
+      {
+        "sill_m": 2.2,
+        "head_m": 4.6,
+        "windows_per_bay": 1,
+        "window_w_m": 1.3,
+        "arched": false
+      },
+      {
+        "sill_m": 7.0,
+        "head_m": 9.4,
+        "windows_per_bay": 1,
+        "window_w_m": 1.3,
+        "arched": false
+      },
+      {
+        "sill_m": 11.1,
+        "head_m": 14.2,
+        "windows_per_bay": 1,
+        "window_w_m": 1.35,
+        "arched": true
+      },
+      {
+        "sill_m": 15.9,
+        "head_m": 18.1,
+        "windows_per_bay": 1,
+        "window_w_m": 1.3,
+        "arched": false
+      }
+    ],
+    "status": "inferred"
+  },
+  "photo_facades": [
+    {
+      "id": "east_upper",
+      "frame": "HWS0S5J4CrM_t670.jpg",
+      "video": "HWS0S5J4CrM",
+      "t_s": 670.0,
+      "faces": "-v",
+      "v": 0.0,
+      "v_tol": 0.6,
+      "u_range": [
+        0.0,
+        41.5
+      ],
+      "top_m": 21.6,
+      "photo_from_m": 10.2,
+      "px": {
+        "x_at_u0": 1005,
+        "x_at_u1": 335,
+        "y_ground": 372,
+        "px_per_m_vertical": 16.15
+      },
+      "occluders": [
+        {
+          "px": [
+            [
+              296,
+              15
+            ],
+            [
+              398,
+              15
+            ],
+            [
+              398,
+              380
+            ],
+            [
+              296,
+              380
+            ]
+          ],
+          "fill": "mirror",
+          "what": "snow-covered fir in front of the south end; replaced by the mirror image of the north end (the facade is symmetric)"
+        }
+      ],
+      "status": "observed",
+      "lower": {
+        "_doc": "window axes measured on the observed upper storeys (670 s), made symmetric about the facade centre; the bays' paired lower windows and light stone are inferred from the observed bays above",
+        "window_axes_u": [
+          1.85,
+          5.75,
+          14.55,
+          17.7,
+          20.75,
+          23.8,
+          26.95,
+          35.75,
+          39.65
+        ],
+        "bay_axes_u": [
+          10.55,
+          30.95
+        ],
+        "trim_columns_u": [
+          [
+            8.0,
+            8.9
+          ],
+          [
+            12.2,
+            13.1
+          ],
+          [
+            28.4,
+            29.3
+          ],
+          [
+            32.6,
+            33.5
+          ]
+        ],
+        "quoins_u": [
+          0.3,
+          4.0,
+          7.6,
+          13.4,
+          16.15,
+          19.2,
+          22.3,
+          25.35,
+          28.1,
+          37.5,
+          41.2
+        ],
+        "status": "inferred"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "kind": "video",
+      "id": "HWS0S5J4CrM",
+      "t_s": [
+        650,
+        684
+      ],
+      "use": "identification (roundabout and terraced stairs in front), heights, east facade texture (670 s)"
+    },
+    {
+      "kind": "video",
+      "id": "TMsyf4WBJ9Q",
+      "t_s": [
+        377,
+        384
+      ],
+      "use": "identification (wide-angle, from the Meydan)"
+    },
+    {
+      "kind": "video",
+      "id": "kmAyQmmXuNQ",
+      "t_s": [
+        1166,
+        1214
+      ],
+      "use": "identification from across the lawn (distant, 360p)"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Anderson Hall, Bogazici University - December 2016.jpg",
+      "license": "CC BY-SA 2.0, MHIRM",
+      "use": "identification, roof form and colours (not used as texture)"
+    },
+    {
+      "kind": "footprint",
+      "id": "university GIS ykr_yapi (BSC-050)",
+      "use": "plan geometry"
+    }
+  ],
+  "detail": {
+    "_doc": "v2 realism pass. Window grid measured on the rectified 670 s frame: nine single-light axes per floor, two gabled bays with a tall round-arched niche (balcony and arched window inside), segmental heads on the lower three floors. Lower two floors are hidden by trees: heights there follow v1 (inferred).",
+    "materials": {
+      "stone": "and_stone",
+      "trim": "and_trim",
+      "roof": "and_roof",
+      "frame": "alh_frame",
+      "glass": "alh_glass",
+      "recess": "dark_recess",
+      "fascia": "alh_fascia",
+      "clock": "alh_clock"
+    },
+    "tiles_m": {
+      "stone": 16.0,
+      "trim": 4.0,
+      "roof": 4.0,
+      "frame": 1.0,
+      "glass": 1.0,
+      "recess": 1.0,
+      "fascia": 1.0
+    },
+    "plinth": {
+      "top_m": 0.9,
+      "out_m": 0.06
+    },
+    "string_courses": [
+      {
+        "y": 5.4,
+        "h": 0.2,
+        "out": 0.1
+      },
+      {
+        "y": 10.4,
+        "h": 0.55,
+        "out": 0.12
+      },
+      {
+        "y": 15.1,
+        "h": 0.2,
+        "out": 0.08
+      }
+    ],
+    "cornice": {
+      "modillion_spacing_m": 0.6,
+      "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/): bracketed eaves cornice"
+    },
+    "quoins": {
+      "course_m": 0.34,
+      "long_m": 0.62,
+      "short_m": 0.36,
+      "out_m": 0.03,
+      "from_m": 0.9
+    },
+    "faces": [
+      {
+        "id": "east_front",
+        "side": "-v",
+        "along": [
+          -0.2,
+          41.8
+        ],
+        "at": 0.0,
+        "tol": 0.8,
+        "status": "observed",
+        "source": "HWS0S5J4CrM 670 s (rectified, 16 px/m; grid overlay in data/architecture/realism/)",
+        "groups": [
+          {
+            "id": "top_2.42",
+            "lights": [
+              [
+                2.42,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_6.12",
+            "lights": [
+              [
+                6.12,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_14.97",
+            "lights": [
+              [
+                14.97,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_17.98",
+            "lights": [
+              [
+                17.98,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_21.05",
+            "lights": [
+              [
+                21.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_23.95",
+            "lights": [
+              [
+                23.95,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_27.03",
+            "lights": [
+              [
+                27.03,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_35.85",
+            "lights": [
+              [
+                35.85,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "top_39.05",
+            "lights": [
+              [
+                39.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 15.86,
+                "y1": 18.07,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_2.42",
+            "lights": [
+              [
+                2.42,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_6.12",
+            "lights": [
+              [
+                6.12,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_14.97",
+            "lights": [
+              [
+                14.97,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_17.98",
+            "lights": [
+              [
+                17.98,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_21.05",
+            "lights": [
+              [
+                21.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_23.95",
+            "lights": [
+              [
+                23.95,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_27.03",
+            "lights": [
+              [
+                27.03,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_35.85",
+            "lights": [
+              [
+                35.85,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "third_39.05",
+            "lights": [
+              [
+                39.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 10.95,
+                "y1": 13.8,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.25
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed"
+          },
+          {
+            "id": "second_2.42",
+            "lights": [
+              [
+                2.42,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_6.12",
+            "lights": [
+              [
+                6.12,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_14.97",
+            "lights": [
+              [
+                14.97,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_17.98",
+            "lights": [
+              [
+                17.98,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_21.05",
+            "lights": [
+              [
+                21.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_23.95",
+            "lights": [
+              [
+                23.95,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_27.03",
+            "lights": [
+              [
+                27.03,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_35.85",
+            "lights": [
+              [
+                35.85,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "second_39.05",
+            "lights": [
+              [
+                39.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.0,
+                "y1": 9.3,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "observed heads, lower part hidden by trees"
+          },
+          {
+            "id": "ground_2.42",
+            "lights": [
+              [
+                2.42,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_6.12",
+            "lights": [
+              [
+                6.12,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_14.97",
+            "lights": [
+              [
+                14.97,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_17.98",
+            "lights": [
+              [
+                17.98,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_21.05",
+            "lights": [
+              [
+                21.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_23.95",
+            "lights": [
+              [
+                23.95,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_27.03",
+            "lights": [
+              [
+                27.03,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_35.85",
+            "lights": [
+              [
+                35.85,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "ground_39.05",
+            "lights": [
+              [
+                39.05,
+                1.13
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  2,
+                  3
+                ],
+                "rise": 0.2
+              }
+            ],
+            "surround": 0.18,
+            "status": "inferred (hidden by trees in every frame)"
+          },
+          {
+            "id": "bay_niche_10.6",
+            "kind": "niche",
+            "depth": 0.7,
+            "surround": 0.15,
+            "teeth": false,
+            "sill": false,
+            "lights": [
+              [
+                10.6,
+                3.2
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.0,
+                "y1": 17.3,
+                "arch": true
+              }
+            ],
+            "balustrade": [
+              14.9,
+              15.45
+            ],
+            "inner": [
+              {
+                "lights": [
+                  [
+                    10.6,
+                    1.9
+                  ]
+                ],
+                "parts": [
+                  {
+                    "y0": 15.5,
+                    "y1": 17.0,
+                    "arch": true,
+                    "bars": [
+                      3,
+                      4
+                    ]
+                  }
+                ]
+              },
+              {
+                "lights": [
+                  [
+                    9.549999999999999,
+                    0.45
+                  ],
+                  [
+                    10.6,
+                    1.1
+                  ],
+                  [
+                    11.65,
+                    0.45
+                  ]
+                ],
+                "parts": [
+                  {
+                    "y0": 12.0,
+                    "y1": 13.6,
+                    "bars": [
+                      1,
+                      2
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bay_second_10.6",
+            "lights": [
+              [
+                9.5,
+                0.65
+              ],
+              [
+                10.6,
+                1.1
+              ],
+              [
+                11.7,
+                0.65
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.1,
+                "y1": 9.1,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.15,
+            "status": "observed"
+          },
+          {
+            "id": "bay_ground_10.6",
+            "lights": [
+              [
+                9.5,
+                0.65
+              ],
+              [
+                10.6,
+                1.1
+              ],
+              [
+                11.7,
+                0.65
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.15,
+            "status": "inferred"
+          },
+          {
+            "id": "bay_niche_30.95",
+            "kind": "niche",
+            "depth": 0.7,
+            "surround": 0.15,
+            "teeth": false,
+            "sill": false,
+            "lights": [
+              [
+                30.95,
+                3.2
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.0,
+                "y1": 17.3,
+                "arch": true
+              }
+            ],
+            "balustrade": [
+              14.9,
+              15.45
+            ],
+            "inner": [
+              {
+                "lights": [
+                  [
+                    30.95,
+                    1.9
+                  ]
+                ],
+                "parts": [
+                  {
+                    "y0": 15.5,
+                    "y1": 17.0,
+                    "arch": true,
+                    "bars": [
+                      3,
+                      4
+                    ]
+                  }
+                ]
+              },
+              {
+                "lights": [
+                  [
+                    29.9,
+                    0.45
+                  ],
+                  [
+                    30.95,
+                    1.1
+                  ],
+                  [
+                    32.0,
+                    0.45
+                  ]
+                ],
+                "parts": [
+                  {
+                    "y0": 12.0,
+                    "y1": 13.6,
+                    "bars": [
+                      1,
+                      2
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bay_second_30.95",
+            "lights": [
+              [
+                29.849999999999998,
+                0.65
+              ],
+              [
+                30.95,
+                1.1
+              ],
+              [
+                32.05,
+                0.65
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.1,
+                "y1": 9.1,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.15,
+            "status": "observed"
+          },
+          {
+            "id": "bay_ground_30.95",
+            "lights": [
+              [
+                29.849999999999998,
+                0.65
+              ],
+              [
+                30.95,
+                1.1
+              ],
+              [
+                32.05,
+                0.65
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 2.2,
+                "y1": 4.6,
+                "bars": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.15,
+            "status": "inferred"
+          }
+        ],
+        "panels": [
+          [
+            8.0,
+            8.9,
+            0.9,
+            19.2
+          ],
+          [
+            12.2,
+            13.1,
+            0.9,
+            19.2
+          ],
+          [
+            28.4,
+            29.3,
+            0.9,
+            19.2
+          ],
+          [
+            32.6,
+            33.5,
+            0.9,
+            19.2
+          ]
+        ]
+      }
+    ],
+    "inferred": {
+      "status": "inferred",
+      "_doc": "Unseen walls repeat the observed single-light axes every 3.05 m on the same four floors; not evidence of real windows.",
+      "bay_m": 3.05,
+      "edge_m": 1.3,
+      "min_wall_m": 3.0,
+      "storeys": [
+        {
+          "top_m": 18.07,
+          "lights": [
+            [
+              0.0,
+              1.13
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 15.86,
+              "y1": 18.07,
+              "bars": [
+                2,
+                3
+              ]
+            }
+          ],
+          "surround": 0.18
+        },
+        {
+          "top_m": 14.05,
+          "lights": [
+            [
+              0.0,
+              1.13
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 10.95,
+              "y1": 13.8,
+              "bars": [
+                2,
+                3
+              ],
+              "rise": 0.25
+            }
+          ],
+          "surround": 0.18
+        },
+        {
+          "top_m": 9.5,
+          "lights": [
+            [
+              0.0,
+              1.13
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 7.0,
+              "y1": 9.3,
+              "bars": [
+                2,
+                3
+              ],
+              "rise": 0.2
+            }
+          ],
+          "surround": 0.18
+        },
+        {
+          "top_m": 4.8,
+          "lights": [
+            [
+              0.0,
+              1.13
+            ]
+          ],
+          "parts": [
+            {
+              "y0": 2.2,
+              "y1": 4.6,
+              "bars": [
+                2,
+                3
+              ],
+              "rise": 0.2
+            }
+          ],
+          "surround": 0.18
+        }
+      ]
+    }
+  }
+}
