@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BOUNverse campus v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "origin",
+    "spawn",
+    "terrain",
+    "buildings",
+    "paths",
+    "vegetation",
+    "landmarks",
+    "assets"
+  ],
+  "definitions": {
+    "v3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:\\.\\.|:|\\\\)).+"
+    },
+    "id": { "type": "string", "minLength": 1 }
+  },
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "origin": {
+      "type": "object",
+      "required": ["lat", "lon", "elevation"],
+      "properties": {
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "elevation": { "type": "number" }
+      }
+    },
+    "spawn": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" }
+      }
+    },
+    "terrain": {
+      "type": "object",
+      "properties": {
+        "modelUrl": { "$ref": "#/definitions/url" },
+        "textureUrl": { "$ref": "#/definitions/url" },
+        "heightfield": {
+          "type": "object",
+          "required": ["rows", "columns", "width", "depth", "heights"],
+          "properties": {
+            "rows": { "type": "integer", "minimum": 2, "maximum": 512 },
+            "columns": { "type": "integer", "minimum": 2, "maximum": 512 },
+            "width": { "type": "number", "exclusiveMinimum": 0 },
+            "depth": { "type": "number", "exclusiveMinimum": 0 },
+            "heights": {
+              "type": "array",
+              "maxItems": 262144,
+              "items": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "buildings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "footprint", "height"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "name": { "type": "string" },
+          "height": { "type": "number", "exclusiveMinimum": 0 },
+          "render": { "type": "boolean", "default": true },
+          "modelUrl": { "$ref": "#/definitions/url" },
+          "footprint": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "paths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "points", "width"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "type": { "type": "string" },
+          "width": { "type": "number", "exclusiveMinimum": 0 },
+          "points": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "$ref": "#/definitions/v3" }
+          }
+        }
+      }
+    },
+    "vegetation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "position", "type"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "type": { "type": "string" },
+          "position": { "$ref": "#/definitions/v3" }
+        }
+      }
+    },
+    "landmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "position"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "name": { "type": "string" },
+          "position": { "$ref": "#/definitions/v3" }
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "url", "position", "rotation", "scale"],
+        "properties": {
+          "id": { "$ref": "#/definitions/id" },
+          "type": { "type": "string" },
+          "url": { "$ref": "#/definitions/url" },
+          "colliderUrl": { "$ref": "#/definitions/url" },
+          "position": { "$ref": "#/definitions/v3" },
+          "rotation": { "$ref": "#/definitions/v3" },
+          "scale": { "$ref": "#/definitions/v3" }
+        }
+      }
+    }
+  }
+}

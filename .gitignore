@@ -1,0 +1,12 @@
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+.env
+.env.local
+*.log
+frontend/.npm-cache/
+frontend/.browser-cache/
+.browser-cache/
+__pycache__/
+.pytest_cache/
