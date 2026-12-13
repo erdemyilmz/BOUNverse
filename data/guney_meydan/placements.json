@@ -1,0 +1,859 @@
+{
+ "_doc": "Güney Meydan placements: trees, shrubs and street furniture with their evidence.\n\nStatus values\n  measured   located by intersecting bearings from several calibrated frames (TMsyf4WBJ9Q 385-448 s,\n             guney.tmreg), residual given;\n  observed   single calibrated frame, trunk base or foot on the ground within about 25 m (ground\n             intersection; typically +/-1-3 m);\n  bearing    direction from a calibrated frame, distance fixed at the mapped lawn edge it stands behind;\n  estimated  seen in an uncalibrated frame or photograph (source named); position approximate (+/-5 m).\nKinds map to models: 'veg:*' are campus vegetation records drawn by the frontend's tree renderer; the rest are\npipeline models in guney.models.",
+ "frame": "campus local metres (X east, Z south)",
+ "items": [
+  {
+   "id": "gm-001",
+   "kind": "weeping_tree",
+   "xz": [
+    102.1,
+    58.1
+   ],
+   "status": "measured",
+   "source": "TMsyf4WBJ9Q 385 s + 396 s bearings; trunk at the north edge of the west lawn",
+   "residual_m": 0.5
+  },
+  {
+   "id": "gm-002",
+   "kind": "veg:tree_broadleaf_plane",
+   "xz": [
+    165.2,
+    61.7
+   ],
+   "status": "measured",
+   "source": "TMsyf4WBJ9Q 414-440 s, 5 bearings",
+   "residual_m": 0.4
+  },
+  {
+   "id": "gm-003",
+   "kind": "veg:tree_conifer_cedar",
+   "xz": [
+    172.6,
+    53.4
+   ],
+   "status": "measured",
+   "source": "TMsyf4WBJ9Q 414-433 s, 4 bearings",
+   "residual_m": 1.2
+  },
+  {
+   "id": "gm-004",
+   "kind": "veg:tree_conifer_cedar",
+   "xz": [
+    166.2,
+    58.5
+   ],
+   "status": "measured",
+   "source": "TMsyf4WBJ9Q 420 s + 433 s bearings",
+   "residual_m": 1.5
+  },
+  {
+   "id": "gm-005",
+   "kind": "veg:tree_broadleaf_plane",
+   "xz": [
+    163.3,
+    74.0
+   ],
+   "status": "measured",
+   "source": "TMsyf4WBJ9Q 433 s + 440 s bearings and ground point",
+   "residual_m": 1.0
+  },
+  {
+   "id": "gm-006",
+   "kind": "veg:tree_broadleaf_plane",
+   "xz": [
+    97.1,
+    46.4
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s, 11 m"
+  },
+  {
+   "id": "gm-007",
+   "kind": "veg:tree_broadleaf_plane",
+   "xz": [
+    102.5,
+    40.8
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 390 s, 12 m"
+  },
+  {
+   "id": "gm-008",
+   "kind": "veg:tree_broadleaf_small",
+   "xz": [
+    104.8,
+    48.1
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s and 390 s agree (0.0 m)"
+  },
+  {
+   "id": "gm-009",
+   "kind": "veg:tree_conifer_small",
+   "xz": [
+    104.1,
+    45.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 390 s, 10 m"
+  },
+  {
+   "id": "gm-010",
+   "kind": "veg:tree_broadleaf_birch",
+   "xz": [
+    108.3,
+    40.9
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 390 s, 16 m"
+  },
+  {
+   "id": "gm-011",
+   "kind": "veg:tree_umbrella_pine",
+   "xz": [
+    145.9,
+    50.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 420 s, 19 m"
+  },
+  {
+   "id": "gm-012",
+   "kind": "veg:tree_umbrella_pine",
+   "xz": [
+    147.1,
+    42.9
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-390 s, row of stone pines in front of the Dodge/Student Activities buildings, 50 m away (+/-5 m)"
+  },
+  {
+   "id": "gm-013",
+   "kind": "veg:tree_umbrella_pine",
+   "xz": [
+    149.6,
+    38.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-390 s, row of stone pines in front of the Dodge/Student Activities buildings, 54 m away (+/-5 m)"
+  },
+  {
+   "id": "gm-014",
+   "kind": "veg:tree_umbrella_pine",
+   "xz": [
+    150.1,
+    32.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-390 s, row of stone pines in front of the Dodge/Student Activities buildings, 63 m away (+/-5 m)"
+  },
+  {
+   "id": "gm-015",
+   "kind": "veg:tree_umbrella_pine",
+   "xz": [
+    156.3,
+    29.9
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-390 s, row of stone pines in front of the Dodge/Student Activities buildings, 63 m away (+/-5 m)"
+  },
+  {
+   "id": "gm-016",
+   "kind": "cypress",
+   "xz": [
+    122.3,
+    90.0
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 610; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-017",
+   "kind": "veg:tree_conifer_cedar",
+   "xz": [
+    120.2,
+    92.4
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 650; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-018",
+   "kind": "veg:tree_conifer_cedar",
+   "xz": [
+    117.4,
+    95.7
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 700; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-019",
+   "kind": "veg:tree_conifer_pine",
+   "xz": [
+    111.6,
+    102.6
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 790; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-020",
+   "kind": "veg:tree_conifer_pine",
+   "xz": [
+    108.6,
+    106.1
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 830; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-021",
+   "kind": "veg:tree_conifer_pine",
+   "xz": [
+    104.5,
+    103.3
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 880; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-022",
+   "kind": "veg:tree_conifer_pine",
+   "xz": [
+    100.4,
+    99.4
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 940; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-023",
+   "kind": "veg:tree_conifer_cedar",
+   "xz": [
+    97.1,
+    96.3
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 1000; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-024",
+   "kind": "cypress",
+   "xz": [
+    93.2,
+    92.6
+   ],
+   "status": "bearing",
+   "source": "TMsyf4WBJ9Q 399 s column 1090; distance set at the lawn's far edge"
+  },
+  {
+   "id": "gm-025",
+   "kind": "weeping_tree",
+   "xz": [
+    88.5,
+    69.0
+   ],
+   "status": "estimated",
+   "source": "HWS0S5J4CrM (snow) frame used in data/frames/_survey/flag_vs_rectorate.jpg: two weeping trees along the road edge of the west lawn"
+  },
+  {
+   "id": "gm-026",
+   "kind": "weeping_tree",
+   "xz": [
+    85.0,
+    75.5
+   ],
+   "status": "estimated",
+   "source": "same frame as the previous weeping tree"
+  },
+  {
+   "id": "gm-027",
+   "kind": "cypress",
+   "xz": [
+    70.0,
+    90.5
+   ],
+   "status": "estimated",
+   "source": "same frame: tall cypress beside the Rectorate's north-east front"
+  },
+  {
+   "id": "gm-028",
+   "kind": "cypress",
+   "xz": [
+    89.0,
+    106.5
+   ],
+   "status": "estimated",
+   "source": "same frame: cypress at the Rectorate's east corner"
+  },
+  {
+   "id": "gm-029",
+   "kind": "flagpole",
+   "xz": [
+    82.6,
+    94.4
+   ],
+   "status": "estimated",
+   "source": "same frame: Turkish flag on a pole in front of the Rectorate's north-east front; HWS0S5J4CrM 600 s and 762 s"
+  },
+  {
+   "id": "gm-030",
+   "kind": "shrub_ball",
+   "xz": [
+    122.4,
+    47.8
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s + 390 s"
+  },
+  {
+   "id": "gm-031",
+   "kind": "shrub_ball",
+   "xz": [
+    133.5,
+    55.2
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 414 s"
+  },
+  {
+   "id": "gm-032",
+   "kind": "shrub_ball",
+   "xz": [
+    140.6,
+    57.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 410-420 s, 3 frames"
+  },
+  {
+   "id": "gm-033",
+   "kind": "shrub_ball",
+   "xz": [
+    146.6,
+    56.2
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s, 4 frames"
+  },
+  {
+   "id": "gm-034",
+   "kind": "shrub_ball",
+   "xz": [
+    142.7,
+    51.7
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s + 390 s"
+  },
+  {
+   "id": "gm-035",
+   "kind": "shrub_ball",
+   "xz": [
+    152.3,
+    63.8
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 433 s, 4 m"
+  },
+  {
+   "id": "gm-036",
+   "kind": "hedge",
+   "xz": [
+    121.7,
+    50.2
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 407 s: clipped privet hedge beside the path",
+   "to": [
+    125.2,
+    54.0
+   ]
+  },
+  {
+   "id": "gm-037",
+   "kind": "hedge",
+   "xz": [
+    128.7,
+    44.4
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 410 s: hedge continues along the north lawn",
+   "to": [
+    133.2,
+    52.3
+   ]
+  },
+  {
+   "id": "gm-038",
+   "kind": "hedge",
+   "xz": [
+    141.3,
+    48.5
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s: hedge group at 50 m (+/-4 m)",
+   "to": [
+    143.0,
+    52.6
+   ]
+  },
+  {
+   "id": "gm-039",
+   "kind": "juniper_bed",
+   "xz": [
+    147.4,
+    65.4
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 420-423 s: low spreading junipers south of the central plaza",
+   "to": [
+    145.0,
+    75.0
+   ]
+  },
+  {
+   "id": "gm-040",
+   "kind": "lamp_banner",
+   "xz": [
+    99.8,
+    46.0
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385 s + 390 s (1.9 m apart): tall lamp post with a blue university banner; also HWS0S5J4CrM 666 s"
+  },
+  {
+   "id": "gm-041",
+   "kind": "bollard_light",
+   "xz": [
+    105.7,
+    46.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light"
+  },
+  {
+   "id": "gm-042",
+   "kind": "bollard_light",
+   "xz": [
+    110.1,
+    47.0
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light"
+  },
+  {
+   "id": "gm-043",
+   "kind": "bollard_light",
+   "xz": [
+    103.3,
+    48.1
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light"
+  },
+  {
+   "id": "gm-044",
+   "kind": "bollard_light",
+   "xz": [
+    140.1,
+    69.6
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light"
+  },
+  {
+   "id": "gm-045",
+   "kind": "bollard_light",
+   "xz": [
+    143.3,
+    70.0
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light"
+  },
+  {
+   "id": "gm-046",
+   "kind": "bin",
+   "xz": [
+    100.8,
+    52.9
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-047",
+   "kind": "bin",
+   "xz": [
+    123.6,
+    54.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-048",
+   "kind": "bin",
+   "xz": [
+    142.5,
+    58.2
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-049",
+   "kind": "bin",
+   "xz": [
+    141.8,
+    66.8
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-050",
+   "kind": "bin",
+   "xz": [
+    152.4,
+    60.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-051",
+   "kind": "bin",
+   "xz": [
+    163.8,
+    70.2
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-052",
+   "kind": "bin",
+   "xz": [
+    146.2,
+    69.0
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post"
+  },
+  {
+   "id": "gm-053",
+   "kind": "bench",
+   "xz": [
+    141.8,
+    49.3
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "face": [
+    142,
+    56
+   ]
+  },
+  {
+   "id": "gm-054",
+   "kind": "bench",
+   "xz": [
+    164.2,
+    65.5
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "face": [
+    160,
+    60
+   ]
+  },
+  {
+   "id": "gm-055",
+   "kind": "bench",
+   "xz": [
+    167.8,
+    63.7
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "face": [
+    163,
+    59
+   ]
+  },
+  {
+   "id": "gm-056",
+   "kind": "bench",
+   "xz": [
+    186.2,
+    68.1
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: slat bench at the edge of the cobbled terrace",
+   "face": [
+    178,
+    66
+   ]
+  },
+  {
+   "id": "gm-057",
+   "kind": "bench",
+   "xz": [
+    182.9,
+    71.5
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: second bench",
+   "face": [
+    176,
+    68
+   ]
+  },
+  {
+   "id": "gm-058",
+   "kind": "picnic_table",
+   "xz": [
+    185.9,
+    70.7
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 452-455 s: wooden picnic table with attached benches",
+   "face": [
+    175,
+    70
+   ]
+  },
+  {
+   "id": "gm-059",
+   "kind": "picnic_table",
+   "xz": [
+    185.8,
+    72.9
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: second picnic table",
+   "face": [
+    175,
+    72
+   ]
+  },
+  {
+   "id": "gm-060",
+   "kind": "cafe_set",
+   "xz": [
+    205.57,
+    88.58
+   ],
+   "status": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "face": [
+    204.51665000000003,
+    89.792
+   ]
+  },
+  {
+   "id": "gm-061",
+   "kind": "cafe_set",
+   "xz": [
+    207.45,
+    90.22
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "face": [
+    206.4034,
+    91.432
+   ]
+  },
+  {
+   "id": "gm-062",
+   "kind": "cafe_set",
+   "xz": [
+    209.34,
+    91.86
+   ],
+   "status": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "face": [
+    208.29015,
+    93.072
+   ]
+  },
+  {
+   "id": "gm-063",
+   "kind": "cafe_set",
+   "xz": [
+    211.23,
+    93.5
+   ],
+   "status": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "face": [
+    210.17690000000002,
+    94.712
+   ]
+  },
+  {
+   "id": "gm-064",
+   "kind": "cafe_set",
+   "xz": [
+    213.11,
+    95.14
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "face": [
+    212.06365000000002,
+    96.352
+   ]
+  },
+  {
+   "id": "gm-065",
+   "kind": "dumpster",
+   "xz": [
+    211.1,
+    86.1
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 481.7 s, 8.5 m: green wheeled container beside the court fence",
+   "face": [
+    223,
+    94
+   ]
+  },
+  {
+   "id": "gm-066",
+   "kind": "dumpster",
+   "xz": [
+    209.9,
+    84.8
+   ],
+   "status": "observed",
+   "source": "TMsyf4WBJ9Q 481.7 s, 8.0 m: second container",
+   "face": [
+    222,
+    93
+   ]
+  },
+  {
+   "id": "gm-067",
+   "kind": "veg:tree_conifer_spruce",
+   "xz": [
+    142.5,
+    108.5
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): tall spruce before the hall's north-west front"
+  },
+  {
+   "id": "gm-068",
+   "kind": "shrub_ball",
+   "xz": [
+    149.5,
+    107.0
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): clipped round shrubs along the path at the hall's front"
+  },
+  {
+   "id": "gm-069",
+   "kind": "shrub_ball",
+   "xz": [
+    152.5,
+    105.0
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): clipped round shrubs along the path at the hall's front"
+  },
+  {
+   "id": "gm-070",
+   "kind": "shrub_ball",
+   "xz": [
+    139.0,
+    111.5
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): clipped round shrubs along the path at the hall's front"
+  },
+  {
+   "id": "gm-071",
+   "kind": "weeping_tree",
+   "xz": [
+    133.0,
+    103.0
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Albert Long Hall, February 2017' (MHIRM, CC BY 3.0): small weeping tree on the lawn north-west of the hall",
+   "small": true
+  },
+  {
+   "id": "gm-072",
+   "kind": "weeping_tree",
+   "xz": [
+    127.5,
+    106.5
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Albert Long Hall, February 2017' (MHIRM, CC BY 3.0): second small weeping tree",
+   "small": true
+  },
+  {
+   "id": "gm-073",
+   "kind": "bench",
+   "xz": [
+    146.0,
+    104.0
+   ],
+   "status": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): bench at the edge of the lawn",
+   "face": [
+    140,
+    98
+   ]
+  },
+  {
+   "id": "gm-074",
+   "kind": "globe_lamp",
+   "xz": [
+    79.5,
+    63.0
+   ],
+   "status": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated"
+  },
+  {
+   "id": "gm-075",
+   "kind": "globe_lamp",
+   "xz": [
+    76.5,
+    71.0
+   ],
+   "status": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated"
+  },
+  {
+   "id": "gm-076",
+   "kind": "globe_lamp",
+   "xz": [
+    81.0,
+    79.5
+   ],
+   "status": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated"
+  },
+  {
+   "id": "gm-077",
+   "kind": "globe_lamp",
+   "xz": [
+    88.0,
+    86.5
+   ],
+   "status": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated"
+  }
+ ]
+}
