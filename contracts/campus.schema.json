@@ -16,7 +16,9 @@
   "definitions": {
     "v3": {
       "type": "array",
-      "items": { "type": "number" },
+      "items": {
+        "type": "number"
+      },
       "minItems": 3,
       "maxItems": 3
     },
@@ -25,47 +27,354 @@
       "minLength": 1,
       "pattern": "^(?!/)(?!.*(?:\\.\\.|:|\\\\)).+"
     },
-    "id": { "type": "string", "minLength": 1 }
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "v2": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "ring": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/v2"
+      },
+      "minItems": 3,
+      "maxItems": 2048
+    },
+    "line": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/v3"
+      },
+      "minItems": 2,
+      "maxItems": 4096
+    },
+    "material": {
+      "enum": [
+        "grass",
+        "stone",
+        "cobblestone",
+        "asphalt",
+        "concrete",
+        "court"
+      ]
+    },
+    "intervals": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number",
+          "minimum": 0
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "maxItems": 256
+    },
+    "structure": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "line"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "kind": {
+          "enum": [
+            "retaining_wall",
+            "wall",
+            "fence",
+            "railing"
+          ]
+        },
+        "line": {
+          "$ref": "#/definitions/line"
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "topLine": {
+          "$ref": "#/definitions/line"
+        },
+        "thickness": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "material": {
+          "$ref": "#/definitions/material"
+        },
+        "collision": {
+          "type": "boolean"
+        },
+        "openings": {
+          "$ref": "#/definitions/intervals"
+        }
+      }
+    },
+    "area": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "polygon"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "kind": {
+          "enum": [
+            "court",
+            "terrace",
+            "courtyard",
+            "plaza",
+            "surface"
+          ]
+        },
+        "polygon": {
+          "$ref": "#/definitions/ring"
+        },
+        "holes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ring"
+          }
+        },
+        "levelY": {
+          "type": "number"
+        },
+        "material": {
+          "$ref": "#/definitions/material"
+        },
+        "sport": {
+          "enum": [
+            "basketball",
+            "tennis",
+            "multisport"
+          ]
+        },
+        "collision": {
+          "type": "boolean"
+        },
+        "thickness": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "connection": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "points",
+        "width"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "kind": {
+          "enum": [
+            "walkway",
+            "staircase",
+            "ramp"
+          ]
+        },
+        "points": {
+          "$ref": "#/definitions/line"
+        },
+        "width": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 50
+        },
+        "material": {
+          "$ref": "#/definitions/material"
+        },
+        "assetId": {
+          "$ref": "#/definitions/id"
+        },
+        "sourcePathId": {
+          "$ref": "#/definitions/id"
+        },
+        "visible": {
+          "type": "boolean"
+        },
+        "collisionMode": {
+          "enum": [
+            "ramp",
+            "steps"
+          ]
+        },
+        "stepCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2000
+        },
+        "riserM": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "landings": {
+          "$ref": "#/definitions/intervals"
+        },
+        "priority": {
+          "type": "number"
+        },
+        "waterCrossing": {
+          "type": "boolean"
+        },
+        "railings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/structure"
+          }
+        }
+      }
+    }
   },
   "properties": {
-    "schemaVersion": { "const": 1 },
+    "schemaVersion": {
+      "const": 1
+    },
     "origin": {
       "type": "object",
-      "required": ["lat", "lon", "elevation"],
+      "required": [
+        "lat",
+        "lon",
+        "elevation"
+      ],
       "properties": {
-        "lat": { "type": "number", "minimum": -90, "maximum": 90 },
-        "lon": { "type": "number", "minimum": -180, "maximum": 180 },
-        "elevation": { "type": "number" }
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "elevation": {
+          "type": "number"
+        }
       }
     },
     "spawn": {
       "type": "object",
-      "required": ["x", "y", "z"],
+      "required": [
+        "x",
+        "y",
+        "z"
+      ],
       "properties": {
-        "x": { "type": "number" },
-        "y": { "type": "number" },
-        "z": { "type": "number" }
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
       }
     },
     "terrain": {
       "type": "object",
       "properties": {
-        "modelUrl": { "$ref": "#/definitions/url" },
-        "textureUrl": { "$ref": "#/definitions/url" },
+        "modelUrl": {
+          "$ref": "#/definitions/url"
+        },
+        "textureUrl": {
+          "$ref": "#/definitions/url"
+        },
         "heightfield": {
           "type": "object",
-          "required": ["rows", "columns", "width", "depth", "heights"],
+          "required": [
+            "rows",
+            "columns",
+            "width",
+            "depth",
+            "heights"
+          ],
           "properties": {
-            "rows": { "type": "integer", "minimum": 2, "maximum": 512 },
-            "columns": { "type": "integer", "minimum": 2, "maximum": 512 },
-            "width": { "type": "number", "exclusiveMinimum": 0 },
-            "depth": { "type": "number", "exclusiveMinimum": 0 },
+            "rows": {
+              "type": "integer",
+              "minimum": 2,
+              "maximum": 512
+            },
+            "columns": {
+              "type": "integer",
+              "minimum": 2,
+              "maximum": 512
+            },
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "depth": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
             "heights": {
               "type": "array",
               "maxItems": 262144,
-              "items": { "type": "number" }
+              "items": {
+                "type": "number"
+              }
             }
           }
+        },
+        "provenanceUrl": {
+          "$ref": "#/definitions/url"
         }
       }
     },
@@ -73,13 +382,30 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name", "footprint", "height"],
+        "required": [
+          "id",
+          "name",
+          "footprint",
+          "height"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "name": { "type": "string" },
-          "height": { "type": "number", "exclusiveMinimum": 0 },
-          "render": { "type": "boolean", "default": true },
-          "modelUrl": { "$ref": "#/definitions/url" },
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "render": {
+            "type": "boolean",
+            "default": true
+          },
+          "modelUrl": {
+            "$ref": "#/definitions/url"
+          },
           "footprint": {
             "type": "array",
             "minItems": 3,
@@ -87,7 +413,9 @@
               "type": "array",
               "minItems": 2,
               "maxItems": 2,
-              "items": { "type": "number" }
+              "items": {
+                "type": "number"
+              }
             }
           }
         }
@@ -97,15 +425,49 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "type", "points", "width"],
+        "required": [
+          "id",
+          "type",
+          "points",
+          "width"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "type": { "type": "string" },
-          "width": { "type": "number", "exclusiveMinimum": 0 },
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "type": {
+            "type": "string"
+          },
+          "width": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
           "points": {
             "type": "array",
             "minItems": 2,
-            "items": { "$ref": "#/definitions/v3" }
+            "items": {
+              "$ref": "#/definitions/v3"
+            }
+          },
+          "stepCount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "riserM": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "landings": {
+            "$ref": "#/definitions/intervals"
+          },
+          "elevationStatus": {
+            "type": "string"
+          },
+          "collisionMode": {
+            "enum": [
+              "ramp",
+              "steps"
+            ]
           }
         }
       }
@@ -114,11 +476,21 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "position", "type"],
+        "required": [
+          "id",
+          "position",
+          "type"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "type": { "type": "string" },
-          "position": { "$ref": "#/definitions/v3" }
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "type": {
+            "type": "string"
+          },
+          "position": {
+            "$ref": "#/definitions/v3"
+          }
         }
       }
     },
@@ -126,11 +498,21 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "name", "position"],
+        "required": [
+          "id",
+          "name",
+          "position"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "name": { "type": "string" },
-          "position": { "$ref": "#/definitions/v3" }
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "name": {
+            "type": "string"
+          },
+          "position": {
+            "$ref": "#/definitions/v3"
+          }
         }
       }
     },
@@ -138,15 +520,159 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "type", "url", "position", "rotation", "scale"],
+        "required": [
+          "id",
+          "type",
+          "url",
+          "position",
+          "rotation",
+          "scale"
+        ],
         "properties": {
-          "id": { "$ref": "#/definitions/id" },
-          "type": { "type": "string" },
-          "url": { "$ref": "#/definitions/url" },
-          "colliderUrl": { "$ref": "#/definitions/url" },
-          "position": { "$ref": "#/definitions/v3" },
-          "rotation": { "$ref": "#/definitions/v3" },
-          "scale": { "$ref": "#/definitions/v3" }
+          "id": {
+            "$ref": "#/definitions/id"
+          },
+          "type": {
+            "type": "string"
+          },
+          "url": {
+            "$ref": "#/definitions/url"
+          },
+          "colliderUrl": {
+            "$ref": "#/definitions/url"
+          },
+          "position": {
+            "$ref": "#/definitions/v3"
+          },
+          "rotation": {
+            "$ref": "#/definitions/v3"
+          },
+          "scale": {
+            "$ref": "#/definitions/v3"
+          }
+        }
+      }
+    },
+    "areas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/area"
+      },
+      "maxItems": 4096
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/connection"
+      },
+      "maxItems": 4096
+    },
+    "structures": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/structure"
+      },
+      "maxItems": 4096
+    },
+    "playableBoundary": {
+      "type": "object",
+      "required": [
+        "polygon"
+      ],
+      "properties": {
+        "polygon": {
+          "$ref": "#/definitions/ring"
+        },
+        "holes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ring"
+          }
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "topographyUrl": {
+      "$ref": "#/definitions/url"
+    },
+    "topographyBinding": {
+      "type": "object",
+      "required": [
+        "origin",
+        "terrainUrl",
+        "terrainSha256"
+      ],
+      "properties": {
+        "origin": {
+          "type": "object",
+          "required": [
+            "lat",
+            "lon",
+            "elevation"
+          ],
+          "properties": {
+            "lat": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "lon": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "elevation": {
+              "type": "number"
+            }
+          }
+        },
+        "terrainUrl": {
+          "$ref": "#/definitions/url"
+        },
+        "terrainSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "topographyDeferred": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "representations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "splatAssetId",
+          "assetIds",
+          "validated"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "splatAssetId": {
+            "type": "string"
+          },
+          "assetIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "validated": {
+            "type": "boolean"
+          },
+          "hybridValidated": {
+            "type": "boolean"
+          }
         }
       }
     }
