@@ -1,0 +1,798 @@
+{
+  "version": 1,
+  "created_at": "2026-12-14T20:45:31+00:00",
+  "status": "experimental, not validated for default use; separate from local_pilot and the Atlas candidates",
+  "zone": "Güney Meydan + Hamlin-Washburn passage + café terrace stairs (pilot walk TMsyf4WBJ9Q 385-500 s)",
+  "method": "Brush v0.3.0 Gaussian splatting trained locally (RTX 4080 Laptop) on the pilot walk plus frames of two more campus videos registered into the calibrated frame with COLMAP 4.2.1; no paid API",
+  "files": {
+    "compact": {
+      "path": "local_multiview_compact.spz",
+      "sha256": "b1aacfb7f68a291d57f1cace655e36abb8944f66a4095e131765944c118c294d",
+      "bytes": 54893072,
+      "sh_degree": 1,
+      "note": "alpha > 0.02, SH degree 1"
+    },
+    "full_quality_offline": {
+      "path": "data/local_reconstruction/candidate_mv/local_multiview.spz",
+      "sha256": "f911977586baf7a661f598bc7ff2bea812a745107525eea492c1957ec853e245",
+      "bytes": 116216388,
+      "sh_degree": 3
+    }
+  },
+  "frame": "W = GIS-corrected campus local - OFFSET (metric, y-up); identical to local_pilot and atlas_pilot hybrid*.spz",
+  "transform": {
+    "position": [
+      168.0,
+      -13.0,
+      75.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": 1
+  },
+  "alignment": {
+    "pilot_poses": "calibrated COLMAP model mapped into W by the GIS control fit (corner rms 0.05 m); unchanged",
+    "other_videos": "registered into the same COLMAP model with the pilot frames held fixed (mapper --Mapper.fix_existing_frames 1); pilot camera centres moved < 1e-12 m",
+    "registration_median_reprojection_px": 0.504,
+    "registered_frames": {
+      "KM": 291,
+      "HW": 96
+    },
+    "frames_offered": {
+      "KM": 375,
+      "HW": 177
+    },
+    "wall_offset_vs_gis_footprints_median_abs_m": {
+      "BSC-018": 0.233,
+      "BSC-021": 0.151
+    },
+    "ground_minus_terrain_m_p5_50_95": [
+      -0.196,
+      0.001,
+      0.371
+    ]
+  },
+  "viewing_regions": {
+    "file": "viewing_regions.json",
+    "summary": {
+      "verified": 97,
+      "supported": 48,
+      "unobserved": 391
+    },
+    "advice": "Forward and lateral (<= 8 m) views along the pilot walk are supported. New oblique and reverse coverage exists only on the passage stairs / café terrace (winter video) and along the passage 3 m off the walk (summer video). Reverse views on the lawn and from the basketball court remain unobserved."
+  },
+  "direction_coverage_by_facade": {
+    "BSC-053": {
+      "name": "Van Millingen Library (Rectorate)",
+      "faces_by_video": {
+        "TMsyf4WBJ9Q": [
+          "NE"
+        ]
+      }
+    },
+    "BSC-018": {
+      "name": "Washburn Hall",
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "SE",
+          "SW"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NW",
+          "SW"
+        ],
+        "kmAyQmmXuNQ": [
+          "NW",
+          "SW"
+        ]
+      }
+    },
+    "BSC-041": {
+      "name": "Henrietta Washburn Hall",
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "SW"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NW",
+          "SW"
+        ],
+        "kmAyQmmXuNQ": [
+          "SW"
+        ]
+      }
+    },
+    "BSC-021": {
+      "name": "Hamlin Hall",
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "NE"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NE",
+          "NW"
+        ],
+        "kmAyQmmXuNQ": [
+          "NE",
+          "NW"
+        ]
+      }
+    },
+    "BSC-074": {
+      "name": "Dodge Hall",
+      "faces_by_video": {
+        "TMsyf4WBJ9Q": [
+          "SW"
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "videos": {
+      "TMsyf4WBJ9Q": "385-500 s, spring, 1280x720 (pilot walk)",
+      "kmAyQmmXuNQ": "1454-1539 s, summer, 640x360 (passage walk; lawn segment 1140-1454 s could not be linked)",
+      "HWS0S5J4CrM": "1095-1139 s, winter with snow, 1280x720 (passage stairs, café terrace, court end)"
+    },
+    "permission": "per pipeline/config/videos.json (stated by the project owner 2026-12-13)",
+    "training_frames": {
+      "TMsyf4WBJ9Q": 269,
+      "kmAyQmmXuNQ": 65,
+      "HWS0S5J4CrM": 30
+    },
+    "held_out": {
+      "pilot_photographs": [
+        "TMsyf4WBJ9Q_t00389333.jpg",
+        "TMsyf4WBJ9Q_t00403333.jpg",
+        "TMsyf4WBJ9Q_t00413333.jpg",
+        "TMsyf4WBJ9Q_t00424333.jpg",
+        "TMsyf4WBJ9Q_t00432000.jpg",
+        "TMsyf4WBJ9Q_t00440333.jpg",
+        "TMsyf4WBJ9Q_t00448000.jpg",
+        "TMsyf4WBJ9Q_t00456000.jpg",
+        "TMsyf4WBJ9Q_t00464000.jpg",
+        "TMsyf4WBJ9Q_t00472000.jpg",
+        "TMsyf4WBJ9Q_t00480000.jpg",
+        "TMsyf4WBJ9Q_t00488000.jpg",
+        "TMsyf4WBJ9Q_t00496000.jpg"
+      ],
+      "other_video_validation": [
+        "HW/HW_0051.jpg",
+        "HW/HW_0063.jpg",
+        "HW/HW_0158.jpg",
+        "HW/HW_0170.jpg",
+        "KM/KM_0101.jpg",
+        "KM/KM_0179.jpg",
+        "KM/KM_0191.jpg",
+        "KM/KM_0210.jpg",
+        "KM/KM_0241.jpg",
+        "KM/KM_0274.jpg",
+        "KM/KM_0286.jpg",
+        "KM/KM_0301.jpg",
+        "KM/KM_0338.jpg"
+      ],
+      "rule": "validation frames and their +-2 neighbours never enter training, plates or colour fits"
+    },
+    "masks": "people/vehicles (torchvision Mask R-CNN), sky (alpha on pilot frames, ignored on other videos), snow/glare, seasonal vegetation, undistortion border",
+    "colour": {
+      "per_video_gain_rgb_order_bgr": {
+        "HW": [
+          [
+            0.7174257636070251,
+            0.0
+          ],
+          [
+            0.7439092397689819,
+            0.0
+          ],
+          [
+            0.7928593158721924,
+            0.0
+          ]
+        ],
+        "KM": [
+          [
+            0.7603438496589661,
+            0.0
+          ],
+          [
+            0.7959176301956177,
+            0.0
+          ],
+          [
+            0.8173922300338745,
+            0.0
+          ]
+        ]
+      },
+      "reference": "local_pilot.spz renders, only views within 30 deg of a pilot view"
+    }
+  },
+  "training": {
+    "steps": 30000,
+    "wall_time_s": 2483,
+    "peak_gpu_mib_total": 7939,
+    "gpu_mib_before_training": 2386,
+    "splats_before_cleanup": 2713627,
+    "floaters": {
+      "input": 2713627,
+      "removed_free_space": 70312,
+      "removed_sky": 4479,
+      "removed_giants": 6846,
+      "removed_weakly_observed": 0,
+      "min_views": 0,
+      "removed_sparse_free_space": 26209,
+      "sparse_registration": "km_hw",
+      "output": 2605781
+    }
+  },
+  "metrics": {
+    "local_multiview_full": {
+      "heldout": {
+        "all": {
+          "psnr": 18.7488,
+          "ssim": 0.6859,
+          "psnr_nonsky": 19.1956,
+          "ssim_nonsky": 0.6004,
+          "sharpness_render": 129.2115,
+          "sharpness_photo": 882.1416,
+          "n": 13
+        },
+        "guney_meydan": {
+          "psnr": 18.9662,
+          "ssim": 0.7219,
+          "psnr_nonsky": 19.8883,
+          "ssim_nonsky": 0.6091,
+          "sharpness_render": 109.1125,
+          "sharpness_photo": 657.4894,
+          "n": 7
+        },
+        "passage": {
+          "psnr": 18.495,
+          "ssim": 0.6438,
+          "psnr_nonsky": 18.3874,
+          "ssim_nonsky": 0.5902,
+          "sharpness_render": 152.6602,
+          "sharpness_photo": 1144.2358,
+          "n": 6
+        }
+      },
+      "independent_other_videos": {
+        "forward_lt30": {
+          "psnr": 15.3213,
+          "ssim": 0.4865,
+          "sharpness_render": 380.9701,
+          "n": 5
+        },
+        "oblique_30_90": {
+          "psnr": 18.5302,
+          "ssim": 0.577,
+          "sharpness_render": 202.5717,
+          "n": 7
+        },
+        "reverse_ge90": {
+          "psnr": 18.1018,
+          "ssim": 0.5758,
+          "sharpness_render": 63.9791,
+          "n": 1
+        }
+      },
+      "route": {
+        "fwd": {
+          "frames": 77,
+          "sharpness": 133.6,
+          "hole_share": 0.0352,
+          "frame_change_mean": 26.96,
+          "frame_change_p95": 32.51
+        },
+        "rev": {
+          "frames": 77,
+          "sharpness": 41.6,
+          "hole_share": 0.0275,
+          "frame_change_mean": 20.76,
+          "frame_change_p95": 28.87
+        },
+        "fwd_r3": {
+          "frames": 77,
+          "sharpness": 92.7,
+          "hole_share": 0.0297,
+          "frame_change_mean": 31.28,
+          "frame_change_p95": 43.43
+        },
+        "rev_r3": {
+          "frames": 77,
+          "sharpness": 35.8,
+          "hole_share": 0.015,
+          "frame_change_mean": 23.09,
+          "frame_change_p95": 29.76
+        }
+      },
+      "sweep": {
+        "side00m": {
+          "sharpness": 142.9,
+          "hole_share": 0.2705
+        },
+        "side03m": {
+          "sharpness": 99.1,
+          "hole_share": 0.2219
+        },
+        "side08m": {
+          "sharpness": 53.0,
+          "hole_share": 0.1727
+        },
+        "side15m": {
+          "sharpness": 39.0,
+          "hole_share": 0.1833
+        },
+        "turn90": {
+          "sharpness": 46.3,
+          "hole_share": 0.0883
+        },
+        "turn180": {
+          "sharpness": 30.4,
+          "hole_share": 0.1763
+        }
+      },
+      "geometry": {
+        "wall_alignment_vs_gis": {
+          "BSC-018": {
+            "n": 12774,
+            "signed_offset_m_p25_50_75": [
+              -0.105,
+              0.059,
+              0.831
+            ],
+            "abs_offset_median_m": 0.233
+          },
+          "BSC-021": {
+            "n": 20362,
+            "signed_offset_m_p25_50_75": [
+              -0.109,
+              0.065,
+              0.163
+            ],
+            "abs_offset_median_m": 0.151
+          }
+        },
+        "ground_minus_terrain_m_p5_50_95": [
+          -0.196,
+          0.001,
+          0.371
+        ],
+        "walked_tube_opaque_splats": 27,
+        "within_1m_of_cameras": 1979,
+        "splats": 2605781,
+        "file_bytes": 116216388,
+        "sh_degree": 3
+      }
+    },
+    "local_multiview_compact": {
+      "heldout": {
+        "all": {
+          "psnr": 18.5934,
+          "ssim": 0.6765,
+          "psnr_nonsky": 18.9472,
+          "ssim_nonsky": 0.5883,
+          "sharpness_render": 109.8456,
+          "sharpness_photo": 882.1416,
+          "n": 13
+        },
+        "guney_meydan": {
+          "psnr": 18.7584,
+          "ssim": 0.7158,
+          "psnr_nonsky": 19.54,
+          "ssim_nonsky": 0.6005,
+          "sharpness_render": 92.7094,
+          "sharpness_photo": 657.4894,
+          "n": 7
+        },
+        "passage": {
+          "psnr": 18.4009,
+          "ssim": 0.6306,
+          "psnr_nonsky": 18.2556,
+          "ssim_nonsky": 0.5741,
+          "sharpness_render": 129.8379,
+          "sharpness_photo": 1144.2358,
+          "n": 6
+        }
+      },
+      "independent_other_videos": {
+        "forward_lt30": {
+          "psnr": 15.4087,
+          "ssim": 0.497,
+          "sharpness_render": 324.7557,
+          "n": 5
+        },
+        "oblique_30_90": {
+          "psnr": 18.1991,
+          "ssim": 0.5702,
+          "sharpness_render": 176.6241,
+          "n": 7
+        },
+        "reverse_ge90": {
+          "psnr": 18.1325,
+          "ssim": 0.5774,
+          "sharpness_render": 60.1751,
+          "n": 1
+        }
+      },
+      "route": {
+        "fwd": {
+          "frames": 77,
+          "sharpness": 115.9,
+          "hole_share": 0.0353,
+          "frame_change_mean": 25.5,
+          "frame_change_p95": 30.63
+        },
+        "rev": {
+          "frames": 77,
+          "sharpness": 41.4,
+          "hole_share": 0.0287,
+          "frame_change_mean": 20.5,
+          "frame_change_p95": 27.98
+        },
+        "fwd_r3": {
+          "frames": 77,
+          "sharpness": 83.4,
+          "hole_share": 0.0296,
+          "frame_change_mean": 29.52,
+          "frame_change_p95": 41.31
+        },
+        "rev_r3": {
+          "frames": 77,
+          "sharpness": 35.7,
+          "hole_share": 0.0162,
+          "frame_change_mean": 22.67,
+          "frame_change_p95": 29.02
+        }
+      },
+      "sweep": {
+        "side00m": {
+          "sharpness": 120.2,
+          "hole_share": 0.2712
+        },
+        "side03m": {
+          "sharpness": 86.4,
+          "hole_share": 0.2227
+        },
+        "side08m": {
+          "sharpness": 47.7,
+          "hole_share": 0.1727
+        },
+        "side15m": {
+          "sharpness": 36.2,
+          "hole_share": 0.1838
+        },
+        "turn90": {
+          "sharpness": 42.9,
+          "hole_share": 0.0892
+        },
+        "turn180": {
+          "sharpness": 30.9,
+          "hole_share": 0.1769
+        }
+      },
+      "geometry": {
+        "wall_alignment_vs_gis": {
+          "BSC-018": {
+            "n": 12774,
+            "signed_offset_m_p25_50_75": [
+              -0.105,
+              0.059,
+              0.831
+            ],
+            "abs_offset_median_m": 0.233
+          },
+          "BSC-021": {
+            "n": 20362,
+            "signed_offset_m_p25_50_75": [
+              -0.109,
+              0.065,
+              0.163
+            ],
+            "abs_offset_median_m": 0.151
+          }
+        },
+        "ground_minus_terrain_m_p5_50_95": [
+          -0.196,
+          0.001,
+          0.371
+        ],
+        "walked_tube_opaque_splats": 27,
+        "within_1m_of_cameras": 1705,
+        "splats": 2454250,
+        "file_bytes": 54893072,
+        "sh_degree": 1
+      }
+    },
+    "local_pilot_full": {
+      "heldout": {
+        "all": {
+          "psnr": 18.8673,
+          "ssim": 0.6991,
+          "psnr_nonsky": 19.3494,
+          "ssim_nonsky": 0.617,
+          "sharpness_render": 137.7681,
+          "sharpness_photo": 882.1416,
+          "n": 13
+        },
+        "guney_meydan": {
+          "psnr": 18.8322,
+          "ssim": 0.7251,
+          "psnr_nonsky": 19.7686,
+          "ssim_nonsky": 0.6146,
+          "sharpness_render": 111.8196,
+          "sharpness_photo": 657.4894,
+          "n": 7
+        },
+        "passage": {
+          "psnr": 18.9082,
+          "ssim": 0.6689,
+          "psnr_nonsky": 18.8603,
+          "ssim_nonsky": 0.6198,
+          "sharpness_render": 168.0415,
+          "sharpness_photo": 1144.2358,
+          "n": 6
+        }
+      },
+      "independent_other_videos": {
+        "forward_lt30": {
+          "psnr": 12.9157,
+          "ssim": 0.3966,
+          "sharpness_render": 544.3915,
+          "n": 5
+        },
+        "oblique_30_90": {
+          "psnr": 14.3579,
+          "ssim": 0.4058,
+          "sharpness_render": 268.4823,
+          "n": 7
+        },
+        "reverse_ge90": {
+          "psnr": 15.291,
+          "ssim": 0.4612,
+          "sharpness_render": 72.4931,
+          "n": 1
+        }
+      },
+      "route": {
+        "fwd": {
+          "frames": 77,
+          "sharpness": 141.2,
+          "hole_share": 0.0371,
+          "frame_change_mean": 26.7,
+          "frame_change_p95": 32.14
+        },
+        "rev": {
+          "frames": 77,
+          "sharpness": 42.9,
+          "hole_share": 0.0151,
+          "frame_change_mean": 21.05,
+          "frame_change_p95": 31.38
+        },
+        "fwd_r3": {
+          "frames": 77,
+          "sharpness": 97.6,
+          "hole_share": 0.031,
+          "frame_change_mean": 30.03,
+          "frame_change_p95": 43.7
+        },
+        "rev_r3": {
+          "frames": 77,
+          "sharpness": 39.2,
+          "hole_share": 0.0134,
+          "frame_change_mean": 22.87,
+          "frame_change_p95": 32.92
+        }
+      },
+      "sweep": {
+        "side00m": {
+          "sharpness": 148.7,
+          "hole_share": 0.2683
+        },
+        "side03m": {
+          "sharpness": 102.2,
+          "hole_share": 0.219
+        },
+        "side08m": {
+          "sharpness": 48.1,
+          "hole_share": 0.169
+        },
+        "side15m": {
+          "sharpness": 38.6,
+          "hole_share": 0.185
+        },
+        "turn90": {
+          "sharpness": 51.5,
+          "hole_share": 0.1088
+        },
+        "turn180": {
+          "sharpness": 34.1,
+          "hole_share": 0.1444
+        }
+      },
+      "geometry": {
+        "wall_alignment_vs_gis": {
+          "BSC-018": {
+            "n": 11983,
+            "signed_offset_m_p25_50_75": [
+              -0.088,
+              0.093,
+              1.467
+            ],
+            "abs_offset_median_m": 0.275
+          },
+          "BSC-021": {
+            "n": 15081,
+            "signed_offset_m_p25_50_75": [
+              -0.062,
+              0.081,
+              0.184
+            ],
+            "abs_offset_median_m": 0.153
+          }
+        },
+        "ground_minus_terrain_m_p5_50_95": [
+          -0.181,
+          0.005,
+          0.391
+        ],
+        "walked_tube_opaque_splats": 26,
+        "within_1m_of_cameras": 246,
+        "splats": 2614703,
+        "file_bytes": 115976500,
+        "sh_degree": 3
+      }
+    },
+    "local_pilot_compact": {
+      "heldout": {
+        "all": {
+          "psnr": 18.7101,
+          "ssim": 0.6902,
+          "psnr_nonsky": 19.1062,
+          "ssim_nonsky": 0.6055,
+          "sharpness_render": 118.0003,
+          "sharpness_photo": 882.1416,
+          "n": 13
+        },
+        "guney_meydan": {
+          "psnr": 18.7071,
+          "ssim": 0.7195,
+          "psnr_nonsky": 19.5285,
+          "ssim_nonsky": 0.6065,
+          "sharpness_render": 94.6482,
+          "sharpness_photo": 657.4894,
+          "n": 7
+        },
+        "passage": {
+          "psnr": 18.7136,
+          "ssim": 0.656,
+          "psnr_nonsky": 18.6136,
+          "ssim_nonsky": 0.6042,
+          "sharpness_render": 145.2444,
+          "sharpness_photo": 1144.2358,
+          "n": 6
+        }
+      },
+      "independent_other_videos": {
+        "forward_lt30": {
+          "psnr": 13.0523,
+          "ssim": 0.4103,
+          "sharpness_render": 469.3542,
+          "n": 5
+        },
+        "oblique_30_90": {
+          "psnr": 14.2615,
+          "ssim": 0.4069,
+          "sharpness_render": 237.6693,
+          "n": 7
+        },
+        "reverse_ge90": {
+          "psnr": 15.362,
+          "ssim": 0.4586,
+          "sharpness_render": 73.0377,
+          "n": 1
+        }
+      },
+      "route": {
+        "fwd": {
+          "frames": 77,
+          "sharpness": 124.2,
+          "hole_share": 0.0371,
+          "frame_change_mean": 25.31,
+          "frame_change_p95": 30.5
+        },
+        "rev": {
+          "frames": 77,
+          "sharpness": 43.5,
+          "hole_share": 0.0163,
+          "frame_change_mean": 21.05,
+          "frame_change_p95": 31.74
+        },
+        "fwd_r3": {
+          "frames": 77,
+          "sharpness": 88.0,
+          "hole_share": 0.0317,
+          "frame_change_mean": 28.55,
+          "frame_change_p95": 42.7
+        },
+        "rev_r3": {
+          "frames": 77,
+          "sharpness": 39.7,
+          "hole_share": 0.0155,
+          "frame_change_mean": 22.83,
+          "frame_change_p95": 32.71
+        }
+      },
+      "sweep": {
+        "side00m": {
+          "sharpness": 127.1,
+          "hole_share": 0.2685
+        },
+        "side03m": {
+          "sharpness": 88.4,
+          "hole_share": 0.2199
+        },
+        "side08m": {
+          "sharpness": 43.7,
+          "hole_share": 0.1695
+        },
+        "side15m": {
+          "sharpness": 35.2,
+          "hole_share": 0.185
+        },
+        "turn90": {
+          "sharpness": 47.3,
+          "hole_share": 0.1095
+        },
+        "turn180": {
+          "sharpness": 30.8,
+          "hole_share": 0.1457
+        }
+      },
+      "geometry": {
+        "wall_alignment_vs_gis": {
+          "BSC-018": {
+            "n": 11983,
+            "signed_offset_m_p25_50_75": [
+              -0.088,
+              0.093,
+              1.467
+            ],
+            "abs_offset_median_m": 0.275
+          },
+          "BSC-021": {
+            "n": 15081,
+            "signed_offset_m_p25_50_75": [
+              -0.062,
+              0.081,
+              0.184
+            ],
+            "abs_offset_median_m": 0.153
+          }
+        },
+        "ground_minus_terrain_m_p5_50_95": [
+          -0.181,
+          0.005,
+          0.391
+        ],
+        "walked_tube_opaque_splats": 26,
+        "within_1m_of_cameras": 189,
+        "splats": 2475014,
+        "file_bytes": 55317002,
+        "sh_degree": 1
+      }
+    }
+  },
+  "licences": {
+    "Brush": "Apache-2.0",
+    "COLMAP": "BSD-3-Clause",
+    "Spark renderer": "MIT",
+    "SPZ format": "MIT",
+    "torchvision Mask R-CNN (mask generation only, not shipped)": "BSD-3-Clause code; COCO-trained weights",
+    "output": "derived from project video frames; no third-party model weights in the splat"
+  },
+  "report": "data/processed/LOCAL_MULTIVIEW_RECONSTRUCTION.md"
+}
