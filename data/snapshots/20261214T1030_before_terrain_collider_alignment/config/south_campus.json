@@ -1,0 +1,125 @@
+{
+  "region": {
+    "id": "bogazici-south-campus",
+    "name": "Boğaziçi University South Campus",
+    "boundary": {
+      "source": "osm",
+      "osm_type": "way",
+      "osm_id": 41731417,
+      "expected_name": "Boğaziçi Üniversitesi Güney Yerleşkesi"
+    },
+    "context_margin_m": 120,
+    "terrain_margin_m": 250
+  },
+  "overpass": {
+    "endpoints": [
+      "https://overpass-api.de/api/interpreter",
+      "https://overpass.private.coffee/api/interpreter",
+      "https://overpass.kumi.systems/api/interpreter"
+    ],
+    "timeout_s": 180,
+    "min_interval_s": 5,
+    "max_retries": 6,
+    "user_agent": "BOUNverse-geopipeline/0.1 (research prototype)"
+  },
+  "dem": {
+    "provider": "auto",
+    "url_template": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_{lat}_00_{lon}_00_DEM/Copernicus_DSM_COG_10_{lat}_00_{lon}_00_DEM.tif",
+    "terrain_grid_m": 8.0,
+    "smoothing_sigma_cells": 1.0,
+    "sea_level_clamp_m": 0.0,
+    "opentopography": {
+      "_doc": "Used only when OPENTOPOGRAPHY_API_KEY is set. Tried in order; each must pass the coverage/offset check against Copernicus, else the next is tried, finally Copernicus from AWS.",
+      "demtypes": [
+        "EU_DTM",
+        "GEDTM30",
+        "COP30"
+      ],
+      "max_nodata_fraction": 0.05,
+      "max_median_abs_diff_m": 25.0
+    }
+  },
+  "overture": {
+    "enabled": true,
+    "release": "2026-11-18.0",
+    "s3_base": "s3://overturemaps-us-west-2/release"
+  },
+  "buildings": {
+    "meters_per_level": 3.2,
+    "roof_extra_m_per_level_building": 0.6,
+    "default_height_m": 9.0,
+    "default_height_by_type": {
+      "house": 7.0,
+      "residential": 12.0,
+      "apartments": 15.0,
+      "dormitory": 13.0,
+      "university": 12.0,
+      "school": 10.0,
+      "church": 12.0,
+      "mosque": 10.0,
+      "garage": 3.5,
+      "garages": 3.5,
+      "shed": 3.0,
+      "roof": 4.0,
+      "hut": 3.0,
+      "kiosk": 3.5,
+      "service": 4.0,
+      "greenhouse": 4.0,
+      "construction": 6.0,
+      "ruins": 4.0,
+      "transformer_tower": 4.0
+    },
+    "foundation_depth_m": 3.0,
+    "rectangularity_for_pitched_roof": 0.85,
+    "default_roof_pitch_deg": 30.0,
+    "simplify_tolerance_m": 0.15
+  },
+  "paths": {
+    "densify_m": 3.0,
+    "height_offset_m": 0.06,
+    "default_width_m": {
+      "motorway": 14,
+      "trunk": 12,
+      "primary": 10,
+      "secondary": 9,
+      "tertiary": 7.5,
+      "residential": 6,
+      "unclassified": 6,
+      "service": 4.5,
+      "living_street": 5,
+      "pedestrian": 6,
+      "footway": 2.2,
+      "path": 1.6,
+      "steps": 2.5,
+      "cycleway": 2.0,
+      "track": 3.0,
+      "corridor": 2.0,
+      "bridleway": 2.0
+    }
+  },
+  "vegetation": {
+    "procedural_tree_spacing_m": 9.0,
+    "max_procedural_trees": 4000,
+    "tree_row_spacing_m": 8.0,
+    "clearance_from_buildings_m": 3.0,
+    "clearance_from_paths_m": 1.5,
+    "seed": 42
+  },
+  "spawn": {
+    "prefer_landmark_name_contains": [
+      "Albert Long Hall"
+    ],
+    "feet_offset_m": 0.1
+  },
+  "output": {
+    "campus_dir": "../frontend/public/campus",
+    "building_mode": "assets"
+  },
+  "mapillary": {
+    "_doc": "Used by `main.py mapillary` only (needs MAPILLARY_ACCESS_TOKEN). Images are CC BY-SA 4.0 reference/reconstruction input; never copied into frontend/public/campus.",
+    "margin_m": 40,
+    "min_spacing_m": 2.0,
+    "max_images": 600,
+    "include_panoramas": false
+  }
+}

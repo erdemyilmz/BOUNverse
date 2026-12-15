@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Atlas pilot offline renderer (pipeline QA)</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","@sparkjsdev/spark":"/node_modules/@sparkjsdev/spark/dist/spark.module.js"}}</script>
+</head><body>
+<script type="module">
+// Pipeline QA only, not part of the game. Renders splats and/or the campus meshes from calibrated cameras
+// (exact pinhole intrinsics, RUB camera-to-world quaternions in campus-local coordinates).
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const W = 1280, H = 720;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H); document.body.appendChild(renderer.domElement);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(60, W / H, 0.05, 2000);
+scene.add(camera);
+let spark = null, splats = [], meshRoot = new THREE.Group(); scene.add(meshRoot);
+const loader = new GLTFLoader();
+const loadGltf = (u) => new Promise((res, rej) => loader.load(u, (g) => res(g.scene), undefined, rej));
+
+window.setup = async (cfg) => {
+  scene.background = new THREE.Color(cfg.background ?? 0x9fc3e6);
+  if (cfg.meshes) {
+    scene.add(new THREE.HemisphereLight(0xdfeaff, 0x7a7060, 1.4));
+    const sun = new THREE.DirectionalLight(0xfff4e0, 2.4); sun.position.set(-200, 300, 250); scene.add(sun);
+    const data = await (await fetch("/campus/campus.json", { cache: "no-store" })).json();
+    if (data.terrain.modelUrl) meshRoot.add(await loadGltf("/campus/" + data.terrain.modelUrl));
+    const skip = new Set(cfg.skipAssets || []);
+    const near = (a) => !cfg.meshRadius || Math.hypot(a.position[0] - cfg.meshCentre[0], a.position[2] - cfg.meshCentre[2]) < cfg.meshRadius;
+    await Promise.all(data.assets.filter((a) => !skip.has(a.id) && near(a)).map(async (a) => {
+      try { const o = await loadGltf("/campus/" + a.url); o.position.fromArray(a.position); o.rotation.set(...a.rotation); o.scale.fromArray(a.scale); meshRoot.add(o); } catch (e) { console.warn(a.id, e); }
+    }));
+  }
+  if (cfg.splats && cfg.splats.length) {
+    const S = await import("@sparkjsdev/spark");
+    for (const s of cfg.splats) {
+      const buf = await (await fetch(s.url)).arrayBuffer();
+      const m = new S.SplatMesh({ fileBytes: buf, fileName: s.url.split("/").pop() });
+      await m.initialized;
+      const t = s.transform || {};
+      if (t.position) m.position.fromArray(t.position);
+      if (t.quaternion) m.quaternion.fromArray(t.quaternion);
+      if (t.scale) m.scale.fromArray(t.scale);
+      scene.add(m); splats.push(m);
+    }
+    spark = new S.SparkRenderer({ renderer });
+    scene.add(spark);
+  }
+  return true;
+};
+
+function setCam(c) {
+  camera.position.fromArray(c.position);
+  camera.quaternion.fromArray(c.quaternion);
+  const n = camera.near, f = camera.far;
+  const P = new THREE.Matrix4().set(
+    2 * c.fx / W, 0, 1 - 2 * c.cx / W, 0,
+    0, 2 * c.fy / H, 2 * c.cy / H - 1, 0,
+    0, 0, -(f + n) / (f - n), -2 * f * n / (f - n),
+    0, 0, -1, 0);
+  camera.projectionMatrix.copy(P); camera.projectionMatrixInverse.copy(P).invert();
+  camera.updateMatrixWorld(true);
+}
+const frame = () => new Promise((r) => requestAnimationFrame(() => r()));
+window.renderCam = async (c, settle = 12) => {
+  setCam(c);
+  for (let i = 0; i < settle; i++) { renderer.render(scene, camera); await frame(); }
+  renderer.render(scene, camera);
+  return renderer.domElement.toDataURL("image/png");
+};
+window.ready = true;
+</script></body></html>

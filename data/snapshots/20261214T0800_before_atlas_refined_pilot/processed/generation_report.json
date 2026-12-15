@@ -1,0 +1,1991 @@
+{
+  "terrain": {
+    "terrain": "models/terrain/terrain.glb",
+    "texture": "textures/landcover.png",
+    "texture_px_per_m": 1.631,
+    "vertices": 108885,
+    "sea_y": -101.118,
+    "sea_cells": 5830,
+    "detail_patch": {
+      "extent_xz": [
+        -51.98,
+        -74.8,
+        276.02,
+        181.2
+      ],
+      "step_m": 1.0,
+      "vertices": 84553
+    }
+  },
+  "stairs": {
+    "osm-way-162767834": {
+      "url": "models/stairs/osm-way-162767834.glb",
+      "position": [
+        14.661,
+        0.0,
+        3.21
+      ],
+      "steps": 2,
+      "rise_m": 0.26,
+      "length_m": 16.23,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162767842": {
+      "url": "models/stairs/osm-way-162767842.glb",
+      "position": [
+        99.716,
+        0.0,
+        119.785
+      ],
+      "steps": 3,
+      "rise_m": 0.45,
+      "length_m": 21.04,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162767847": {
+      "url": "models/stairs/osm-way-162767847.glb",
+      "position": [
+        70.966,
+        0.0,
+        137.666
+      ],
+      "steps": 43,
+      "rise_m": -6.93,
+      "length_m": 42.79,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162852665": {
+      "url": "models/stairs/osm-way-162852665.glb",
+      "position": [
+        70.448,
+        0.0,
+        40.28
+      ],
+      "steps": 25,
+      "rise_m": -4.07,
+      "length_m": 20.44,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162852674": {
+      "url": "models/stairs/osm-way-162852674.glb",
+      "position": [
+        65.104,
+        0.0,
+        60.831
+      ],
+      "steps": 22,
+      "rise_m": -3.54,
+      "length_m": 15.87,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162852687": {
+      "url": "models/stairs/osm-way-162852687.glb",
+      "position": [
+        21.485,
+        0.0,
+        70.454
+      ],
+      "steps": 21,
+      "rise_m": 3.41,
+      "length_m": 20.87,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167447113": {
+      "url": "models/stairs/osm-way-167447113.glb",
+      "position": [
+        -28.177,
+        0.0,
+        74.058
+      ],
+      "steps": 18,
+      "rise_m": -2.83,
+      "length_m": 16.84,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167447114": {
+      "url": "models/stairs/osm-way-167447114.glb",
+      "position": [
+        46.978,
+        0.0,
+        20.879
+      ],
+      "steps": 39,
+      "rise_m": 6.2,
+      "length_m": 30.54,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167449848": {
+      "url": "models/stairs/osm-way-167449848.glb",
+      "position": [
+        16.367,
+        0.0,
+        50.548
+      ],
+      "steps": 4,
+      "rise_m": 0.57,
+      "length_m": 5.83,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167449852": {
+      "url": "models/stairs/osm-way-167449852.glb",
+      "position": [
+        -2.513,
+        0.0,
+        92.023
+      ],
+      "steps": 31,
+      "rise_m": -4.95,
+      "length_m": 35.66,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167449855": {
+      "url": "models/stairs/osm-way-167449855.glb",
+      "position": [
+        16.508,
+        0.0,
+        104.089
+      ],
+      "steps": 16,
+      "rise_m": -2.53,
+      "length_m": 13.27,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-215083940": {
+      "url": "models/stairs/osm-way-215083940.glb",
+      "position": [
+        -70.229,
+        0.0,
+        29.708
+      ],
+      "steps": 23,
+      "rise_m": -3.63,
+      "length_m": 27.83,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-708770134": {
+      "url": "models/stairs/osm-way-708770134.glb",
+      "position": [
+        -426.23,
+        0.0,
+        -147.655
+      ],
+      "steps": 2,
+      "rise_m": -0.05,
+      "length_m": 8.5,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-708770143": {
+      "url": "models/stairs/osm-way-708770143.glb",
+      "position": [
+        70.683,
+        0.0,
+        16.32
+      ],
+      "steps": 25,
+      "rise_m": 4.02,
+      "length_m": 23.4,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746788632": {
+      "url": "models/stairs/osm-way-746788632.glb",
+      "position": [
+        39.345,
+        0.0,
+        175.53
+      ],
+      "steps": 33,
+      "rise_m": -5.23,
+      "length_m": 20.15,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746788634": {
+      "url": "models/stairs/osm-way-746788634.glb",
+      "position": [
+        -24.468,
+        0.0,
+        246.672
+      ],
+      "steps": 22,
+      "rise_m": -3.59,
+      "length_m": 13.96,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746788635": {
+      "url": "models/stairs/osm-way-746788635.glb",
+      "position": [
+        -3.83,
+        0.0,
+        257.966
+      ],
+      "steps": 16,
+      "rise_m": -2.62,
+      "length_m": 8.08,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746788636": {
+      "url": "models/stairs/osm-way-746788636.glb",
+      "position": [
+        -5.271,
+        0.0,
+        267.389
+      ],
+      "steps": 20,
+      "rise_m": -3.16,
+      "length_m": 11.0,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746788641": {
+      "url": "models/stairs/osm-way-746788641.glb",
+      "position": [
+        69.613,
+        0.0,
+        188.034
+      ],
+      "steps": 15,
+      "rise_m": -2.45,
+      "length_m": 11.39,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-844759891": {
+      "url": "models/stairs/osm-way-844759891.glb",
+      "position": [
+        -437.371,
+        0.0,
+        -98.163
+      ],
+      "steps": 43,
+      "rise_m": 1.01,
+      "length_m": 15.59,
+      "stepCountSource": "osm:step_count"
+    },
+    "osm-way-162852654": {
+      "url": "models/stairs/osm-way-162852654.glb",
+      "position": [
+        184.87,
+        0.0,
+        66.904
+      ],
+      "steps": 2,
+      "rise_m": 0.1,
+      "length_m": 5.02,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-162852684": {
+      "url": "models/stairs/osm-way-162852684.glb",
+      "position": [
+        193.546,
+        0.0,
+        74.428
+      ],
+      "steps": 11,
+      "rise_m": -1.82,
+      "length_m": 17.95,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167447110": {
+      "url": "models/stairs/osm-way-167447110.glb",
+      "position": [
+        155.246,
+        0.0,
+        188.816
+      ],
+      "steps": 37,
+      "rise_m": -5.87,
+      "length_m": 50.11,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-167449858": {
+      "url": "models/stairs/osm-way-167449858.glb",
+      "position": [
+        190.601,
+        0.0,
+        56.476
+      ],
+      "steps": 5,
+      "rise_m": -0.8,
+      "length_m": 14.2,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-710082946": {
+      "url": "models/stairs/osm-way-710082946.glb",
+      "position": [
+        168.515,
+        0.0,
+        110.627
+      ],
+      "steps": 4,
+      "rise_m": 0.71,
+      "length_m": 13.07,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-746783196": {
+      "url": "models/stairs/osm-way-746783196.glb",
+      "position": [
+        136.279,
+        0.0,
+        4.537
+      ],
+      "steps": 4,
+      "rise_m": -0.61,
+      "length_m": 8.31,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-748974020": {
+      "url": "models/stairs/osm-way-748974020.glb",
+      "position": [
+        177.742,
+        0.0,
+        192.705
+      ],
+      "steps": 20,
+      "rise_m": -3.22,
+      "length_m": 22.96,
+      "stepCountSource": "dem_rise/0.16m"
+    },
+    "osm-way-783830284": {
+      "url": "models/stairs/osm-way-783830284.glb",
+      "position": [
+        119.967,
+        0.0,
+        136.876
+      ],
+      "steps": 17,
+      "rise_m": -2.74,
+      "length_m": 21.36,
+      "stepCountSource": "dem_rise/0.16m"
+    }
+  },
+  "buildings": {
+    "osm-way-940237087": {
+      "url": "models/buildings/osm-way-940237087.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940237088": {
+      "url": "models/buildings/osm-way-940237088.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940238971": {
+      "url": "models/buildings/osm-way-940238971.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1095709454": {
+      "url": "models/buildings/osm-way-1095709454.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131366": {
+      "url": "models/buildings/osm-way-1322131366.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131503": {
+      "url": "models/buildings/osm-way-1322131503.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132364": {
+      "url": "models/buildings/osm-way-1322132364.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1095709455": {
+      "url": "models/buildings/osm-way-1095709455.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131644": {
+      "url": "models/buildings/osm-way-1322131644.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130891": {
+      "url": "models/buildings/osm-way-1322130891.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-583786070": {
+      "url": "models/buildings/osm-way-583786070.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-807584901": {
+      "url": "models/buildings/osm-way-807584901.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168539": {
+      "url": "models/buildings/osm-way-1251168539.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168540": {
+      "url": "models/buildings/osm-way-1251168540.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168541": {
+      "url": "models/buildings/osm-way-1251168541.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130660": {
+      "url": "models/buildings/osm-way-1322130660.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130670": {
+      "url": "models/buildings/osm-way-1322130670.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130886": {
+      "url": "models/buildings/osm-way-1322130886.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130914": {
+      "url": "models/buildings/osm-way-1322130914.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131039": {
+      "url": "models/buildings/osm-way-1322131039.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131125": {
+      "url": "models/buildings/osm-way-1322131125.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131321": {
+      "url": "models/buildings/osm-way-1322131321.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131329": {
+      "url": "models/buildings/osm-way-1322131329.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131344": {
+      "url": "models/buildings/osm-way-1322131344.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131360": {
+      "url": "models/buildings/osm-way-1322131360.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131464": {
+      "url": "models/buildings/osm-way-1322131464.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131500": {
+      "url": "models/buildings/osm-way-1322131500.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131587": {
+      "url": "models/buildings/osm-way-1322131587.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131608": {
+      "url": "models/buildings/osm-way-1322131608.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131762": {
+      "url": "models/buildings/osm-way-1322131762.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131824": {
+      "url": "models/buildings/osm-way-1322131824.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132016": {
+      "url": "models/buildings/osm-way-1322132016.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132082": {
+      "url": "models/buildings/osm-way-1322132082.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132090": {
+      "url": "models/buildings/osm-way-1322132090.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132101": {
+      "url": "models/buildings/osm-way-1322132101.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132172": {
+      "url": "models/buildings/osm-way-1322132172.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132223": {
+      "url": "models/buildings/osm-way-1322132223.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132315": {
+      "url": "models/buildings/osm-way-1322132315.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132387": {
+      "url": "models/buildings/osm-way-1322132387.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132427": {
+      "url": "models/buildings/osm-way-1322132427.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132485": {
+      "url": "models/buildings/osm-way-1322132485.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132501": {
+      "url": "models/buildings/osm-way-1322132501.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132511": {
+      "url": "models/buildings/osm-way-1322132511.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132602": {
+      "url": "models/buildings/osm-way-1322132602.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132646": {
+      "url": "models/buildings/osm-way-1322132646.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168537": {
+      "url": "models/buildings/osm-way-1251168537.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168538": {
+      "url": "models/buildings/osm-way-1251168538.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168542": {
+      "url": "models/buildings/osm-way-1251168542.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1251168543": {
+      "url": "models/buildings/osm-way-1251168543.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162767852": {
+      "url": "models/buildings/osm-way-162767852.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162767860": {
+      "url": "models/buildings/osm-way-162767860.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852658": {
+      "url": "models/buildings/osm-way-162852658.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852672": {
+      "url": "models/buildings/osm-way-162852672.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852678": {
+      "url": "models/buildings/osm-way-162852678.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852683": {
+      "url": "models/buildings/osm-way-162852683.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852688": {
+      "url": "models/buildings/osm-way-162852688.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449851": {
+      "url": "models/buildings/osm-way-167449851.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449860": {
+      "url": "models/buildings/osm-way-167449860.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449877": {
+      "url": "models/buildings/osm-way-167449877.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-215083944": {
+      "url": "models/buildings/osm-way-215083944.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-310825527": {
+      "url": "models/buildings/osm-way-310825527.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-397800360": {
+      "url": "models/buildings/osm-way-397800360.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-583786069": {
+      "url": "models/buildings/osm-way-583786069.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-740005758": {
+      "url": "models/buildings/osm-way-740005758.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746783197": {
+      "url": "models/buildings/osm-way-746783197.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746788640": {
+      "url": "models/buildings/osm-way-746788640.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746788644": {
+      "url": "models/buildings/osm-way-746788644.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746914012": {
+      "url": "models/buildings/osm-way-746914012.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746914013": {
+      "url": "models/buildings/osm-way-746914013.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746948404": {
+      "url": "models/buildings/osm-way-746948404.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746971896": {
+      "url": "models/buildings/osm-way-746971896.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-783829841": {
+      "url": "models/buildings/osm-way-783829841.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-844759890": {
+      "url": "models/buildings/osm-way-844759890.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940238972": {
+      "url": "models/buildings/osm-way-940238972.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940238973": {
+      "url": "models/buildings/osm-way-940238973.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940238974": {
+      "url": "models/buildings/osm-way-940238974.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-940238975": {
+      "url": "models/buildings/osm-way-940238975.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1095709451": {
+      "url": "models/buildings/osm-way-1095709451.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1318604580": {
+      "url": "models/buildings/osm-way-1318604580.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130654": {
+      "url": "models/buildings/osm-way-1322130654.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130665": {
+      "url": "models/buildings/osm-way-1322130665.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130704": {
+      "url": "models/buildings/osm-way-1322130704.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130711": {
+      "url": "models/buildings/osm-way-1322130711.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130719": {
+      "url": "models/buildings/osm-way-1322130719.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130765": {
+      "url": "models/buildings/osm-way-1322130765.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130780": {
+      "url": "models/buildings/osm-way-1322130780.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130789": {
+      "url": "models/buildings/osm-way-1322130789.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130859": {
+      "url": "models/buildings/osm-way-1322130859.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130883": {
+      "url": "models/buildings/osm-way-1322130883.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130900": {
+      "url": "models/buildings/osm-way-1322130900.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130911": {
+      "url": "models/buildings/osm-way-1322130911.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130915": {
+      "url": "models/buildings/osm-way-1322130915.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130948": {
+      "url": "models/buildings/osm-way-1322130948.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322130960": {
+      "url": "models/buildings/osm-way-1322130960.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131024": {
+      "url": "models/buildings/osm-way-1322131024.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131087": {
+      "url": "models/buildings/osm-way-1322131087.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131130": {
+      "url": "models/buildings/osm-way-1322131130.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131145": {
+      "url": "models/buildings/osm-way-1322131145.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131156": {
+      "url": "models/buildings/osm-way-1322131156.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131164": {
+      "url": "models/buildings/osm-way-1322131164.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131181": {
+      "url": "models/buildings/osm-way-1322131181.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131206": {
+      "url": "models/buildings/osm-way-1322131206.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131225": {
+      "url": "models/buildings/osm-way-1322131225.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131234": {
+      "url": "models/buildings/osm-way-1322131234.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131280": {
+      "url": "models/buildings/osm-way-1322131280.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131296": {
+      "url": "models/buildings/osm-way-1322131296.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131325": {
+      "url": "models/buildings/osm-way-1322131325.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131330": {
+      "url": "models/buildings/osm-way-1322131330.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131335": {
+      "url": "models/buildings/osm-way-1322131335.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131351": {
+      "url": "models/buildings/osm-way-1322131351.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131365": {
+      "url": "models/buildings/osm-way-1322131365.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131390": {
+      "url": "models/buildings/osm-way-1322131390.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131405": {
+      "url": "models/buildings/osm-way-1322131405.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131457": {
+      "url": "models/buildings/osm-way-1322131457.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131472": {
+      "url": "models/buildings/osm-way-1322131472.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131475": {
+      "url": "models/buildings/osm-way-1322131475.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131492": {
+      "url": "models/buildings/osm-way-1322131492.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131545": {
+      "url": "models/buildings/osm-way-1322131545.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131554": {
+      "url": "models/buildings/osm-way-1322131554.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131614": {
+      "url": "models/buildings/osm-way-1322131614.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131622": {
+      "url": "models/buildings/osm-way-1322131622.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131645": {
+      "url": "models/buildings/osm-way-1322131645.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131688": {
+      "url": "models/buildings/osm-way-1322131688.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131692": {
+      "url": "models/buildings/osm-way-1322131692.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131700": {
+      "url": "models/buildings/osm-way-1322131700.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131728": {
+      "url": "models/buildings/osm-way-1322131728.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131749": {
+      "url": "models/buildings/osm-way-1322131749.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131766": {
+      "url": "models/buildings/osm-way-1322131766.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131791": {
+      "url": "models/buildings/osm-way-1322131791.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131796": {
+      "url": "models/buildings/osm-way-1322131796.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131809": {
+      "url": "models/buildings/osm-way-1322131809.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131817": {
+      "url": "models/buildings/osm-way-1322131817.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131843": {
+      "url": "models/buildings/osm-way-1322131843.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131866": {
+      "url": "models/buildings/osm-way-1322131866.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131886": {
+      "url": "models/buildings/osm-way-1322131886.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131934": {
+      "url": "models/buildings/osm-way-1322131934.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131954": {
+      "url": "models/buildings/osm-way-1322131954.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322131981": {
+      "url": "models/buildings/osm-way-1322131981.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132044": {
+      "url": "models/buildings/osm-way-1322132044.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132048": {
+      "url": "models/buildings/osm-way-1322132048.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132062": {
+      "url": "models/buildings/osm-way-1322132062.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132078": {
+      "url": "models/buildings/osm-way-1322132078.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132097": {
+      "url": "models/buildings/osm-way-1322132097.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132107": {
+      "url": "models/buildings/osm-way-1322132107.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132140": {
+      "url": "models/buildings/osm-way-1322132140.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132149": {
+      "url": "models/buildings/osm-way-1322132149.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132158": {
+      "url": "models/buildings/osm-way-1322132158.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132196": {
+      "url": "models/buildings/osm-way-1322132196.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132213": {
+      "url": "models/buildings/osm-way-1322132213.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132221": {
+      "url": "models/buildings/osm-way-1322132221.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132242": {
+      "url": "models/buildings/osm-way-1322132242.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132246": {
+      "url": "models/buildings/osm-way-1322132246.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132265": {
+      "url": "models/buildings/osm-way-1322132265.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132267": {
+      "url": "models/buildings/osm-way-1322132267.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132312": {
+      "url": "models/buildings/osm-way-1322132312.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132340": {
+      "url": "models/buildings/osm-way-1322132340.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132348": {
+      "url": "models/buildings/osm-way-1322132348.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132411": {
+      "url": "models/buildings/osm-way-1322132411.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132425": {
+      "url": "models/buildings/osm-way-1322132425.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132463": {
+      "url": "models/buildings/osm-way-1322132463.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132521": {
+      "url": "models/buildings/osm-way-1322132521.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132528": {
+      "url": "models/buildings/osm-way-1322132528.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132545": {
+      "url": "models/buildings/osm-way-1322132545.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132565": {
+      "url": "models/buildings/osm-way-1322132565.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132586": {
+      "url": "models/buildings/osm-way-1322132586.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132615": {
+      "url": "models/buildings/osm-way-1322132615.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132636": {
+      "url": "models/buildings/osm-way-1322132636.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132644": {
+      "url": "models/buildings/osm-way-1322132644.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1322132648": {
+      "url": "models/buildings/osm-way-1322132648.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796535": {
+      "url": "models/buildings/osm-way-1353796535.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796536": {
+      "url": "models/buildings/osm-way-1353796536.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796537": {
+      "url": "models/buildings/osm-way-1353796537.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796538": {
+      "url": "models/buildings/osm-way-1353796538.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796539": {
+      "url": "models/buildings/osm-way-1353796539.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796540": {
+      "url": "models/buildings/osm-way-1353796540.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1353796541": {
+      "url": "models/buildings/osm-way-1353796541.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506916": {
+      "url": "models/buildings/osm-way-1491506916.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506920": {
+      "url": "models/buildings/osm-way-1491506920.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506921": {
+      "url": "models/buildings/osm-way-1491506921.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506922": {
+      "url": "models/buildings/osm-way-1491506922.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506923": {
+      "url": "models/buildings/osm-way-1491506923.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506924": {
+      "url": "models/buildings/osm-way-1491506924.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506925": {
+      "url": "models/buildings/osm-way-1491506925.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1491506928": {
+      "url": "models/buildings/osm-way-1491506928.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162767850": {
+      "url": "models/buildings/osm-way-162767850.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852660": {
+      "url": "models/buildings/osm-way-162852660.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852663": {
+      "url": "models/buildings/osm-way-162852663.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852671": {
+      "url": "models/buildings/osm-way-162852671.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852679": {
+      "url": "models/buildings/osm-way-162852679.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449861": {
+      "url": "models/buildings/osm-way-167449861.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449862": {
+      "url": "models/buildings/osm-way-167449862.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449883": {
+      "url": "models/buildings/osm-way-167449883.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-277630503": {
+      "url": "models/buildings/osm-way-277630503.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-277633764": {
+      "url": "models/buildings/osm-way-277633764.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-350966143": {
+      "url": "models/buildings/osm-way-350966143.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-501596224": {
+      "url": "models/buildings/osm-way-501596224.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-738177370": {
+      "url": "models/buildings/osm-way-738177370.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-738177372": {
+      "url": "models/buildings/osm-way-738177372.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-738177373": {
+      "url": "models/buildings/osm-way-738177373.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-738177374": {
+      "url": "models/buildings/osm-way-738177374.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-738177377": {
+      "url": "models/buildings/osm-way-738177377.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746788646": {
+      "url": "models/buildings/osm-way-746788646.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746789615": {
+      "url": "models/buildings/osm-way-746789615.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746790966": {
+      "url": "models/buildings/osm-way-746790966.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746907534": {
+      "url": "models/buildings/osm-way-746907534.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746907535": {
+      "url": "models/buildings/osm-way-746907535.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746912646": {
+      "url": "models/buildings/osm-way-746912646.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-746941419": {
+      "url": "models/buildings/osm-way-746941419.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-866220488": {
+      "url": "models/buildings/osm-way-866220488.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1095709463": {
+      "url": "models/buildings/osm-way-1095709463.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1318604578": {
+      "url": "models/buildings/osm-way-1318604578.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-1318604579": {
+      "url": "models/buildings/osm-way-1318604579.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-162852666": {
+      "url": "models/buildings/osm-way-162852666.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-167449866": {
+      "url": "models/buildings/osm-way-167449866.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-way-583786068": {
+      "url": "models/buildings/osm-way-583786068.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "osm-relation-9856919": {
+      "url": "models/buildings/osm-relation-9856919.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-361": {
+      "url": "models/buildings/gis-yapi-361.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-79": {
+      "url": "models/buildings/gis-yapi-79.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-341": {
+      "url": "models/buildings/gis-yapi-341.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-108": {
+      "url": "models/buildings/gis-yapi-108.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-358": {
+      "url": "models/buildings/gis-yapi-358.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-27": {
+      "url": "models/buildings/gis-yapi-27.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-80": {
+      "url": "models/buildings/gis-yapi-80.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-485": {
+      "url": "models/buildings/gis-yapi-485.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-359": {
+      "url": "models/buildings/gis-yapi-359.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-396": {
+      "url": "models/buildings/gis-yapi-396.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-353": {
+      "url": "models/buildings/gis-yapi-353.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-386": {
+      "url": "models/buildings/gis-yapi-386.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-360": {
+      "url": "models/buildings/gis-yapi-360.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-69": {
+      "url": "models/buildings/gis-yapi-69.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-125": {
+      "url": "models/buildings/gis-yapi-125.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-400": {
+      "url": "models/buildings/gis-yapi-400.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    },
+    "gis-yapi-405": {
+      "url": "models/buildings/gis-yapi-405.glb",
+      "roof": {
+        "shape": "flat",
+        "status": "estimated"
+      }
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "registryId": "BSC-021",
+  "buildingId": "osm-way-162852679",
+  "name": "Hamlin Hall",
+  "version": 1,
+  "generated_at": "2026-12-13T20:58:50+00:00",
+  "kind": "standalone architectural model (alternative representation)",
+  "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
+  "position": [
+    191.555,
+    -17.288,
+    102.269
+  ],
+  "footprint": "runtime footprint (same polygon as the reconstruction collider); passage width unchanged",
+  "scale_note": "Facade layouts were measured on orthophotos made from the calibrated video (COLMAP poses mapped through the Atlas georeference). Along the passage the reconstruction is 0.816x the runtime footprints (Hamlin passage face 29.2 m vs 35.85 m; Washburn 16.8 m vs 20.56 m), so measured positions and heights are scaled by 1.226 to the footprint. The footprints, positions and the 9.1 m passage are unchanged. Evidence: data/architecture/hw/scale_check.json",
+  "detail": {
+    "faces": [
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 35.85,
+        "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
+        "face": "court_face",
+        "openings": 35,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 35.82,
+        "status": "observed (video orthophoto, scale-corrected)",
+        "face": "passage_face",
+        "openings": 36,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 35.85,
+        "status": "inferred",
+        "face": null,
+        "openings": 44,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 35.82,
+        "status": "inferred",
+        "face": null,
+        "openings": 44,
+        "clocks": 0
+      }
+    ],
+    "triangles": 156608,
+    "materials": {
+      "stone": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 2048,
+        "block_m": 0.75,
+        "seed": 9,
+        "delight_sigma_m": 0.8,
+        "relief_mm": 16,
+        "roughness": [
+          0.72,
+          0.95
+        ],
+        "target_rgb": [
+          139,
+          123,
+          119
+        ],
+        "note": "grain from Albert Long rubble ashlar (estimated); tone = Hamlin passage wall in the de-lit video orthophoto (observed)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 16.0,
+        "source_density_px_per_m": 129.4,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                955,
+                710
+              ],
+              [
+                1285,
+                775
+              ],
+              [
+                1275,
+                1260
+              ],
+              [
+                935,
+                1225
+              ]
+            ],
+            "w_m": 2.6,
+            "h_m": 3.1,
+            "crop_px": [
+              12,
+              6,
+              310,
+              392
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T20:51:03+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          2048,
+          2048
+        ]
+      },
+      "trim": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 11,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.55,
+          0.8
+        ],
+        "target_rgb": [
+          195,
+          175,
+          167
+        ],
+        "note": "dressed-stone grain from Albert Long; colour = Hamlin quoins measured in the video orthophoto (observed tone, estimated grain)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T20:51:07+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      },
+      "roof": {
+        "kind": "procedural (natural slate courses)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "mansard slate, blue-grey, video frames t=440-462 s (tone estimated, backlit)",
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "dark window frames, video orthophoto",
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "zinc/slate eaves, estimated",
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "iron": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "white-painted iron balconies, video orthophoto of Hamlin's passage face",
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      }
+    },
+    "observed_faces": [
+      "passage_face"
+    ],
+    "inferred_wall_count": 3,
+    "inferred_details": [
+      "SE and SW facades: window rhythm repeated from the passage face",
+      "court (NW) facade: rhythm and central entrance placement inferred from distant frames",
+      "mansard height and dormer size: estimated",
+      "balconies on inferred faces: assumed like the passage face",
+      "stone grain: Albert Long rubble re-toned to Hamlin's measured colour"
+    ]
+  },
+  "files": {
+    "visual": "models/architecture/BSC-021.glb",
+    "collider": "models/architecture/BSC-021_collider.glb"
+  },
+  "sources": [
+    {
+      "kind": "video",
+      "id": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "use": "calibrated frames t=385-500 s (COLMAP poses), orthophotos and measurements"
+    },
+    {
+      "kind": "reconstruction",
+      "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "use": "georeference, scale check"
+    }
+  ]
+}

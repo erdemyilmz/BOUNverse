@@ -1,0 +1,52 @@
+{
+  "_doc": "Local 1 m terrain refinement (topo/refine.py). Corrections are inferred from mapped walkways, stairs and pitches and from the Atlas reconstruction ground; the base remains the 30 m GEDTM30 terrain model. Set enabled=false to export the previous 8 m terrain.",
+  "enabled": true,
+  "extent_xz": [
+    -48,
+    -72,
+    272,
+    176
+  ],
+  "_extent_doc": "Covers Anderson Hall and its stairs, Güney Meydan (centre 113.5, 41.6, 90 m), the Gates stair (QA-03) and the Hamlin–Washburn passage, court and terrace.",
+  "step_m": 1.0,
+  "recon_full_m": 4.0,
+  "recon_fade_m": 14.0,
+  "corridors": {
+    "shoulder_m": 0.4,
+    "bank_m": 2.5,
+    "smooth_sigma_m": 4.0,
+    "rank": {
+      "steps": 3.0,
+      "footway": 2.0,
+      "pedestrian": 2.0,
+      "path": 1.5,
+      "cycleway": 1.5,
+      "service": 1.0,
+      "road": 1.0,
+      "track": 0.8
+    },
+    "steps_cut_m": 0.2
+  },
+  "level_area_classes": [
+    "pitch"
+  ],
+  "area_bank_m": 6.0,
+  "area_rank": 2.5,
+  "wall_slope_deg": 40.0,
+  "wall_min_cells": 6,
+  "wall_min_drop_m": 0.8,
+  "area_min_recon_samples": 10,
+  "max_area_dem_range_m": 4.0,
+  "wall_max_inferred_drop_m": 4.0,
+  "solver": {
+    "_doc": "weights of the least-squares terms in topo/refine.py:_solve",
+    "w_data": 0.05,
+    "w_recon": 5.0,
+    "w_smooth": 2.0,
+    "w_cross": 4.0,
+    "w_level": 20.0,
+    "w_flight": 40.0
+  },
+  "perimeter_m": 3.0,
+  "perimeter_fade_m": 6.0
+}

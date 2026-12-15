@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Hamlin–Washburn representation comparison (pipeline QA)</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#bfd3e0}#info{position:fixed;left:8px;top:8px;font:12px sans-serif;background:#fff8;padding:4px}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/.vite/deps/three.js?v=057e03e2","three/addons/":"/node_modules/three/examples/jsm/","@sparkjsdev/spark":"/node_modules/@sparkjsdev/spark/dist/spark.module.js"}}</script>
+</head><body><div id="info">Pipeline QA only (not part of the game). show=splat: Atlas Gaussian splat (raw, without the game's region filtering) · show=arch: standalone architectural models.</div>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const p = new URLSearchParams(location.search);
+const show = p.get("show") || "arch";
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(innerWidth, innerHeight); document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xbfd3e0);
+const camera = new THREE.PerspectiveCamera(Number(p.get("fov") || 60), innerWidth / innerHeight, 0.1, 3000);
+camera.position.fromArray(p.get("cam").split(",").map(Number)); camera.lookAt(new THREE.Vector3(...p.get("target").split(",").map(Number)));
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8070, 1.5));
+const sun = new THREE.DirectionalLight(0xffffff, 2.0); sun.position.set(-300, 500, -200); scene.add(sun);
+const data = await (await fetch("campus.json", { cache: "no-store" })).json();
+const reg = await (await fetch("/src/reconstructions/hamlin-washburn.json")).json();
+const group = (data.representations || []).find((r) => r.id === "hamlin-washburn");
+const archIds = new Set(group ? group.assetIds : []);
+const loader = new GLTFLoader();
+const load = (u) => new Promise((res, rej) => loader.load(u, (g) => res(g.scene), undefined, rej));
+if (data.terrain.modelUrl) scene.add(await load(data.terrain.modelUrl));
+const skip = new Set([reg.assetId, ...(data.assets.find(a=>a.id===reg.assetId)?.replacesAssets||[])]);
+for (const id of ["bldg-osm-way-162852663","bldg-osm-way-162852679"]) skip.add(id);
+const list = data.assets.filter((a) => !skip.has(a.id) && (show === "arch" || !archIds.has(a.id)));
+await Promise.all(list.map(async (a) => { const o = await load(a.url); o.position.fromArray(a.position); o.rotation.set(...a.rotation); o.scale.fromArray(a.scale); scene.add(o); }));
+if (show === "splat") {
+  const spark = await import("@sparkjsdev/spark");
+  const buf = await (await fetch(reg.splatUrl)).arrayBuffer();
+  const parent = new THREE.Group(); parent.position.fromArray(reg.assetAnchor); scene.add(parent);
+  const mesh = new spark.SplatMesh({ fileBytes: buf, fileName: reg.splatUrl, lod: false, enableLod: false, raycastable: false });
+  mesh.position.fromArray(reg.rawToAsset.position); mesh.rotation.set(...reg.rawToAsset.rotation); mesh.scale.fromArray(reg.rawToAsset.scale);
+  await mesh.initialized; parent.add(mesh);
+  scene.add(new spark.SparkRenderer({ renderer, enableLod: false, sortRadial: false }));
+}
+let frames = 0;
+renderer.setAnimationLoop(() => { renderer.render(scene, camera); if (++frames === 30) document.title += " ready"; });
+</script></body></html>

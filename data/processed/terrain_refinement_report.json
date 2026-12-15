@@ -12,16 +12,16 @@
     329
   ],
   "provenance_cells": {
-    "dem_interpolated": 45904,
-    "photogrammetric": 2381,
-    "constructed_level": 16258,
-    "bank": 19380,
-    "retaining_wall": 630
+    "dem_interpolated": 45050,
+    "photogrammetric": 4849,
+    "constructed_level": 15542,
+    "bank": 18495,
+    "retaining_wall": 617
   },
   "change_m": {
-    "max_abs": 7.21,
-    "p95_abs": 0.74,
-    "mean": 0.045
+    "max_abs": 6.05,
+    "p95_abs": 0.73,
+    "mean": 0.019
   },
   "corridors": [
     {
@@ -40,7 +40,7 @@
       "width_m": 4.5,
       "length_in_patch_m": 126.1,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -15.3,
+      "rise_m": -15.34,
       "follows_level_of": null,
       "max_grade": 0.159
     },
@@ -50,9 +50,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 13.1,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 0.2,
+      "rise_m": 0.92,
       "follows_level_of": null,
-      "max_grade": 0.028
+      "max_grade": 0.085
     },
     {
       "id": "osm-way-24829642",
@@ -100,9 +100,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 24.9,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 3.79,
+      "rise_m": 3.25,
       "follows_level_of": null,
-      "max_grade": 0.181
+      "max_grade": 0.179
     },
     {
       "id": "osm-way-162767842",
@@ -110,9 +110,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 21.0,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": 0.51,
+      "rise_m": 0.63,
       "follows_level_of": null,
-      "max_grade": 0.023
+      "max_grade": 0.029
     },
     {
       "id": "osm-way-162767845",
@@ -140,9 +140,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 62.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.48,
+      "rise_m": -0.45,
       "follows_level_of": null,
-      "max_grade": 0.162
+      "max_grade": 0.133
     },
     {
       "id": "osm-way-162767856",
@@ -160,9 +160,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 32.3,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 1.14,
+      "rise_m": -0.42,
       "follows_level_of": null,
-      "max_grade": 0.043
+      "max_grade": 0.039
     },
     {
       "id": "osm-way-162852665",
@@ -170,9 +170,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 20.4,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": -4.25,
+      "rise_m": -3.05,
       "follows_level_of": null,
-      "max_grade": 0.202
+      "max_grade": 0.145
     },
     {
       "id": "osm-way-162852674",
@@ -180,9 +180,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 15.9,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": -3.8,
+      "rise_m": -2.62,
       "follows_level_of": null,
-      "max_grade": 0.238
+      "max_grade": 0.164
     },
     {
       "id": "osm-way-162852682",
@@ -190,9 +190,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 31.3,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -2.31,
+      "rise_m": -0.46,
       "follows_level_of": null,
-      "max_grade": 0.1
+      "max_grade": 0.051
     },
     {
       "id": "osm-way-162852687",
@@ -370,9 +370,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 23.4,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": 4.29,
+      "rise_m": 4.12,
       "follows_level_of": null,
-      "max_grade": 0.179
+      "max_grade": 0.172
     },
     {
       "id": "osm-way-732540773",
@@ -400,7 +400,7 @@
       "width_m": 2.2,
       "length_in_patch_m": 6.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.02,
+      "rise_m": 0.02,
       "follows_level_of": null,
       "max_grade": 0.003
     },
@@ -430,9 +430,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 3.9,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.02,
+      "rise_m": -0.0,
       "follows_level_of": null,
-      "max_grade": 0.006
+      "max_grade": 0.001
     },
     {
       "id": "osm-way-746788632",
@@ -520,9 +520,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 34.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -5.12,
+      "rise_m": -4.86,
       "follows_level_of": null,
-      "max_grade": 0.217
+      "max_grade": 0.2
     },
     {
       "id": "osm-way-1462351954",
@@ -550,9 +550,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 34.3,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 2.65,
+      "rise_m": -0.17,
       "follows_level_of": null,
-      "max_grade": 0.1
+      "max_grade": 0.039
     },
     {
       "id": "osm-way-162767832",
@@ -560,9 +560,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 36.1,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 1.14,
+      "rise_m": 0.61,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 0.181
+      "max_grade": 0.121
     },
     {
       "id": "osm-way-162767841",
@@ -580,9 +580,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 5.3,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.2,
+      "rise_m": -0.39,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 0.268
+      "max_grade": 0.09
     },
     {
       "id": "osm-way-162852654",
@@ -590,9 +590,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 5.0,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": 0.11,
+      "rise_m": -1.48,
       "follows_level_of": null,
-      "max_grade": 0.019
+      "max_grade": 0.247
     },
     {
       "id": "osm-way-162852655",
@@ -600,9 +600,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 10.7,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 0.24,
+      "rise_m": -0.07,
       "follows_level_of": null,
-      "max_grade": 0.025
+      "max_grade": 0.008
     },
     {
       "id": "osm-way-162852667",
@@ -610,9 +610,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 42.9,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 3.8,
+      "rise_m": 0.18,
       "follows_level_of": null,
-      "max_grade": 0.286
+      "max_grade": 0.016
     },
     {
       "id": "osm-way-162852684",
@@ -620,9 +620,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 18.0,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": -1.84,
+      "rise_m": -2.39,
       "follows_level_of": null,
-      "max_grade": 0.102
+      "max_grade": 0.133
     },
     {
       "id": "osm-way-167447110",
@@ -650,9 +650,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 14.2,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": -0.69,
+      "rise_m": -0.38,
       "follows_level_of": null,
-      "max_grade": 0.046
+      "max_grade": 0.026
     },
     {
       "id": "osm-way-167449875",
@@ -660,9 +660,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 70.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.54,
+      "rise_m": 0.63,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 0.308
+      "max_grade": 0.098
     },
     {
       "id": "osm-way-215083939",
@@ -670,9 +670,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 16.3,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.0,
+      "rise_m": -0.27,
       "follows_level_of": null,
-      "max_grade": 0.018
+      "max_grade": 0.026
     },
     {
       "id": "osm-way-277633760",
@@ -700,9 +700,9 @@
       "width_m": 6.0,
       "length_in_patch_m": 49.7,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -7.74,
+      "rise_m": -10.11,
       "follows_level_of": null,
-      "max_grade": 0.187
+      "max_grade": 0.25
     },
     {
       "id": "osm-way-501672768",
@@ -710,9 +710,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 10.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.31,
+      "rise_m": -1.3,
       "follows_level_of": null,
-      "max_grade": 0.151
+      "max_grade": 0.15
     },
     {
       "id": "osm-way-710082946",
@@ -720,9 +720,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 13.1,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": 0.7,
+      "rise_m": 0.65,
       "follows_level_of": null,
-      "max_grade": 0.05
+      "max_grade": 0.047
     },
     {
       "id": "osm-way-710082947",
@@ -730,7 +730,7 @@
       "width_m": 2.2,
       "length_in_patch_m": 66.2,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 4.54,
+      "rise_m": 5.69,
       "follows_level_of": "osm-way-162852693",
       "max_grade": 0.203
     },
@@ -750,9 +750,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 11.6,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.04,
+      "rise_m": -0.52,
       "follows_level_of": null,
-      "max_grade": 0.102
+      "max_grade": 0.06
     },
     {
       "id": "osm-way-710082950",
@@ -790,9 +790,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 59.8,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -0.13,
+      "rise_m": -0.24,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 0.038
+      "max_grade": 0.07
     },
     {
       "id": "osm-way-746783188",
@@ -800,9 +800,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 11.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -12.93,
+      "rise_m": -10.48,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 1.927
+      "max_grade": 1.56
     },
     {
       "id": "osm-way-746783190",
@@ -810,9 +810,9 @@
       "width_m": 1.6,
       "length_in_patch_m": 21.1,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -10.33,
+      "rise_m": -9.04,
       "follows_level_of": "osm-way-162852693",
-      "max_grade": 1.109
+      "max_grade": 0.948
     },
     {
       "id": "osm-way-746783191",
@@ -860,9 +860,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 59.8,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 3.58,
+      "rise_m": 2.94,
       "follows_level_of": null,
-      "max_grade": 0.133
+      "max_grade": 0.112
     },
     {
       "id": "osm-way-746783196",
@@ -870,9 +870,9 @@
       "width_m": 2.5,
       "length_in_patch_m": 8.3,
       "profile": "uniform flight between DEM end heights (inferred)",
-      "rise_m": -1.16,
+      "rise_m": -1.64,
       "follows_level_of": null,
-      "max_grade": 0.129
+      "max_grade": 0.183
     },
     {
       "id": "osm-way-746788645",
@@ -922,7 +922,7 @@
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
       "rise_m": 10.85,
       "follows_level_of": null,
-      "max_grade": 0.725
+      "max_grade": 0.469
     },
     {
       "id": "osm-way-162767827",
@@ -930,9 +930,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 68.2,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.15,
+      "rise_m": 1.75,
       "follows_level_of": null,
-      "max_grade": 0.124
+      "max_grade": 0.062
     },
     {
       "id": "osm-way-162767838",
@@ -940,9 +940,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 133.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 1.3,
+      "rise_m": 1.0,
       "follows_level_of": null,
-      "max_grade": 0.107
+      "max_grade": 0.098
     },
     {
       "id": "osm-way-162767854",
@@ -950,9 +950,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 182.8,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -14.98,
+      "rise_m": -16.13,
       "follows_level_of": null,
-      "max_grade": 0.159
+      "max_grade": 0.169
     },
     {
       "id": "osm-way-162767863",
@@ -960,9 +960,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 52.2,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.04,
+      "rise_m": 2.84,
       "follows_level_of": null,
-      "max_grade": 0.068
+      "max_grade": 0.077
     },
     {
       "id": "osm-way-162852675",
@@ -970,9 +970,9 @@
       "width_m": 4.5,
       "length_in_patch_m": 81.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -12.45,
+      "rise_m": -14.44,
       "follows_level_of": null,
-      "max_grade": 0.228
+      "max_grade": 0.284
     },
     {
       "id": "osm-way-162852676",
@@ -980,9 +980,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 38.0,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 2.68,
+      "rise_m": 0.01,
       "follows_level_of": null,
-      "max_grade": 0.109
+      "max_grade": 0.047
     },
     {
       "id": "osm-way-167447111",
@@ -990,9 +990,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 160.8,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -1.58,
+      "rise_m": -0.6,
       "follows_level_of": null,
-      "max_grade": 0.133
+      "max_grade": 0.087
     },
     {
       "id": "osm-way-230916916",
@@ -1000,7 +1000,7 @@
       "width_m": 4.5,
       "length_in_patch_m": 159.7,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": -13.57,
+      "rise_m": -15.5,
       "follows_level_of": null,
       "max_grade": 0.185
     },
@@ -1010,9 +1010,9 @@
       "width_m": 2.2,
       "length_in_patch_m": 47.5,
       "profile": "DEM smoothed along line, sigma 4.0 m (inferred)",
-      "rise_m": 0.01,
+      "rise_m": 1.01,
       "follows_level_of": null,
-      "max_grade": 0.065
+      "max_grade": 0.033
     },
     {
       "id": "osm-way-746788642",
@@ -1032,8 +1032,8 @@
       "name": "",
       "area_m2": 528.3,
       "applied": false,
-      "dem_range_inside_m": 9.05,
-      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+      "dem_range_inside_m": 7.94,
+      "reason": "a pitch is level, but the 30 m DEM varies 7.9 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
     },
     {
       "id": "osm-way-498371228",
@@ -1041,20 +1041,20 @@
       "name": "Bubble Kort",
       "area_m2": 582.6,
       "applied": false,
-      "dem_range_inside_m": 8.75,
-      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+      "dem_range_inside_m": 9.16,
+      "reason": "a pitch is level, but the 30 m DEM varies 9.2 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
     },
     {
       "id": "osm-way-162852693",
       "class": "pitch",
       "name": "",
       "area_m2": 533.6,
-      "level_y": -17.22,
-      "level_source": "median of 10 photogrammetric ground samples inside the area (estimated)",
+      "level_y": -18.51,
+      "level_source": "median of 36 photogrammetric ground samples inside the area (estimated)",
       "applied": true,
-      "dem_range_inside_m": 8.21,
-      "max_fill_m": 7.99,
-      "max_cut_m": 0.22
+      "dem_range_inside_m": 5.3,
+      "max_fill_m": 4.82,
+      "max_cut_m": 0.49
     }
   ],
   "level_changes": [
@@ -1063,47 +1063,23 @@
       "band_xz": [
         [
           244.52,
-          62.7
-        ],
-        [
-          244.52,
-          63.7
-        ],
-        [
-          242.52,
-          63.7
-        ],
-        [
-          242.52,
-          64.7
-        ],
-        [
-          243.52,
-          64.7
-        ],
-        [
-          243.52,
           65.7
         ],
         [
-          245.52,
+          244.52,
           66.7
         ],
         [
-          245.52,
-          68.7
+          246.52,
+          67.7
         ],
         [
           246.52,
-          68.7
-        ],
-        [
-          246.52,
-          70.7
+          69.7
         ],
         [
           247.52,
-          70.7
+          69.7
         ],
         [
           247.52,
@@ -1170,16 +1146,8 @@
           70.7
         ],
         [
-          251.52,
-          68.7
-        ],
-        [
           252.52,
           68.7
-        ],
-        [
-          252.52,
-          67.7
         ],
         [
           250.52,
@@ -1198,21 +1166,37 @@
           63.7
         ],
         [
-          247.52,
+          246.52,
           63.7
         ],
         [
-          247.52,
+          246.52,
           62.7
         ],
         [
           244.52,
           62.7
+        ],
+        [
+          244.52,
+          63.7
+        ],
+        [
+          243.52,
+          63.7
+        ],
+        [
+          243.52,
+          65.7
+        ],
+        [
+          244.52,
+          65.7
         ]
       ],
-      "length_m": 30.2,
-      "level_change_m": 7.52,
-      "cells": 86,
+      "length_m": 28.5,
+      "level_change_m": 6.95,
+      "cells": 82,
       "status": "unresolved",
       "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
     },
@@ -1220,16 +1204,16 @@
       "id": "lc-002",
       "band_xz": [
         [
-          226.52,
-          117.7
-        ],
-        [
-          225.52,
-          117.7
-        ],
-        [
           225.52,
           118.7
+        ],
+        [
+          224.52,
+          118.7
+        ],
+        [
+          224.52,
+          119.7
         ],
         [
           223.52,
@@ -1240,100 +1224,88 @@
           121.7
         ],
         [
-          222.52,
-          121.7
-        ],
-        [
-          222.52,
-          123.7
+          221.52,
+          122.7
         ],
         [
           221.52,
-          123.7
-        ],
-        [
-          221.52,
-          125.7
+          124.7
         ],
         [
           220.52,
-          125.7
+          124.7
         ],
         [
           220.52,
+          126.7
+        ],
+        [
+          218.52,
           127.7
         ],
         [
-          219.52,
-          127.7
+          218.52,
+          129.7
         ],
         [
-          219.52,
+          220.52,
+          129.7
+        ],
+        [
+          220.52,
           128.7
-        ],
-        [
-          221.52,
-          128.7
-        ],
-        [
-          221.52,
-          127.7
-        ],
-        [
-          223.52,
-          127.7
         ],
         [
           224.52,
-          125.7
+          127.7
         ],
         [
-          226.52,
+          225.52,
           125.7
         ],
         [
           227.52,
+          125.7
+        ],
+        [
+          228.52,
           123.7
         ],
         [
-          229.52,
+          230.52,
           123.7
-        ],
-        [
-          229.52,
-          122.7
         ],
         [
           230.52,
           122.7
         ],
         [
-          230.52,
-          121.7
+          231.52,
+          122.7
         ],
         [
           231.52,
           121.7
         ],
         [
-          231.52,
-          120.7
+          232.52,
+          121.7
         ],
         [
           232.52,
           120.7
         ],
         [
-          232.52,
-          119.7
+          233.52,
+          120.7
         ],
         [
           233.52,
           119.7
         ],
         [
-          233.52,
-          118.7
+          234.52,
+          119.7
         ],
         [
           234.52,
@@ -1341,6 +1313,18 @@
         ],
         [
           235.52,
+          118.7
+        ],
+        [
+          235.52,
+          117.7
+        ],
+        [
+          236.52,
+          117.7
+        ],
+        [
+          236.52,
           116.7
         ],
         [
@@ -1360,40 +1344,40 @@
           114.7
         ],
         [
-          240.52,
+          239.52,
+          114.7
+        ],
+        [
+          239.52,
           113.7
         ],
         [
           241.52,
-          109.7
+          112.7
         ],
         [
-          242.52,
-          109.7
+          241.52,
+          108.7
         ],
         [
           242.52,
           108.7
         ],
         [
-          243.52,
-          108.7
+          242.52,
+          107.7
         ],
         [
-          243.52,
+          244.52,
           107.7
         ],
         [
           245.52,
-          106.7
-        ],
-        [
-          245.52,
-          104.7
+          103.7
         ],
         [
           246.52,
-          104.7
+          103.7
         ],
         [
           246.52,
@@ -1404,7 +1388,19 @@
           102.7
         ],
         [
-          248.52,
+          247.52,
+          101.7
+        ],
+        [
+          249.52,
+          100.7
+        ],
+        [
+          249.52,
+          98.7
+        ],
+        [
+          250.52,
           98.7
         ],
         [
@@ -1412,84 +1408,56 @@
           97.7
         ],
         [
-          251.52,
-          93.7
-        ],
-        [
           252.52,
-          93.7
-        ],
-        [
-          252.52,
-          92.7
+          96.7
         ],
         [
           253.52,
           92.7
         ],
         [
-          253.52,
-          91.7
+          254.52,
+          92.7
         ],
         [
           254.52,
           91.7
         ],
         [
-          254.52,
+          256.52,
           90.7
         ],
         [
-          255.52,
-          90.7
-        ],
-        [
-          255.52,
-          89.7
-        ],
-        [
-          257.52,
+          256.52,
           88.7
         ],
         [
-          257.52,
-          86.7
+          258.52,
+          87.7
         ],
         [
           258.52,
-          86.7
-        ],
-        [
-          258.52,
-          84.7
+          85.7
         ],
         [
           259.52,
-          84.7
+          85.7
         ],
         [
           259.52,
-          82.7
+          83.7
         ],
         [
           260.52,
-          82.7
+          83.7
         ],
         [
           260.52,
           77.7
         ],
         [
-          259.52,
-          77.7
-        ],
-        [
-          259.52,
-          78.7
-        ],
-        [
           258.52,
-          78.7
+          77.7
         ],
         [
           258.52,
@@ -1528,19 +1496,31 @@
           83.7
         ],
         [
-          252.52,
+          253.52,
+          83.7
+        ],
+        [
+          253.52,
           84.7
         ],
         [
-          252.52,
-          86.7
+          251.52,
+          85.7
         ],
         [
           251.52,
-          86.7
+          87.7
         ],
         [
-          251.52,
+          250.52,
+          87.7
+        ],
+        [
+          250.52,
+          88.7
+        ],
+        [
+          249.52,
           88.7
         ],
         [
@@ -1548,15 +1528,11 @@
           89.7
         ],
         [
-          249.52,
-          91.7
+          247.52,
+          90.7
         ],
         [
-          248.52,
-          91.7
-        ],
-        [
-          248.52,
+          247.52,
           92.7
         ],
         [
@@ -1684,13 +1660,21 @@
           115.7
         ],
         [
+          227.52,
+          116.7
+        ],
+        [
           226.52,
-          117.7
+          116.7
+        ],
+        [
+          225.52,
+          118.7
         ]
       ],
-      "length_m": 85.0,
-      "level_change_m": 9.09,
-      "cells": 357,
+      "length_m": 86.6,
+      "level_change_m": 8.82,
+      "cells": 397,
       "status": "inferred",
       "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
     },
@@ -1698,96 +1682,44 @@
       "id": "lc-003",
       "band_xz": [
         [
-          236.52,
-          87.7
+          241.52,
+          80.7
         ],
         [
-          235.52,
-          87.7
-        ],
-        [
-          235.52,
-          89.7
-        ],
-        [
-          234.52,
-          89.7
-        ],
-        [
-          234.52,
-          92.7
-        ],
-        [
-          235.52,
-          92.7
-        ],
-        [
-          235.52,
-          96.7
-        ],
-        [
-          237.52,
-          96.7
-        ],
-        [
-          237.52,
-          94.7
-        ],
-        [
-          238.52,
-          94.7
-        ],
-        [
-          238.52,
-          93.7
-        ],
-        [
-          237.52,
-          93.7
-        ],
-        [
-          237.52,
-          90.7
-        ],
-        [
-          238.52,
-          90.7
-        ],
-        [
-          238.52,
-          92.7
-        ],
-        [
-          239.52,
-          92.7
-        ],
-        [
-          239.52,
-          91.7
-        ],
-        [
-          240.52,
-          91.7
-        ],
-        [
-          240.52,
-          89.7
-        ],
-        [
-          242.52,
+          241.52,
           88.7
+        ],
+        [
+          243.52,
+          88.7
+        ],
+        [
+          243.52,
+          87.7
+        ],
+        [
+          244.52,
+          87.7
+        ],
+        [
+          244.52,
+          85.7
+        ],
+        [
+          243.52,
+          85.7
         ],
         [
           243.52,
           84.7
         ],
         [
-          244.52,
+          245.52,
           84.7
         ],
         [
-          244.52,
-          83.7
+          245.52,
+          82.7
         ],
         [
           246.52,
@@ -1804,6 +1736,14 @@
         [
           245.52,
           79.7
+        ],
+        [
+          244.52,
+          79.7
+        ],
+        [
+          244.52,
+          78.7
         ],
         [
           243.52,
@@ -1814,49 +1754,13 @@
           79.7
         ],
         [
-          242.52,
-          79.7
-        ],
-        [
-          242.52,
-          80.7
-        ],
-        [
           241.52,
           80.7
-        ],
-        [
-          241.52,
-          81.7
-        ],
-        [
-          240.52,
-          81.7
-        ],
-        [
-          240.52,
-          82.7
-        ],
-        [
-          238.52,
-          83.7
-        ],
-        [
-          238.52,
-          85.7
-        ],
-        [
-          237.52,
-          85.7
-        ],
-        [
-          236.52,
-          87.7
         ]
       ],
-      "length_m": 30.7,
-      "level_change_m": 9.06,
-      "cells": 80,
+      "length_m": 15.6,
+      "level_change_m": 6.95,
+      "cells": 31,
       "status": "inferred",
       "evidence": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)"
     },
@@ -2150,5 +2054,5 @@
       "note": "stair corridor overlaps a building by more than the mapping uncertainty allows to correct; left unchanged (likely a covered/indoor stair or a footprint error)"
     }
   ],
-  "buildings_reseated": 27
+  "buildings_reseated": 28
 }

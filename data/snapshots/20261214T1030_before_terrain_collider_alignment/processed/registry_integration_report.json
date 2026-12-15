@@ -1,0 +1,1538 @@
+{
+  "generated_at": "2026-12-13T17:04:52+00:00",
+  "policy": {
+    "_doc": "Policy for applying data/processed/building_registry.json to the runtime campus (registry/apply.py). Official footprints come from the university GIS (cbs.bogazici.edu.tr); no licence or terms of use are published for it, so set enabled=false or adopt_official_footprints=false to revert to OSM geometry.",
+    "enabled": true,
+    "adopt_official_footprints": true,
+    "add_missing_official_buildings": true,
+    "max_overlap_m2": 1.0,
+    "max_new_path_cut_m": 0.5,
+    "min_area_m2": 4.0,
+    "protected_buildings": [],
+    "type_from_official_name": {
+      "_doc": "building= type for buildings added from the GIS, inferred from words in the official name; it only selects the default (estimated) height. 'skip' = open-air structure, not extruded.",
+      "HAVUZ": "skip",
+      "KULÜBE": "kiosk",
+      "GÜVENLİK": "kiosk",
+      "VETERİNERLİK": "shed",
+      "SOYUNMA": "shed",
+      "DEPO": "shed",
+      "LOJMAN": "house"
+    },
+    "adopt_official_footprint_for": [
+      "BSC-057"
+    ],
+    "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon)."
+  },
+  "protected": [
+    "osm-way-162852663",
+    "osm-way-162852679"
+  ],
+  "summary": {
+    "rename": 37,
+    "registry_id": 20,
+    "footprint": 15,
+    "add": 17
+  },
+  "rejected": [
+    {
+      "type": "footprint",
+      "registryId": "BSC-026",
+      "runtimeId": "osm-way-738177373",
+      "name": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+      "before": {
+        "area_m2": 193.5,
+        "centroid": [
+          209.15,
+          -69.84
+        ]
+      },
+      "after": {
+        "area_m2": 179.9,
+        "centroid": [
+          206.94,
+          -66.57
+        ]
+      },
+      "iou_before_after": 0.475,
+      "centroid_shift_m": 3.95,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 4.69,
+        "paths": [
+          {
+            "path": "osm-way-738177371",
+            "kind": "footway",
+            "inside_m": 4.69
+          }
+        ]
+      },
+      "applied": false,
+      "reason": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-048",
+      "runtimeId": "osm-way-162852660",
+      "name": "Infirmary",
+      "before": {
+        "area_m2": 394.3,
+        "centroid": [
+          203.34,
+          4.63
+        ]
+      },
+      "after": {
+        "area_m2": 441.1,
+        "centroid": [
+          202.33,
+          8.31
+        ]
+      },
+      "iou_before_after": 0.426,
+      "centroid_shift_m": 3.82,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 3.82,
+        "paths": [
+          {
+            "path": "osm-way-746783195",
+            "kind": "service",
+            "inside_m": 3.82
+          }
+        ]
+      },
+      "applied": false,
+      "reason": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-001",
+      "name": "BEBEK AÇIK HAVUZ",
+      "gis_objectid": 530,
+      "area_m2": 1084.8,
+      "applied": false,
+      "reason": "open-air structure (official name); kept in registry, not extruded as a building"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-013",
+      "name": "GÜNEY OTOPARK LOJMAN-2",
+      "gis_objectid": 394,
+      "area_m2": 81.5,
+      "applied": false,
+      "reason": "subdivision/duplicate of osm-way-167449860 already linked to BSC-028",
+      "overlap_m2": 32.6
+    }
+  ],
+  "changes": [
+    {
+      "type": "rename",
+      "registryId": "BSC-003",
+      "runtimeId": "osm-way-167449883",
+      "before": "Sloane Hall (Sociology and Psychology Building)",
+      "after": "Sloane Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "Sloane Hall (Sociology and Psychology Building)"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-005",
+      "runtimeId": "osm-way-1322131206",
+      "before": "",
+      "after": "MATEMATİKSEL BİLİMLER MERKEZİ",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-005",
+      "runtimeId": "osm-way-1322131206",
+      "name": "MATEMATİKSEL BİLİMLER MERKEZİ",
+      "before": {
+        "area_m2": 129.7,
+        "centroid": [
+          -109.31,
+          134.65
+        ]
+      },
+      "after": {
+        "area_m2": 155.7,
+        "centroid": [
+          -106.34,
+          134.59
+        ]
+      },
+      "iou_before_after": 0.533,
+      "centroid_shift_m": 2.97,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-006",
+      "runtimeId": "osm-way-746912646",
+      "before": "Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü",
+      "after": "Atatürk Institute",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-010",
+      "runtimeId": "osm-way-162852688",
+      "before": "John Freely",
+      "after": "John Freely Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "John Freely"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-012",
+      "runtimeId": "osm-way-746914012",
+      "before": "",
+      "after": "TRAFİK KONTROL",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-012",
+      "runtimeId": "osm-way-746914012",
+      "name": "TRAFİK KONTROL",
+      "before": {
+        "area_m2": 92.7,
+        "centroid": [
+          -37.58,
+          -93.75
+        ]
+      },
+      "after": {
+        "area_m2": 76.4,
+        "centroid": [
+          -39.39,
+          -90.75
+        ]
+      },
+      "iou_before_after": 0.405,
+      "centroid_shift_m": 3.51,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-014",
+      "runtimeId": "osm-way-162852683",
+      "before": "Kız Yurdu",
+      "after": "Theodorus Hall",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Kız Yurdu"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-015",
+      "runtimeId": "osm-way-746907535",
+      "before": "",
+      "after": "LOJMAN-12",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-015",
+      "runtimeId": "osm-way-746907535",
+      "name": "LOJMAN-12",
+      "before": {
+        "area_m2": 297.3,
+        "centroid": [
+          351.72,
+          1.16
+        ]
+      },
+      "after": {
+        "area_m2": 182.5,
+        "centroid": [
+          345.98,
+          3.39
+        ]
+      },
+      "iou_before_after": 0.39,
+      "centroid_shift_m": 6.16,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-016",
+      "runtimeId": "osm-way-277633764",
+      "before": "Boğaziçi Üniversitesi Mezunlar Derneği",
+      "after": "BÜMED SOSYAL TESİS",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Boğaziçi Üniversitesi Mezunlar Derneği"
+      ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-016",
+      "runtimeId": "osm-way-277633764",
+      "name": "BÜMED SOSYAL TESİS",
+      "before": {
+        "area_m2": 483.6,
+        "centroid": [
+          257.63,
+          -112.48
+        ]
+      },
+      "after": {
+        "area_m2": 567.9,
+        "centroid": [
+          258.21,
+          -108.88
+        ]
+      },
+      "iou_before_after": 0.663,
+      "centroid_shift_m": 3.65,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-017",
+      "runtimeId": "osm-way-738177377",
+      "before": "",
+      "after": "LOJMAN-8",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-017",
+      "runtimeId": "osm-way-738177377",
+      "name": "LOJMAN-8",
+      "before": {
+        "area_m2": 176.1,
+        "centroid": [
+          164.52,
+          -80.37
+        ]
+      },
+      "after": {
+        "area_m2": 178.9,
+        "centroid": [
+          164.44,
+          -76.75
+        ]
+      },
+      "iou_before_after": 0.492,
+      "centroid_shift_m": 3.62,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-018",
+      "runtimeId": "osm-way-162852663",
+      "before": "İşletme Fakültesi (Washburn Hall)",
+      "after": "Washburn Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "İşletme Fakültesi (Washburn Hall)"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-019",
+      "runtimeId": "osm-way-162767860",
+      "before": "Mühendislik Fakültesi (Perkins Hall)",
+      "after": "Perkins Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "Mühendislik Fakültesi (Perkins Hall)"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-021",
+      "runtimeId": "osm-way-162852679",
+      "before": "1. Erkek Yurdu",
+      "after": "Hamlin Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "1. Erkek Yurdu"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-022",
+      "runtimeId": "osm-way-167449861",
+      "before": "Sosyal Bilimler Enstitüsü",
+      "after": "Institute of Social Sciences",
+      "reason": "official name",
+      "aliases_kept": [
+        "Sosyal Bilimler Enstitüsü"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-023",
+      "runtimeId": "osm-way-162852678",
+      "before": "",
+      "after": "Gates Hall",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-025",
+      "runtimeId": "osm-way-738177374",
+      "before": "",
+      "after": "BÜMED ANA BİNA",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-025",
+      "runtimeId": "osm-way-738177374",
+      "name": "BÜMED ANA BİNA",
+      "before": {
+        "area_m2": 151.2,
+        "centroid": [
+          222.48,
+          -105.97
+        ]
+      },
+      "after": {
+        "area_m2": 159.5,
+        "centroid": [
+          220.93,
+          -102.73
+        ]
+      },
+      "iou_before_after": 0.531,
+      "centroid_shift_m": 3.59,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-026",
+      "runtimeId": "osm-way-738177373",
+      "before": "",
+      "after": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-026",
+      "runtimeId": "osm-way-738177373",
+      "name": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+      "before": {
+        "area_m2": 193.5,
+        "centroid": [
+          209.15,
+          -69.84
+        ]
+      },
+      "after": {
+        "area_m2": 179.9,
+        "centroid": [
+          206.94,
+          -66.57
+        ]
+      },
+      "iou_before_after": 0.475,
+      "centroid_shift_m": 3.95,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 4.69,
+        "paths": [
+          {
+            "path": "osm-way-738177371",
+            "kind": "footway",
+            "inside_m": 4.69
+          }
+        ]
+      },
+      "applied": false,
+      "reason": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-028",
+      "runtimeId": "osm-way-167449860",
+      "before": "Park 2",
+      "after": "PREFABRIK DERSLIK",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Park 2"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-031",
+      "runtimeId": "osm-way-167449877",
+      "before": "",
+      "after": "TESTİNG OFİS VE LOJMAN",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-032",
+      "runtimeId": "osm-way-738177372",
+      "before": "",
+      "after": "EXECUTIVE MBA BİNASI",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-033",
+      "runtimeId": "osm-way-1322132545",
+      "before": "",
+      "after": "LOJMAN 16/A",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-033",
+      "runtimeId": "osm-way-1322132545",
+      "name": "LOJMAN 16/A",
+      "before": {
+        "area_m2": 64.2,
+        "centroid": [
+          -51.35,
+          171.17
+        ]
+      },
+      "after": {
+        "area_m2": 43.5,
+        "centroid": [
+          -48.09,
+          172.14
+        ]
+      },
+      "iou_before_after": 0.336,
+      "centroid_shift_m": 3.4,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-034",
+      "runtimeId": "osm-way-746907534",
+      "before": "",
+      "after": "LOJMAN-11",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-034",
+      "runtimeId": "osm-way-746907534",
+      "name": "LOJMAN-11",
+      "before": {
+        "area_m2": 184.8,
+        "centroid": [
+          302.23,
+          -19.71
+        ]
+      },
+      "after": {
+        "area_m2": 184.1,
+        "centroid": [
+          300.92,
+          -15.58
+        ]
+      },
+      "iou_before_after": 0.431,
+      "centroid_shift_m": 4.33,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-037",
+      "runtimeId": "osm-way-162852658",
+      "before": "Bilgi İşlem Merkezi",
+      "after": "Veri Bilimi ve Yapay Zeka Enstitüsü",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Bilgi İşlem Merkezi"
+      ]
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-038",
+      "runtimeId": "osm-way-783829841",
+      "name": "Teknoloji Transfer Ofisi"
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-038",
+      "runtimeId": "osm-way-783829841",
+      "name": "Teknoloji Transfer Ofisi",
+      "before": {
+        "area_m2": 142.1,
+        "centroid": [
+          -12.67,
+          99.25
+        ]
+      },
+      "after": {
+        "area_m2": 188.2,
+        "centroid": [
+          -14.51,
+          101.81
+        ]
+      },
+      "iou_before_after": 0.535,
+      "centroid_shift_m": 3.15,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-039",
+      "runtimeId": "osm-way-746790966",
+      "before": "Lojman",
+      "after": "LOJMAN-14",
+      "reason": "official name",
+      "aliases_kept": [
+        "Lojman"
+      ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-039",
+      "runtimeId": "osm-way-746790966",
+      "name": "LOJMAN-14",
+      "before": {
+        "area_m2": 249.3,
+        "centroid": [
+          297.55,
+          -80.25
+        ]
+      },
+      "after": {
+        "area_m2": 266.4,
+        "centroid": [
+          296.71,
+          -75.94
+        ]
+      },
+      "iou_before_after": 0.498,
+      "centroid_shift_m": 4.38,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-040",
+      "runtimeId": "osm-way-501596224",
+      "before": "Okulöncesi Eğitim Birimi (Kreş)",
+      "after": "OKUL ÖNCESİ EĞİTİM MERKEZİ",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Okulöncesi Eğitim Birimi (Kreş)"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-041",
+      "runtimeId": "osm-way-162852671",
+      "before": "Öğrenci Faaliyetleri Binasi (Social Hall)",
+      "after": "Henrietta Washburn Hall (Student Activities Building)",
+      "reason": "official name",
+      "aliases_kept": [
+        "Öğrenci Faaliyetleri Binasi (Social Hall)"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-043",
+      "runtimeId": "osm-way-583786070",
+      "before": "Boğaziçi Üniversitesi Bebek Kapısı",
+      "after": "BEBEK MİSAFİRHANE",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Boğaziçi Üniversitesi Bebek Kapısı"
+      ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-043",
+      "runtimeId": "osm-way-583786070",
+      "name": "BEBEK MİSAFİRHANE",
+      "before": {
+        "area_m2": 232.8,
+        "centroid": [
+          -31.14,
+          442.02
+        ]
+      },
+      "after": {
+        "area_m2": 135.5,
+        "centroid": [
+          -32.42,
+          441.72
+        ]
+      },
+      "iou_before_after": 0.579,
+      "centroid_shift_m": 1.32,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-044",
+      "runtimeId": "osm-way-583786069",
+      "before": "Hülya Bozkurt Güzel Sanatlar Atölyesi",
+      "after": "Hülya Bozkurt Fine Arts Workshop",
+      "reason": "official name",
+      "aliases_kept": [
+        "Hülya Bozkurt Güzel Sanatlar Atölyesi"
+      ]
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-045",
+      "runtimeId": "osm-way-162852666",
+      "name": "Natuk Birkan Building"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-046",
+      "runtimeId": "osm-way-1322131457",
+      "before": "",
+      "after": "LOJMAN-19",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-046",
+      "runtimeId": "osm-way-1322131457",
+      "name": "LOJMAN-19",
+      "before": {
+        "area_m2": 150.3,
+        "centroid": [
+          -84.09,
+          152.79
+        ]
+      },
+      "after": {
+        "area_m2": 87.9,
+        "centroid": [
+          -80.8,
+          154.15
+        ]
+      },
+      "iou_before_after": 0.436,
+      "centroid_shift_m": 3.56,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-047",
+      "runtimeId": "osm-way-215083944",
+      "before": "Rektörlük Konutu",
+      "after": "REKTÖRLÜK LOJMANI",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Rektörlük Konutu"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-048",
+      "runtimeId": "osm-way-162852660",
+      "before": "",
+      "after": "Infirmary",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-048",
+      "runtimeId": "osm-way-162852660",
+      "name": "Infirmary",
+      "before": {
+        "area_m2": 394.3,
+        "centroid": [
+          203.34,
+          4.63
+        ]
+      },
+      "after": {
+        "area_m2": 441.1,
+        "centroid": [
+          202.33,
+          8.31
+        ]
+      },
+      "iou_before_after": 0.426,
+      "centroid_shift_m": 3.82,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 3.82,
+        "paths": [
+          {
+            "path": "osm-way-746783195",
+            "kind": "service",
+            "inside_m": 3.82
+          }
+        ]
+      },
+      "applied": false,
+      "reason": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-049",
+      "runtimeId": "osm-way-167449851",
+      "before": "Mithat Alam Film Merkezi",
+      "after": "Mithat Alam Film Center",
+      "reason": "official name",
+      "aliases_kept": [
+        "Mithat Alam Film Merkezi"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-050",
+      "runtimeId": "osm-way-162767852",
+      "before": "Fen Edebiyat Fakültesi (Anderson Hall)",
+      "after": "Anderson Hall",
+      "reason": "official name",
+      "aliases_kept": [
+        "Fen Edebiyat Fakültesi (Anderson Hall)"
+      ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-050",
+      "runtimeId": "osm-way-162767852",
+      "name": "Anderson Hall",
+      "before": {
+        "area_m2": 869.5,
+        "centroid": [
+          46.91,
+          47.81
+        ]
+      },
+      "after": {
+        "area_m2": 719.0,
+        "centroid": [
+          43.46,
+          46.77
+        ]
+      },
+      "iou_before_after": 0.633,
+      "centroid_shift_m": 3.6,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-052",
+      "runtimeId": "osm-way-740005758",
+      "name": "Nafi Baba Binası"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-053",
+      "runtimeId": "osm-way-162852672",
+      "before": "Rektörlük Binası",
+      "after": "Van Millingen Library (Rectorate)",
+      "reason": "official name",
+      "aliases_kept": [
+        "Rektörlük Binası"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-056",
+      "runtimeId": "osm-way-167449862",
+      "before": "Kennedy Lodge",
+      "after": "Kennedy Lodge (Faculty Center)",
+      "reason": "official name",
+      "aliases_kept": [
+        "Kennedy Lodge"
+      ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-056",
+      "runtimeId": "osm-way-167449862",
+      "name": "Kennedy Lodge (Faculty Center)",
+      "before": {
+        "area_m2": 350.3,
+        "centroid": [
+          297.72,
+          49.57
+        ]
+      },
+      "after": {
+        "area_m2": 240.0,
+        "centroid": [
+          294.61,
+          49.73
+        ]
+      },
+      "iou_before_after": 0.583,
+      "centroid_shift_m": 3.12,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-057",
+      "runtimeId": "osm-way-162767850",
+      "name": "Albert Long Hall"
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-057",
+      "runtimeId": "osm-way-162767850",
+      "name": "Albert Long Hall",
+      "before": {
+        "area_m2": 683.9,
+        "centroid": [
+          154.08,
+          122.63
+        ]
+      },
+      "after": {
+        "area_m2": 552.1,
+        "centroid": [
+          153.37,
+          122.25
+        ]
+      },
+      "iou_before_after": 0.792,
+      "centroid_shift_m": 0.81,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "official GIS polygon adopted for the architectural reconstruction"
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-058",
+      "runtimeId": "osm-way-738177370",
+      "before": "Heritage Museum",
+      "after": "University Cultural Heritage Museum",
+      "reason": "official name",
+      "aliases_kept": [
+        "Heritage Museum"
+      ]
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-059",
+      "runtimeId": "osm-way-167449866",
+      "before": "",
+      "after": "KÜÇÜK GYM VE LOJMAN",
+      "reason": "official name",
+      "aliases_kept": []
+    },
+    {
+      "type": "rename",
+      "registryId": "BSC-060",
+      "runtimeId": "osm-way-583786068",
+      "before": "Park 1",
+      "after": "OKUL ÖNCESİ EĞİTİM BİRİMİ BEBEKLER BİNASI",
+      "reason": "official name (resolves registry name conflict)",
+      "aliases_kept": [
+        "Park 1"
+      ]
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-061",
+      "runtimeId": "osm-way-1322131344",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-062",
+      "runtimeId": "osm-way-1322132090",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-063",
+      "runtimeId": "osm-way-1322132511",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-064",
+      "runtimeId": "osm-way-746783197",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-065",
+      "runtimeId": "osm-way-746788640",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-066",
+      "runtimeId": "osm-way-746788644",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-067",
+      "runtimeId": "osm-way-746914013",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-068",
+      "runtimeId": "osm-way-1322131130",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-069",
+      "runtimeId": "osm-way-1322131145",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-070",
+      "runtimeId": "osm-way-1322132221",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-071",
+      "runtimeId": "osm-way-1322132565",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-072",
+      "runtimeId": "osm-way-1322132644",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-073",
+      "runtimeId": "osm-way-277630503",
+      "name": "BÜSAS Malzeme Odası"
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-074",
+      "runtimeId": "osm-way-350966143",
+      "name": "Dodge Hall"
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-075",
+      "runtimeId": "osm-way-746789615",
+      "name": ""
+    },
+    {
+      "type": "registry_id",
+      "registryId": "BSC-076",
+      "runtimeId": "osm-way-746941419",
+      "name": "Boğaziçi Üniversitesi Kale Kapı"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-001",
+      "name": "BEBEK AÇIK HAVUZ",
+      "gis_objectid": 530,
+      "area_m2": 1084.8,
+      "applied": false,
+      "reason": "open-air structure (official name); kept in registry, not extruded as a building"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-002",
+      "name": "LOJMANLAR GÜVENLİK KULÜBESİ",
+      "gis_objectid": 361,
+      "area_m2": 68.5,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-361",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-004",
+      "name": "ETİLER KAPI GÜVENLİK PERSONEL OFİSİ",
+      "gis_objectid": 79,
+      "area_m2": 19.5,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-79",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-007",
+      "name": "NAFİ BABA LOJMANI",
+      "gis_objectid": 341,
+      "area_m2": 93.9,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-341",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-008",
+      "name": "GÜNEY MEYDAN GÜVENLİK KULÜBESİ",
+      "gis_objectid": 108,
+      "area_m2": 13.1,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-108",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-009",
+      "name": "LOJMAN-2",
+      "gis_objectid": 358,
+      "area_m2": 128.2,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-358",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-011",
+      "name": "ETİLER KAPI GÜVENLİK YAYA GİRİŞİ",
+      "gis_objectid": 27,
+      "area_m2": 20.0,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-27",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-013",
+      "name": "GÜNEY OTOPARK LOJMAN-2",
+      "gis_objectid": 394,
+      "area_m2": 81.5,
+      "applied": false,
+      "reason": "subdivision/duplicate of osm-way-167449860 already linked to BSC-028",
+      "overlap_m2": 32.6
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-020",
+      "name": "ETİLER KAPI GÜVENLİK ARAÇ GEÇİŞİ",
+      "gis_objectid": 80,
+      "area_m2": 5.7,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-80",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-024",
+      "name": "BEBEK CAFE",
+      "gis_objectid": 485,
+      "area_m2": 206.9,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-485",
+      "height_m": 9.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-027",
+      "name": "LOJMAN-4",
+      "gis_objectid": 359,
+      "area_m2": 121.0,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-359",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-029",
+      "name": "VETERİNERLİK",
+      "gis_objectid": 396,
+      "area_m2": 16.8,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-396",
+      "height_m": 3.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-030",
+      "name": "GÜNEY OTOPARK LOJMANI 1",
+      "gis_objectid": 353,
+      "area_m2": 64.4,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-353",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-035",
+      "name": "LOJMAN-13",
+      "gis_objectid": 386,
+      "area_m2": 182.2,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-386",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-036",
+      "name": "LOJMAN-5",
+      "gis_objectid": 360,
+      "area_m2": 240.7,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-360",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-042",
+      "name": "LOJMAN 16/B",
+      "gis_objectid": 69,
+      "area_m2": 32.9,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-69",
+      "height_m": 7.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-051",
+      "name": "KALE KAPI GÜVENLİK KULÜBESİ",
+      "gis_objectid": 125,
+      "area_m2": 16.6,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-125",
+      "height_m": 3.5,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-054",
+      "name": "SOYUNMA ODALARI",
+      "gis_objectid": 400,
+      "area_m2": 63.0,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-400",
+      "height_m": 3.0,
+      "height_status": "estimated (default)"
+    },
+    {
+      "type": "add",
+      "registryId": "BSC-055",
+      "name": "MAKİNA LAB VE DEPO",
+      "gis_objectid": 405,
+      "area_m2": 68.7,
+      "applied": true,
+      "reason": "official building absent from runtime; added from GIS",
+      "runtimeId": "gis-yapi-405",
+      "height_m": 3.0,
+      "height_status": "estimated (default)"
+    }
+  ],
+  "validation": [
+    {
+      "runtimeId": "osm-way-583786070",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-162767852",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-746914012",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-783829841",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-1322131206",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-1322131457",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-1322132545",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-162767850",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-167449862",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-277633764",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-738177374",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-738177377",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-746790966",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-746907534",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-746907535",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-361",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-79",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-341",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-108",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-358",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-27",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-80",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-485",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-359",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-396",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-353",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-386",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-360",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-69",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-125",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-400",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "gis-yapi-405",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "hamlin-washburn-atlas-refined-pilot",
+  "status": "experimental candidate; NOT the default representation",
+  "mode": "experimental photorealistic mode only",
+  "default_variant": "hybrid_conformed",
+  "variants": {
+    "hybrid_conformed": {
+      "url": "atlas_pilot/hybrid_conformed.spz",
+      "transform": {
+        "position": [
+          168.0,
+          -13.0,
+          75.0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": 1
+      }
+    },
+    "hybrid": {
+      "url": "atlas_pilot/hybrid.spz",
+      "transform": {
+        "position": [
+          168.0,
+          -13.0,
+          75.0
+        ],
+        "quaternion": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": 1
+      }
+    }
+  },
+  "metadata": {
+    "transform.json": "atlas_pilot/transform.json",
+    "viewing_regions.json": "atlas_pilot/viewing_regions.json",
+    "bounds.json": "atlas_pilot/bounds.json",
+    "physics_refs.json": "atlas_pilot/physics_refs.json",
+    "sources.json": "atlas_pilot/sources.json"
+  },
+  "ground_field": "atlas_pilot/ground_field.json",
+  "keeps": "campus.json, architectural models, terrain, stairs and colliders are unchanged and remain the physics",
+  "fallback_outside_viewing_regions": "representation A (architectural models)",
+  "files": {
+    "original/B_original_20261213": {
+      "path": "candidate\\original\\asset_c4b7145d21669b1da3889d68e19f95ef.spz",
+      "sha256": "31eff50cb6b15b0c2b50c265530f4f33b4ae5d82ad2908f80b04ed6497e49320"
+    },
+    "original/C1_refined_raw": {
+      "path": "candidate\\original\\asset_3fb4b38c9903ba81360004a9a6573a4a.spz",
+      "sha256": "5eda4614bb141c17b553fe8881b2d7b6a8c7b203ef31f0686a5ef8a6c66d578f"
+    },
+    "original/C2_refined_raw": {
+      "path": "candidate\\original\\asset_2810671f184f92830f12fae2ca0ce215.spz",
+      "sha256": "d212fbca6d1eb9afc813fdfde1f084e4c40f392d4a72939ab65e809392f9ae15"
+    },
+    "hybrid_conformed": {
+      "path": "hybrid_conformed.spz",
+      "sha256": "6c64fd843b8646648cbe4187c1882db73041461e68d2864714ec0f956cb465a4",
+      "bytes": 23281402
+    },
+    "hybrid": {
+      "path": "hybrid.spz",
+      "sha256": "12d48644083ab2be6575b20b1856e10253912653b0f990e114c293b3315054a8",
+      "bytes": 23263908
+    },
+    "refined_c2_observed": {
+      "path": "refined_c2_observed.spz",
+      "sha256": "560072b4ad34feeedd692b11cbfee86995cbea077068d92353ab60c0b5ad3dd7",
+      "bytes": 32949955
+    }
+  },
+  "variant_notes": {
+    "hybrid_conformed": "recommended for the game: its ground lies on the physics terrain; Güney Meydan is bent down by up to 4.4 m",
+    "hybrid": "true photographic geometry; floats up to ~4.4 m above the terrain in Güney Meydan",
+    "refined_c2_observed": "diagnostic; do not show the passage from it"
+  },
+  "render_rules": "campus visual meshes (terrain, paved areas, props, architectural models) inside the viewing regions occlude the splat; in photoreal mode hide them visually but keep every collider"
+}

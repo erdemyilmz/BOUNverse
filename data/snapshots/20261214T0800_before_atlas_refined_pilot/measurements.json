@@ -1,0 +1,155 @@
+{
+  "group": "seg_TMsyf4WBJ9Q_385-500s",
+  "at": "2026-12-13T12:06:34+00:00",
+  "params": {
+    "camera_height_m": 1.6,
+    "scale_tolerance": 0.35,
+    "raster_m": 1.0,
+    "rot_step_deg": 3.0,
+    "scale_steps": 9,
+    "min_peak_ratio": 1.25,
+    "min_inlier_fraction": 0.45,
+    "inlier_m": 1.5,
+    "min_points": 60,
+    "search_margin_m": 60,
+    "path_sigma_m": 4.0,
+    "path_weight": 1.0,
+    "wall_min_h_m": 2.5,
+    "wall_nbhd_m": 4.0,
+    "wall_linearity": 0.12
+  },
+  "up_source": "trajectory plane",
+  "registered_images": 310,
+  "points": 93127,
+  "scale_prior": 8.967690417337028,
+  "scale": 6.10908886470915,
+  "scale_vs_prior": 0.6812332474032099,
+  "peak_ratio": 1.04,
+  "inlier_fraction": 0.788,
+  "registration_accepted": false,
+  "wall_cells": 104,
+  "metric_scale_source": "camera height prior 1.6 m",
+  "structures_unassigned": [
+    {
+      "cells": 558,
+      "points": 41633,
+      "extentM": [
+        27.6,
+        11.2
+      ],
+      "nearestCameraM": 3.7,
+      "heightP50M": 5.1,
+      "heightP95M": 13.2,
+      "heightP99M": 15.8
+    },
+    {
+      "cells": 370,
+      "points": 4821,
+      "extentM": [
+        17.6,
+        7.9
+      ],
+      "nearestCameraM": 10.0,
+      "heightP50M": 7.1,
+      "heightP95M": 10.7,
+      "heightP99M": 11.4
+    },
+    {
+      "cells": 326,
+      "points": 3571,
+      "extentM": [
+        11.8,
+        9.3
+      ],
+      "nearestCameraM": 8.6,
+      "heightP50M": 11.5,
+      "heightP95M": 14.9,
+      "heightP99M": 15.6
+    },
+    {
+      "cells": 289,
+      "points": 14130,
+      "extentM": [
+        19.3,
+        10.4
+      ],
+      "nearestCameraM": 6.3,
+      "heightP50M": 4.6,
+      "heightP95M": 10.0,
+      "heightP99M": 11.7
+    },
+    {
+      "cells": 53,
+      "points": 537,
+      "extentM": [
+        10.2,
+        3.6
+      ],
+      "nearestCameraM": 21.1,
+      "heightP50M": 3.4,
+      "heightP95M": 4.3,
+      "heightP99M": 4.6
+    },
+    {
+      "cells": 35,
+      "points": 656,
+      "extentM": [
+        6.1,
+        2.2
+      ],
+      "nearestCameraM": 4.1,
+      "heightP50M": 4.6,
+      "heightP95M": 8.7,
+      "heightP99M": 9.0
+    }
+  ],
+  "top_candidates": [
+    {
+      "score": 1.5411,
+      "angle_deg": 141.0,
+      "scale": 5.829,
+      "camera_centroid_xz": [
+        168.7,
+        -5.0
+      ]
+    },
+    {
+      "score": 1.4811,
+      "angle_deg": 201.0,
+      "scale": 5.829,
+      "camera_centroid_xz": [
+        101.7,
+        208.5
+      ]
+    },
+    {
+      "score": 1.476,
+      "angle_deg": 129.0,
+      "scale": 5.829,
+      "camera_centroid_xz": [
+        142.1,
+        5.5
+      ]
+    },
+    {
+      "score": 1.4748,
+      "angle_deg": 123.0,
+      "scale": 6.614,
+      "camera_centroid_xz": [
+        215.0,
+        33.9
+      ]
+    },
+    {
+      "score": 1.4149,
+      "angle_deg": 336.0,
+      "scale": 5.829,
+      "camera_centroid_xz": [
+        -12.5,
+        116.6
+      ]
+    }
+  ],
+  "buildings": {},
+  "reason": "registration to OSM outlines is ambiguous or weak; no heights reported"
+}

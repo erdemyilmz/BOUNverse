@@ -1,0 +1,1471 @@
+{
+ "campusAssets": [
+  {
+   "id": "guney-plants",
+   "type": "prop",
+   "url": "models/guney/plants.glb",
+   "colliderUrl": "models/guney/plants_collider.glb",
+   "position": [
+    140.0,
+    -17.888,
+    65.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "guney-furniture",
+   "type": "prop",
+   "url": "models/guney/furniture.glb",
+   "colliderUrl": "models/guney/furniture_collider.glb",
+   "position": [
+    140.0,
+    -17.888,
+    65.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "guney-hardscape",
+   "type": "prop",
+   "url": "models/guney/hardscape.glb",
+   "colliderUrl": "models/guney/hardscape_collider.glb",
+   "position": [
+    140.0,
+    -17.888,
+    65.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "metadata": {
+  "guney-plants": {
+   "status": "mixed (observed / measured / estimated per object)",
+   "evidence": "data/guney_meydan/placements.json",
+   "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+   "textures": "pipeline/guney/textures.py (procedural)"
+  },
+  "guney-furniture": {
+   "status": "mixed (observed / measured / estimated per object)",
+   "evidence": "data/guney_meydan/placements.json",
+   "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+   "textures": "pipeline/guney/textures.py (procedural)"
+  },
+  "guney-hardscape": {
+   "status": "mixed (observed / measured / estimated per object)",
+   "evidence": "data/guney_meydan/placements.json",
+   "generator": "pipeline/guney/models.py (procedural, no third-party meshes)",
+   "textures": "pipeline/guney/textures.py (procedural)"
+  }
+ },
+ "vegetation": [
+  {
+   "id": "gm-002",
+   "position": [
+    165.2,
+    -13.537,
+    61.7
+   ],
+   "type": "tree_broadleaf_plane"
+  },
+  {
+   "id": "gm-003",
+   "position": [
+    172.6,
+    -13.902,
+    53.4
+   ],
+   "type": "tree_conifer_cedar"
+  },
+  {
+   "id": "gm-004",
+   "position": [
+    166.2,
+    -13.713,
+    58.5
+   ],
+   "type": "tree_conifer_cedar"
+  },
+  {
+   "id": "gm-005",
+   "position": [
+    163.3,
+    -13.311,
+    74.0
+   ],
+   "type": "tree_broadleaf_plane"
+  },
+  {
+   "id": "gm-006",
+   "position": [
+    97.1,
+    -16.337,
+    46.4
+   ],
+   "type": "tree_broadleaf_plane"
+  },
+  {
+   "id": "gm-007",
+   "position": [
+    102.89,
+    -16.237,
+    42.25
+   ],
+   "type": "tree_broadleaf_plane"
+  },
+  {
+   "id": "gm-008",
+   "position": [
+    104.8,
+    -17.347,
+    48.1
+   ],
+   "type": "tree_broadleaf_small"
+  },
+  {
+   "id": "gm-009",
+   "position": [
+    104.1,
+    -16.842,
+    45.3
+   ],
+   "type": "tree_conifer_small"
+  },
+  {
+   "id": "gm-010",
+   "position": [
+    108.3,
+    -16.789,
+    40.9
+   ],
+   "type": "tree_broadleaf_birch"
+  },
+  {
+   "id": "gm-011",
+   "position": [
+    145.9,
+    -17.397,
+    50.3
+   ],
+   "type": "tree_umbrella_pine"
+  },
+  {
+   "id": "gm-012",
+   "position": [
+    147.1,
+    -17.157,
+    42.9
+   ],
+   "type": "tree_umbrella_pine"
+  },
+  {
+   "id": "gm-013",
+   "position": [
+    149.6,
+    -16.831,
+    38.3
+   ],
+   "type": "tree_umbrella_pine"
+  },
+  {
+   "id": "gm-014",
+   "position": [
+    150.1,
+    -16.886,
+    32.3
+   ],
+   "type": "tree_umbrella_pine"
+  },
+  {
+   "id": "gm-015",
+   "position": [
+    156.3,
+    -16.31,
+    30.65
+   ],
+   "type": "tree_umbrella_pine"
+  },
+  {
+   "id": "gm-017",
+   "position": [
+    120.2,
+    -18.267,
+    92.4
+   ],
+   "type": "tree_conifer_cedar"
+  },
+  {
+   "id": "gm-018",
+   "position": [
+    117.4,
+    -18.051,
+    95.7
+   ],
+   "type": "tree_conifer_cedar"
+  },
+  {
+   "id": "gm-019",
+   "position": [
+    111.6,
+    -17.438,
+    102.6
+   ],
+   "type": "tree_conifer_pine"
+  },
+  {
+   "id": "gm-020",
+   "position": [
+    108.6,
+    -17.112,
+    106.1
+   ],
+   "type": "tree_conifer_pine"
+  },
+  {
+   "id": "gm-021",
+   "position": [
+    104.5,
+    -17.391,
+    103.3
+   ],
+   "type": "tree_conifer_pine"
+  },
+  {
+   "id": "gm-022",
+   "position": [
+    100.4,
+    -17.589,
+    99.4
+   ],
+   "type": "tree_conifer_pine"
+  },
+  {
+   "id": "gm-023",
+   "position": [
+    97.1,
+    -17.594,
+    96.3
+   ],
+   "type": "tree_conifer_cedar"
+  },
+  {
+   "id": "gm-067",
+   "position": [
+    142.02,
+    -14.231,
+    108.37
+   ],
+   "type": "tree_conifer_spruce"
+  }
+ ],
+ "topography": {
+  "areas": [
+   {
+    "id": "gm-footways-0",
+    "kind": "surface",
+    "polygon": [
+     [
+      95.821,
+      38.219
+     ],
+     [
+      100.324,
+      40.038
+     ],
+     [
+      99.953,
+      40.551
+     ],
+     [
+      98.39,
+      43.358
+     ],
+     [
+      97.744,
+      46.517
+     ],
+     [
+      97.387,
+      49.526
+     ],
+     [
+      97.15,
+      52.361
+     ],
+     [
+      96.44,
+      54.937
+     ],
+     [
+      95.277,
+      57.366
+     ],
+     [
+      93.805,
+      59.466
+     ],
+     [
+      91.679,
+      60.962
+     ],
+     [
+      89.266,
+      62.161
+     ],
+     [
+      86.33,
+      63.053
+     ],
+     [
+      83.73,
+      64.951
+     ],
+     [
+      72.383,
+      78.767
+     ],
+     [
+      74.547,
+      80.543
+     ],
+     [
+      85.668,
+      67.003
+     ],
+     [
+      87.598,
+      65.595
+     ],
+     [
+      90.304,
+      64.773
+     ],
+     [
+      93.117,
+      63.374
+     ],
+     [
+      95.817,
+      61.474
+     ],
+     [
+      97.703,
+      58.784
+     ],
+     [
+      99.074,
+      55.921
+     ],
+     [
+      99.201,
+      55.459
+     ],
+     [
+      127.371,
+      60.441
+     ],
+     [
+      137.947,
+      62.712
+     ],
+     [
+      137.9,
+      62.0
+     ],
+     [
+      137.93,
+      61.402
+     ],
+     [
+      138.018,
+      60.81
+     ],
+     [
+      138.163,
+      60.229
+     ],
+     [
+      138.365,
+      59.666
+     ],
+     [
+      138.599,
+      59.17
+     ],
+     [
+      128.069,
+      56.909
+     ],
+     [
+      127.276,
+      56.765
+     ],
+     [
+      105.003,
+      39.597
+     ],
+     [
+      104.486,
+      39.25
+     ],
+     [
+      105.804,
+      37.883
+     ],
+     [
+      107.963,
+      36.478
+     ],
+     [
+      121.58,
+      31.226
+     ],
+     [
+      124.332,
+      30.201
+     ],
+     [
+      135.345,
+      26.209
+     ],
+     [
+      138.071,
+      25.562
+     ],
+     [
+      143.809,
+      24.659
+     ],
+     [
+      146.607,
+      24.371
+     ],
+     [
+      148.961,
+      24.444
+     ],
+     [
+      167.277,
+      38.335
+     ],
+     [
+      148.098,
+      57.493
+     ],
+     [
+      148.715,
+      58.131
+     ],
+     [
+      149.072,
+      58.611
+     ],
+     [
+      149.379,
+      59.125
+     ],
+     [
+      149.701,
+      59.85
+     ],
+     [
+      168.926,
+      40.646
+     ],
+     [
+      169.872,
+      42.865
+     ],
+     [
+      173.737,
+      51.016
+     ],
+     [
+      175.635,
+      53.53
+     ],
+     [
+      181.487,
+      59.358
+     ],
+     [
+      183.73,
+      60.319
+     ],
+     [
+      186.08,
+      63.976
+     ],
+     [
+      186.415,
+      63.616
+     ],
+     [
+      186.463,
+      60.362
+     ],
+     [
+      177.751,
+      51.686
+     ],
+     [
+      176.145,
+      49.558
+     ],
+     [
+      172.426,
+      41.715
+     ],
+     [
+      171.211,
+      38.866
+     ],
+     [
+      169.256,
+      36.313
+     ],
+     [
+      149.941,
+      21.674
+     ],
+     [
+      146.507,
+      21.567
+     ],
+     [
+      143.449,
+      21.881
+     ],
+     [
+      137.529,
+      22.812
+     ],
+     [
+      134.541,
+      23.523
+     ],
+     [
+      123.366,
+      27.573
+     ],
+     [
+      120.588,
+      28.608
+     ],
+     [
+      106.681,
+      33.972
+     ],
+     [
+      104.01,
+      35.709
+     ],
+     [
+      102.068,
+      37.723
+     ],
+     [
+      96.869,
+      35.623
+     ]
+    ],
+    "holes": [
+     [
+      [
+       110.282,
+       47.202
+      ],
+      [
+       112.599,
+       48.989
+      ],
+      [
+       114.918,
+       50.775
+      ],
+      [
+       117.235,
+       52.561
+      ],
+      [
+       119.552,
+       54.348
+      ],
+      [
+       121.312,
+       55.704
+      ],
+      [
+       119.258,
+       55.341
+      ],
+      [
+       116.332,
+       54.825
+      ],
+      [
+       113.406,
+       54.309
+      ],
+      [
+       110.48,
+       53.792
+      ],
+      [
+       101.702,
+       52.244
+      ],
+      [
+       99.994,
+       51.943
+      ],
+      [
+       100.173,
+       49.808
+      ],
+      [
+       100.51,
+       46.963
+      ],
+      [
+       101.046,
+       44.342
+      ],
+      [
+       102.319,
+       42.057
+      ],
+      [
+       102.752,
+       41.458
+      ],
+      [
+       103.365,
+       41.871
+      ],
+      [
+       105.646,
+       43.629
+      ],
+      [
+       107.964,
+       45.416
+      ]
+     ]
+    ],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-footways-1",
+    "kind": "surface",
+    "polygon": [
+     [
+      162.762,
+      62.448
+     ],
+     [
+      150.028,
+      61.118
+     ],
+     [
+      150.1,
+      62.0
+     ],
+     [
+      150.07,
+      62.598
+     ],
+     [
+      149.982,
+      63.19
+     ],
+     [
+      149.837,
+      63.771
+     ],
+     [
+      149.635,
+      64.334
+     ],
+     [
+      149.472,
+      64.679
+     ],
+     [
+      162.22,
+      66.01
+     ],
+     [
+      163.936,
+      66.354
+     ],
+     [
+      163.011,
+      62.497
+     ]
+    ],
+    "holes": [],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-footways-2",
+    "kind": "surface",
+    "polygon": [
+     [
+      172.851,
+      74.929
+     ],
+     [
+      165.647,
+      84.616
+     ],
+     [
+      167.895,
+      86.286
+     ],
+     [
+      175.597,
+      75.928
+     ]
+    ],
+    "holes": [],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-footways-3",
+    "kind": "surface",
+    "polygon": [
+     [
+      136.455,
+      64.719
+     ],
+     [
+      81.691,
+      87.513
+     ],
+     [
+      82.767,
+      90.099
+     ],
+     [
+      137.555,
+      67.293
+     ],
+     [
+      139.721,
+      66.343
+     ],
+     [
+      139.285,
+      65.869
+     ],
+     [
+      138.928,
+      65.389
+     ],
+     [
+      138.621,
+      64.875
+     ],
+     [
+      138.365,
+      64.334
+     ],
+     [
+      138.225,
+      63.942
+     ]
+    ],
+    "holes": [],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-footways-4",
+    "kind": "surface",
+    "polygon": [
+     [
+      139.176,
+      71.19
+     ],
+     [
+      105.455,
+      110.854
+     ],
+     [
+      107.589,
+      112.668
+     ],
+     [
+      141.419,
+      72.876
+     ],
+     [
+      140.352,
+      71.969
+     ],
+     [
+      141.603,
+      72.597
+     ],
+     [
+      143.865,
+      68.093
+     ],
+     [
+      143.402,
+      68.07
+     ],
+     [
+      142.81,
+      67.982
+     ],
+     [
+      142.229,
+      67.837
+     ],
+     [
+      141.666,
+      67.635
+     ],
+     [
+      141.098,
+      67.363
+     ]
+    ],
+    "holes": [],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-footways-5",
+    "kind": "surface",
+    "polygon": [
+     [
+      154.319,
+      99.314
+     ],
+     [
+      162.689,
+      107.277
+     ],
+     [
+      164.619,
+      105.247
+     ],
+     [
+      156.249,
+      97.286
+     ]
+    ],
+    "holes": [],
+    "material": "concrete",
+    "collision": true,
+    "status": "estimated",
+    "source": "OSM footway centrelines; widths from TMsyf4WBJ9Q 385-447 s (concrete slabs)"
+   },
+   {
+    "id": "gm-plaza-centre",
+    "kind": "plaza",
+    "polygon": [
+     [
+      150.5,
+      62.0
+     ],
+     [
+      150.469,
+      61.363
+     ],
+     [
+      150.375,
+      60.732
+     ],
+     [
+      150.22,
+      60.113
+     ],
+     [
+      150.005,
+      59.513
+     ],
+     [
+      149.732,
+      58.936
+     ],
+     [
+      149.405,
+      58.389
+     ],
+     [
+      149.025,
+      57.876
+     ],
+     [
+      148.596,
+      57.404
+     ],
+     [
+      148.124,
+      56.975
+     ],
+     [
+      147.611,
+      56.595
+     ],
+     [
+      147.064,
+      56.268
+     ],
+     [
+      146.487,
+      55.995
+     ],
+     [
+      145.887,
+      55.78
+     ],
+     [
+      145.268,
+      55.625
+     ],
+     [
+      144.637,
+      55.531
+     ],
+     [
+      144.0,
+      55.5
+     ],
+     [
+      143.363,
+      55.531
+     ],
+     [
+      142.732,
+      55.625
+     ],
+     [
+      142.113,
+      55.78
+     ],
+     [
+      141.513,
+      55.995
+     ],
+     [
+      140.936,
+      56.268
+     ],
+     [
+      140.389,
+      56.595
+     ],
+     [
+      139.876,
+      56.975
+     ],
+     [
+      139.404,
+      57.404
+     ],
+     [
+      138.975,
+      57.876
+     ],
+     [
+      138.595,
+      58.389
+     ],
+     [
+      138.268,
+      58.936
+     ],
+     [
+      137.995,
+      59.513
+     ],
+     [
+      137.78,
+      60.113
+     ],
+     [
+      137.625,
+      60.732
+     ],
+     [
+      137.531,
+      61.363
+     ],
+     [
+      137.5,
+      62.0
+     ],
+     [
+      137.531,
+      62.637
+     ],
+     [
+      137.625,
+      63.268
+     ],
+     [
+      137.78,
+      63.887
+     ],
+     [
+      137.995,
+      64.487
+     ],
+     [
+      138.268,
+      65.064
+     ],
+     [
+      138.595,
+      65.611
+     ],
+     [
+      138.975,
+      66.124
+     ],
+     [
+      139.404,
+      66.596
+     ],
+     [
+      139.876,
+      67.025
+     ],
+     [
+      140.389,
+      67.405
+     ],
+     [
+      140.936,
+      67.732
+     ],
+     [
+      141.513,
+      68.005
+     ],
+     [
+      142.113,
+      68.22
+     ],
+     [
+      142.732,
+      68.375
+     ],
+     [
+      143.363,
+      68.469
+     ],
+     [
+      144.0,
+      68.5
+     ],
+     [
+      144.637,
+      68.469
+     ],
+     [
+      145.268,
+      68.375
+     ],
+     [
+      145.887,
+      68.22
+     ],
+     [
+      146.487,
+      68.005
+     ],
+     [
+      147.064,
+      67.732
+     ],
+     [
+      147.611,
+      67.405
+     ],
+     [
+      148.124,
+      67.025
+     ],
+     [
+      148.596,
+      66.596
+     ],
+     [
+      149.025,
+      66.124
+     ],
+     [
+      149.405,
+      65.611
+     ],
+     [
+      149.732,
+      65.064
+     ],
+     [
+      150.005,
+      64.487
+     ],
+     [
+      150.22,
+      63.887
+     ],
+     [
+      150.375,
+      63.268
+     ],
+     [
+      150.469,
+      62.637
+     ]
+    ],
+    "material": "cobblestone",
+    "collision": true,
+    "status": "estimated",
+    "source": "cobbled junction seen in TMsyf4WBJ9Q 420-433 s; radius estimated"
+   },
+   {
+    "id": "gm-plaza-terrace",
+    "kind": "plaza",
+    "polygon": [
+     [
+      162.0,
+      60.0
+     ],
+     [
+      170.0,
+      57.5
+     ],
+     [
+      177.0,
+      57.0
+     ],
+     [
+      184.0,
+      60.0
+     ],
+     [
+      188.5,
+      67.0
+     ],
+     [
+      187.0,
+      74.5
+     ],
+     [
+      176.0,
+      76.5
+     ],
+     [
+      165.0,
+      72.5
+     ]
+    ],
+    "material": "cobblestone",
+    "collision": true,
+    "status": "estimated",
+    "source": "fan-pattern cobbles around the head of the Hamlin-Washburn passage stairs, TMsyf4WBJ9Q 440-458 s; outline estimated"
+   },
+   {
+    "id": "gm-roundabout-island",
+    "kind": "plaza",
+    "polygon": [
+     [
+      89.118,
+      50.463
+     ],
+     [
+      89.043,
+      49.703
+     ],
+     [
+      88.821,
+      48.971
+     ],
+     [
+      88.461,
+      48.297
+     ],
+     [
+      87.976,
+      47.706
+     ],
+     [
+      87.385,
+      47.221
+     ],
+     [
+      86.711,
+      46.86
+     ],
+     [
+      85.979,
+      46.638
+     ],
+     [
+      85.218,
+      46.563
+     ],
+     [
+      84.457,
+      46.638
+     ],
+     [
+      83.726,
+      46.86
+     ],
+     [
+      83.051,
+      47.221
+     ],
+     [
+      82.46,
+      47.706
+     ],
+     [
+      81.975,
+      48.297
+     ],
+     [
+      81.615,
+      48.971
+     ],
+     [
+      81.393,
+      49.703
+     ],
+     [
+      81.318,
+      50.463
+     ],
+     [
+      81.393,
+      51.224
+     ],
+     [
+      81.615,
+      51.956
+     ],
+     [
+      81.975,
+      52.63
+     ],
+     [
+      82.46,
+      53.221
+     ],
+     [
+      83.051,
+      53.706
+     ],
+     [
+      83.726,
+      54.067
+     ],
+     [
+      84.457,
+      54.289
+     ],
+     [
+      85.218,
+      54.363
+     ],
+     [
+      85.979,
+      54.289
+     ],
+     [
+      86.711,
+      54.067
+     ],
+     [
+      87.385,
+      53.706
+     ],
+     [
+      87.976,
+      53.221
+     ],
+     [
+      88.461,
+      52.63
+     ],
+     [
+      88.821,
+      51.956
+     ],
+     [
+      89.043,
+      51.224
+     ]
+    ],
+    "material": "cobblestone",
+    "collision": true,
+    "status": "estimated",
+    "source": "roundabout island (TMsyf4WBJ9Q 378-381 s); centre fitted to OSM way 162767855 (road radius 9.9 m)"
+   }
+  ],
+  "structures": [
+   {
+    "id": "gm-court-fence",
+    "kind": "fence",
+    "line": [
+     [
+      230.42,
+      -17.22,
+      59.129
+     ],
+     [
+      208.655,
+      -17.22,
+      82.47
+     ],
+     [
+      223.215,
+      -17.22,
+      95.944
+     ],
+     [
+      244.98,
+      -17.22,
+      72.591
+     ],
+     [
+      230.42,
+      -17.22,
+      59.129
+     ]
+    ],
+    "height": 4.0,
+    "thickness": 0.05,
+    "collision": true,
+    "openings": [
+     [
+      41.03,
+      42.63
+     ]
+    ],
+    "status": "estimated",
+    "source": "chain-link fence on posts seen in TMsyf4WBJ9Q 476-482 s; height and 1 m offset estimated, gate position estimated"
+   },
+   {
+    "id": "gm-rail-162852684-r",
+    "kind": "railing",
+    "line": [
+     [
+      187.605,
+      -13.191,
+      67.566
+     ],
+     [
+      189.878,
+      -13.681,
+      69.511
+     ],
+     [
+      192.151,
+      -14.529,
+      71.456
+     ],
+     [
+      194.424,
+      -14.678,
+      73.402
+     ],
+     [
+      196.697,
+      -14.652,
+      75.347
+     ],
+     [
+      198.97,
+      -14.775,
+      77.292
+     ]
+    ],
+    "height": 1.0,
+    "thickness": 0.05,
+    "collision": true,
+    "status": "observed",
+    "source": "green steel railings along the passage stairs, TMsyf4WBJ9Q 460-470 s; offsets estimated"
+   }
+  ],
+  "connections": []
+ },
+ "hardscape": {
+  "stepler": {
+   "xTop": 62.0,
+   "xBottom": 74.0,
+   "z": [
+    42.8,
+    57.2
+   ],
+   "tiers": 8,
+   "riserM": 0.442,
+   "status": "estimated",
+   "source": "TMsyf4WBJ9Q 378-381 s; OSM bench node 'Stepler'; levels from the DEM"
+  }
+ },
+ "stats": {
+  "plants": {
+   "triangles": 45632,
+   "colliderTriangles": 264,
+   "bytes": 3532472
+  },
+  "furniture": {
+   "triangles": 7422,
+   "colliderTriangles": 496,
+   "bytes": 634184
+  },
+  "hardscape": {
+   "triangles": 1248,
+   "colliderTriangles": 96,
+   "bytes": 185044
+  }
+ }
+}

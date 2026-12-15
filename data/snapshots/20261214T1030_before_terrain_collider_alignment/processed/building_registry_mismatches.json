@@ -1,0 +1,952 @@
+{
+  "generated_at": "2026-12-13T15:49:31+00:00",
+  "mismatches": [
+    {
+      "id": "BSC-001",
+      "name": "BEBEK AÇIK HAVUZ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "kept",
+      "resolution": "open-air structure (official name); kept in registry, not extruded as a building"
+    },
+    {
+      "id": "BSC-002",
+      "name": "LOJMANLAR GÜVENLİK KULÜBESİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-002",
+      "name": "LOJMANLAR GÜVENLİK KULÜBESİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-003",
+      "name": "Sloane Hall",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-004",
+      "name": "ETİLER KAPI GÜVENLİK PERSONEL OFİSİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-004",
+      "name": "ETİLER KAPI GÜVENLİK PERSONEL OFİSİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-005",
+      "name": "MATEMATİKSEL BİLİMLER MERKEZİ",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.533, centroid offset 2.97 m, area 129.7 vs 155.7 m², orientation diff 2°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-005",
+      "name": "MATEMATİKSEL BİLİMLER MERKEZİ",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-006",
+      "name": "Atatürk Institute",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü' vs official 'Atatürk Institute'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-006",
+      "name": "Atatürk Institute",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-007",
+      "name": "NAFİ BABA LOJMANI",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-007",
+      "name": "NAFİ BABA LOJMANI",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-008",
+      "name": "GÜNEY MEYDAN GÜVENLİK KULÜBESİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-008",
+      "name": "GÜNEY MEYDAN GÜVENLİK KULÜBESİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-009",
+      "name": "LOJMAN-2",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-009",
+      "name": "LOJMAN-2",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-010",
+      "name": "John Freely Hall",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-011",
+      "name": "ETİLER KAPI GÜVENLİK YAYA GİRİŞİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-011",
+      "name": "ETİLER KAPI GÜVENLİK YAYA GİRİŞİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-012",
+      "name": "TRAFİK KONTROL",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.405, centroid offset 3.51 m, area 92.7 vs 76.4 m², orientation diff 2°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-012",
+      "name": "TRAFİK KONTROL",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-013",
+      "name": "GÜNEY OTOPARK LOJMAN-2",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "kept",
+      "resolution": "subdivision/duplicate of osm-way-167449860 already linked to BSC-028"
+    },
+    {
+      "id": "BSC-014",
+      "name": "Theodorus Hall",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Kız Yurdu' vs official 'Theodorus Hall'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-014",
+      "name": "Theodorus Hall",
+      "type": "height_is_default",
+      "detail": "playable height 13.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-015",
+      "name": "LOJMAN-12",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.39, centroid offset 6.16 m, area 297.3 vs 182.5 m², orientation diff 88°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-015",
+      "name": "LOJMAN-12",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-016",
+      "name": "BÜMED SOSYAL TESİS",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.663, centroid offset 3.65 m, area 483.6 vs 567.9 m², orientation diff 0°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-016",
+      "name": "BÜMED SOSYAL TESİS",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Boğaziçi Üniversitesi Mezunlar Derneği' vs official 'BÜMED SOSYAL TESİS'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-016",
+      "name": "BÜMED SOSYAL TESİS",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-017",
+      "name": "LOJMAN-8",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.492, centroid offset 3.62 m, area 176.1 vs 178.9 m², orientation diff 2°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-017",
+      "name": "LOJMAN-8",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-019",
+      "name": "Perkins Hall",
+      "type": "height_default_vs_documented_floors",
+      "detail": "playable height 12.0 m is a default value; officially 4 floors",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-020",
+      "name": "ETİLER KAPI GÜVENLİK ARAÇ GEÇİŞİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-020",
+      "name": "ETİLER KAPI GÜVENLİK ARAÇ GEÇİŞİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-022",
+      "name": "Institute of Social Sciences",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-023",
+      "name": "Gates Hall",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-024",
+      "name": "BEBEK CAFE",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-024",
+      "name": "BEBEK CAFE",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-025",
+      "name": "BÜMED ANA BİNA",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.531, centroid offset 3.59 m, area 151.2 vs 159.5 m², orientation diff 90°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-025",
+      "name": "BÜMED ANA BİNA",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-026",
+      "name": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.475, centroid offset 3.95 m, area 193.5 vs 179.9 m², orientation diff 2°",
+      "playable_state": "kept",
+      "resolution": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "id": "BSC-026",
+      "name": "BOĞAZİÇİ ÜNİVERSİTESİ VAKIF BİNASI",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-027",
+      "name": "LOJMAN-4",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-027",
+      "name": "LOJMAN-4",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-028",
+      "name": "PREFABRIK DERSLIK",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Park 2' vs official 'PREFABRIK DERSLIK'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-028",
+      "name": "PREFABRIK DERSLIK",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-029",
+      "name": "VETERİNERLİK",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-029",
+      "name": "VETERİNERLİK",
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-030",
+      "name": "GÜNEY OTOPARK LOJMANI 1",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-030",
+      "name": "GÜNEY OTOPARK LOJMANI 1",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-031",
+      "name": "TESTİNG OFİS VE LOJMAN",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-032",
+      "name": "EXECUTIVE MBA BİNASI",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-033",
+      "name": "LOJMAN 16/A",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.336, centroid offset 3.4 m, area 64.2 vs 43.5 m², orientation diff 5°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-033",
+      "name": "LOJMAN 16/A",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-034",
+      "name": "LOJMAN-11",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.432, centroid offset 4.33 m, area 184.8 vs 184.3 m², orientation diff 5°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-034",
+      "name": "LOJMAN-11",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-035",
+      "name": "LOJMAN-13",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-035",
+      "name": "LOJMAN-13",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-036",
+      "name": "LOJMAN-5",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-036",
+      "name": "LOJMAN-5",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-037",
+      "name": "Veri Bilimi ve Yapay Zeka Enstitüsü",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Bilgi İşlem Merkezi' vs official 'Veri Bilimi ve Yapay Zeka Enstitüsü'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-037",
+      "name": "Veri Bilimi ve Yapay Zeka Enstitüsü",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-038",
+      "name": "TEKNOLOJİ TRANSFER OFİSİ",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.535, centroid offset 3.15 m, area 142.1 vs 188.2 m², orientation diff 4°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-038",
+      "name": "TEKNOLOJİ TRANSFER OFİSİ",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-039",
+      "name": "LOJMAN-14",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.498, centroid offset 4.38 m, area 249.3 vs 266.4 m², orientation diff 1°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-039",
+      "name": "LOJMAN-14",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-040",
+      "name": "OKUL ÖNCESİ EĞİTİM MERKEZİ",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Okulöncesi Eğitim Birimi (Kreş)' vs official 'OKUL ÖNCESİ EĞİTİM MERKEZİ'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-040",
+      "name": "OKUL ÖNCESİ EĞİTİM MERKEZİ",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-041",
+      "name": "Henrietta Washburn Hall (Student Activities Building)",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-042",
+      "name": "LOJMAN 16/B",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-042",
+      "name": "LOJMAN 16/B",
+      "type": "height_is_default",
+      "detail": "playable height 7.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-043",
+      "name": "BEBEK MİSAFİRHANE",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.58, centroid offset 1.32 m, area 232.8 vs 135.7 m², orientation diff 1°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-043",
+      "name": "BEBEK MİSAFİRHANE",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Boğaziçi Üniversitesi Bebek Kapısı' vs official 'BEBEK MİSAFİRHANE'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-043",
+      "name": "BEBEK MİSAFİRHANE",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-044",
+      "name": "Hülya Bozkurt Fine Arts Workshop",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-045",
+      "name": "Natuk Birkan Building",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-046",
+      "name": "LOJMAN-19",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.435, centroid offset 3.57 m, area 150.3 vs 88.0 m², orientation diff 11°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-046",
+      "name": "LOJMAN-19",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-047",
+      "name": "REKTÖRLÜK LOJMANI",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Rektörlük Konutu' vs official 'REKTÖRLÜK LOJMANI'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-047",
+      "name": "REKTÖRLÜK LOJMANI",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-048",
+      "name": "Infirmary",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.43, centroid offset 3.79 m, area 394.3 vs 443.4 m², orientation diff 1°",
+      "playable_state": "kept",
+      "resolution": "official polygon would cover more pedestrian path than the current one"
+    },
+    {
+      "id": "BSC-048",
+      "name": "Infirmary",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-049",
+      "name": "Mithat Alam Film Center",
+      "type": "height_is_default",
+      "detail": "playable height 6.4 m comes from 'osm:building:levels' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-050",
+      "name": "Anderson Hall",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.633, centroid offset 3.59 m, area 869.5 vs 718.0 m², orientation diff 0°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-050",
+      "name": "Anderson Hall",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-051",
+      "name": "KALE KAPI GÜVENLİK KULÜBESİ",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-051",
+      "name": "KALE KAPI GÜVENLİK KULÜBESİ",
+      "type": "height_is_default",
+      "detail": "playable height 3.5 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-052",
+      "name": "NAFİ BABA BİNASI",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-053",
+      "name": "Van Millingen Library (Rectorate)",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-054",
+      "name": "SOYUNMA ODALARI",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-054",
+      "name": "SOYUNMA ODALARI",
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-055",
+      "name": "MAKİNA LAB VE DEPO",
+      "type": "missing_from_playable",
+      "detail": "official GIS building with no matching OSM footprint, so it is absent from the playable campus",
+      "playable_state": "resolved",
+      "resolution": "official building absent from runtime; added from GIS"
+    },
+    {
+      "id": "BSC-055",
+      "name": "MAKİNA LAB VE DEPO",
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-056",
+      "name": "Kennedy Lodge (Faculty Center)",
+      "type": "footprint_differs",
+      "detail": "playable (OSM) footprint vs university GIS: IoU 0.583, centroid offset 3.12 m, area 350.3 vs 239.8 m², orientation diff 2°",
+      "playable_state": "resolved",
+      "resolution": "registry footprint_differs; official GIS polygon adopted"
+    },
+    {
+      "id": "BSC-056",
+      "name": "Kennedy Lodge (Faculty Center)",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-057",
+      "name": "Albert Long Hall",
+      "type": "height_is_default",
+      "detail": "playable height 12.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-058",
+      "name": "University Cultural Heritage Museum",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-059",
+      "name": "KÜÇÜK GYM VE LOJMAN",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-060",
+      "name": "OKUL ÖNCESİ EĞİTİM BİRİMİ BEBEKLER BİNASI",
+      "type": "name_conflict",
+      "detail": "OSM/playable name 'Park 1' vs official 'OKUL ÖNCESİ EĞİTİM BİRİMİ BEBEKLER BİNASI'",
+      "playable_state": "resolved",
+      "resolution": "official name (resolves registry name conflict)"
+    },
+    {
+      "id": "BSC-060",
+      "name": "OKUL ÖNCESİ EĞİTİM BİRİMİ BEBEKLER BİNASI",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-061",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-061",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-062",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-062",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-063",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-063",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-064",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-064",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-065",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-065",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-066",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-067",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-067",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-068",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-068",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-069",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-070",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-070",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-071",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-072",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-072",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-073",
+      "name": "BÜSAS Malzeme Odası",
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-073",
+      "name": "BÜSAS Malzeme Odası",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-074",
+      "name": "Dodge Hall",
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-074",
+      "name": "Dodge Hall",
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-075",
+      "name": null,
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-075",
+      "name": null,
+      "type": "height_is_default",
+      "detail": "playable height 9.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-076",
+      "name": "Boğaziçi Üniversitesi Kale Kapı",
+      "type": "not_in_official_gis",
+      "detail": "OSM building inside the campus boundary with no official GIS polygon (outbuilding, demolished, or not university-owned)",
+      "playable_state": "open"
+    },
+    {
+      "id": "BSC-076",
+      "name": "Boğaziçi Üniversitesi Kale Kapı",
+      "type": "height_is_default",
+      "detail": "playable height 3.0 m comes from 'default' (no measured height)",
+      "playable_state": "open"
+    }
+  ]
+}

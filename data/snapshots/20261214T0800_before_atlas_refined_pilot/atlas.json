@@ -1,0 +1,38 @@
+{
+  "_doc": "World Labs Atlas Developer API settings. Nothing paid is ever submitted without `python main.py atlas run --plan <id> --approve`. Prices: only posedImages2Splats is priced in the public docs (checked 2026-12-13); fill the others from the rate card in Atlas Settings -> Developer Platform. Unknown prices block execution unless --allow-unknown-cost is also given.",
+  "base_url": "https://api.atlas.worldlabs.ai/api/v2",
+  "credits_per_usd": 1000,
+  "rate_card_credits": {
+    "images2PosedRGBD": null,
+    "atlasGenerate_per_target_frame": null,
+    "posedImages2Splats_draft": 500,
+    "posedImages2Splats_refined": 5000,
+    "splats2Mesh": null
+  },
+  "max_usd_per_plan": 5.0,
+  "max_usd_per_month": 5.0,
+  "defaults": {
+    "pose_frames": 32,
+    "target_resolution": [
+      1280,
+      720
+    ],
+    "refine_poses": true,
+    "splat_mode": "draft",
+    "mesh": true,
+    "mesh_target_faces": 300000,
+    "mesh_texture_size": 4096,
+    "mesh_collider_boxes": 400,
+    "generate_views": 0,
+    "purge_content_on_completion": false
+  },
+  "polling": {
+    "wait_secs": 30,
+    "max_poll_interval_s": 60,
+    "timeout_s": 3600
+  },
+  "retries": {
+    "max_attempts": 6,
+    "base_delay_s": 2.0
+  }
+}

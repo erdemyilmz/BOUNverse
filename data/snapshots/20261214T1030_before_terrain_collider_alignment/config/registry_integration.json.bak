@@ -1,0 +1,24 @@
+{
+  "_doc": "Policy for applying data/processed/building_registry.json to the runtime campus (registry/apply.py). Official footprints come from the university GIS (cbs.bogazici.edu.tr); no licence or terms of use are published for it, so set enabled=false or adopt_official_footprints=false to revert to OSM geometry.",
+  "enabled": true,
+  "adopt_official_footprints": true,
+  "add_missing_official_buildings": true,
+  "max_overlap_m2": 1.0,
+  "max_new_path_cut_m": 0.5,
+  "min_area_m2": 4.0,
+  "protected_buildings": [],
+  "type_from_official_name": {
+    "_doc": "building= type for buildings added from the GIS, inferred from words in the official name; it only selects the default (estimated) height. 'skip' = open-air structure, not extruded.",
+    "HAVUZ": "skip",
+    "KULÜBE": "kiosk",
+    "GÜVENLİK": "kiosk",
+    "VETERİNERLİK": "shed",
+    "SOYUNMA": "shed",
+    "DEPO": "shed",
+    "LOJMAN": "house"
+  },
+  "adopt_official_footprint_for": [
+    "BSC-057"
+  ],
+  "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon)."
+}

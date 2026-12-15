@@ -1,0 +1,18 @@
+{
+  "_doc": "Identified reconstructions to integrate into campus.json (stage `integrate`). Identification source must be cited; geometry placement is computed from OSM footprints, never typed in.",
+  "reconstructions": [
+    {
+      "group": "seg_TMsyf4WBJ9Q_385-500s",
+      "plan": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+      "source_video": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "video_window_s": [448, 500],
+      "buildings": {
+        "osm-way-162852663": "Washburn Hall (İşletme / İİBF), campus map building 7",
+        "osm-way-162852679": "Hamlin Hall (1. Erkek Yurdu), campus map building 6"
+      },
+      "control_areas": {"osm-way-162852693": "basketball court, campus map location 50"},
+      "identified_by": "Erdem (project owner), 2026-12-13, high confidence, using the official South Campus map https://etkinlik.bogazici.edu.tr/sites/iletisim.boun.edu.tr/files/g%C3%BCney.pdf",
+      "camera_height_m": 1.6
+    }
+  ]
+}

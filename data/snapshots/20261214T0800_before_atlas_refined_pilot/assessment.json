@@ -1,0 +1,47 @@
+{
+  "group": "seg_TMsyf4WBJ9Q_385-500s",
+  "footage": [
+    "ground"
+  ],
+  "started_at": "2026-12-13T11:20:00+00:00",
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 20,
+    "ram_gb": 23.7,
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 12282 MiB, 610.91",
+    "gpu_mem_mib": 12282,
+    "torch_in_pipeline_env": null,
+    "tools": {
+      "ffmpeg": "C:\\Users\\serha\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\ffmpeg.EXE",
+      "ffprobe": "C:\\Users\\serha\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\ffprobe.EXE",
+      "colmap": "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\pipeline\\tools\\colmap\\COLMAP.bat",
+      "glomap": null,
+      "ns-train": null,
+      "ns-process-data": null,
+      "ns-export": null,
+      "openMVS_DensifyPointCloud": null
+    },
+    "capable": {
+      "colmap_sparse": true,
+      "colmap_dense": true,
+      "gaussian_splatting": false
+    }
+  },
+  "colmap": {
+    "sparse_ok": true,
+    "models": 2,
+    "best_model": "C:\\Users\\serha\\Documents\\ChatGPT\\bogazici openworld\\data\\reconstructions\\seg_TMsyf4WBJ9Q_385-500s\\sparse\\0",
+    "registered_images": 310,
+    "input_images": 310,
+    "registration_ratio": 1.0,
+    "points3D": 104686,
+    "continuity": {
+      "median_step": 0.0421939407718118,
+      "jumps_over_8x_median": 0,
+      "jump_fraction": 0.0
+    },
+    "mapper": "incremental (global_mapper result fragmented, kept in sparse_global_broken)"
+  },
+  "assessment": "good: candidate for dense reconstruction / splatting and georeferencing",
+  "finished_at": "2026-12-13T11:31:30+00:00"
+}

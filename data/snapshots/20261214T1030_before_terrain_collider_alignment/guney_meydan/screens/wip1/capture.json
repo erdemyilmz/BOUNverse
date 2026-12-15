@@ -1,0 +1,1247 @@
+{
+ "phase": "wip1",
+ "at": "2026-12-13T21:45:02.376Z",
+ "errors": [],
+ "report": [
+  {
+   "name": "01_roundabout_steps_east",
+   "camera": {
+    "position": [
+     97,
+     -15.856,
+     55
+    ],
+    "rotation": [
+     -0.02,
+     -1.7021,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "02_quad_centre_to_albert_long",
+   "camera": {
+    "position": [
+     126,
+     -16.951000000000004,
+     62
+    ],
+    "rotation": [
+     0,
+     -2.6941,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "03_cobble_plaza_to_passage",
+   "camera": {
+    "position": [
+     158,
+     -12.36,
+     66
+    ],
+    "rotation": [
+     0.02,
+     -1.7783,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "04_albert_long_to_anderson",
+   "camera": {
+    "position": [
+     140,
+     -15.183999999999997,
+     92
+    ],
+    "rotation": [
+     0,
+     0.938,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "05_dodge_side_south",
+   "camera": {
+    "position": [
+     140,
+     -16.173000000000002,
+     28
+    ],
+    "rotation": [
+     0,
+     2.9817,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "06_anderson_terrace_east",
+   "camera": {
+    "position": [
+     62,
+     -10.020999999999999,
+     58
+    ],
+    "rotation": [
+     -0.03,
+     -1.6397,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "07_library_corner_ne",
+   "camera": {
+    "position": [
+     88,
+     -15.589,
+     82
+    ],
+    "rotation": [
+     0,
+     -0.8914,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  },
+  {
+   "name": "08_court_cafe_west",
+   "camera": {
+    "position": [
+     228,
+     -15.665000000000001,
+     86
+    ],
+    "rotation": [
+     0,
+     1.1526,
+     0
+    ],
+    "fov": 70
+   },
+   "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "areas": 15,
+    "connections": 37,
+    "structures": 5,
+    "walkableColliders": 51,
+    "boundaryColliders": 449,
+    "waterIsNonWalkable": true,
+    "deferred": [
+     {
+      "id": "osm-way-498371227",
+      "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-498371228",
+      "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+     },
+     {
+      "id": "osm-way-746783188",
+      "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+     },
+     {
+      "id": "osm-way-746783190",
+      "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+     },
+     {
+      "id": "lc-001",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "lc-002",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-003",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "inferred"
+     },
+     {
+      "id": "lc-004",
+      "kind": "level_change",
+      "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+      "status": "unresolved"
+     },
+     {
+      "id": "node/7881101137",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101144",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101146",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/7881101163",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103072",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103074",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103075",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "node/10136103076",
+      "kind": "elevator",
+      "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783201",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746783203",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/746942597",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709452",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "way/1095709453",
+      "kind": "wall",
+      "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+      "status": "reported (OSM)"
+     },
+     {
+      "id": "rail-video-451.0",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     },
+     {
+      "id": "rail-video-465.3",
+      "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+     }
+    ]
+   },
+   "colliders": 2231
+  }
+ ]
+}

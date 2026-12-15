@@ -68,9 +68,9 @@
    "type": "building",
    "url": "models/architecture/BSC-021.glb",
    "position": [
-    191.555,
-    -17.288,
-    102.269
+    191.833,
+    -17.851,
+    102.904
    ],
    "rotation": [
     0,
@@ -89,9 +89,9 @@
    "type": "building",
    "url": "models/architecture/BSC-018.glb",
    "position": [
-    208.548,
-    -18.545,
-    58.821
+    209.121,
+    -18.668,
+    59.818
    ],
    "rotation": [
     0,
@@ -148,7 +148,7 @@
    "representationGroup": "hamlin-washburn",
    "details": "data/architecture/BSC-021/metadata.json",
    "observedFaces": 1,
-   "inferredFaces": 3,
+   "inferredFaces": 11,
    "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred."
   },
   "arch-BSC-018": {
@@ -159,7 +159,7 @@
    "representationGroup": "hamlin-washburn",
    "details": "data/architecture/BSC-018/metadata.json",
    "observedFaces": 1,
-   "inferredFaces": 10,
+   "inferredFaces": 11,
    "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style."
   }
  },
@@ -179,10 +179,11 @@
    "validated": true,
    "hybridValidated": false,
    "validation": {
-    "report": "data/processed/HAMLIN_WASHBURN_MODELS.md",
-    "checks": "data/architecture/hw/validation.json",
-    "summary": "colliders are the runtime footprints extruded (0.0 m deviation, watertight); visuals stay within 0.8 m of the footprints; passage gap 9.09 m unchanged; all faces closed; reconstruction files unchanged",
-    "hybrid_note": "not validated for hybrid: the photographic reconstruction is ~0.82x the footprints along the passage, so splat and model surfaces do not coincide"
+    "report": "data/processed/TERRAIN_COLLIDER_ALIGNMENT.md",
+    "checks": "data/architecture/hw/validation_gis.json",
+    "previous": "data/architecture/hw/validation.json (v1, OSM footprints)",
+    "summary": "v2 2026-12-14: models and colliders on the official GIS footprints; colliders = footprints extruded (0.0 m deviation, watertight); photographed walls (calibrated video) 0.143 m rms / 0.2 m max from the collider faces on 6 faces; minimum passage gap 8.45 m (GIS; face-to-face 10.2 m); camera walk stays >= 3.8 m outside both colliders",
+    "hybrid_note": "not set here: the refined splat candidate (data/atlas_refined/candidate) is registered to the same GIS outlines, so splat and model surfaces now coincide within ~0.2 m on the observed faces; hybrid validation of include/exclude volumes is Codex's decision"
    }
   }
  ]

@@ -1,0 +1,21 @@
+{
+  "campusAssets": [],
+  "metadata": {},
+  "jobs": [
+    {
+      "job": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+      "provider": "worldlabs-atlas",
+      "group": "seg_TMsyf4WBJ9Q_385-500s",
+      "tasks": [
+        "images2PosedRGBD",
+        "posedImages2Splats",
+        "splats2Mesh"
+      ],
+      "outputs": "data\\processed\\atlas\\atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+      "status": "ai_reconstructed",
+      "placedInCampus": false,
+      "reviewRequired": true,
+      "notes": "Atlas geometry is estimated (not measured) and in an arbitrary frame; place only via `main.py align` with control points. Generated views, if any, may invent unseen areas."
+    }
+  ]
+}

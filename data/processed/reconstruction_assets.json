@@ -19,7 +19,7 @@
         1,
         1
       ],
-      "colliderUrl": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider.glb"
+      "colliderUrl": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb"
     }
   ],
   "metadata": {
@@ -64,7 +64,15 @@
       "replaces": [
         "bldg-osm-way-162852663",
         "bldg-osm-way-162852679"
-      ]
+      ],
+      "colliderRevision": {
+        "date": "2026-12-14",
+        "collider": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb",
+        "previous": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider.glb",
+        "footprints": "official GIS (registry release_protection_for_official_footprint)",
+        "note": "visual mesh and transform unchanged (legacy, old 0.857 georeference); only collision follows the validated outlines",
+        "revert": "copy data/atlas_refined/alignment/reconstruction_assets.before_gis.json to data/processed/reconstruction_assets.json"
+      }
     }
   },
   "replacesAssets": [

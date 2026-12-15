@@ -1,0 +1,74 @@
+{
+  "campusAssets": [
+    {
+      "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "type": "reconstruction",
+      "url": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s.glb",
+      "position": [
+        200.052,
+        -19.031,
+        80.545
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider.glb"
+    }
+  ],
+  "metadata": {
+    "recon-seg_TMsyf4WBJ9Q_385-500s": {
+      "status": "estimated",
+      "method": "World Labs Atlas images2PosedRGBD + posedImages2Splats (draft) + splats2Mesh, aligned to OSM footprints (rotation about Y, scale, translation) and DEM terrain",
+      "buildings": {
+        "osm-way-162852663": "Washburn Hall (İşletme / İİBF), campus map building 7",
+        "osm-way-162852679": "Hamlin Hall (1. Erkek Yurdu), campus map building 6"
+      },
+      "identifiedBy": "Erdem (project owner), 2026-12-13, high confidence, using the official South Campus map https://etkinlik.bogazici.edu.tr/sites/iletisim.boun.edu.tr/files/g%C3%BCney.pdf",
+      "sourceVideo": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "videoWindowS": [
+        448,
+        500
+      ],
+      "atlasPlan": "atlas-seg_TMsyf4WBJ9Q_385-500s-20261213T122029",
+      "georef": "data/reconstructions/seg_TMsyf4WBJ9Q_385-500s/georef.json",
+      "alignment": {
+        "scale": 0.856524110862381,
+        "inlier_fraction": 0.21291377196567224,
+        "rms_inliers_m": 0.4823187305087852,
+        "peak_ratio": 1.3307676763421297,
+        "vertical_residual_m": 0.03723564796113177
+      },
+      "measuredHeights": {
+        "osm-way-162852663": {
+          "top_p99_m": 19.5,
+          "eave_p90_m": 17.0,
+          "faces": 14781
+        },
+        "osm-way-162852679": {
+          "top_p99_m": 17.8,
+          "eave_p90_m": 15.7,
+          "faces": 19643
+        }
+      },
+      "textures": "photographic (Atlas splat-to-mesh bake from the video frames)",
+      "core": "procedural core (median facade colour) inset by 1.0 m fills facades not seen in the video",
+      "collider": "OSM footprints extruded to the measured roof top",
+      "reviewRequired": true,
+      "replaces": [
+        "bldg-osm-way-162852663",
+        "bldg-osm-way-162852679"
+      ]
+    }
+  },
+  "replacesAssets": [
+    "bldg-osm-way-162852663",
+    "bldg-osm-way-162852679"
+  ]
+}

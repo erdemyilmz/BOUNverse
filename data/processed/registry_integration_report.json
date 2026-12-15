@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:04:52+00:00",
+  "generated_at": "2026-12-14T10:48:07+00:00",
   "policy": {
     "_doc": "Policy for applying data/processed/building_registry.json to the runtime campus (registry/apply.py). Official footprints come from the university GIS (cbs.bogazici.edu.tr); no licence or terms of use are published for it, so set enabled=false or adopt_official_footprints=false to revert to OSM geometry.",
     "enabled": true,
@@ -20,9 +20,22 @@
       "LOJMAN": "house"
     },
     "adopt_official_footprint_for": [
+      "BSC-018",
+      "BSC-021",
       "BSC-057"
     ],
-    "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon)."
+    "_doc_adopt_official_footprint_for": "Registry ids whose official GIS polygon is adopted even without a footprint_differs flag (architectural reconstructions are built on the official polygon).",
+    "release_protection_for_official_footprint": {
+      "_doc": "Registry ids of protected (reconstructed) buildings whose official GIS polygon is adopted anyway because photographic evidence validates it. Remove an id (and from adopt_official_footprint_for) to restore the OSM footprint.",
+      "BSC-021": {
+        "reason": "official GIS polygon validated against the photographed Hamlin walls (2026-12-14)",
+        "evidence": "photographed walls (calibrated COLMAP model, GIS-corrected registration) lie 0.09-0.20 m from the official GIS edges on all 5 faces seen at 4-6 m; the OSM edges are 1.3-2.5 m off. Even under the OSM-fitted registration the walls fit the GIS outline (rms 0.31 m) better than the OSM outline (rms 1.57 m). One isotropic scale (1.151 x the old georeference) reconciles the passage gap and both building lengths with the GIS; OSM needs 0.857 for the gap and ~1.05 for the lengths. Evidence: data/atlas_refined/alignment/independent_controls.json, data/processed/TERRAIN_COLLIDER_ALIGNMENT.md"
+      },
+      "BSC-018": {
+        "reason": "official GIS polygon validated against the photographed Washburn walls (2026-12-14)",
+        "evidence": "photographed walls (calibrated COLMAP model, GIS-corrected registration) lie 0.09-0.20 m from the official GIS edges on all 5 faces seen at 4-6 m; the OSM edges are 1.3-2.5 m off. Even under the OSM-fitted registration the walls fit the GIS outline (rms 0.31 m) better than the OSM outline (rms 1.57 m). One isotropic scale (1.151 x the old georeference) reconciles the passage gap and both building lengths with the GIS; OSM needs 0.857 for the gap and ~1.05 for the lengths. Evidence: data/atlas_refined/alignment/independent_controls.json, data/processed/TERRAIN_COLLIDER_ALIGNMENT.md"
+      }
+    }
   },
   "protected": [
     "osm-way-162852663",
@@ -31,7 +44,7 @@
   "summary": {
     "rename": 37,
     "registry_id": 20,
-    "footprint": 15,
+    "footprint": 17,
     "add": 17
   },
   "rejected": [
@@ -381,6 +394,36 @@
       ]
     },
     {
+      "type": "footprint",
+      "registryId": "BSC-018",
+      "runtimeId": "osm-way-162852663",
+      "name": "Washburn Hall",
+      "before": {
+        "area_m2": 623.0,
+        "centroid": [
+          208.55,
+          58.82
+        ]
+      },
+      "after": {
+        "area_m2": 600.4,
+        "centroid": [
+          209.12,
+          59.82
+        ]
+      },
+      "iou_before_after": 0.797,
+      "centroid_shift_m": 1.15,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "official GIS polygon validated against the photographed Washburn walls (2026-12-14)"
+    },
+    {
       "type": "rename",
       "registryId": "BSC-019",
       "runtimeId": "osm-way-162767860",
@@ -401,6 +444,36 @@
       "aliases_kept": [
         "1. Erkek Yurdu"
       ]
+    },
+    {
+      "type": "footprint",
+      "registryId": "BSC-021",
+      "runtimeId": "osm-way-162852679",
+      "name": "Hamlin Hall",
+      "before": {
+        "area_m2": 1284.0,
+        "centroid": [
+          191.56,
+          102.27
+        ]
+      },
+      "after": {
+        "area_m2": 1047.5,
+        "centroid": [
+          191.83,
+          102.9
+        ]
+      },
+      "iou_before_after": 0.813,
+      "centroid_shift_m": 0.69,
+      "overlaps": [],
+      "path_inside_m": {
+        "before": 0.0,
+        "after": 0.0,
+        "paths": []
+      },
+      "applied": true,
+      "reason": "official GIS polygon validated against the photographed Hamlin walls (2026-12-14)"
     },
     {
       "type": "rename",
@@ -1411,6 +1484,16 @@
     },
     {
       "runtimeId": "osm-way-162767850",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-162852663",
+      "overlaps": [],
+      "path_inside_m": 0.0
+    },
+    {
+      "runtimeId": "osm-way-162852679",
       "overlaps": [],
       "path_inside_m": 0.0
     },
