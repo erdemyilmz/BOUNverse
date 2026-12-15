@@ -1,0 +1,6361 @@
+{
+  "phase": "after",
+  "started": "2026-12-14T09:40:32.128Z",
+  "dataset": "Archived pre-change dataset for paired rendering evidence; source dataset is not modified.",
+  "captures": [
+    {
+      "file": "after/03-guney-meydan-native-ground.png",
+      "name": "03-guney-meydan-native-ground.png",
+      "originalQA": "screenshots/03-guney-meydan-native-ground.png",
+      "performance": {
+        "fps": 99.61800614186201,
+        "p95": 16.69999999999891,
+        "frames": 399,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 114.00000762939453,
+          "y": -18.251163482666016,
+          "z": 79.00000762939453
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1785,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.01,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "architecture",
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 57.62861143722609,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 57.9305964441427,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "viewMode": "architectural",
+          "zones": [
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-original",
+              "label": "Original Atlas · alignment limited",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": true,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                200.052,
+                -19.031,
+                80.545,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  2.8990511485918375,
+                  5.682162006623347,
+                  2.915615237488865
+                ],
+                "rotation": [
+                  0,
+                  2.6627281907601756,
+                  0
+                ],
+                "scale": [
+                  0.856524110862381,
+                  0.856524110862381,
+                  0.856524110862381
+                ]
+              },
+              "region": {
+                "id": "hamlin-washburn",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 57.62861143722609,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 57.9305964441427,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-draft32",
+              "label": "Atlas pilot draft32 · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-draft32",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 52.81928578382217,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 53.12382485558579,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-refined144-clean",
+              "label": "Atlas refined144 C1 clean · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-refined144-clean",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 52.81928578382217,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 53.12382485558579,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            }
+          ],
+          "residentBytes": 0,
+          "rendererCount": 0,
+          "meshVisible": false,
+          "meshLoadMs": 4524.200000000186
+        },
+        "infrastructure": {
+          "active": true,
+          "binding": "matched",
+          "areas": 15,
+          "connections": 37,
+          "structures": 2,
+          "walkableColliders": 52,
+          "boundaryColliders": 375,
+          "waterIsNonWalkable": true,
+          "deferred": [
+            {
+              "id": "osm-way-498371227",
+              "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-498371228",
+              "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-746783188",
+              "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+            },
+            {
+              "id": "osm-way-746783190",
+              "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+            },
+            {
+              "id": "lc-001",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "lc-002",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-003",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-004",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "node/7881101137",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101144",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101146",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101163",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103072",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103074",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103075",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103076",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783201",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783203",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746942597",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709452",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709453",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "rail-video-451.0",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            },
+            {
+              "id": "rail-video-465.3",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            }
+          ]
+        },
+        "collisionDebug": {
+          "enabled": false,
+          "missingGround": 0,
+          "groundSamples": 0,
+          "contacts": [
+            {
+              "point": {
+                "x": 142.68972778320312,
+                "y": -14.110910415649414,
+                "z": 111.60232543945312
+              },
+              "normal": {
+                "x": -0.0005258061573840678,
+                "y": 0.9999462366104126,
+                "z": -0.01035642996430397
+              },
+              "collider": 5.30498954475e-313
+            }
+          ]
+        },
+        "navigation": {
+          "inside": true
+        },
+        "minimap": {
+          "draws": 64,
+          "lastDrawMs": 16760.099999999627,
+          "width": 218,
+          "height": 151,
+          "paths": 231,
+          "buildings": 233,
+          "ageMs": 109.30000000074506
+        },
+        "developer": {
+          "enabled": false,
+          "fly": false,
+          "wireframe": false,
+          "buildingDestinations": 233
+        },
+        "environment": {
+          "terrainVisuals": [
+            {
+              "loaded": true,
+              "visible": true
+            }
+          ],
+          "materials": {
+            "textures": 20,
+            "materials": 8,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "architecture": {
+            "materials": 117,
+            "textures": 96,
+            "glass": 5,
+            "stone": 10,
+            "recess": 3,
+            "anisotropy": 8,
+            "authoredMapsPreserved": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2038.3999999994412,
+            "plants": 1264,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "windAmplitude": 0.12,
+            "windClock": 10.388099999999836,
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 27,
+            "instancesByTier": [
+              14,
+              88,
+              1196
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 829.7999999998137,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 38,
+            "shadowFilter": "PCF with configurable physical footprint",
+            "sunDirection": [
+              0.6541752155533808,
+              0.7388873244606151,
+              0.16155590087372723
+            ],
+            "hdrPeakRadiance": 12564.5312,
+            "environmentIntensity": 0.95,
+            "toneMapping": "AgX",
+            "exposure": 1,
+            "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+            "fogDensity": 0.0008
+          },
+          "post": {
+            "requested": true,
+            "active": true,
+            "method": "half-resolution GTAO, 0.65 m radius",
+            "gaussianBypass": true,
+            "bloom": false,
+            "blur": false
+          },
+          "render": {
+            "calls": 1212,
+            "triangles": 1792982,
+            "textures": 177,
+            "geometries": 1022
+          }
+        },
+        "camera": {
+          "position": [
+            114.00000762939453,
+            -17.531163482666017,
+            79.00000762939453
+          ],
+          "rotation": [
+            0,
+            -1.3649621486907715,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 100.9421265141319,
+          "samples": 300,
+          "frameMs": {
+            "mean": 9.906666666666666,
+            "p50": 8.399999999999636,
+            "p95": 16.700000000000728,
+            "p99": 19.5
+          },
+          "memory": {
+            "textures": 177,
+            "geometries": 1022,
+            "jsHeapBytes": 247091959,
+            "compressedSplatBytes": 0
+          }
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          114.00000762939453,
+          -17.531163482666017,
+          79.00000762939453
+        ],
+        "rotation": [
+          0,
+          -1.3649621486907715,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "after/07-hamlin-washburn-native-ground.png",
+      "name": "07-hamlin-washburn-native-ground.png",
+      "originalQA": "screenshots/07-hamlin-washburn-native-ground.png",
+      "performance": {
+        "fps": 141.41515090945427,
+        "p95": 11.099999999998545,
+        "frames": 566,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197.8784637451172,
+          "y": -14.331127166748047,
+          "z": 79.93041229248047
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1795,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.01,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "architecture",
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 0.002121507111246137,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 0.33397878184880064,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "viewMode": "architectural",
+          "zones": [
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-original",
+              "label": "Original Atlas · alignment limited",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": true,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                200.052,
+                -19.031,
+                80.545,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  2.8990511485918375,
+                  5.682162006623347,
+                  2.915615237488865
+                ],
+                "rotation": [
+                  0,
+                  2.6627281907601756,
+                  0
+                ],
+                "scale": [
+                  0.856524110862381,
+                  0.856524110862381,
+                  0.856524110862381
+                ]
+              },
+              "region": {
+                "id": "hamlin-washburn",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.002121507111246137,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 0.33397878184880064,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-draft32",
+              "label": "Atlas pilot draft32 · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-draft32",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.2245423572697946,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 0.8256099514311763,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-refined144-clean",
+              "label": "Atlas refined144 C1 clean · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-refined144-clean",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.1229855102529524,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 1.033058188857563,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            }
+          ],
+          "residentBytes": 0,
+          "rendererCount": 0,
+          "meshVisible": false,
+          "meshLoadMs": 4524.200000000186
+        },
+        "infrastructure": {
+          "active": true,
+          "binding": "matched",
+          "areas": 15,
+          "connections": 37,
+          "structures": 2,
+          "walkableColliders": 52,
+          "boundaryColliders": 375,
+          "waterIsNonWalkable": true,
+          "deferred": [
+            {
+              "id": "osm-way-498371227",
+              "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-498371228",
+              "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-746783188",
+              "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+            },
+            {
+              "id": "osm-way-746783190",
+              "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+            },
+            {
+              "id": "lc-001",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "lc-002",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-003",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-004",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "node/7881101137",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101144",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101146",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101163",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103072",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103074",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103075",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103076",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783201",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783203",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746942597",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709452",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709453",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "rail-video-451.0",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            },
+            {
+              "id": "rail-video-465.3",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            }
+          ]
+        },
+        "collisionDebug": {
+          "enabled": false,
+          "missingGround": 0,
+          "groundSamples": 0,
+          "contacts": [
+            {
+              "point": {
+                "x": 142.68972778320312,
+                "y": -14.110910415649414,
+                "z": 111.60232543945312
+              },
+              "normal": {
+                "x": -0.0005258061573840678,
+                "y": 0.9999462366104126,
+                "z": -0.01035642996430397
+              },
+              "collider": 5.30498954475e-313
+            }
+          ]
+        },
+        "navigation": {
+          "inside": true
+        },
+        "minimap": {
+          "draws": 123,
+          "lastDrawMs": 25812.099999999627,
+          "width": 218,
+          "height": 151,
+          "paths": 231,
+          "buildings": 233,
+          "ageMs": 59.5
+        },
+        "developer": {
+          "enabled": false,
+          "fly": false,
+          "wireframe": false,
+          "buildingDestinations": 233
+        },
+        "environment": {
+          "terrainVisuals": [
+            {
+              "loaded": true,
+              "visible": true
+            }
+          ],
+          "materials": {
+            "textures": 20,
+            "materials": 8,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "architecture": {
+            "materials": 127,
+            "textures": 96,
+            "glass": 5,
+            "stone": 10,
+            "recess": 3,
+            "anisotropy": 8,
+            "authoredMapsPreserved": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2038.3999999994412,
+            "plants": 1264,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "windAmplitude": 0.12,
+            "windClock": 19.384999999999945,
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 25,
+            "instancesByTier": [
+              4,
+              27,
+              1237
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 829.7999999998137,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 38,
+            "shadowFilter": "PCF with configurable physical footprint",
+            "sunDirection": [
+              0.6541752155533808,
+              0.7388873244606151,
+              0.16155590087372723
+            ],
+            "hdrPeakRadiance": 12564.5312,
+            "environmentIntensity": 0.95,
+            "toneMapping": "AgX",
+            "exposure": 1,
+            "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+            "fogDensity": 0.0008
+          },
+          "post": {
+            "requested": true,
+            "active": true,
+            "method": "half-resolution GTAO, 0.65 m radius",
+            "gaussianBypass": true,
+            "bloom": false,
+            "blur": false
+          },
+          "render": {
+            "calls": 711,
+            "triangles": 822804,
+            "textures": 177,
+            "geometries": 1026
+          }
+        },
+        "camera": {
+          "position": [
+            197.8784637451172,
+            -13.611127166748046,
+            79.93041229248047
+          ],
+          "rotation": [
+            0,
+            -2.27422822559605,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 142.85714285714286,
+          "samples": 300,
+          "frameMs": {
+            "mean": 7,
+            "p50": 5.600000000002183,
+            "p95": 11.19999999999709,
+            "p99": 13.900000000001455
+          },
+          "memory": {
+            "textures": 177,
+            "geometries": 1026,
+            "jsHeapBytes": 301862053,
+            "compressedSplatBytes": 0
+          }
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          197.8784637451172,
+          -13.611127166748046,
+          79.93041229248047
+        ],
+        "rotation": [
+          0,
+          -2.27422822559605,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "after/vegetation-eye-level.png",
+      "name": "vegetation-eye-level.png",
+      "originalQA": "vegetation-eye-level.png",
+      "performance": {
+        "fps": 249.6629550107354,
+        "p95": 5.600000000002183,
+        "frames": 1000,
+        "over50ms": 6
+      },
+      "snapshot": {
+        "position": {
+          "x": 112,
+          "y": -11.720000267028809,
+          "z": 100
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1795,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.01,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "architecture",
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 65.38184097575162,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 65.38481654164532,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "viewMode": "architectural",
+          "zones": [
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-original",
+              "label": "Original Atlas · alignment limited",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": true,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                200.052,
+                -19.031,
+                80.545,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  2.8990511485918375,
+                  5.682162006623347,
+                  2.915615237488865
+                ],
+                "rotation": [
+                  0,
+                  2.6627281907601756,
+                  0
+                ],
+                "scale": [
+                  0.856524110862381,
+                  0.856524110862381,
+                  0.856524110862381
+                ]
+              },
+              "region": {
+                "id": "hamlin-washburn",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 65.38184097575162,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 65.38481654164532,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-draft32",
+              "label": "Atlas pilot draft32 · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-draft32",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 63.16644284735888,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 63.172175591816554,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-refined144-clean",
+              "label": "Atlas refined144 C1 clean · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-refined144-clean",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 58.821764679410975,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 58.821786438552074,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            }
+          ],
+          "residentBytes": 0,
+          "rendererCount": 0,
+          "meshVisible": false,
+          "meshLoadMs": 4524.200000000186
+        },
+        "infrastructure": {
+          "active": true,
+          "binding": "matched",
+          "areas": 15,
+          "connections": 37,
+          "structures": 2,
+          "walkableColliders": 52,
+          "boundaryColliders": 375,
+          "waterIsNonWalkable": true,
+          "deferred": [
+            {
+              "id": "osm-way-498371227",
+              "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-498371228",
+              "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-746783188",
+              "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+            },
+            {
+              "id": "osm-way-746783190",
+              "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+            },
+            {
+              "id": "lc-001",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "lc-002",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-003",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-004",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "node/7881101137",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101144",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101146",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101163",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103072",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103074",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103075",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103076",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783201",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783203",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746942597",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709452",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709453",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "rail-video-451.0",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            },
+            {
+              "id": "rail-video-465.3",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            }
+          ]
+        },
+        "collisionDebug": {
+          "enabled": false,
+          "missingGround": 0,
+          "groundSamples": 0,
+          "contacts": [
+            {
+              "point": {
+                "x": 142.68972778320312,
+                "y": -14.110910415649414,
+                "z": 111.60232543945312
+              },
+              "normal": {
+                "x": -0.0005258061573840678,
+                "y": 0.9999462366104126,
+                "z": -0.01035642996430397
+              },
+              "collider": 5.30498954475e-313
+            }
+          ]
+        },
+        "navigation": {
+          "inside": true
+        },
+        "minimap": {
+          "draws": 179,
+          "lastDrawMs": 34459.700000000186,
+          "width": 218,
+          "height": 151,
+          "paths": 231,
+          "buildings": 233,
+          "ageMs": 180.09999999962747
+        },
+        "developer": {
+          "enabled": false,
+          "fly": false,
+          "wireframe": false,
+          "buildingDestinations": 233
+        },
+        "environment": {
+          "terrainVisuals": [
+            {
+              "loaded": true,
+              "visible": true
+            }
+          ],
+          "materials": {
+            "textures": 20,
+            "materials": 8,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "architecture": {
+            "materials": 127,
+            "textures": 96,
+            "glass": 5,
+            "stone": 10,
+            "recess": 3,
+            "anisotropy": 8,
+            "authoredMapsPreserved": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2038.3999999994412,
+            "plants": 1264,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "windAmplitude": 0.12,
+            "windClock": 27.98720000000099,
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 21,
+            "instancesByTier": [
+              8,
+              113,
+              1182
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 829.7999999998137,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 38,
+            "shadowFilter": "PCF with configurable physical footprint",
+            "sunDirection": [
+              0.6541752155533808,
+              0.7388873244606151,
+              0.16155590087372723
+            ],
+            "hdrPeakRadiance": 12564.5312,
+            "environmentIntensity": 0.95,
+            "toneMapping": "AgX",
+            "exposure": 1,
+            "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+            "fogDensity": 0.0008
+          },
+          "post": {
+            "requested": true,
+            "active": true,
+            "method": "half-resolution GTAO, 0.65 m radius",
+            "gaussianBypass": true,
+            "bloom": false,
+            "blur": false
+          },
+          "render": {
+            "calls": 115,
+            "triangles": 1891841,
+            "textures": 177,
+            "geometries": 1030
+          }
+        },
+        "camera": {
+          "position": [
+            112,
+            -11,
+            100
+          ],
+          "rotation": [
+            0.22956304110806772,
+            -0.11710874456686428,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 187.8522229179712,
+          "samples": 300,
+          "frameMs": {
+            "mean": 5.323333333333333,
+            "p50": 5.5,
+            "p95": 8.39999999999418,
+            "p99": 61
+          },
+          "memory": {
+            "textures": 177,
+            "geometries": 1030,
+            "jsHeapBytes": 320709581,
+            "compressedSplatBytes": 0
+          }
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          112,
+          -11,
+          100
+        ],
+        "rotation": [
+          0.22956304110806772,
+          -0.11710874456686428,
+          0
+        ],
+        "fov": 70
+      }
+    },
+    {
+      "file": "after/pavement-and-stair-seam.png",
+      "name": "pavement-and-stair-seam.png",
+      "originalQA": "pavement-and-stair-seam.png",
+      "performance": {
+        "fps": 196.37726420986883,
+        "p95": 8.30000000000291,
+        "frames": 786,
+        "over50ms": 0
+      },
+      "snapshot": {
+        "position": {
+          "x": 197,
+          "y": -13.420000076293945,
+          "z": 80
+        },
+        "grounded": true,
+        "isDemo": false,
+        "colliders": 1795,
+        "source": 1,
+        "origin": {
+          "lat": 41.08413696,
+          "lon": 29.05080132,
+          "elevation": 101.118
+        },
+        "spawn": {
+          "x": 142.69,
+          "y": -14.01,
+          "z": 111.6
+        },
+        "respawnBelow": -132.61841583251953,
+        "reconstruction": {
+          "available": true,
+          "mode": "architecture",
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 0.660700265304457,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 0.8381495175183702,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false,
+          "viewMode": "architectural",
+          "zones": [
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-original",
+              "label": "Original Atlas · alignment limited",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": true,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                200.052,
+                -19.031,
+                80.545,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  2.8990511485918375,
+                  5.682162006623347,
+                  2.915615237488865
+                ],
+                "rotation": [
+                  0,
+                  2.6627281907601756,
+                  0
+                ],
+                "scale": [
+                  0.856524110862381,
+                  0.856524110862381,
+                  0.856524110862381
+                ]
+              },
+              "region": {
+                "id": "hamlin-washburn",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.660700265304457,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 0.8381495175183702,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-draft32",
+              "label": "Atlas pilot draft32 · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-draft32",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.42178467342255016,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 1.6681640692636426,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            },
+            {
+              "zoneId": "hamlin-washburn",
+              "id": "atlas-pilot-refined144-clean",
+              "label": "Atlas refined144 C1 clean · experimental",
+              "validated": false,
+              "comparisonEnabled": true,
+              "selected": false,
+              "alignment": {
+                "blendValidated": false,
+                "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+                "controlPoints": []
+              },
+              "groundCoverageValidated": false,
+              "available": true,
+              "mode": "architecture",
+              "exclusiveArchitectureComparison": true,
+              "representation": {
+                "architectureReady": true,
+                "hybridReady": false,
+                "splatRequested": false,
+                "architectureVisible": true,
+                "configuredAssetIds": [
+                  "arch-BSC-021",
+                  "arch-BSC-018"
+                ],
+                "fallbackReason": ""
+              },
+              "state": "idle",
+              "error": "",
+              "loadMs": 0,
+              "splats": 0,
+              "bytes": 0,
+              "splatVisible": false,
+              "transform": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                168,
+                -13,
+                75,
+                1
+              ],
+              "rawToAsset": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "region": {
+                "id": "atlas-pilot-refined144-clean",
+                "opacity": 0,
+                "target": 0,
+                "viewDistance": 0.18808130760173597,
+                "worldBounds": {
+                  "min": [
+                    164,
+                    -25,
+                    35
+                  ],
+                  "max": [
+                    235,
+                    4,
+                    133
+                  ]
+                }
+              },
+              "resourceDistance": 0.446738511863716,
+              "filtersEnabled": true,
+              "filterStats": {
+                "total": 0,
+                "clipped": 0,
+                "outliers": 0,
+                "retained": 0
+              },
+              "groundMaskEnabled": false,
+              "groundCells": 0,
+              "cleanFallbackVisible": true,
+              "damagedMeshVisible": false
+            }
+          ],
+          "residentBytes": 0,
+          "rendererCount": 0,
+          "meshVisible": false,
+          "meshLoadMs": 4524.200000000186
+        },
+        "infrastructure": {
+          "active": true,
+          "binding": "matched",
+          "areas": 15,
+          "connections": 37,
+          "structures": 2,
+          "walkableColliders": 52,
+          "boundaryColliders": 375,
+          "waterIsNonWalkable": true,
+          "deferred": [
+            {
+              "id": "osm-way-498371227",
+              "reason": "a pitch is level, but the 30 m DEM varies 9.1 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-498371228",
+              "reason": "a pitch is level, but the 30 m DEM varies 8.8 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+            },
+            {
+              "id": "osm-way-746783188",
+              "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+            },
+            {
+              "id": "osm-way-746783190",
+              "reason": "Profile exceeds verified walkable grade; needs refined connection elevations."
+            },
+            {
+              "id": "lc-001",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "lc-002",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-003",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "inferred"
+            },
+            {
+              "id": "lc-004",
+              "kind": "level_change",
+              "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+              "status": "unresolved"
+            },
+            {
+              "id": "node/7881101137",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101144",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101146",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/7881101163",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103072",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103074",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103075",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "node/10136103076",
+              "kind": "elevator",
+              "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783201",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746783203",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/746942597",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709452",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "way/1095709453",
+              "kind": "wall",
+              "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+              "status": "reported (OSM)"
+            },
+            {
+              "id": "rail-video-451.0",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            },
+            {
+              "id": "rail-video-465.3",
+              "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+            }
+          ]
+        },
+        "collisionDebug": {
+          "enabled": false,
+          "missingGround": 0,
+          "groundSamples": 0,
+          "contacts": [
+            {
+              "point": {
+                "x": 142.68972778320312,
+                "y": -14.110910415649414,
+                "z": 111.60232543945312
+              },
+              "normal": {
+                "x": -0.0005258061573840678,
+                "y": 0.9999462366104126,
+                "z": -0.01035642996430397
+              },
+              "collider": 5.30498954475e-313
+            }
+          ]
+        },
+        "navigation": {
+          "inside": true
+        },
+        "minimap": {
+          "draws": 240,
+          "lastDrawMs": 43892.799999999814,
+          "width": 218,
+          "height": 151,
+          "paths": 231,
+          "buildings": 233,
+          "ageMs": 137
+        },
+        "developer": {
+          "enabled": false,
+          "fly": false,
+          "wireframe": false,
+          "buildingDestinations": 233
+        },
+        "environment": {
+          "terrainVisuals": [
+            {
+              "loaded": true,
+              "visible": true
+            }
+          ],
+          "materials": {
+            "textures": 20,
+            "materials": 8,
+            "pending": 0,
+            "failed": [],
+            "contactOcclusion": true
+          },
+          "architecture": {
+            "materials": 127,
+            "textures": 96,
+            "glass": 5,
+            "stone": 10,
+            "recess": 3,
+            "anisotropy": 8,
+            "authoredMapsPreserved": true
+          },
+          "vegetation": {
+            "ready": true,
+            "error": "",
+            "loadMs": 2038.3999999994412,
+            "plants": 1264,
+            "appearances": [
+              "broadleaf",
+              "umbrella",
+              "conifer"
+            ],
+            "windAmplitude": 0.12,
+            "windClock": 37.44790000000122,
+            "nearDistance": 42,
+            "farDistance": 130,
+            "batches": 25,
+            "instancesByTier": [
+              4,
+              26,
+              1237
+            ]
+          },
+          "lighting": {
+            "quality": "medium",
+            "hdrReady": true,
+            "error": "",
+            "loadMs": 829.7999999998137,
+            "shadows": true,
+            "shadowMap": [
+              2048,
+              2048
+            ],
+            "shadowRadius": 38,
+            "shadowFilter": "PCF with configurable physical footprint",
+            "sunDirection": [
+              0.6541752155533808,
+              0.7388873244606151,
+              0.16155590087372723
+            ],
+            "hdrPeakRadiance": 12564.5312,
+            "environmentIntensity": 0.95,
+            "toneMapping": "AgX",
+            "exposure": 1,
+            "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+            "fogDensity": 0.0008
+          },
+          "post": {
+            "requested": true,
+            "active": true,
+            "method": "half-resolution GTAO, 0.65 m radius",
+            "gaussianBypass": true,
+            "bloom": false,
+            "blur": false
+          },
+          "render": {
+            "calls": 112,
+            "triangles": 1015364,
+            "textures": 199,
+            "geometries": 1051
+          }
+        },
+        "camera": {
+          "position": [
+            197,
+            -12.7,
+            80
+          ],
+          "rotation": [
+            -0.4036474100728376,
+            2.761086276477428,
+            0
+          ],
+          "fov": 70
+        },
+        "performance": {
+          "fps": 202.63424518743668,
+          "samples": 300,
+          "frameMs": {
+            "mean": 4.935,
+            "p50": 5.5,
+            "p95": 8.30000000000291,
+            "p99": 8.400000000001455
+          },
+          "memory": {
+            "textures": 199,
+            "geometries": 1051,
+            "jsHeapBytes": 337324469,
+            "compressedSplatBytes": 0
+          }
+        }
+      },
+      "requestedCamera": {
+        "position": [
+          197,
+          -12.7,
+          80
+        ],
+        "rotation": [
+          -0.4036474100728376,
+          2.761086276477428,
+          0
+        ],
+        "fov": 70
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "groundedMs": 5718,
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "viewport": [
+      2560,
+      1440
+    ],
+    "dpr": 1
+  },
+  "materialAudit": [
+    {
+      "name": "environment-cobblestone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.85,
+        0.85
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-cobblestone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.85,
+        0.85
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-cobblestone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.85,
+        0.85
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-cobblestone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.85,
+        0.85
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-cobblestone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.85,
+        0.85
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "stone_steps",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 1,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 1,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 1,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 1,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 1,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_glass",
+      "type": "MeshPhysicalMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1.15,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "gates_trim",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.9,
+        -0.9
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "gates_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1.15,
+        -1.15
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "dark_recess",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 0.25,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_glass",
+      "type": "MeshPhysicalMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1.15,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "alh_trim",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.9,
+        -0.9
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1.15,
+        -1.15
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "dark_recess",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 0.25,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_glass",
+      "type": "MeshPhysicalMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1.15,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "wash_trim",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.9,
+        -0.9
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "wash_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1.15,
+        -1.15
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_glass",
+      "type": "MeshPhysicalMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1.15,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "and_trim",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.9,
+        -0.9
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "and_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1.15,
+        -1.15
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "recon_core_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 0.95,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map"
+        },
+        {
+          "key": "normalMap"
+        },
+        {
+          "key": "roughnessMap"
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "recon_core_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 0.95,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map"
+        },
+        {
+          "key": "normalMap"
+        },
+        {
+          "key": "roughnessMap"
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "dark_recess",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 0.25,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "alh_glass",
+      "type": "MeshPhysicalMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1.15,
+      "normalScale": [
+        1,
+        -1
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap"
+        }
+      ]
+    },
+    {
+      "name": "ham_trim",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.9,
+        -0.9
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "ham_stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        1.15,
+        -1.15
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    },
+    {
+      "name": "environment-stone",
+      "type": "MeshStandardMaterial",
+      "roughness": 1,
+      "metalness": 0,
+      "envMapIntensity": 1,
+      "normalScale": [
+        0.65,
+        0.65
+      ],
+      "maps": [
+        {
+          "key": "map",
+          "colorSpace": "srgb",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "normalMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "roughnessMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        },
+        {
+          "key": "aoMap",
+          "colorSpace": "",
+          "anisotropy": 8,
+          "minFilter": 1008
+        }
+      ]
+    }
+  ],
+  "finished": "2026-12-14T09:41:16.215Z"
+}

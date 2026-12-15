@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Atlas review</title>
+<style>html,body{margin:0;height:100%;background:#9ec3e6}#i{position:fixed;left:8px;top:8px;font:13px sans-serif;background:#fff9;padding:4px 8px}</style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.182.0/build/three.module.js",
+ "three/addons/":"https://unpkg.com/three@0.182.0/examples/jsm/"}}
+</script></head><body><div id="i">Atlas mesh (review only, not in campus.json). ?cam=x,y,z&amp;target=x,y,z</div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const r = new THREE.WebGLRenderer({antialias:true}); r.setSize(innerWidth, innerHeight); document.body.appendChild(r.domElement);
+const s = new THREE.Scene(); s.add(new THREE.AmbientLight(0xffffff, 2.5));
+const c = new THREE.PerspectiveCamera(70, innerWidth/innerHeight, 0.05, 2000);
+const q = new URLSearchParams(location.search);
+const v = (k, d) => (q.get(k) || d).split(",").map(Number);
+c.position.set(...v("cam", "0,0,0.01")); const o = new OrbitControls(c, r.domElement); o.target.set(...v("target", "0,0,-5")); o.update();
+new GLTFLoader().load(q.get("file") || "atlas_passage_mesh.glb", g => { s.add(g.scene); window.loaded = true; });
+(function loop(){ requestAnimationFrame(loop); r.render(s, c); })();
+</script></body></html>

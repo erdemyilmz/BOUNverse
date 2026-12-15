@@ -1,0 +1,12 @@
+{
+  "source": "frontend\\public\\campus\\atlas_pilot\\work\\C1_clean.spz",
+  "immutableCopy": "frontend\\public\\reconstruction-assets\\atlas-pilot-refined144-clean-a46e7b2fbde9.spz",
+  "sha256": "a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+  "bytes": 30921172,
+  "format": "gzip Niantic SPZ v2",
+  "splats": 1852490,
+  "transformEvidence": "data/atlas_refined/render_jobs/job_C1_clean.json",
+  "operationEvidence": "data/atlas_refined/ops/splats_refined144_observed/outputs.json",
+  "validated": false,
+  "note": "Source cleanup was performed independently by Claude. Frontend integration copies his published clean file unchanged; original raw and all other source variants are untouched."
+}

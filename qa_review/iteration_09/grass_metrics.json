@@ -1,0 +1,26 @@
+{
+  "roi": [
+    1000,
+    1020,
+    1500,
+    1350
+  ],
+  "metrics": {
+    "before": {
+      "meanRGB": [
+        147.14,
+        151.3,
+        125.94
+      ],
+      "nearWhitePercent": 0.332
+    },
+    "after": {
+      "meanRGB": [
+        145.78,
+        149.18,
+        111.49
+      ],
+      "nearWhitePercent": 0.0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "viewer": "Claude-owned atlas_pilot/render.html renderer code; QA response import map normalized to the same Vite Three module used by Spark",
+  "camera": {
+    "position": [
+      197.8798065185547,
+      -13.509241371154785,
+      79.93059539794922
+    ],
+    "quaternion": [
+      0,
+      -0.9074245834501197,
+      0,
+      0.420214975161972
+    ],
+    "fx": 599.1406136461865,
+    "fy": 599.1406136461865,
+    "cx": 640,
+    "cy": 360
+  },
+  "viewport": [
+    1280,
+    720
+  ],
+  "source": "frontend\\public\\reconstruction-assets\\atlas-pilot-refined144-clean-a46e7b2fbde9.spz",
+  "errors": [],
+  "note": "Reference viewer uses its own unmodified Spark setup and no frontend region filters. Same camera pose/FOV/aspect, half linear resolution; use for artifact attribution, not performance or pixel-identical color comparisons."
+}
