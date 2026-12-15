@@ -1,0 +1,15 @@
+{
+  "runtimeAxisFilterMetres": {
+    "fadeStart": 0.25,
+    "reject": 0.55
+  },
+  "pilot": {
+    "unchangedFraction": 0.9914217015583758,
+    "fullyRejectedFraction": 0.0004700437502259826
+  },
+  "multiview": {
+    "unchangedFraction": 0.9337856245487274,
+    "fullyRejectedFraction": 0.014667542014821275
+  },
+  "method": "Largest standard-deviation axis of each retained source Gaussian; reversible runtime filtering only. Largest/middle needle test remains. Original SPZs unchanged."
+}

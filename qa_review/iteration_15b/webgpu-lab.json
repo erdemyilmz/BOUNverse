@@ -1,0 +1,15 @@
+{
+  "result": {
+    "experimental": true,
+    "productionRendererUnchanged": true,
+    "backend": "WebGPU",
+    "adapter": {},
+    "maxTextureDimension2D": 16384,
+    "textureCompressionBC": true,
+    "sparkConstructor": "TypeError: this.renderer.getContext(...).getExtension is not a function",
+    "ready": true,
+    "loadMs": 619.6000000014901,
+    "fps": 359.9928001449627
+  },
+  "errors": []
+}

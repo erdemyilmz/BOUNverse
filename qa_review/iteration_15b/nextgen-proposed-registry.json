@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "origin": {
+    "lat": 41.08413696,
+    "lon": 29.05080132,
+    "elevation": 101.118
+  },
+  "zones": [
+    {
+      "id": "nextgen-BSC-021",
+      "validated": false,
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "bounds": {
+        "min": [
+          167.82709999999997,
+          -23.8985,
+          78.635
+        ],
+        "max": [
+          215.8582,
+          1.3410000000000004,
+          126.8428
+        ]
+      },
+      "replaceAssetIds": [
+        "arch-BSC-021"
+      ],
+      "levels": [
+        {
+          "distance": 0,
+          "url": "BSC-021_photo.glb",
+          "sha256": "3c68d8d6ed010afc68794abb341d17e780a6335fd786768db4bdadcf8e2b9c95"
+        },
+        {
+          "distance": 40,
+          "url": "BSC-021_photo_lod1.glb",
+          "sha256": "5e4b0f24effe1a57886d6ed83a377824f9160b3967fd9d60a7708e8594d7f6b0"
+        }
+      ],
+      "releaseDistance": 160
+    },
+    {
+      "id": "nextgen-BSC-018",
+      "validated": false,
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "bounds": {
+        "min": [
+          190.4505,
+          -23.1862,
+          40.2559
+        ],
+        "max": [
+          228.45910000000003,
+          2.589999999999999,
+          79.1785
+        ]
+      },
+      "replaceAssetIds": [
+        "arch-BSC-018"
+      ],
+      "levels": [
+        {
+          "distance": 0,
+          "url": "BSC-018_photo.glb",
+          "sha256": "9925e608ce45e15636b4f4697e93b93b13b0ceaca2ef8120cdf32b774343994f"
+        },
+        {
+          "distance": 40,
+          "url": "BSC-018_photo_lod1.glb",
+          "sha256": "6f6dc71c60f5213f9bdcec2158d324e85cda570c7e18af8c867ddd4399e911b9"
+        }
+      ],
+      "releaseDistance": 160
+    }
+  ]
+}

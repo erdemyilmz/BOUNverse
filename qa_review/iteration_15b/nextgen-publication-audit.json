@@ -1,0 +1,102 @@
+{
+  "status": "Experimental publication discovered during final audit. Not production-approved. Building geometry equality is a placement check, not unrestricted photographic validation.",
+  "filesMatch": true,
+  "assets": [
+    {
+      "id": "nextgen-BSC-021",
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ],
+      "observedTexelShare": 0.3226,
+      "files": [
+        {
+          "file": "frontend\\public\\campus\\nextgen\\BSC-021_photo.glb",
+          "bytes": 14137112,
+          "sha256": "3c68d8d6ed010afc68794abb341d17e780a6335fd786768db4bdadcf8e2b9c95",
+          "match": true
+        },
+        {
+          "file": "frontend\\public\\campus\\nextgen\\BSC-021_photo_lod1.glb",
+          "bytes": 10116508,
+          "sha256": "5e4b0f24effe1a57886d6ed83a377824f9160b3967fd9d60a7708e8594d7f6b0",
+          "match": true
+        }
+      ],
+      "sameUniquePositionsAt0_1mm": false,
+      "sameTransform": true,
+      "originalUniqueVertices": 75652,
+      "candidateUniqueVertices": 75652,
+      "maxNearestVertexDistanceMetres": 0.00014142135623823599
+    },
+    {
+      "id": "nextgen-BSC-018",
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ],
+      "observedTexelShare": 0.3156,
+      "files": [
+        {
+          "file": "frontend\\public\\campus\\nextgen\\BSC-018_photo.glb",
+          "bytes": 10333324,
+          "sha256": "9925e608ce45e15636b4f4697e93b93b13b0ceaca2ef8120cdf32b774343994f",
+          "match": true
+        },
+        {
+          "file": "frontend\\public\\campus\\nextgen\\BSC-018_photo_lod1.glb",
+          "bytes": 6783900,
+          "sha256": "6f6dc71c60f5213f9bdcec2158d324e85cda570c7e18af8c867ddd4399e911b9",
+          "match": true
+        }
+      ],
+      "sameUniquePositionsAt0_1mm": false,
+      "sameTransform": true,
+      "originalUniqueVertices": 43092,
+      "candidateUniqueVertices": 43092,
+      "maxNearestVertexDistanceMetres": 0.00014142135623839298
+    },
+    {
+      "id": "nextgen-ground",
+      "position": [
+        168.0,
+        -13.0,
+        75.0
+      ],
+      "observedTexelShare": 0.158,
+      "files": [
+        {
+          "file": "frontend\\public\\campus\\nextgen\\ground_photo.glb",
+          "bytes": 2623556,
+          "sha256": "4c31efa276148527d61fc66be9b96d146b050220feb214a0be15c346b213d97b",
+          "match": true
+        },
+        {
+          "file": "frontend\\public\\campus\\nextgen\\ground_photo_lod1.glb",
+          "bytes": 741064,
+          "sha256": "b696a88cf3b533c542ff11bd3db0616050fb80630d7deb64293f73bc12a1eb5c",
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "nextgen-groundpg",
+      "position": [
+        168.0,
+        -13.0,
+        75.0
+      ],
+      "observedTexelShare": 0.3589,
+      "files": [
+        {
+          "file": "frontend\\public\\campus\\nextgen\\groundpg_photo.glb",
+          "bytes": 8685888,
+          "sha256": "f97a0aebda28f33906188e7b6cf0f97965323bdd8f808ee09b78e14bc5ea7da8",
+          "match": true
+        }
+      ]
+    }
+  ]
+}

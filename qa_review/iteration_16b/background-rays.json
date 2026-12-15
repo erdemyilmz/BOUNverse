@@ -1,0 +1,338 @@
+{
+  "started": "2026-12-15T08:29:12.527Z",
+  "dataset": "Frozen corrected F04 terrain/campus; pinned final v2 hybrid files. Actual BOUNverse app, no standalone viewer.",
+  "captures": [],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "consoleErrors": [],
+  "hits": [
+    {
+      "x": 1600,
+      "y": 704,
+      "hits": [
+        {
+          "name": "",
+          "parent": "",
+          "material": {
+            "name": "SkyShader",
+            "type": "ShaderMaterial"
+          },
+          "point": [
+            700,
+            -57.179880315209175,
+            219.85479539544843
+          ],
+          "distance": 495.79151312107655
+        },
+        {
+          "name": "distant-terrain",
+          "parent": "georeferenced-distant-Bosphorus",
+          "material": {
+            "name": "",
+            "color": "ffffff",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1213.4081533516778,
+            -100.93120541485203,
+            374.305582852619
+          ],
+          "distance": 1033.7107971424757
+        },
+        {
+          "name": "nextgen-sea-level-visual-only",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1215.6001295443655,
+            -101.11800000000008,
+            374.9650044976354
+          ],
+          "distance": 1036.0074226566303
+        },
+        {
+          "name": "nextgen-lower-sky-hemisphere",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "a1b4bf",
+            "type": "MeshBasicMaterial"
+          },
+          "point": [
+            6615.7203459393695,
+            -561.3023847283331,
+            1999.5064426120384
+          ],
+          "distance": 6693.940163827794
+        }
+      ]
+    },
+    {
+      "x": 1900,
+      "y": 710,
+      "hits": [
+        {
+          "name": "",
+          "parent": "",
+          "material": {
+            "name": "SkyShader",
+            "type": "ShaderMaterial"
+          },
+          "point": [
+            700,
+            -59.85991521942804,
+            353.46782037297345
+          ],
+          "distance": 549.4778443230296
+        },
+        {
+          "name": "distant-terrain",
+          "parent": "georeferenced-distant-Bosphorus",
+          "material": {
+            "name": "",
+            "color": "ffffff",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1149.2856153769985,
+            -100.69147462756212,
+            615.4888939159162
+          ],
+          "distance": 1071.186406078522
+        },
+        {
+          "name": "nextgen-sea-level-visual-only",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1153.9788408429736,
+            -101.11800000000015,
+            618.2259590096695
+          ],
+          "distance": 1076.6361596963707
+        },
+        {
+          "name": "nextgen-lower-sky-hemisphere",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "a1b4bf",
+            "type": "MeshBasicMaterial"
+          },
+          "point": [
+            5998.290352140137,
+            -541.3742345537413,
+            3443.4036618422633
+          ],
+          "distance": 6701.8302561815835
+        }
+      ]
+    },
+    {
+      "x": 2400,
+      "y": 740,
+      "hits": [
+        {
+          "name": "",
+          "parent": "",
+          "material": {
+            "name": "SkyShader",
+            "type": "ShaderMaterial"
+          },
+          "point": [
+            700,
+            -73.30551904974932,
+            577.430924576396
+          ],
+          "distance": 690.6778058417949
+        },
+        {
+          "name": "nextgen-sea-level-visual-only",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            933.1398200183307,
+            -101.11800000000018,
+            823.7407423645164
+          ],
+          "distance": 1030.966265995243
+        },
+        {
+          "name": "Bosphorus-water",
+          "parent": "georeferenced-distant-Bosphorus",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            937.3310688312167,
+            -101.61799621582031,
+            828.1687535525042
+          ],
+          "distance": 1037.0837692366233
+        },
+        {
+          "name": "nextgen-lower-sky-hemisphere",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "a1b4bf",
+            "type": "MeshBasicMaterial"
+          },
+          "point": [
+            4848.77126986875,
+            -568.2343643285193,
+            4960.565026016532
+          ],
+          "distance": 6746.181266561206
+        }
+      ]
+    },
+    {
+      "x": 1280,
+      "y": 720,
+      "hits": [
+        {
+          "name": "",
+          "parent": "",
+          "material": {
+            "name": "SkyShader",
+            "type": "ShaderMaterial"
+          },
+          "point": [
+            700,
+            -64.33335767556068,
+            77.5
+          ],
+          "distance": 475.5758985870954
+        },
+        {
+          "name": "nextgen-sea-level-visual-only",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1066.6194502844676,
+            -101.11800000000002,
+            77.49999999999999
+          ],
+          "distance": 844.036115215461
+        },
+        {
+          "name": "Bosphorus-water",
+          "parent": "georeferenced-distant-Bosphorus",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1071.6027347805239,
+            -101.61799621582031,
+            77.5
+          ],
+          "distance": 849.0444203763383
+        },
+        {
+          "name": "nextgen-lower-sky-hemisphere",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "a1b4bf",
+            "type": "MeshBasicMaterial"
+          },
+          "point": [
+            6924.519351771312,
+            -688.868465725062,
+            77.5
+          ],
+          "distance": 6731.348054105705
+        }
+      ]
+    },
+    {
+      "x": 1600,
+      "y": 690,
+      "hits": [
+        {
+          "name": "",
+          "parent": "",
+          "material": {
+            "name": "SkyShader",
+            "type": "ShaderMaterial"
+          },
+          "point": [
+            700,
+            -50.93818830973779,
+            219.66799267837837
+          ],
+          "distance": 495.2692626154367
+        },
+        {
+          "name": "distant-terrain",
+          "parent": "georeferenced-distant-Bosphorus",
+          "material": {
+            "name": "",
+            "color": "ffffff",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1349.9785450338707,
+            -97.75422190739229,
+            414.94725098665907
+          ],
+          "distance": 1175.561728200347
+        },
+        {
+          "name": "nextgen-sea-level-visual-only",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "507f89",
+            "type": "MeshStandardMaterial"
+          },
+          "point": [
+            1396.6801432350385,
+            -101.11800000000011,
+            428.978257899449
+          ],
+          "distance": 1224.4414114295414
+        },
+        {
+          "name": "nextgen-lower-sky-hemisphere",
+          "parent": "nextgen-visual-world",
+          "material": {
+            "name": "",
+            "color": "a1b4bf",
+            "type": "MeshBasicMaterial"
+          },
+          "point": [
+            6624.274545704459,
+            -477.64617473869976,
+            1999.5543414493322
+          ],
+          "distance": 6695.842140431262
+        }
+      ]
+    }
+  ],
+  "pass": true,
+  "finished": "2026-12-15T08:29:31.511Z"
+}

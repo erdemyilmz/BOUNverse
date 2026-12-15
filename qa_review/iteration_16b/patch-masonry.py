@@ -1,0 +1,11 @@
+from pathlib import Path
+p=Path('frontend/src/aligned-meshes.ts');s=p.read_text(encoding='utf8').replace('material?:(material:T.MeshStandardMaterial)=>void','material?:(material:T.MeshStandardMaterial,zone:AlignedMeshZone)=>void').replace('this.options.material?.(m);','this.options.material?.(m,e.zone);');p.write_text(s,encoding='utf8')
+p=Path('frontend/src/nextgen-world.ts');s=p.read_text(encoding='utf8')
+s=s.replace("import {NextGenDetail} from './nextgen-detail';","import {NextGenDetail} from './nextgen-detail';\nimport {NextGenMasonry} from './nextgen-masonry';")
+s=s.replace(' enabled=false;private contextLoaded', ' private masonry=new NextGenMasonry();\n enabled=false;private contextLoaded')
+a=s.index('enabled:false,material:m=>{');b=s.index('\n  }});',a)
+s=s[:a]+"enabled:false,material:(m,zone)=>this.masonry.configure(m,zone.id)"+s[b:].replace('\n  }});','});',1)
+s=s.replace('this.meshes.setEnabled(enabled);this.vegetation',"if(enabled)void this.masonry.preload().then(()=>{if(this.enabled&&this.active)this.meshes.setEnabled(true);}).catch(error=>this.contextError='Masonry maps: '+String(error));else this.meshes.setEnabled(false);this.vegetation")
+s=s.replace('this.meshes.dispose();this.detail.dispose();','this.meshes.dispose();this.masonry.dispose();this.detail.dispose();')
+s=s.replace('context:{loaded:this.contextLoaded,error:', 'context:{loaded:this.contextReady,loading:this.contextLoaded&&!this.contextReady&&!this.contextError,error:')
+p.write_text(s,encoding='utf8')

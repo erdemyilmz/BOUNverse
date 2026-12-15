@@ -1,0 +1,29 @@
+{
+  "sourceStarted": "2026-12-15T06:22:54.915Z",
+  "sourceFinished": "2026-12-15T06:26:02.602Z",
+  "method": "No video encoder. Actual WASD/mouse. RAF intervals only between adjacent position samples separated by <500 ms with speed >0.4 m/s. Capture pauses, standing rotations and long debugger intervals excluded. GPU coverage readback once per eight samples remains an overhead.",
+  "results": [
+    {
+      "reverse": false,
+      "frames": 2617,
+      "movingSeconds": 32.564800000000005,
+      "fps": 80.36284577212204,
+      "meanMs": 12.44356132976691,
+      "p95Ms": 22.19999999999709,
+      "p99Ms": 30.69999999999709,
+      "over50Ms": 0,
+      "passWalk": true
+    },
+    {
+      "reverse": true,
+      "frames": 4593,
+      "movingSeconds": 32.640400000000064,
+      "fps": 140.71518731388068,
+      "meanMs": 7.106553450903563,
+      "p95Ms": 13.900000000023283,
+      "p99Ms": 19.40000000000873,
+      "over50Ms": 2,
+      "passWalk": true
+    }
+  ]
+}

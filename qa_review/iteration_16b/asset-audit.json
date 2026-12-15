@@ -1,0 +1,320 @@
+{
+  "originalPublicationsUnchanged": true,
+  "sourceFiles": [
+    {
+      "file": "frontend\\public\\campus\\campus.json",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\BSC-018_photo.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\BSC-018_photo_lod1.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\BSC-021_photo.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\BSC-021_photo_lod1.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\groundpg_photo.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\ground_photo.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\ground_photo_lod1.glb",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\manifest.json",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\BSC-018_coverage.png",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\BSC-018_stats.json",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\BSC-021_coverage.png",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\BSC-021_stats.json",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\groundpg_coverage.png",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\groundpg_stats.json",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\ground_coverage.png",
+      "unchanged": true
+    },
+    {
+      "file": "frontend\\public\\campus\\nextgen\\coverage\\ground_stats.json",
+      "unchanged": true
+    }
+  ],
+  "activeAssets": [
+    {
+      "id": "tree_small_02",
+      "url": "/environment/nextgen/vegetation/tree_small_02-lod0.glb",
+      "sha256": "d4b9c5da2342a93781812bff58e2237dfa5f54970aeac2acb3aed15810f51172",
+      "tier": 0,
+      "bytes": 6086924,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "triangles": 246496,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "tree_small_02",
+      "url": "/environment/nextgen/vegetation/tree_small_02-lod1.glb",
+      "sha256": "52775a6c57cfc805779c1c5ef647e866e26adfcb61f345ae49a4f8aae768a899",
+      "tier": 1,
+      "bytes": 1220956,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization",
+        "KHR_texture_transform"
+      ],
+      "triangles": 32921,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "pine_sapling_small",
+      "url": "/environment/nextgen/vegetation/pine_sapling_small-lod0.glb",
+      "sha256": "45ef50697ea634d024ff4029ce98c84b4838e1ce3cbb85b9a7fe4f207ec88c2d",
+      "tier": 0,
+      "bytes": 2675660,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_materials_ior",
+        "KHR_materials_specular",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 59620,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "pine_sapling_small",
+      "url": "/environment/nextgen/vegetation/pine_sapling_small-lod1.glb",
+      "sha256": "f034b9ac01e2c668e214bea4e4f1950f76207e5016dedf27ebddce1e411f60f5",
+      "tier": 1,
+      "bytes": 863052,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_materials_ior",
+        "KHR_materials_specular",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 15830,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "nextgen-delit-BSC-018",
+      "url": "/environment/nextgen/architecture/BSC-018-delit-lod0.glb",
+      "sha256": "49488eeb2455cb4a6b3e6152c76942a06eee3b55edda4c2e9b1a9728c60be3c2",
+      "validated": false,
+      "experimental": true,
+      "bytes": 2360052,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 1750,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "nextgen-delit-BSC-018",
+      "url": "/environment/nextgen/architecture/BSC-018-delit-lod1.glb",
+      "sha256": "3ffd84be91886db208187f54f1341af72b3b12fa33805ef1d5d874dc2cc2e296",
+      "validated": false,
+      "experimental": true,
+      "bytes": 841976,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 1750,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "nextgen-delit-BSC-021",
+      "url": "/environment/nextgen/architecture/BSC-021-delit-lod0.glb",
+      "sha256": "3ad8cd13b6652bf2dc1d145631498aa1dea008480cd1e491e3691c12d2bbfbb3",
+      "validated": false,
+      "experimental": true,
+      "bytes": 3000864,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 2280,
+      "imageTypes": [
+        "image/webp"
+      ]
+    },
+    {
+      "id": "nextgen-delit-BSC-021",
+      "url": "/environment/nextgen/architecture/BSC-021-delit-lod1.glb",
+      "sha256": "9915c4070ab6c8803a77e603042afc63d054ae482d531b2b8c1503a9c7469597",
+      "validated": false,
+      "experimental": true,
+      "bytes": 1102296,
+      "hashMatch": true,
+      "glbVersion": 2,
+      "extensions": [
+        "EXT_meshopt_compression",
+        "EXT_texture_webp",
+        "KHR_mesh_quantization"
+      ],
+      "triangles": 2280,
+      "imageTypes": [
+        "image/webp"
+      ]
+    }
+  ],
+  "pbrSources": [
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\stone_wall_02\\color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall_02/stone_wall_02_diff_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/stone_wall_02",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "546c51130575b57db1c9690766c55df19e80bf122bd3630f25f82f2832998fa8",
+      "bytes": 621925
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\stone_wall_02\\normal.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall_02/stone_wall_02_nor_gl_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/stone_wall_02",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "47c4ee16834a755da49feafe920161db2fd5147be97dd9d24f3b659d9b462c1e",
+      "bytes": 981733
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\stone_wall_02\\arm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_wall_02/stone_wall_02_arm_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/stone_wall_02",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "7ea36ef84b82847f131935799dbeec3e6b8a240eb3b82f112ac66e15330f6ebd",
+      "bytes": 715912
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\wood_table_001\\color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be",
+      "bytes": 215573
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\wood_table_001\\normal.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "9bf7ddf5721e225c20290f1772ae37f9bdfd49658f6d458259eb794e2149d3cf",
+      "bytes": 51927
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\wood_table_001\\arm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_arm_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "29d3f34a7c2c213e21b320365495fad673d3c8a3ce885b879fc0a77a187dd828",
+      "bytes": 214520
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\brown_mud_03\\color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_diff_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/brown_mud_03",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "6da4fbd6fc5d21044dcbdbd96e098fb464ed544b42c982e72ce8ccd1d53686c5",
+      "bytes": 526262
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\brown_mud_03\\normal.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_nor_gl_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/brown_mud_03",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "b53758dbc93f1ab3ad2884ca07a217dd90450e6a70d055f34573573668812a2a",
+      "bytes": 1229474
+    },
+    {
+      "file": "frontend\\public\\environment\\nextgen\\materials\\brown_mud_03\\arm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_arm_1k.jpg",
+      "sourcePage": "https://polyhaven.com/a/brown_mud_03",
+      "license": "CC0-1.0",
+      "md5Match": true,
+      "sha256": "5ccf63481d1e10893d389a55280c764034e218de173dd6a40610f1b111e06249",
+      "bytes": 277655
+    }
+  ],
+  "allActiveHashesMatch": true,
+  "allPbrMd5Match": true,
+  "compression": "Meshopt geometry and WebP transfer textures. No measured GPU compression or KTX2 payload claim.",
+  "evaluatedButNotRuntime": [
+    "shrub_02",
+    "searsia_lucida",
+    "grass_bermuda_01"
+  ]
+}
