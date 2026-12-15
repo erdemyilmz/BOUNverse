@@ -37,6 +37,20 @@ def hf():
     return _terrain()
 
 
+def _adapter():
+    """Codex's adapter, or the pipeline's regenerated copy of it when only that one is bound to the current terrain."""
+    import hashlib
+    live = json.loads(ADAPTER.read_text(encoding="utf-8"))
+    c = json.loads(CAMPUS.read_text(encoding="utf-8"))
+    sha = hashlib.sha256((CAMPUS.parent / c["terrain"]["modelUrl"]).read_bytes()).hexdigest()
+    regen = PROCESSED_DIR / "topography_adapter_regenerated.json"
+    if live.get("binding", {}).get("terrainSha256") != sha and regen.exists():
+        r = json.loads(regen.read_text(encoding="utf-8"))
+        if r.get("binding", {}).get("terrainSha256") == sha:
+            return r
+    return live
+
+
 _SUPPORT = None
 
 
@@ -44,7 +58,7 @@ def _supports():
     """Codex's walkway/stair profiles and levelled areas: the in-game floor where they apply."""
     global _SUPPORT
     if _SUPPORT is None:
-        a = json.loads(ADAPTER.read_text(encoding="utf-8"))
+        a = _adapter()
         segs = []
         for k in a["connections"]:
             P = np.array(k["points"], float)

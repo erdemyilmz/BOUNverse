@@ -180,7 +180,17 @@ def merge_topography(campus: dict, extra: dict, meta: dict) -> None:
     sha = hashlib.sha256(terrain.read_bytes()).hexdigest() if terrain.exists() else None
     ok = bool(adapter) and binding.get("terrainSha256") == sha and binding.get("origin", {}).get("lat") == campus["origin"]["lat"]
     if adapter and not ok:
-        log.warning("Infrastructure adapter binding does not match this terrain; its content is not copied")
+        # after an evidence-based terrain correction (config/terrain_corrections.json) the pipeline reruns Codex's
+        # frontend/scripts/import-topography.py unchanged on a staging copy (atlas_refined/terrain_fix.py); that
+        # copy is used only if its binding matches this terrain. The live adapter file is never modified here.
+        regen_path = PROCESSED_DIR / "topography_adapter_regenerated.json"
+        regen = read_json(regen_path) if regen_path.exists() else {}
+        rb = regen.get("binding", {})
+        if regen and rb.get("terrainSha256") == sha and rb.get("origin", {}).get("lat") == campus["origin"]["lat"]:
+            log.info("Using the regenerated infrastructure adapter (binding matches the corrected terrain)")
+            adapter, binding, adapter_path, ok = regen, rb, regen_path, True
+        else:
+            log.warning("Infrastructure adapter binding does not match this terrain; its content is not copied")
     for key in ("areas", "connections", "structures"):
         campus[key] = (list(adapter.get(key, [])) if ok else []) + list(extra.get(key, []))
     if ok:
@@ -189,7 +199,7 @@ def merge_topography(campus: dict, extra: dict, meta: dict) -> None:
         campus["topographyBinding"] = binding
         if adapter.get("deferred"):
             campus["topographyDeferred"] = adapter["deferred"]
-    meta["topography"] = {"adapter": "frontend/public/infrastructure/topography.json" if ok else None,
+    meta["topography"] = {"adapter": (adapter_path.relative_to(CAMPUS_DIR.parent.parent.parent).as_posix() if ok else None),
                           "adapterSha256": hashlib.sha256(adapter_path.read_bytes()).hexdigest() if ok else None,
                           "added": {k: [x["id"] for x in extra.get(k, [])] for k in ("areas", "connections", "structures")}}
 
