@@ -1,6 +1,6 @@
 {
   "generator": "BOUNverse geopipeline 0.1",
-  "generatedAt": "2026-12-13T22:21:50+00:00",
+  "generatedAt": "2026-12-14T10:48:18+00:00",
   "contract": {
     "schemaVersion": 1,
     "file": "campus.json"
@@ -676,7 +676,7 @@
   },
   "spawn": {
     "x": 142.69,
-    "y": -14.01,
+    "y": -13.91,
     "z": 111.6,
     "reason": "near landmark 'Albert Long Hall', on path osm-way-162767838"
   },
@@ -772,9 +772,9 @@
       "url": "models/stairs/osm-way-162767842.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 3,
+      "steps": 4,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": 0.45,
+      "riseM": 0.6,
       "lengthM": 21.04,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -792,9 +792,9 @@
       "url": "models/stairs/osm-way-162852665.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 25,
+      "steps": 20,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": -4.07,
+      "riseM": -3.19,
       "lengthM": 20.44,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -802,9 +802,9 @@
       "url": "models/stairs/osm-way-162852674.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 22,
+      "steps": 16,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": -3.54,
+      "riseM": -2.49,
       "lengthM": 15.87,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -892,9 +892,9 @@
       "url": "models/stairs/osm-way-708770143.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 25,
+      "steps": 23,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": 4.02,
+      "riseM": 3.71,
       "lengthM": 23.4,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -962,9 +962,9 @@
       "url": "models/stairs/osm-way-162852654.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 2,
+      "steps": 10,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": 0.1,
+      "riseM": -1.54,
       "lengthM": 5.02,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -972,9 +972,9 @@
       "url": "models/stairs/osm-way-162852684.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 11,
+      "steps": 14,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": -1.82,
+      "riseM": -2.27,
       "lengthM": 17.95,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -992,9 +992,9 @@
       "url": "models/stairs/osm-way-167449858.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 5,
+      "steps": 3,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": -0.8,
+      "riseM": -0.54,
       "lengthM": 14.2,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -1004,7 +1004,7 @@
       "method": "stepped boxes along OSM steps centerline",
       "steps": 4,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": 0.71,
+      "riseM": 0.62,
       "lengthM": 13.07,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -1012,9 +1012,9 @@
       "url": "models/stairs/osm-way-746783196.glb",
       "status": "estimated",
       "method": "stepped boxes along OSM steps centerline",
-      "steps": 4,
+      "steps": 6,
       "stepCountSource": "dem_rise/0.16m",
-      "riseM": -0.61,
+      "riseM": -0.89,
       "lengthM": 8.31,
       "note": "rise taken from 30 m DSM; real flights may differ"
     },
@@ -2903,7 +2903,15 @@
       "replaces": [
         "bldg-osm-way-162852663",
         "bldg-osm-way-162852679"
-      ]
+      ],
+      "colliderRevision": {
+        "date": "2026-12-14",
+        "collider": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb",
+        "previous": "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider.glb",
+        "footprints": "official GIS (registry release_protection_for_official_footprint)",
+        "note": "visual mesh and transform unchanged (legacy, old 0.857 georeference); only collision follows the validated outlines",
+        "revert": "copy data/atlas_refined/alignment/reconstruction_assets.before_gis.json to data/processed/reconstruction_assets.json"
+      }
     },
     "arch-BSC-057": {
       "status": "reconstructed (detailed v2)",
@@ -2946,7 +2954,7 @@
       "representationGroup": "hamlin-washburn",
       "details": "data/architecture/BSC-021/metadata.json",
       "observedFaces": 1,
-      "inferredFaces": 3,
+      "inferredFaces": 11,
       "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred."
     },
     "arch-BSC-018": {
@@ -2957,7 +2965,7 @@
       "representationGroup": "hamlin-washburn",
       "details": "data/architecture/BSC-018/metadata.json",
       "observedFaces": 1,
-      "inferredFaces": 10,
+      "inferredFaces": 11,
       "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style."
     },
     "guney-plants": {
@@ -5073,11 +5081,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -9.884,
+        "y": -9.873,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 7.35,
+      "groundRangeM": 7.34,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -5295,11 +5303,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -18.909,
+        "y": -18.117,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 9.79,
+      "groundRangeM": 9.0,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -5340,11 +5348,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -13.82,
+        "y": -13.588,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 10.14,
+      "groundRangeM": 9.91,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -5474,7 +5482,7 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -21.34,
+        "y": -21.339,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
@@ -5735,11 +5743,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -13.495,
+        "y": -12.749,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 1.44,
+      "groundRangeM": 0.83,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -10782,7 +10790,7 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -14.272,
+        "y": -14.275,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
@@ -10829,7 +10837,7 @@
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 6.37,
+      "groundRangeM": 6.41,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -10854,9 +10862,9 @@
       "buildingType": "university",
       "insideCampus": true,
       "footprint": {
-        "status": "reported",
-        "source": "OpenStreetMap",
-        "note": "OSM footprint, simplified to 0.15 m tolerance"
+        "status": "official",
+        "source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "note": "university GIS polygon (no published licence; see config/registry_integration.json)"
       },
       "height": {
         "value": 19.5,
@@ -10870,17 +10878,17 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -19.031,
+        "y": -18.665,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 5.49,
+      "groundRangeM": 3.64,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
       },
       "reconstructionMethod": "procedural_extrusion",
-      "license": "ODbL-1.0 (derived from OpenStreetMap)",
+      "license": "footprint: Boğaziçi University GIS (terms not published); other data ODbL-1.0",
       "tags": {
         "building": "university",
         "name": "İşletme Fakültesi (Washburn Hall)"
@@ -10915,11 +10923,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -22.147,
+        "y": -21.597,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 8.06,
+      "groundRangeM": 7.64,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -10944,9 +10952,9 @@
       "buildingType": "residential",
       "insideCampus": true,
       "footprint": {
-        "status": "reported",
-        "source": "OpenStreetMap",
-        "note": "OSM footprint, simplified to 0.15 m tolerance"
+        "status": "official",
+        "source": "university GIS (cbs.bogazici.edu.tr ykr_yapi)",
+        "note": "university GIS polygon (no published licence; see config/registry_integration.json)"
       },
       "height": {
         "value": 17.8,
@@ -10960,17 +10968,17 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -16.925,
+        "y": -17.863,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 3.62,
+      "groundRangeM": 5.05,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
       },
       "reconstructionMethod": "procedural_extrusion",
-      "license": "ODbL-1.0 (derived from OpenStreetMap)",
+      "license": "footprint: Boğaziçi University GIS (terms not published); other data ODbL-1.0",
       "tags": {
         "building": "residential",
         "name": "1. Erkek Yurdu"
@@ -11226,11 +11234,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -22.152,
+        "y": -21.603,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 7.3,
+      "groundRangeM": 6.92,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -11275,7 +11283,7 @@
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 3.47,
+      "groundRangeM": 3.79,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -11320,7 +11328,7 @@
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 3.76,
+      "groundRangeM": 3.8,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -12093,11 +12101,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -29.219,
+        "y": -29.196,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 4.43,
+      "groundRangeM": 5.58,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -12302,11 +12310,11 @@
         "status": "estimated"
       },
       "baseElevation": {
-        "y": -15.52,
+        "y": -15.252,
         "status": "estimated",
         "method": "min of DSM-derived terrain under footprint"
       },
-      "groundRangeM": 1.07,
+      "groundRangeM": 0.91,
       "facade": {
         "status": "procedural",
         "method": "uniform PBR colour, no texture"
@@ -23189,8 +23197,8 @@
     ]
   ],
   "topography": {
-    "adapter": "frontend/public/infrastructure/topography.json",
-    "adapterSha256": "2e3f1d945b237cdd1a50718b1a491ac69d3cc2af066b742116c1e87cc2d04839",
+    "adapter": "data/processed/topography_adapter_regenerated.json",
+    "adapterSha256": "8ffc56eabbc722016d5aa50da6c5b0e1159985c22df356f2f608425b681e1088",
     "added": {
       "areas": [
         "gm-footways-0",

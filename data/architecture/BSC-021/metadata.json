@@ -3,56 +3,272 @@
   "buildingId": "osm-way-162852679",
   "name": "Hamlin Hall",
   "version": 1,
-  "generated_at": "2026-12-13T20:58:50+00:00",
+  "generated_at": "2026-12-14T10:40:47+00:00",
   "kind": "standalone architectural model (alternative representation)",
   "alternativeTo": "recon-seg_TMsyf4WBJ9Q_385-500s",
   "position": [
-    191.555,
-    -17.288,
-    102.269
+    191.833,
+    -17.851,
+    102.904
   ],
   "footprint": "runtime footprint (same polygon as the reconstruction collider); passage width unchanged",
-  "scale_note": "Facade layouts were measured on orthophotos made from the calibrated video (COLMAP poses mapped through the Atlas georeference). Along the passage the reconstruction is 0.816x the runtime footprints (Hamlin passage face 29.2 m vs 35.85 m; Washburn 16.8 m vs 20.56 m), so measured positions and heights are scaled by 1.226 to the footprint. The footprints, positions and the 9.1 m passage are unchanged. Evidence: data/architecture/hw/scale_check.json",
+  "scale_note": "Facade layouts were measured on orthophotos of the old Atlas georeference. They were first scaled by 1.226 to fill the OSM outline; the GIS-validated registration (data/atlas_refined/alignment) gives 1.151 instead, so all measured lengths and heights are now x0.9390 of the v1 spec (kept in config/architecture/osm_footprint_v1/). Footprint: official GIS polygon (registry policy release_protection_for_official_footprint).",
   "detail": {
     "faces": [
       {
         "block": "main",
+        "side": "+v",
+        "length_m": 0.42,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
         "side": "-u",
-        "length_m": 35.85,
+        "length_m": 4.34,
         "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
         "face": "court_face",
-        "openings": 35,
+        "openings": 4,
         "clocks": 0
       },
       {
         "block": "main",
         "side": "-v",
-        "length_m": 35.82,
+        "length_m": 4.57,
         "status": "observed (video orthophoto, scale-corrected)",
         "face": "passage_face",
-        "openings": 36,
+        "openings": 4,
         "clocks": 0
       },
       {
         "block": "main",
         "side": "+u",
-        "length_m": 35.85,
+        "length_m": 0.51,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 10.34,
+        "status": "observed (video orthophoto, scale-corrected)",
+        "face": "passage_face",
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 0.51,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 1.84,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 0.56,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 10.43,
+        "status": "observed (video orthophoto, scale-corrected)",
+        "face": "passage_face",
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 0.44,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 4.39,
+        "status": "observed (video orthophoto, scale-corrected)",
+        "face": "passage_face",
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 4.52,
         "status": "inferred",
         "face": null,
-        "openings": 44,
+        "openings": 4,
         "clocks": 0
       },
       {
         "block": "main",
         "side": "+v",
-        "length_m": 35.82,
+        "length_m": 0.46,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 10.01,
         "status": "inferred",
         "face": null,
-        "openings": 44,
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 2.61,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 5.18,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 2.72,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 10.17,
+        "status": "inferred",
+        "face": null,
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 0.47,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 4.59,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 4.5,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 0.47,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 22.45,
+        "status": "inferred",
+        "face": null,
+        "openings": 28,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 0.49,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 4.39,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 4.48,
+        "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
+        "face": "court_face",
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 0.38,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 25.51,
+        "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
+        "face": "court_face",
+        "openings": 27,
         "clocks": 0
       }
     ],
-    "triangles": 156608,
+    "triangles": 147905,
     "materials": {
       "stone": {
         "licence": "CC BY-SA 3.0",
@@ -281,7 +497,7 @@
     "observed_faces": [
       "passage_face"
     ],
-    "inferred_wall_count": 3,
+    "inferred_wall_count": 11,
     "inferred_details": [
       "SE and SW facades: window rhythm repeated from the passage face",
       "court (NW) facade: rhythm and central entrance placement inferred from distant frames",

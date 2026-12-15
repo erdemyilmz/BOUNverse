@@ -1,0 +1,150 @@
+{
+  "passage_min_gap_m": 8.45,
+  "arch-BSC-021": {
+    "collider_watertight": true,
+    "collider_max_dev_from_gis_footprint_m": 0.0,
+    "collider_y": [
+      -23.85,
+      1.21
+    ],
+    "visual_vertex_share_within_footprint_plus_0.8m": 0.9998,
+    "visual_vertices": 336601
+  },
+  "arch-BSC-018": {
+    "collider_watertight": true,
+    "collider_max_dev_from_gis_footprint_m": 0.0,
+    "collider_y": [
+      -23.14,
+      2.46
+    ],
+    "visual_vertex_share_within_footprint_plus_0.8m": 1.0,
+    "visual_vertices": 252442
+  },
+  "photographed_walls_vs_runtime_footprints": [
+    {
+      "in_fit": true,
+      "building": "BSC-021",
+      "name": "BSC-021",
+      "source": "gis",
+      "edge": 17,
+      "a": [
+        214.91,
+        100.53
+      ],
+      "b": [
+        211.62,
+        97.63
+      ],
+      "length_m": 4.4,
+      "camera_distance_m": 4.1,
+      "points": 1848,
+      "offset_m": 0.17,
+      "spread_m": 0.1
+    },
+    {
+      "in_fit": true,
+      "building": "BSC-021",
+      "name": "BSC-021",
+      "source": "gis",
+      "edge": 19,
+      "a": [
+        211.33,
+        97.96
+      ],
+      "b": [
+        203.56,
+        91.02
+      ],
+      "length_m": 10.4,
+      "camera_distance_m": 4.5,
+      "points": 4768,
+      "offset_m": 0.13,
+      "spread_m": 0.11
+    },
+    {
+      "in_fit": true,
+      "building": "BSC-021",
+      "name": "BSC-021",
+      "source": "gis",
+      "edge": 23,
+      "a": [
+        202.08,
+        89.77
+      ],
+      "b": [
+        194.4,
+        82.85
+      ],
+      "length_m": 10.3,
+      "camera_distance_m": 4.4,
+      "points": 8577,
+      "offset_m": 0.2,
+      "spread_m": 0.11
+    },
+    {
+      "in_fit": true,
+      "building": "BSC-021",
+      "name": "BSC-021",
+      "source": "gis",
+      "edge": 25,
+      "a": [
+        194.73,
+        82.45
+      ],
+      "b": [
+        191.33,
+        79.4
+      ],
+      "length_m": 4.6,
+      "camera_distance_m": 3.8,
+      "points": 3326,
+      "offset_m": 0.12,
+      "spread_m": 0.1
+    },
+    {
+      "in_fit": true,
+      "building": "BSC-018",
+      "name": "BSC-018",
+      "source": "gis",
+      "edge": 0,
+      "a": [
+        205.44,
+        78.42
+      ],
+      "b": [
+        200.02,
+        73.72
+      ],
+      "length_m": 7.2,
+      "camera_distance_m": 6.3,
+      "points": 2974,
+      "offset_m": 0.1,
+      "spread_m": 0.11
+    },
+    {
+      "in_fit": true,
+      "building": "BSC-018",
+      "name": "BSC-018",
+      "source": "gis",
+      "edge": 9,
+      "a": [
+        196.32,
+        70.46
+      ],
+      "b": [
+        191.2,
+        65.63
+      ],
+      "length_m": 7.0,
+      "camera_distance_m": 5.9,
+      "points": 1353,
+      "offset_m": -0.11,
+      "spread_m": 0.16
+    }
+  ],
+  "photographed_walls_summary": {
+    "edges": 6,
+    "rms_m": 0.143,
+    "max_abs_m": 0.2
+  }
+}
