@@ -1,0 +1,749 @@
+{
+  "registrations": [
+    "km_hw"
+  ],
+  "cameras": {
+    "kmAyQmmXuNQ": 291,
+    "HWS0S5J4CrM": 96,
+    "TMsyf4WBJ9Q": 310
+  },
+  "rule": {
+    "max_dist_m": 60.0,
+    "max_incidence_deg": 75.0,
+    "occlusion": "2D sight line vs GIS footprints"
+  },
+  "buildings": {
+    "BSC-053": {
+      "name": "Van Millingen Library (Rectorate)",
+      "facades_seen": [
+        {
+          "facing": "NE",
+          "normal_bearing_deg": 39.0,
+          "length_m": 18.1,
+          "a": [
+            72.37,
+            92.45
+          ],
+          "b": [
+            86.4,
+            103.81
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 6,
+              "dist_m_min_med": [
+                48.7,
+                48.8
+              ],
+              "view_spread_deg": 0.0
+            }
+          }
+        }
+      ],
+      "faces_by_video": {
+        "TMsyf4WBJ9Q": [
+          "NE"
+        ]
+      }
+    },
+    "BSC-018": {
+      "name": "Washburn Hall",
+      "facades_seen": [
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 221.0,
+          "length_m": 7.2,
+          "a": [
+            205.44,
+            78.42
+          ],
+          "b": [
+            200.02,
+            73.72
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 82,
+              "dist_m_min_med": [
+                8.6,
+                41.0
+              ],
+              "view_spread_deg": 24.9
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 8,
+              "dist_m_min_med": [
+                4.4,
+                7.0
+              ],
+              "view_spread_deg": 33.3
+            },
+            "HWS0S5J4CrM": {
+              "frames": 38,
+              "dist_m_min_med": [
+                11.7,
+                12.3
+              ],
+              "view_spread_deg": 2.5
+            }
+          }
+        },
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 223.3,
+          "length_m": 7.0,
+          "a": [
+            196.32,
+            70.46
+          ],
+          "b": [
+            191.2,
+            65.63
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 123,
+              "dist_m_min_med": [
+                7.9,
+                31.1
+              ],
+              "view_spread_deg": 20.5
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 136,
+              "dist_m_min_med": [
+                5.3,
+                20.3
+              ],
+              "view_spread_deg": 29.2
+            },
+            "HWS0S5J4CrM": {
+              "frames": 30,
+              "dist_m_min_med": [
+                22.0,
+                22.5
+              ],
+              "view_spread_deg": 1.4
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 312.7,
+          "length_m": 7.9,
+          "a": [
+            191.2,
+            65.63
+          ],
+          "b": [
+            196.53,
+            59.86
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 107,
+              "dist_m_min_med": [
+                11.5,
+                35.6
+              ],
+              "view_spread_deg": 17.0
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 129,
+              "dist_m_min_med": [
+                13.1,
+                19.3
+              ],
+              "view_spread_deg": 12.4
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 311.0,
+          "length_m": 15.3,
+          "a": [
+            197.65,
+            60.77
+          ],
+          "b": [
+            207.68,
+            49.21
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 81,
+              "dist_m_min_med": [
+                23.7,
+                41.9
+              ],
+              "view_spread_deg": 16.9
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 126,
+              "dist_m_min_med": [
+                22.2,
+                28.7
+              ],
+              "view_spread_deg": 3.7
+            }
+          }
+        },
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.1,
+          "length_m": 3.9,
+          "a": [
+            207.68,
+            49.21
+          ],
+          "b": [
+            204.79,
+            46.6
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 68,
+              "dist_m_min_med": [
+                31.0,
+                45.5
+              ],
+              "view_spread_deg": 17.1
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 123,
+              "dist_m_min_med": [
+                27.8,
+                34.3
+              ],
+              "view_spread_deg": 4.0
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 311.8,
+          "length_m": 7.5,
+          "a": [
+            204.79,
+            46.6
+          ],
+          "b": [
+            209.8,
+            41.01
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 51,
+              "dist_m_min_med": [
+                38.2,
+                49.4
+              ],
+              "view_spread_deg": 12.1
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 121,
+              "dist_m_min_med": [
+                30.7,
+                37.1
+              ],
+              "view_spread_deg": 4.2
+            }
+          }
+        },
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.4,
+          "length_m": 3.9,
+          "a": [
+            222.73,
+            62.47
+          ],
+          "b": [
+            219.84,
+            59.83
+          ],
+          "sources": {
+            "HWS0S5J4CrM": {
+              "frames": 11,
+              "dist_m_min_med": [
+                32.0,
+                32.2
+              ],
+              "view_spread_deg": 0.7
+            }
+          }
+        },
+        {
+          "facing": "SE",
+          "normal_bearing_deg": 131.7,
+          "length_m": 15.4,
+          "a": [
+            219.84,
+            59.83
+          ],
+          "b": [
+            209.61,
+            71.32
+          ],
+          "sources": {
+            "HWS0S5J4CrM": {
+              "frames": 9,
+              "dist_m_min_med": [
+                24.9,
+                25.2
+              ],
+              "view_spread_deg": 0.6
+            }
+          }
+        },
+        {
+          "facing": "SE",
+          "normal_bearing_deg": 131.1,
+          "length_m": 8.0,
+          "a": [
+            210.68,
+            72.43
+          ],
+          "b": [
+            205.44,
+            78.42
+          ],
+          "sources": {
+            "HWS0S5J4CrM": {
+              "frames": 11,
+              "dist_m_min_med": [
+                13.2,
+                13.4
+              ],
+              "view_spread_deg": 1.1
+            }
+          }
+        }
+      ],
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "SE",
+          "SW"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NW",
+          "SW"
+        ],
+        "kmAyQmmXuNQ": [
+          "NW",
+          "SW"
+        ]
+      }
+    },
+    "BSC-041": {
+      "name": "Henrietta Washburn Hall",
+      "facades_seen": [
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.4,
+          "length_m": 29.4,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 5,
+              "dist_m_min_med": [
+                58.4,
+                59.1
+              ],
+              "view_spread_deg": 1.2
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 312.1,
+          "length_m": 3.4,
+          "a": [
+            173.83,
+            32.6
+          ],
+          "b": [
+            171.58,
+            35.09
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 20,
+              "dist_m_min_med": [
+                50.9,
+                55.2
+              ],
+              "view_spread_deg": 9.6
+            }
+          }
+        },
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.0,
+          "length_m": 15.3,
+          "a": [
+            171.58,
+            35.09
+          ],
+          "b": [
+            182.97,
+            45.34
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 55,
+              "dist_m_min_med": [
+                38.3,
+                47.8
+              ],
+              "view_spread_deg": 20.7
+            },
+            "HWS0S5J4CrM": {
+              "frames": 29,
+              "dist_m_min_med": [
+                54.3,
+                54.8
+              ],
+              "view_spread_deg": 0.6
+            }
+          }
+        },
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.0,
+          "length_m": 7.6,
+          "a": [
+            185.44,
+            42.62
+          ],
+          "b": [
+            191.06,
+            47.68
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 94,
+              "dist_m_min_med": [
+                24.0,
+                41.2
+              ],
+              "view_spread_deg": 38.4
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 64,
+              "dist_m_min_med": [
+                21.2,
+                21.2
+              ],
+              "view_spread_deg": 0.4
+            }
+          }
+        }
+      ],
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "SW"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NW",
+          "SW"
+        ],
+        "kmAyQmmXuNQ": [
+          "SW"
+        ]
+      }
+    },
+    "BSC-021": {
+      "name": "Hamlin Hall",
+      "facades_seen": [
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 311.7,
+          "length_m": 25.5,
+          "a": [
+            188.82,
+            82.97
+          ],
+          "b": [
+            171.86,
+            102.02
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 62,
+              "dist_m_min_med": [
+                34.9,
+                46.9
+              ],
+              "view_spread_deg": 17.7
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 311.8,
+          "length_m": 4.5,
+          "a": [
+            171.56,
+            101.77
+          ],
+          "b": [
+            168.58,
+            105.12
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 22,
+              "dist_m_min_med": [
+                52.0,
+                55.7
+              ],
+              "view_spread_deg": 6.1
+            }
+          }
+        },
+        {
+          "facing": "NE",
+          "normal_bearing_deg": 41.4,
+          "length_m": 4.4,
+          "a": [
+            214.91,
+            100.53
+          ],
+          "b": [
+            211.62,
+            97.63
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 20,
+              "dist_m_min_med": [
+                6.0,
+                9.7
+              ],
+              "view_spread_deg": 29.0
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 39,
+              "dist_m_min_med": [
+                21.0,
+                25.9
+              ],
+              "view_spread_deg": 2.6
+            },
+            "HWS0S5J4CrM": {
+              "frames": 20,
+              "dist_m_min_med": [
+                4.4,
+                4.7
+              ],
+              "view_spread_deg": 357.5
+            }
+          }
+        },
+        {
+          "facing": "NE",
+          "normal_bearing_deg": 41.8,
+          "length_m": 10.4,
+          "a": [
+            211.33,
+            97.96
+          ],
+          "b": [
+            203.56,
+            91.02
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 29,
+              "dist_m_min_med": [
+                6.2,
+                12.4
+              ],
+              "view_spread_deg": 27.1
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 89,
+              "dist_m_min_med": [
+                14.3,
+                19.2
+              ],
+              "view_spread_deg": 12.1
+            },
+            "HWS0S5J4CrM": {
+              "frames": 6,
+              "dist_m_min_med": [
+                8.8,
+                8.8
+              ],
+              "view_spread_deg": 0.8
+            }
+          }
+        },
+        {
+          "facing": "NE",
+          "normal_bearing_deg": 42.0,
+          "length_m": 10.3,
+          "a": [
+            202.08,
+            89.77
+          ],
+          "b": [
+            194.4,
+            82.85
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 28,
+              "dist_m_min_med": [
+                6.3,
+                11.1
+              ],
+              "view_spread_deg": 28.1
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 140,
+              "dist_m_min_med": [
+                8.2,
+                12.0
+              ],
+              "view_spread_deg": 353.6
+            },
+            "HWS0S5J4CrM": {
+              "frames": 51,
+              "dist_m_min_med": [
+                5.3,
+                5.5
+              ],
+              "view_spread_deg": 26.6
+            }
+          }
+        },
+        {
+          "facing": "NE",
+          "normal_bearing_deg": 42.0,
+          "length_m": 4.6,
+          "a": [
+            194.73,
+            82.45
+          ],
+          "b": [
+            191.33,
+            79.4
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 34,
+              "dist_m_min_med": [
+                5.3,
+                12.3
+              ],
+              "view_spread_deg": 356.5
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 83,
+              "dist_m_min_med": [
+                6.4,
+                10.6
+              ],
+              "view_spread_deg": 342.6
+            },
+            "HWS0S5J4CrM": {
+              "frames": 17,
+              "dist_m_min_med": [
+                12.1,
+                12.1
+              ],
+              "view_spread_deg": 0.9
+            }
+          }
+        },
+        {
+          "facing": "NW",
+          "normal_bearing_deg": 310.6,
+          "length_m": 4.3,
+          "a": [
+            191.33,
+            79.4
+          ],
+          "b": [
+            188.51,
+            82.69
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 108,
+              "dist_m_min_med": [
+                9.1,
+                35.5
+              ],
+              "view_spread_deg": 67.1
+            },
+            "kmAyQmmXuNQ": {
+              "frames": 49,
+              "dist_m_min_med": [
+                12.2,
+                25.2
+              ],
+              "view_spread_deg": 32.1
+            }
+          }
+        }
+      ],
+      "faces_by_video": {
+        "HWS0S5J4CrM": [
+          "NE"
+        ],
+        "TMsyf4WBJ9Q": [
+          "NE",
+          "NW"
+        ],
+        "kmAyQmmXuNQ": [
+          "NE",
+          "NW"
+        ]
+      }
+    },
+    "BSC-074": {
+      "name": "Dodge Hall",
+      "facades_seen": [
+        {
+          "facing": "SW",
+          "normal_bearing_deg": 222.4,
+          "length_m": 29.4,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "sources": {
+            "TMsyf4WBJ9Q": {
+              "frames": 5,
+              "dist_m_min_med": [
+                58.4,
+                59.1
+              ],
+              "view_spread_deg": 1.2
+            }
+          }
+        }
+      ],
+      "faces_by_video": {
+        "TMsyf4WBJ9Q": [
+          "SW"
+        ]
+      }
+    }
+  }
+}

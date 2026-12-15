@@ -1,0 +1,26 @@
+{
+ "BSC-018": {
+  "points_within_1.5m": 25576,
+  "abs_distance_m_p50_p90": [
+   0.122,
+   0.526
+  ],
+  "signed_m_median(+ = photo surface outside model)": 0.086
+ },
+ "BSC-021": {
+  "points_within_1.5m": 33872,
+  "abs_distance_m_p50_p90": [
+   0.186,
+   0.437
+  ],
+  "signed_m_median(+ = photo surface outside model)": 0.103
+ },
+ "terrain": {
+  "points_within_1m_vertical": 89318,
+  "height_above_terrain_m_p10_50_90": [
+   -0.1,
+   0.069,
+   0.773
+  ]
+ }
+}

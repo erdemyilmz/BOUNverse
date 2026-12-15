@@ -1,0 +1,101 @@
+{
+ "BSC-018": {
+  "observed_area_share": 0.306,
+  "by_side": {
+   "down": {
+    "area_m2": 826,
+    "observed_share": 0.551
+   },
+   "east-facing": {
+    "area_m2": 2244,
+    "observed_share": 0.111,
+    "observed_share_lower_storeys": 0.15
+   },
+   "north-facing": {
+    "area_m2": 1830,
+    "observed_share": 0.022,
+    "observed_share_lower_storeys": 0.0
+   },
+   "south-facing": {
+    "area_m2": 1859,
+    "observed_share": 0.593,
+    "observed_share_lower_storeys": 0.359
+   },
+   "up (roof/ground)": {
+    "area_m2": 1302,
+    "observed_share": 0.044
+   },
+   "west-facing": {
+    "area_m2": 2206,
+    "observed_share": 0.561,
+    "observed_share_lower_storeys": 0.289
+   }
+  }
+ },
+ "BSC-021": {
+  "observed_area_share": 0.306,
+  "by_side": {
+   "down": {
+    "area_m2": 893,
+    "observed_share": 0.684
+   },
+   "east-facing": {
+    "area_m2": 2262,
+    "observed_share": 0.032,
+    "observed_share_lower_storeys": 0.025
+   },
+   "north-facing": {
+    "area_m2": 2228,
+    "observed_share": 0.53,
+    "observed_share_lower_storeys": 0.282
+   },
+   "south-facing": {
+    "area_m2": 2218,
+    "observed_share": 0.158,
+    "observed_share_lower_storeys": 0.046
+   },
+   "up (roof/ground)": {
+    "area_m2": 1792,
+    "observed_share": 0.019
+   },
+   "west-facing": {
+    "area_m2": 2246,
+    "observed_share": 0.586,
+    "observed_share_lower_storeys": 0.209
+   }
+  }
+ },
+ "ground": {
+  "observed_area_share": 0.157,
+  "by_side": {
+   "down": {
+    "area_m2": 127,
+    "observed_share": 0.0
+   },
+   "east-facing": {
+    "area_m2": 431,
+    "observed_share": 0.003,
+    "observed_share_lower_storeys": 0.0
+   },
+   "north-facing": {
+    "area_m2": 52,
+    "observed_share": 0.0,
+    "observed_share_lower_storeys": 0.0
+   },
+   "south-facing": {
+    "area_m2": 56,
+    "observed_share": 0.007,
+    "observed_share_lower_storeys": 0.0
+   },
+   "up (roof/ground)": {
+    "area_m2": 11342,
+    "observed_share": 0.168
+   },
+   "west-facing": {
+    "area_m2": 107,
+    "observed_share": 0.013,
+    "observed_share_lower_storeys": 0.0
+   }
+  }
+ }
+}

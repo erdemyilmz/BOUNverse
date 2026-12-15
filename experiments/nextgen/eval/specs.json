@@ -1,0 +1,350 @@
+{
+ "E_A_photogrammetry": {
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodA/a_tm_zone.glb",
+    "unlit": true
+   }
+  ]
+ },
+ "E_B_projection": {
+  "meshes": true,
+  "skipAssets": [
+   "arch-BSC-018",
+   "arch-BSC-021"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodB/b3_zone.glb",
+    "unlit": true
+   }
+  ]
+ },
+ "E_B2_test": {
+  "meshes": true,
+  "skipAssets": [
+   "arch-BSC-021"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodB2/BSC-021_test.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ],
+    "unlit": true
+   }
+  ]
+ },
+ "E_B2_projection": {
+  "meshes": true,
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018",
+   "stairs-osm-way-162852654",
+   "stairs-osm-way-162852684",
+   "stairs-osm-way-167449858",
+   "stairs-osm-way-710082946"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodB2/BSC-021_photo.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ],
+    "unlit": true
+   },
+   {
+    "url": "/experiments/nextgen/methodB2/BSC-018_photo.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ],
+    "unlit": true
+   },
+   {
+    "url": "/experiments/nextgen/methodB2/ground_photo.glb",
+    "position": [
+     168.0,
+     -13.0,
+     75.0
+    ],
+    "unlit": true,
+    "offset": 2
+   }
+  ]
+ },
+ "E_A2_photogrammetry": {
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodA/a2_mv_zone.glb",
+    "unlit": true
+   }
+  ]
+ },
+ "E_C_hybrid": {
+  "meshes": true,
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018",
+   "stairs-osm-way-162852654",
+   "stairs-osm-way-162852684",
+   "stairs-osm-way-167449858",
+   "stairs-osm-way-710082946"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/methodB2/BSC-021_photo.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ],
+    "unlit": true
+   },
+   {
+    "url": "/experiments/nextgen/methodB2/BSC-018_photo.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ],
+    "unlit": true
+   },
+   {
+    "url": "/experiments/nextgen/methodB2/ground_photo.glb",
+    "position": [
+     168.0,
+     -13.0,
+     75.0
+    ],
+    "unlit": true,
+    "offset": 2
+   },
+   {
+    "url": "/experiments/nextgen/methodC/groundpg_photo.glb",
+    "position": [
+     168.0,
+     -13.0,
+     75.0
+    ],
+    "unlit": true,
+    "offset": 4
+   }
+  ]
+ },
+ "E_final_lit": {
+  "meshes": true,
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018",
+   "stairs-osm-way-162852654",
+   "stairs-osm-way-162852684",
+   "stairs-osm-way-167449858",
+   "stairs-osm-way-710082946"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/campus/nextgen/BSC-021_photo.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   },
+   {
+    "url": "/campus/nextgen/BSC-018_photo.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ]
+   },
+   {
+    "url": "/campus/nextgen/ground_photo.glb",
+    "position": [
+     168.0,
+     -13.0,
+     75.0
+    ],
+    "offset": 2
+   },
+   {
+    "url": "/campus/nextgen/groundpg_photo.glb",
+    "position": [
+     168.0,
+     -13.0,
+     75.0
+    ],
+    "offset": 4
+   }
+  ]
+ },
+ "A_arch_bounverse": {
+  "meshes": true,
+  "lighting": "bounverse"
+ },
+ "P16_hamlin_bounverse": {
+  "meshes": true,
+  "lighting": "bounverse",
+  "skipAssets": [
+   "arch-BSC-021"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-021/BSC-021_production_4096.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   }
+  ]
+ },
+ "A_arch_neutral": {
+  "meshes": true,
+  "lighting": "neutral"
+ },
+ "P16_hamlin_neutral": {
+  "meshes": true,
+  "lighting": "neutral",
+  "skipAssets": [
+   "arch-BSC-021"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-021/BSC-021_production_4096.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   }
+  ]
+ },
+ "E15_hamlin_bounverse": {
+  "meshes": true,
+  "lighting": "bounverse",
+  "skipAssets": [
+   "arch-BSC-021"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/campus/nextgen/BSC-021_photo.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   }
+  ]
+ },
+ "P16_bounverse": {
+  "meshes": true,
+  "lighting": "bounverse",
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-021/BSC-021_production_4096.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   },
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-018/BSC-018_production_4096.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ]
+   }
+  ]
+ },
+ "P16_neutral": {
+  "meshes": true,
+  "lighting": "neutral",
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-021/BSC-021_production_4096.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   },
+   {
+    "url": "/experiments/nextgen/work/bake/BSC-018/BSC-018_production_4096.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ]
+   }
+  ]
+ },
+ "P16c_bounverse": {
+  "meshes": true,
+  "lighting": "bounverse",
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/prod/BSC-021/BSC-021_lod0.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   },
+   {
+    "url": "/experiments/nextgen/work/prod/BSC-018/BSC-018_lod0.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ]
+   }
+  ]
+ },
+ "P16c_neutral": {
+  "meshes": true,
+  "lighting": "neutral",
+  "skipAssets": [
+   "arch-BSC-021",
+   "arch-BSC-018"
+  ],
+  "extraMeshes": [
+   {
+    "url": "/experiments/nextgen/work/prod/BSC-021/BSC-021_lod0.glb",
+    "position": [
+     191.833,
+     -17.851,
+     102.904
+    ]
+   },
+   {
+    "url": "/experiments/nextgen/work/prod/BSC-018/BSC-018_lod0.glb",
+    "position": [
+     209.121,
+     -18.668,
+     59.818
+    ]
+   }
+  ]
+ }
+}
