@@ -1,0 +1,1385 @@
+{
+  "frame": "campus local metres (X east, Y up, Z south); position = camera eye",
+  "heading_convention": "direction the viewer looks; 0 = north (-z), 90 = east (+x); 8 sectors of 45 deg",
+  "rule": "verified: >= 3 training views within 3 m in that sector; supported: 1-2 within 3 m or >= 3 within 8 m",
+  "lateral_tolerance_m": {
+    "verified": 3,
+    "supported": 8,
+    "degraded": 15
+  },
+  "points": [
+    {
+      "position": [
+        90.48,
+        -13.41,
+        58.05
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "verified",
+        "E": "unobserved",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        92.69,
+        -13.47,
+        56.36
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "verified",
+        "E": "supported",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        94.5,
+        -13.46,
+        54.96
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "verified",
+        "E": "supported",
+        "SE": "unobserved",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        97.1,
+        -13.51,
+        53.69
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "supported",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        101.99,
+        -13.49,
+        54.8
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "supported",
+        "E": "verified",
+        "SE": "supported",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        104.06,
+        -13.46,
+        55.47
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "supported",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        108.3,
+        -13.41,
+        55.93
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        110.48,
+        -13.39,
+        55.95
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        113.22,
+        -13.28,
+        55.85
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        115.51,
+        -13.21,
+        56.25
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        118.49,
+        -13.15,
+        57.47
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        121.45,
+        -13.12,
+        58.72
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        123.59,
+        -13.07,
+        59.42
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        126.25,
+        -13.01,
+        60.27
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        128.46,
+        -12.91,
+        60.9
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        131.19,
+        -12.92,
+        61.59
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        133.99,
+        -12.83,
+        62.21
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        136.73,
+        -12.81,
+        62.63
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        139.56,
+        -12.77,
+        63.04
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        142.34,
+        -12.67,
+        63.39
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        144.63,
+        -12.67,
+        63.76
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        146.98,
+        -12.64,
+        64.13
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        149.29,
+        -12.66,
+        64.49
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        152.45,
+        -12.57,
+        65.17
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        154.71,
+        -12.56,
+        65.63
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        157.05,
+        -12.57,
+        66.0
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        159.38,
+        -12.55,
+        66.2
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        161.74,
+        -12.56,
+        66.23
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        164.7,
+        -12.56,
+        65.96
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        167.12,
+        -12.48,
+        65.54
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        169.48,
+        -12.45,
+        65.2
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        171.85,
+        -12.42,
+        64.86
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "unobserved",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        174.22,
+        -12.4,
+        64.61
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "supported",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        177.59,
+        -12.37,
+        64.6
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "supported",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        180.31,
+        -12.4,
+        64.82
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        182.34,
+        -12.34,
+        65.65
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        184.08,
+        -12.96,
+        67.05
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        185.76,
+        -13.87,
+        68.83
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        188.08,
+        -14.31,
+        71.03
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        190.34,
+        -14.28,
+        72.94
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        192.45,
+        -14.23,
+        74.95
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        194.47,
+        -14.55,
+        77.03
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        196.14,
+        -14.69,
+        78.64
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        197.94,
+        -15.12,
+        80.17
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        199.54,
+        -16.16,
+        81.5
+      ],
+      "sectors": {
+        "N": "supported",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "supported"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        201.71,
+        -16.86,
+        83.46
+      ],
+      "sectors": {
+        "N": "supported",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "supported"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        203.44,
+        -16.8,
+        85.25
+      ],
+      "sectors": {
+        "N": "verified",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "verified",
+        "W": "supported",
+        "NW": "supported"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        204.85,
+        -16.78,
+        86.68
+      ],
+      "sectors": {
+        "N": "verified",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "verified",
+        "W": "supported",
+        "NW": "verified"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        206.78,
+        -16.76,
+        88.28
+      ],
+      "sectors": {
+        "N": "supported",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "supported"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        208.79,
+        -16.76,
+        89.75
+      ],
+      "sectors": {
+        "N": "supported",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "supported"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        210.97,
+        -16.72,
+        91.61
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        212.83,
+        -16.72,
+        93.13
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        215.3,
+        -16.66,
+        95.36
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "verified",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        217.41,
+        -16.74,
+        97.3
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "verified",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        203.43,
+        -16.2,
+        88.42
+      ],
+      "sectors": {
+        "N": "verified",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "verified",
+        "W": "supported",
+        "NW": "verified"
+      },
+      "sources_within_3m": [
+        "HWS0S5J4CrM",
+        "TMsyf4WBJ9Q"
+      ]
+    },
+    {
+      "position": [
+        178.5,
+        -11.63,
+        61.71
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "supported",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        174.63,
+        -12.35,
+        60.98
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "supported",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        180.94,
+        -11.79,
+        59.54
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "supported",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        180.79,
+        -12.31,
+        62.4
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        182.91,
+        -12.3,
+        63.55
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "verified",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        184.63,
+        -12.42,
+        64.7
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        188.28,
+        -14.17,
+        68.27
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "unobserved",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        190.42,
+        -14.2,
+        70.7
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "supported",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        194.98,
+        -14.27,
+        74.58
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        196.53,
+        -14.6,
+        76.2
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        198.65,
+        -14.64,
+        77.12
+      ],
+      "sectors": {
+        "N": "unobserved",
+        "NE": "unobserved",
+        "E": "supported",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "unobserved",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    },
+    {
+      "position": [
+        201.5,
+        -14.26,
+        80.28
+      ],
+      "sectors": {
+        "N": "supported",
+        "NE": "unobserved",
+        "E": "unobserved",
+        "SE": "verified",
+        "S": "verified",
+        "SW": "supported",
+        "W": "unobserved",
+        "NW": "unobserved"
+      },
+      "sources_within_3m": [
+        "TMsyf4WBJ9Q",
+        "kmAyQmmXuNQ"
+      ]
+    }
+  ],
+  "summary": {
+    "verified": 97,
+    "supported": 48,
+    "unobserved": 391
+  }
+}

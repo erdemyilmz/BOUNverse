@@ -1,0 +1,181 @@
+{
+ "schema": "bounverse.nextgen.v0 (experimental, proposal for Codex)",
+ "status": "experimental - default environment unchanged",
+ "zone": {
+  "x": [
+   140,
+   245
+  ],
+  "z": [
+   30,
+   135
+  ]
+ },
+ "assets": [
+  {
+   "id": "nextgen-BSC-021",
+   "kind": "building",
+   "position": [
+    191.833,
+    -17.851,
+    102.904
+   ],
+   "positionFrame": "campus local (X east, Y up, Z south, m); vertices relative to position, no rotation/scale",
+   "runtime": {
+    "url": "/campus/nextgen/BSC-021_photo.glb",
+    "bytes": 14137112,
+    "sha256": "3c68d8d6ed010afc68794abb341d17e780a6335fd786768db4bdadcf8e2b9c95"
+   },
+   "replacesAssets": [
+    "arch-BSC-021"
+   ],
+   "layerAbove": null,
+   "polygonOffset": 0,
+   "textureTexelsPerMetre_master": 51.0,
+   "materials": "baseColor = photographic colour with filmed lighting (render unlit/emissive for the as-filmed look); normal + occlusion/roughness maps derived from photo micro-relief (approximate)",
+   "coverage": {
+    "map": "/campus/nextgen/coverage/BSC-021_coverage.png",
+    "stats": "/campus/nextgen/coverage/BSC-021_stats.json",
+    "encoding": "R = observation weight, G = number of agreeing views x16, B = 255 inferred (original model material, tone-matched)",
+    "observedTexelShare": 0.3226
+   },
+   "collision": "/campus/models/architecture/BSC-021_collider.glb (unchanged; geometry identical to the GIS model)",
+   "lod1": {
+    "url": "/campus/nextgen/BSC-021_photo_lod1.glb",
+    "bytes": 10116508,
+    "sha256": "5e4b0f24effe1a57886d6ed83a377824f9160b3967fd9d60a7708e8594d7f6b0"
+   }
+  },
+  {
+   "id": "nextgen-BSC-018",
+   "kind": "building",
+   "position": [
+    209.121,
+    -18.668,
+    59.818
+   ],
+   "positionFrame": "campus local (X east, Y up, Z south, m); vertices relative to position, no rotation/scale",
+   "runtime": {
+    "url": "/campus/nextgen/BSC-018_photo.glb",
+    "bytes": 10333324,
+    "sha256": "9925e608ce45e15636b4f4697e93b93b13b0ceaca2ef8120cdf32b774343994f"
+   },
+   "replacesAssets": [
+    "arch-BSC-018"
+   ],
+   "layerAbove": null,
+   "polygonOffset": 0,
+   "textureTexelsPerMetre_master": 62.0,
+   "materials": "baseColor = photographic colour with filmed lighting (render unlit/emissive for the as-filmed look); normal + occlusion/roughness maps derived from photo micro-relief (approximate)",
+   "coverage": {
+    "map": "/campus/nextgen/coverage/BSC-018_coverage.png",
+    "stats": "/campus/nextgen/coverage/BSC-018_stats.json",
+    "encoding": "R = observation weight, G = number of agreeing views x16, B = 255 inferred (original model material, tone-matched)",
+    "observedTexelShare": 0.3156
+   },
+   "collision": "/campus/models/architecture/BSC-018_collider.glb (unchanged; geometry identical to the GIS model)",
+   "lod1": {
+    "url": "/campus/nextgen/BSC-018_photo_lod1.glb",
+    "bytes": 6783900,
+    "sha256": "6f6dc71c60f5213f9bdcec2158d324e85cda570c7e18af8c867ddd4399e911b9"
+   }
+  },
+  {
+   "id": "nextgen-ground",
+   "kind": "ground",
+   "position": [
+    168.0,
+    -13.0,
+    75.0
+   ],
+   "positionFrame": "campus local (X east, Y up, Z south, m); vertices relative to position, no rotation/scale",
+   "runtime": {
+    "url": "/campus/nextgen/ground_photo.glb",
+    "bytes": 2623556,
+    "sha256": "4c31efa276148527d61fc66be9b96d146b050220feb214a0be15c346b213d97b"
+   },
+   "replacesAssets": [
+    "stairs-osm-way-162852654",
+    "stairs-osm-way-162852684",
+    "stairs-osm-way-167449858",
+    "stairs-osm-way-710082946"
+   ],
+   "layerAbove": null,
+   "polygonOffset": 2,
+   "textureTexelsPerMetre_master": 72.9,
+   "materials": "baseColor = photographic colour with filmed lighting (render unlit/emissive for the as-filmed look); normal + occlusion/roughness maps derived from photo micro-relief (approximate)",
+   "coverage": {
+    "map": "/campus/nextgen/coverage/ground_coverage.png",
+    "stats": "/campus/nextgen/coverage/ground_stats.json",
+    "encoding": "R = observation weight, G = number of agreeing views x16, B = 255 inferred (original model material, tone-matched)",
+    "observedTexelShare": 0.158
+   },
+   "collision": "existing terrain + stairs colliders (geometry unchanged)",
+   "lod1": {
+    "url": "/campus/nextgen/ground_photo_lod1.glb",
+    "bytes": 741064,
+    "sha256": "b696a88cf3b533c542ff11bd3db0616050fb80630d7deb64293f73bc12a1eb5c"
+   }
+  },
+  {
+   "id": "nextgen-groundpg",
+   "kind": "ground-detail",
+   "position": [
+    168.0,
+    -13.0,
+    75.0
+   ],
+   "positionFrame": "campus local (X east, Y up, Z south, m); vertices relative to position, no rotation/scale",
+   "runtime": {
+    "url": "/campus/nextgen/groundpg_photo.glb",
+    "bytes": 8685888,
+    "sha256": "f97a0aebda28f33906188e7b6cf0f97965323bdd8f808ee09b78e14bc5ea7da8"
+   },
+   "replacesAssets": [],
+   "layerAbove": "nextgen-ground",
+   "polygonOffset": 4,
+   "textureTexelsPerMetre_master": 170.3,
+   "materials": "baseColor = photographic colour with filmed lighting (render unlit/emissive for the as-filmed look); normal + occlusion/roughness maps derived from photo micro-relief (approximate)",
+   "coverage": {
+    "map": "/campus/nextgen/coverage/groundpg_coverage.png",
+    "stats": "/campus/nextgen/coverage/groundpg_stats.json",
+    "encoding": "R = observation weight, G = number of agreeing views x16, B = 255 inferred (original model material, tone-matched)",
+    "observedTexelShare": 0.3589
+   },
+   "collision": "visual only; keep existing terrain/stairs colliders"
+  }
+ ],
+ "alignment": {
+  "BSC-018": {
+   "points_within_1.5m": 25576,
+   "abs_distance_m_p50_p90": [
+    0.122,
+    0.526
+   ],
+   "signed_m_median(+ = photo surface outside model)": 0.086
+  },
+  "BSC-021": {
+   "points_within_1.5m": 33872,
+   "abs_distance_m_p50_p90": [
+    0.186,
+    0.437
+   ],
+   "signed_m_median(+ = photo surface outside model)": 0.103
+  },
+  "terrain": {
+   "points_within_1m_vertical": 89318,
+   "height_above_terrain_m_p10_50_90": [
+    -0.1,
+    0.069,
+    0.773
+   ]
+  }
+ },
+ "provenance": {
+  "footage": "data/videos: pilot TMsyf4WBJ9Q 385-500 s (spring, 310 frames), kmAyQmmXuNQ (291 registered frames, summer), HW (96 registered frames, winter); weights 1.0/0.35/0.12",
+  "geometry": "campus.json architecture BSC-018/BSC-021 (GIS footprints), terrain.glb, OSM stairs, guney hardscape; ground detail = OpenMVS 2.4 dense mesh of masked frames",
+  "software": "COLMAP 4.2.1 (BSD), OpenMVS 2.4.0 (AGPL-3.0, used as an offline tool; no code shipped), xatlas (MIT), moderngl (MIT), trimesh (MIT)",
+  "thirdPartyAssets": "none"
+ },
+ "observedVsInferred": "observed = texels seen by at least one frame after occlusion, mask and photo-consistency tests; inferred = original architectural material, tone-matched. Geometry of buildings/terrain is the unchanged GIS model; ground-detail geometry is photogrammetric (observed only, unobserved faces removed)."
+}

@@ -1,0 +1,35 @@
+{
+ "group": "groundpg",
+ "res": 8192,
+ "texels_per_m": 170.3,
+ "cameras_used": 697,
+ "cameras_by_video": {
+  "TM": 310,
+  "KM": 291,
+  "HW": 96
+ },
+ "observed_texel_share": 0.3589,
+ "inferred_texel_share": 0.6411,
+ "pass2_rejected_all_share": 0.0045,
+ "gain_median_rgb": [
+  0.869,
+  0.88,
+  0.891
+ ],
+ "season_weights": {
+  "TM": 1.0,
+  "KM": 0.35,
+  "HW": 0.12
+ },
+ "tau": 0.16,
+ "weight_power": 4.0,
+ "parts": [
+  {
+   "name": "photogrammetric_ground",
+   "faces": 288921,
+   "area_m2": 1758.3,
+   "observed_share": 0.3589
+  }
+ ],
+ "wall_s": 313
+}

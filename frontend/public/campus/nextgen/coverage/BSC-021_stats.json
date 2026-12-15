@@ -1,0 +1,77 @@
+{
+ "group": "BSC-021",
+ "res": 8192,
+ "texels_per_m": 51.0,
+ "cameras_used": 695,
+ "cameras_by_video": {
+  "TM": 308,
+  "KM": 291,
+  "HW": 96
+ },
+ "observed_texel_share": 0.3226,
+ "inferred_texel_share": 0.6774,
+ "pass2_rejected_all_share": 0.0029,
+ "gain_median_rgb": [
+  1.033,
+  0.988,
+  0.977
+ ],
+ "season_weights": {
+  "TM": 1.0,
+  "KM": 0.35,
+  "HW": 0.12
+ },
+ "tau": 0.16,
+ "weight_power": 4.0,
+ "parts": [
+  {
+   "name": "BSC-021_iron",
+   "faces": 39648,
+   "area_m2": 160.4,
+   "observed_share": 0.5835
+  },
+  {
+   "name": "BSC-021_fascia",
+   "faces": 306,
+   "area_m2": 1573.9,
+   "observed_share": 0.2292
+  },
+  {
+   "name": "BSC-021_recess",
+   "faces": 15,
+   "area_m2": 4.9,
+   "observed_share": 0.7785
+  },
+  {
+   "name": "BSC-021_glass",
+   "faces": 2086,
+   "area_m2": 403.8,
+   "observed_share": 0.351
+  },
+  {
+   "name": "BSC-021_frame",
+   "faces": 40300,
+   "area_m2": 403.6,
+   "observed_share": 0.4281
+  },
+  {
+   "name": "BSC-021_roof",
+   "faces": 4940,
+   "area_m2": 845.4,
+   "observed_share": 0.3632
+  },
+  {
+   "name": "BSC-021_trim",
+   "faces": 58330,
+   "area_m2": 3698.2,
+   "observed_share": 0.4652
+  },
+  {
+   "name": "BSC-021_stone",
+   "faces": 2280,
+   "area_m2": 4548.6,
+   "observed_share": 0.1819
+  }
+ ],
+ "wall_s": 373
+}

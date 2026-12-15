@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Atlas pilot offline renderer (pipeline QA)</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","@sparkjsdev/spark":"/node_modules/@sparkjsdev/spark/dist/spark.module.js"}}</script>
+</head><body>
+<script type="module">
+// Pipeline QA only, not part of the game. Renders splats and/or the campus meshes from calibrated cameras
+// (exact pinhole intrinsics, RUB camera-to-world quaternions in campus-local coordinates).
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+const W = 1280, H = 720;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H); document.body.appendChild(renderer.domElement);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(60, W / H, 0.05, 2000);
+scene.add(camera);
+let spark = null, splats = [], meshRoot = new THREE.Group(); scene.add(meshRoot);
+const loader = new GLTFLoader();
+const loadGltf = (u) => new Promise((res, rej) => loader.load(u, (g) => res(g.scene), undefined, rej));
+
+// Lighting presets for QA. "bounverse" mirrors frontend/src/environment-lighting.ts (AgX, daylight.hdr PMREM env 0.95,
+// rotation .35, hemisphere .12, sun 3 from the panorama's brightest upper-hemisphere region, PCF shadows).
+// "neutral" = neutral tone mapping + RoomEnvironment, no sun (material appearance without directional light).
+function daylightDir(tex, rotation = .35) {
+  const d = tex.image.data, w = tex.image.width, h = tex.image.height, ch = d.length / (w * h);
+  const rd = (i) => d instanceof Uint16Array ? THREE.DataUtils.fromHalfFloat(d[i]) : d[i];
+  const lum = (i) => .2126 * rd(i) + .7152 * rd(i + 1) + .0722 * rd(i + 2);
+  let peak = 0; for (let y = 0; y < h * .48; y += 2) for (let x = 0; x < w; x += 2) peak = Math.max(peak, lum((y * w + x) * ch));
+  const dir = new THREE.Vector3(); let wt = 0;
+  for (let y = 0; y < h * .48; y += 2) for (let x = 0; x < w; x += 2) { const l = lum((y * w + x) * ch); if (l < peak * .75) continue;
+    const lat = Math.PI * (.5 - (y + .5) / h), lon = 2 * Math.PI * ((x + .5) / w - .5), k = l * Math.cos(lat);
+    dir.addScaledVector(new THREE.Vector3(Math.cos(lat) * Math.cos(lon), Math.sin(lat), Math.cos(lat) * Math.sin(lon)), k); wt += k; }
+  if (wt) dir.normalize().applyAxisAngle(THREE.Object3D.DEFAULT_UP, rotation); else dir.set(-55, 100, -65).normalize();
+  return dir;
+}
+async function lighting(cfg) {
+  if (cfg.lighting === "bounverse") {
+    renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1;
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+    const tex = await new HDRLoader().loadAsync("/environment/sky/daylight.hdr"); tex.mapping = THREE.EquirectangularReflectionMapping;
+    const pm = new THREE.PMREMGenerator(renderer).fromEquirectangular(tex);
+    scene.environment = pm.texture; scene.environmentIntensity = .95; scene.background = tex;
+    scene.backgroundRotation.y = .35; scene.environmentRotation.y = .35;
+    scene.add(new THREE.HemisphereLight(0xd8e6f2, 0x77705c, .12));
+    const sun = new THREE.DirectionalLight(0xfff6ee, 3); sun.castShadow = true;
+    sun.shadow.mapSize.setScalar(4096); Object.assign(sun.shadow.camera, { left: -64, right: 64, top: 64, bottom: -64, near: .5, far: 360 });
+    sun.shadow.normalBias = .012; sun.shadow.bias = -.00004; sun.shadow.radius = 2.5;
+    scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunDir = daylightDir(tex);
+    scene.userData.lit = true;
+  } else if (cfg.lighting === "neutral") {
+    renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1;
+    scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
+    scene.environmentIntensity = 1; scene.background = new THREE.Color(0xb8bcc0); scene.userData.lit = true;
+  }
+}
+
+window.setup = async (cfg) => {
+  scene.background = new THREE.Color(cfg.background ?? 0x9fc3e6);
+  await lighting(cfg);
+  if (cfg.meshes) {
+    if (!scene.userData.lit) {
+      scene.add(new THREE.HemisphereLight(0xdfeaff, 0x7a7060, 1.4));
+      const sun = new THREE.DirectionalLight(0xfff4e0, 2.4); sun.position.set(-200, 300, 250); scene.add(sun);
+    }
+    const data = await (await fetch("/campus/campus.json", { cache: "no-store" })).json();
+    if (data.terrain.modelUrl) meshRoot.add(await loadGltf("/campus/" + data.terrain.modelUrl));
+    const skip = new Set(cfg.skipAssets || []);
+    const near = (a) => !cfg.meshRadius || Math.hypot(a.position[0] - cfg.meshCentre[0], a.position[2] - cfg.meshCentre[2]) < cfg.meshRadius;
+    await Promise.all(data.assets.filter((a) => !skip.has(a.id) && near(a)).map(async (a) => {
+      try { const o = await loadGltf("/campus/" + a.url); o.position.fromArray(a.position); o.rotation.set(...a.rotation); o.scale.fromArray(a.scale); meshRoot.add(o); } catch (e) { console.warn(a.id, e); }
+    }));
+  }
+  for (const e of cfg.extraMeshes || []) {           // experimental assets (experiments/nextgen), campus-local GLBs
+    if (!cfg.meshes && !e.unlit && !scene.userData.lit) {
+      scene.add(new THREE.HemisphereLight(0xdfeaff, 0x7a7060, 1.4));
+      const sun = new THREE.DirectionalLight(0xfff4e0, 2.4); sun.position.set(-200, 300, 250); scene.add(sun); scene.userData.lit = true;
+    }
+    const o = await loadGltf(e.url);
+    if (e.position) o.position.fromArray(e.position);
+    if (e.unlit) o.traverse((n) => { if (n.isMesh) { const m = n.material; n.material = new THREE.MeshBasicMaterial({ map: m.map, color: m.map ? 0xffffff : m.color, side: THREE.DoubleSide }); } });
+    if (e.offset) o.traverse((n) => { if (n.isMesh) { n.material.polygonOffset = true; n.material.polygonOffsetFactor = -e.offset; n.material.polygonOffsetUnits = -e.offset * 4; } });
+    meshRoot.add(o);
+  }
+  if (scene.userData.sun) meshRoot.traverse((n) => { if (n.isMesh) { n.castShadow = true; n.receiveShadow = true; } });
+  if (cfg.splats && cfg.splats.length) {
+    const S = await import("@sparkjsdev/spark");
+    for (const s of cfg.splats) {
+      const buf = await (await fetch(s.url)).arrayBuffer();
+      const m = new S.SplatMesh({ fileBytes: buf, fileName: s.url.split("/").pop() });
+      await m.initialized;
+      const t = s.transform || {};
+      if (t.position) m.position.fromArray(t.position);
+      if (t.quaternion) m.quaternion.fromArray(t.quaternion);
+      if (t.scale) m.scale.fromArray(t.scale);
+      scene.add(m); splats.push(m);
+    }
+    spark = new S.SparkRenderer({ renderer });
+    scene.add(spark);
+  }
+  return true;
+};
+
+function setCam(c) {
+  camera.position.fromArray(c.position);
+  camera.quaternion.fromArray(c.quaternion);
+  const n = camera.near, f = camera.far;
+  const P = new THREE.Matrix4().set(
+    2 * c.fx / W, 0, 1 - 2 * c.cx / W, 0,
+    0, 2 * c.fy / H, 2 * c.cy / H - 1, 0,
+    0, 0, -(f + n) / (f - n), -2 * f * n / (f - n),
+    0, 0, -1, 0);
+  camera.projectionMatrix.copy(P); camera.projectionMatrixInverse.copy(P).invert();
+  camera.updateMatrixWorld(true);
+}
+const frame = () => new Promise((r) => requestAnimationFrame(() => r()));
+window.renderCam = async (c, settle = 12) => {
+  setCam(c);
+  const sun = scene.userData.sun;
+  if (sun) { sun.target.position.copy(camera.position); sun.position.copy(camera.position).addScaledVector(scene.userData.sunDir, 175); sun.target.updateMatrixWorld(); }
+  for (let i = 0; i < settle; i++) { renderer.render(scene, camera); await frame(); }
+  renderer.render(scene, camera);
+  return renderer.domElement.toDataURL("image/png");
+};
+window.ready = true;
+</script></body></html>

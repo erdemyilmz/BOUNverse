@@ -1,0 +1,81 @@
+{
+  "rule": "The splat is visual only. Collision, walking surface, stairs and building volumes come from these campus assets, unchanged. Do not derive collision from the splat.",
+  "terrain": {
+    "url": "models/terrain/terrain.glb",
+    "sha256": "f04abf230f15a89f336535c060c299401a41e895b8124a9293ca8b6264973f5e"
+  },
+  "buildings": {
+    "arch-BSC-021": {
+      "url": "models/architecture/BSC-021.glb",
+      "colliderUrl": "models/architecture/BSC-021_collider.glb",
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ]
+    },
+    "arch-BSC-018": {
+      "url": "models/architecture/BSC-018.glb",
+      "colliderUrl": "models/architecture/BSC-018_collider.glb",
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ]
+    }
+  },
+  "stairs_and_walkways": [
+    "walk-osm-way-162767832",
+    "walk-osm-way-162852652",
+    "stair-osm-way-162852654",
+    "walk-osm-way-162852667",
+    "stair-osm-way-162852684",
+    "stair-osm-way-167449858",
+    "walk-osm-way-167449875",
+    "walk-osm-way-215083939",
+    "stair-osm-way-710082946",
+    "walk-osm-way-710082947",
+    "walk-osm-way-744178319",
+    "walk-osm-way-167447111",
+    "recorded-passage"
+  ],
+  "structures": [
+    "gm-court-fence",
+    "gm-rail-162852684-r"
+  ],
+  "facade_offsets_splat_vs_collider": {
+    "W_SW": {
+      "building": "BSC-018",
+      "offset_m_outside_positive_median": -0.039,
+      "min_max_m": [
+        -0.986,
+        4.791
+      ]
+    },
+    "W_NW": {
+      "building": "BSC-018",
+      "offset_m_outside_positive_median": 0.596,
+      "min_max_m": [
+        -2.806,
+        1.187
+      ]
+    },
+    "H_NE": {
+      "building": "BSC-021",
+      "offset_m_outside_positive_median": 0.361,
+      "min_max_m": [
+        -0.158,
+        0.53
+      ]
+    },
+    "H_NW": {
+      "building": "BSC-021",
+      "offset_m_outside_positive_median": -0.468,
+      "min_max_m": [
+        -1.491,
+        0.411
+      ]
+    }
+  },
+  "note": "since 2026-12-14 the Hamlin/Washburn colliders use the official GIS footprints, the same outlines the splat is registered to: photographed facades sit 0.1-0.2 m from the collider faces (positive = splat outside)."
+}

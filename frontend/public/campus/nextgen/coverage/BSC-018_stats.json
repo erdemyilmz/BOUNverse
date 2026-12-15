@@ -1,0 +1,65 @@
+{
+ "group": "BSC-018",
+ "res": 8192,
+ "texels_per_m": 62.0,
+ "cameras_used": 654,
+ "cameras_by_video": {
+  "TM": 267,
+  "KM": 291,
+  "HW": 96
+ },
+ "observed_texel_share": 0.3156,
+ "inferred_texel_share": 0.6844,
+ "pass2_rejected_all_share": 0.0011,
+ "gain_median_rgb": [
+  0.844,
+  0.819,
+  0.835
+ ],
+ "season_weights": {
+  "TM": 1.0,
+  "KM": 0.35,
+  "HW": 0.12
+ },
+ "tau": 0.16,
+ "weight_power": 4.0,
+ "parts": [
+  {
+   "name": "BSC-018_fascia",
+   "faces": 263,
+   "area_m2": 1075.3,
+   "observed_share": 0.2192
+  },
+  {
+   "name": "BSC-018_glass",
+   "faces": 1638,
+   "area_m2": 350.0,
+   "observed_share": 0.3528
+  },
+  {
+   "name": "BSC-018_frame",
+   "faces": 30748,
+   "area_m2": 345.2,
+   "observed_share": 0.3589
+  },
+  {
+   "name": "BSC-018_roof",
+   "faces": 5077,
+   "area_m2": 842.9,
+   "observed_share": 0.3774
+  },
+  {
+   "name": "BSC-018_trim",
+   "faces": 47920,
+   "area_m2": 3956.4,
+   "observed_share": 0.3852
+  },
+  {
+   "name": "BSC-018_stone",
+   "faces": 1750,
+   "area_m2": 3697.3,
+   "observed_share": 0.2393
+  }
+ ],
+ "wall_s": 324
+}

@@ -1,0 +1,65 @@
+{
+ "group": "ground",
+ "res": 8192,
+ "texels_per_m": 72.9,
+ "cameras_used": 697,
+ "cameras_by_video": {
+  "TM": 310,
+  "KM": 291,
+  "HW": 96
+ },
+ "observed_texel_share": 0.158,
+ "inferred_texel_share": 0.842,
+ "pass2_rejected_all_share": 0.0029,
+ "gain_median_rgb": [
+  0.96,
+  0.964,
+  0.949
+ ],
+ "season_weights": {
+  "TM": 1.0,
+  "KM": 0.35,
+  "HW": 0.12
+ },
+ "tau": 0.16,
+ "weight_power": 4.0,
+ "parts": [
+  {
+   "name": "terrain",
+   "faces": 22050,
+   "area_m2": 11527.3,
+   "observed_share": 0.1601
+  },
+  {
+   "name": "stairs-osm-way-162852654",
+   "faces": 120,
+   "area_m2": 101.6,
+   "observed_share": 0.0739
+  },
+  {
+   "name": "stairs-osm-way-162852684",
+   "faces": 168,
+   "area_m2": 263.3,
+   "observed_share": 0.0457
+  },
+  {
+   "name": "stairs-osm-way-167449858",
+   "faces": 36,
+   "area_m2": 104.5,
+   "observed_share": 0.3259
+  },
+  {
+   "name": "stairs-osm-way-710082946",
+   "faces": 48,
+   "area_m2": 102.1,
+   "observed_share": 0.0
+  },
+  {
+   "name": "hardscape:setts_granite_0",
+   "faces": 90,
+   "area_m2": 14.9,
+   "observed_share": 1.0
+  }
+ ],
+ "wall_s": 137
+}
