@@ -16,6 +16,7 @@ export class EnvironmentLighting {
   private fallback=new Sky();private pmrem?:T.WebGLRenderTarget;private skyTexture?:T.DataTexture;
   quality:Quality='medium';ready=false;error='';loadMs=0;
   readonly direction=new T.Vector3(-55,100,-65).normalize();private peakRadiance=0;
+  private nextgen=false;
   constructor(private renderer:T.WebGLRenderer,private scene:T.Scene){
     renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.AgXToneMapping;renderer.toneMappingExposure=1;
     renderer.shadowMap.type=T.PCFShadowMap;
@@ -33,7 +34,7 @@ export class EnvironmentLighting {
     this.direction.copy(daylight.direction);this.peakRadiance=daylight.peakRadiance;
     (this.scene.fog as T.FogExp2).color.copy(daylight.horizon);
     this.skyTexture=texture;this.scene.environment=this.pmrem.texture;this.scene.environmentIntensity=.95;
-    this.hemisphere.intensity=.12;
+    this.hemisphere.intensity=this.nextgen?1.05:.12;
     this.scene.background=texture;this.scene.backgroundIntensity=1;this.scene.backgroundBlurriness=0;
     // One panorama orientation drives both reflections and the extracted sun.
     this.scene.backgroundRotation.y=.35;this.scene.environmentRotation.y=.35;
@@ -45,6 +46,7 @@ export class EnvironmentLighting {
     this.sun.shadow.radius=q==='high'?2.5:1.5;
     this.sun.shadow.map?.dispose();this.sun.shadow.map=null;this.sun.shadow.needsUpdate=true;
   }
+  setNextGen(enabled:boolean){this.nextgen=enabled;(this.scene.fog as T.FogExp2).density=enabled?.00018:.0008;this.hemisphere.intensity=enabled?1.05:this.ready?.12:.35;this.sun.intensity=enabled?2.7:3;}
   update(camera:T.Camera){
     const s=qualitySettings[this.quality],texel=2*s.shadowRadius/s.shadowSize;
     // Stable texel-sized target steps reduce crawling contact shadows.

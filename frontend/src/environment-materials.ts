@@ -19,6 +19,7 @@ export class EnvironmentMaterials {
   private loader=new T.TextureLoader();
   pending=0;failed:string[]=[];
   readonly contactStrength={value:.45};
+  readonly nextGen={value:0};
   private contact:T.CanvasTexture;
   private contactBounds:T.Vector4;
   private maps=new Map<string,{color:T.Texture;normal:T.Texture;arm:T.Texture;ao:T.Texture}>();
@@ -58,6 +59,7 @@ export class EnvironmentMaterials {
     const landImage=landcover?.image as {width?:number;height?:number}|undefined;
     m.onBeforeCompile=shader=>{
       Object.assign(shader.uniforms,{envLandcover:{value:landcover??maps.color},envLandTexel:{value:new T.Vector2(1/(landImage?.width??1024),1/(landImage?.height??1024))},envPavingNormal:{value:pavingMaps.normal},envAsphaltNormal:{value:asphaltMaps.normal},envPavingArm:{value:pavingMaps.arm},envAsphaltArm:{value:asphaltMaps.arm},envPaving:{value:paving},envAsphalt:{value:asphalt},envMacro:{value:macro},envContact:{value:contact},envContactBounds:{value:bounds},envContactStrength:strength});
+      shader.uniforms.envNextGen=this.nextGen;
       shader.vertexShader='varying vec3 envWorld;varying vec2 envLandUv;\n'+shader.vertexShader;
       shader.vertexShader=shader.vertexShader.replace('#include <uv_vertex>',`#include <uv_vertex>
       envWorld=(modelMatrix*vec4(position,1.0)).xyz;envLandUv=uv;
@@ -76,6 +78,7 @@ export class EnvironmentMaterials {
       vAoMapUv=envUv;
       #endif`);
       shader.fragmentShader=`varying vec3 envWorld;varying vec2 envLandUv;uniform sampler2D envLandcover;uniform vec2 envLandTexel;uniform sampler2D envPaving;uniform sampler2D envAsphalt;uniform sampler2D envPavingNormal;uniform sampler2D envAsphaltNormal;uniform sampler2D envPavingArm;uniform sampler2D envAsphaltArm;uniform sampler2D envMacro;uniform sampler2D envContact;uniform vec4 envContactBounds;uniform float envContactStrength;
+      uniform float envNextGen;
       float environmentMacro(vec3 p){return sin(p.x*.19+sin(p.z*.13))*sin(p.z*.23)+.35*sin(p.x*.71+p.z*.43);}
       vec2 environmentHash(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
       vec4 grassNoTile(sampler2D tex,vec2 uv){vec2 cell=floor(uv/4.0),f=smoothstep(0.0,1.0,fract(uv/4.0));return mix(mix(texture2D(tex,uv+environmentHash(cell)*19.0),texture2D(tex,uv+environmentHash(cell+vec2(1,0))*19.0),f.x),mix(texture2D(tex,uv+environmentHash(cell+vec2(0,1))*19.0),texture2D(tex,uv+environmentHash(cell+vec2(1,1))*19.0),f.x),f.y);}
@@ -83,20 +86,25 @@ export class EnvironmentMaterials {
       if(surface==='grass')shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>
        vec3 envMacroColor=texture2D(envMacro,envWorld.xz/15.0).rgb;
        float envVariation=0.96+0.07*sin(envWorld.x*.085+sin(envWorld.z*.07))*sin(envWorld.z*.11);
-       vec3 envGrass=mix(grassNoTile(map,vMapUv).rgb,envMacroColor,0.14)*envVariation;
+       vec3 envGrass=mix(grassNoTile(map,vMapUv).rgb,envMacroColor,0.06)*envVariation;
        ${landcover?'vec3 land=(texture2D(envLandcover,envLandUv).rgb*2.0+texture2D(envLandcover,envLandUv+vec2(envLandTexel.x,0)).rgb+texture2D(envLandcover,envLandUv-vec2(envLandTexel.x,0)).rgb+texture2D(envLandcover,envLandUv+vec2(0,envLandTexel.y)).rgb+texture2D(envLandcover,envLandUv-vec2(0,envLandTexel.y)).rgb)/6.0;float envVegetation=smoothstep(0.0,0.045,land.g-land.r)*smoothstep(0.0,0.04,land.g-land.b);float envRoad=1.0-smoothstep(0.07,0.16,dot(land,vec3(0.2126,0.7152,0.0722)));vec3 hardSurface=mix(texture2D(envPaving,envWorld.xz/2.0).rgb,texture2D(envAsphalt,envWorld.xz/3.0).rgb,envRoad);diffuseColor.rgb=mix(hardSurface,envGrass,envVegetation);':'diffuseColor.rgb=envGrass;'}
       `);
       else shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb*=1.0+.045*environmentMacro(envWorld);');
+      shader.fragmentShader=shader.fragmentShader.replace('#include <lights_physical_fragment>',`${surface==='grass'?`diffuseColor.rgb*=mix(vec3(1.0),vec3(.32,.50,.24),envNextGen*${landcover?'envVegetation':'1.0'});`:'if(envNextGen>.5)diffuseColor.rgb=mix(diffuseColor.rgb,grassNoTile(map,vMapUv).rgb*diffuse,.85);'}\n#include <lights_physical_fragment>`);
       if(edgeFade)shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
         float pathCoverage=smoothstep(0.0,.04,min(envLandUv.x,1.0-envLandUv.x)*envLandUv.y);
         float pathNoise=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));if(pathCoverage<pathNoise)discard;`);
       if(surface==='grass'&&landcover){
-        shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',T.ShaderChunk.roughnessmap_fragment.replace('texture2D( roughnessMap, vRoughnessMapUv )','mix(mix(texture2D(envPavingArm,envWorld.xz/2.0),texture2D(envAsphaltArm,envWorld.xz/3.0),envRoad),grassNoTile(roughnessMap,vRoughnessMapUv),envVegetation)'));
+        shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',T.ShaderChunk.roughnessmap_fragment.replace('texture2D( roughnessMap, vRoughnessMapUv )','mix(mix(texture2D(envPavingArm,envWorld.xz/2.0),texture2D(envAsphaltArm,envWorld.xz/3.0),envRoad),grassNoTile(roughnessMap,vRoughnessMapUv),envVegetation)')+'\nfloat dryFloor=mix(mix(.65,.80,envRoad),.92,envVegetation);roughnessFactor=dryFloor+(1.0-dryFloor)*roughnessFactor;');
         shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',T.ShaderChunk.normal_fragment_maps.replace('texture2D( normalMap, vNormalMapUv )','mix(mix(texture2D(envPavingNormal,envWorld.xz/2.0),texture2D(envAsphaltNormal,envWorld.xz/3.0),envRoad),grassNoTile(normalMap,vNormalMapUv),envVegetation)'));
+      }
+      if(surface!=='grass'){
+        shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',T.ShaderChunk.normal_fragment_maps.replace('texture2D( normalMap, vNormalMapUv )','(envNextGen>.5?mix(texture2D(normalMap,vNormalMapUv),grassNoTile(normalMap,vNormalMapUv),.85):texture2D(normalMap,vNormalMapUv))'));
+        shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',T.ShaderChunk.roughnessmap_fragment.replace('texture2D( roughnessMap, vRoughnessMapUv )','(envNextGen>.5?mix(texture2D(roughnessMap,vRoughnessMapUv),grassNoTile(roughnessMap,vRoughnessMapUv),.85):texture2D(roughnessMap,vRoughnessMapUv))'));
       }
       // Dry outdoor surfaces: preserve source roughness variation without
       // allowing the HDR sun to turn broad lawns/paving into glossy patches.
-      const floor=surface==='grass'?.78:surface==='asphalt'||surface==='concrete'?.8:.55;
+      const floor=surface==='grass'?.92:surface==='asphalt'||surface==='concrete'?.8:.55;
       shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>\nroughnessFactor=${floor.toFixed(3)}+${(1-floor).toFixed(3)}*roughnessFactor;`);
       shader.fragmentShader=shader.fragmentShader.replace('#include <aomap_fragment>',`#include <aomap_fragment>
        vec2 envContactUv=(envWorld.xz-envContactBounds.xy)/envContactBounds.zw;

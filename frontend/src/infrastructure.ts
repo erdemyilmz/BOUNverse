@@ -41,6 +41,20 @@ export class PedestrianInfrastructure {
     for(const c of connections)for(const s of c.railings??[])this.addStructure(s);
     this.buildBoundary();
   }
+  private seamRepaired=false;private seamAttemptAt=0;
+  get needsSeamRepair(){return !this.seamRepaired&&this.active&&performance.now()-this.seamAttemptAt>=1000;}
+  /** Local seam, sampled from actual loaded colliders; never derives support from photography. */
+  repairPhysicalSeam(records:CollisionRecord[]){
+    if(this.seamRepaired||!this.active||performance.now()-this.seamAttemptAt<1000)return;this.seamAttemptAt=performance.now();
+    if(!this.data.paths.some(p=>p.id==='osm-way-162852667'))return;
+    const connection=this.activeConnections.find(c=>c.sourcePathId==='osm-way-162852667'||c.id==='walk-osm-way-162852667');if(!connection)return;
+    const nearest=nearestPolyline(169.9,66.4,connection.points);if(nearest.distance>connection.width/2+.5)return;
+    const expected=nearest.y,allowed=new Set(records.filter(r=>r.kind==='walkable'||r.kind==='staircase').map(r=>r.collider.handle));
+    const corners:Vec2[]=[[169.5,66.0],[170.35,66.0],[169.5,66.95],[170.35,66.95]];
+    const heights=corners.map(([x,z])=>{const hit=this.physics.castRay(new R.Ray({x,y:expected+1,z},{x:0,y:-1,z:0}),2,true,undefined,undefined,undefined,undefined,c=>allowed.has(c.handle));return hit?expected+1-hit.timeOfImpact:undefined;});
+    if(heights.some(h=>h===undefined||Math.abs(h-expected)>.3)||Math.max(...heights as number[])-Math.min(...heights as number[])>.3)return;
+    const g=geometry(corners.flatMap(([x,z],i)=>[x,heights[i]!+.002,z]),[0,2,1,1,2,3]);this.ownedGeometries.add(g);this.collider(g,'walkable','runtime-passage-terrace-seam');this.probes.push([169.9,Math.max(...heights as number[]),66.4]);this.seamRepaired=true;
+  }
   private collider(g:T.BufferGeometry,kind:CollisionKind,id:string){
     if(!g.index?.count)return;
     const c=this.physics.createCollider(R.ColliderDesc.trimesh(new Float32Array(g.attributes.position.array),new Uint32Array(g.index.array)));

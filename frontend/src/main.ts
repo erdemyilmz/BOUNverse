@@ -14,9 +14,9 @@ import {EnvironmentPost} from './environment-post';
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
- <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
+ <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · experimental</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
  <div id="loading"><div class="loader"></div><p>Opening the campus</p><small>Preparing the world & physics</small></div>
- <main id="welcome" hidden><div class="eyebrow"><span></span> A WORLD TO WANDER</div><h1>A little curiosity.<br>A whole campus.</h1><p id="intro">Explore a synthetic campus built for BOUNverse.<br>Walk the paths. Find your own way.</p><button id="explore" class="primary">Start exploring <span>↗</span></button><div class="intro-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>↔</kbd> Look around</span></div><div class="demo-note" id="demo-note">SYNTHETIC DEMONSTRATION · NOT THE REAL UNIVERSITY</div></main>
+ <main id="welcome" hidden><div class="eyebrow"><span></span> A WORLD TO WANDER</div><h1>A little curiosity.<br>A whole campus.</h1><p id="intro">Explore a synthetic campus built for BOUNverse.<br>Walk the paths. Find your own way.</p><button id="explore" class="primary">Start exploring <span>↗</span></button><button id="explore-preview" hidden>Visit photographic preview · experimental ↗</button><div class="intro-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>↔</kbd> Look around</span></div><div class="demo-note" id="demo-note">SYNTHETIC DEMONSTRATION · NOT THE REAL UNIVERSITY</div></main>
  <div id="crosshair" hidden></div>
  <div class="bottom-left"><div class="map-card"><div class="map-title"><span>AREA MAP</span><span>N ↑</span></div><canvas id="minimap" width="220" height="180" aria-label="Campus minimap showing player position"></canvas><div class="map-footer"><i></i><span id="location">Demonstration quadrangle</span></div></div><div class="coordinates" id="coordinates">LOCAL COORDINATES · METERS</div></div>
  <div class="bottom-right"><span id="fps" hidden></span><div class="controls"><span><kbd>Shift</kbd> Sprint</span><span><kbd>Space</kbd> Jump</span><span><kbd>Esc</kbd> Pause</span></div><span class="edition">BOUNVERSE <span> / </span> EXPLORATION PROTOTYPE 01</span></div>
@@ -35,9 +35,12 @@ $("developer-tools").hidden=!developerMode;
 $("developer-tools").appendChild($("debug").parentElement!);
 dialog.insertAdjacentHTML(
   "beforeend",
-  `<section id="reconstruction-controls" hidden><h3>Hamlin–Washburn representation</h3><label>Visual representation<select id="reconstruction-mode"><option value="architecture">Architectural mesh · normal</option><option value="splat">Original Gaussian Splat · comparison</option><option value="hybrid">Validated hybrid</option><option value="mesh">Legacy captured mesh · comparison</option></select></label><button id="visit-passage">Visit Hamlin–Washburn passage ↗</button><label class="check">Hold camera for comparison<input id="hold-comparison" type="checkbox"/></label><p id="representation-help" class="settings-help">Clean geometry remains until standalone architectural models are validated. All modes share independent collision geometry.</p></section>`,
+  `<section id="reconstruction-controls" hidden><h3>Reconstruction zones</h3><label>Visual representation<select id="reconstruction-mode"><option value="architecture">Architectural · normal</option><option value="splat">Comparison · photographic candidate</option><option value="preview">Experimental Photorealistic Preview</option><option value="photorealistic">Photorealistic · validated coverage</option><option value="hybrid" hidden>Validated hybrid</option><option value="mesh" hidden>Legacy captured mesh · comparison</option></select></label><button id="visit-passage">Visit Hamlin–Washburn passage ↗</button><label class="check">Hold camera for comparison<input id="hold-comparison" type="checkbox"/></label><p id="representation-help" class="settings-help">Photorealistic uses validated coverage only. Comparison permits experimental captures. Physics stays unchanged; unaligned representations never blend.</p></section>`,
 );
 $("developer-tools").appendChild($("reconstruction-controls"));
+dialog.insertAdjacentHTML('afterbegin',`<label>Photographic preview variant<select id="preview-variant"><option value="auto">Recommended · Local Brush</option><option value="brush-local-compact">Local Brush compact · experimental</option><option value="atlas-final-hybrid_conformed">Final hybrid · terrain-conformed (initial)</option><option value="atlas-final-hybrid">Final hybrid · true geometry (needs aligned terrain)</option></select></label>`);
+$('reconstruction-controls').insertAdjacentHTML('beforeend',`<label>Zone candidate<select id="photo-candidate"></select></label><button id="photo-preload">Preload selected candidate</button><button id="photo-compare">Switch architectural / comparison</button><label class="check">Reconstruction bounds and viewing path<input id="photo-bounds" type="checkbox"/></label><label class="check">Alignment control points · green target / pink capture<input id="photo-points" type="checkbox"/></label><label>Camera name<input id="camera-name" type="text" maxlength="80" value="Inspection view"/></label><button id="camera-save">Save current camera</button><label>Saved camera<select id="camera-saved"></select></label><button id="camera-restore">Restore saved camera</button><output id="photo-diagnostics"></output>`);
+
 let noticeTimer: number;
 function notify(message: string) {
   $("notice").textContent = message;
@@ -148,6 +151,7 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
+    if($<HTMLSelectElement>('visual-mode').value==='nextgen')setVisualMode('nextgen');
     post.setQuality(currentQuality);
     $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
     $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
@@ -155,6 +159,8 @@ async function start() {
     $("reconstruction-panel").hidden = !world.native?.available;
     $("reconstruction-panel").hidden = !developerMode||!world.native?.available;
     const destinations=$<HTMLSelectElement>('developer-building');destinations.replaceChildren(...campus.buildings.filter(b=>b.name).sort((a,b)=>a.name.localeCompare(b.name)).map(b=>new Option(`${b.name} · ${b.id}`,b.id)));
+    refreshCandidates();
+    $('visual-mode').hidden=$('explore-preview').hidden=!world.native?.previewCandidate();
     respawn();
     $("source").textContent = isDemo
       ? "SYNTHETIC CAMPUS"
@@ -223,24 +229,59 @@ async function start() {
     welcome.hidden = false;
   };
   $<HTMLSelectElement>("reconstruction-mode").onchange = (e) =>
-    world.native?.setMode(
-      (e.target as HTMLSelectElement).value as RepresentationMode,
-    );
+    setPhotoMode((e.target as HTMLSelectElement).value);
   $<HTMLInputElement>("hold-comparison").onchange = (e) =>
     holdComparison((e.target as HTMLInputElement).checked);
+  type SavedCamera={name:string;position:number[];rotation:number[];fov:number};
+  const cameraStorage='bounverse.cameras.v1';let savedCameras:SavedCamera[]=[];
+  const validCamera=(p:SavedCamera)=>p&&typeof p.name==='string'&&p.name.length<=80&&Array.isArray(p.position)&&p.position.length===3&&p.position.every(Number.isFinite)&&Array.isArray(p.rotation)&&p.rotation.length===3&&p.rotation.every(Number.isFinite)&&Number.isFinite(p.fov)&&p.fov>=30&&p.fov<=100;
+  try{const stored=JSON.parse(localStorage.getItem(cameraStorage)??'[]');if(Array.isArray(stored))savedCameras=stored.filter(validCamera).slice(0,100);}catch{/* Optional developer preferences. */}
+  const refreshCameras=()=>{$<HTMLSelectElement>('camera-saved').replaceChildren(...savedCameras.map(p=>new Option(p.name,p.name)));};refreshCameras();
+  function saveCamera(name:string){if(!developerMode||!name.trim())return false;name=name.trim().slice(0,80);const p={name,position:camera.position.toArray(),rotation:[pitch,yaw,0],fov:camera.fov};savedCameras=savedCameras.filter(p=>p.name!==name).concat(p).slice(-100);try{localStorage.setItem(cameraStorage,JSON.stringify(savedCameras));}catch{notify('Camera saved for this session; browser storage unavailable.');}refreshCameras();return true;}
+  function restoreCamera(name:string){if(!developerMode)return false;const p=savedCameras.find(p=>p.name===name);if(!p)return false;if(fly)setFly(false);placePlayer(new T.Vector3(p.position[0],p.position[1]-.72,p.position[2]));yaw=p.rotation[1];pitch=p.rotation[0];camera.fov=p.fov;camera.updateProjectionMatrix();holdComparison(true);return true;}
+  function setPhotoMode(mode:string){world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
+  function refreshCandidates(){const zones=world.native?.snapshot().zones??[];$<HTMLSelectElement>('photo-candidate').replaceChildren(...zones.map(c=>new Option(`${c.zoneId} · ${c.label}${c.validated?' · validated':' · experimental'}`,JSON.stringify([c.zoneId,c.id]))));const previews=world.native?.entries.filter(e=>e.candidate.experimentalPreview?.enabled&&!e.candidate.surfacePatches)??[];for(const id of ['preview-variant','comparison-candidate']){const select=$<HTMLSelectElement>(id),previous=select.value;select.replaceChildren(...(id==='preview-variant'?[new Option('Recommended photographic candidate','auto')]:[]),...previews.map(e=>new Option(e.candidate.label,e.candidate.id)));select.value=Array.from(select.options).some(o=>o.value===previous)?previous:id==='preview-variant'?'auto':world.native?.recommendedPreviewId()??'';}}
+  refreshCandidates();
+  $<HTMLSelectElement>('photo-candidate').onchange=e=>{const [zone,id]=JSON.parse((e.target as HTMLSelectElement).value);world.native?.selectCandidate(zone,id);};
+  $('photo-preload').onclick=async()=>{const value=$<HTMLSelectElement>('photo-candidate').value;if(!value)return;const [zone,id]=JSON.parse(value);await world.native?.preload(zone,id);notify('Candidate preload finished; see diagnostics for readiness.');};
+  $('photo-compare').onclick=()=>setPhotoMode(world.native?.viewMode==='architectural'?'comparison':'architectural');
+  const inspectZones=()=>world.native?.setInspection($<HTMLInputElement>('photo-bounds').checked,$<HTMLInputElement>('photo-points').checked);
+  $<HTMLInputElement>('photo-bounds').onchange=inspectZones;$<HTMLInputElement>('photo-points').onchange=inspectZones;
+  $('camera-save').onclick=()=>saveCamera($<HTMLInputElement>('camera-name').value);
+  $('camera-restore').onclick=()=>restoreCamera($<HTMLSelectElement>('camera-saved').value);
+  function setPreview(enabled:boolean){if(enabled){const e=world.native?.entries.find(e=>e.candidate.id===($<HTMLSelectElement>('preview-variant').value==='auto'?world.native?.recommendedPreviewId():$<HTMLSelectElement>('preview-variant').value));if(!e)return false;world.native?.selectCandidate(e.zone.id,e.candidate.id);}setPhotoMode(enabled?'preview':'architectural');$<HTMLSelectElement>('visual-mode').value=enabled?'preview':'architectural';$('comparison-candidate').hidden=true;$('preview-visit').hidden=!enabled;return true;}
+  async function visitPhotographicWalk(){
+    const comparisonMode=world.native?.viewMode==='comparison';
+    if(!comparisonMode&&!setPreview(true))return false;
+    // This is an explicit visit action, never a side effect of changing representation.
+    notify('Preparing experimental photographic walk. Existing physics remains active.');
+    const start=performance.now();while(!world.infrastructure.active&&performance.now()-start<15000)await new Promise(r=>setTimeout(r,100));
+    if(!comparisonMode&&$<HTMLSelectElement>('preview-variant').value==='auto')setPreview(true);const e=world.native?.previewCandidate();if(!e)return false;
+    const p=[...e.candidate.region.validViews.path].sort((a,b)=>Math.abs(a[0]-133)-Math.abs(b[0]-133)).find(p=>world.infrastructure.allows(p[0],p[2])&&world.sampleWalkableHeight(p[0],p[2])!==undefined);
+    if(!p){notify('Mapped walking surface not ready; architectural fallback retained.');return false;}
+    if(fly)setFly(false);placePlayer(new T.Vector3(p[0],world.sampleWalkableHeight(p[0],p[2])!+.9,p[2]));const h=e.candidate.experimentalPreview!.observedHeadings.reduce((a,b)=>Math.hypot(a.x-p[0],a.z-p[2])<Math.hypot(b.x-p[0],b.z-p[2])?a:b);yaw=-h.yaw_deg*Math.PI/180;pitch=0;camera.position.copy(current).add(new T.Vector3(0,.72,0));
+    lock();void world.native?.preload();return true;
+  }
+  function setVisualMode(mode:string){if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
+  $<HTMLSelectElement>('visual-mode').onchange=e=>setVisualMode((e.target as HTMLSelectElement).value);
+  $<HTMLSelectElement>('comparison-candidate').onchange=()=>setVisualMode('comparison');
+  $('preview-visit').onclick=()=>void visitPhotographicWalk();
+  $('explore-preview').onclick=()=>void visitPhotographicWalk();
+  $<HTMLSelectElement>('preview-variant').onchange=()=>{if(world.native?.viewMode==='preview')setPreview(true);};
+  if(new URLSearchParams(location.search).has('preview')){$('explore').textContent='Start photographic walk · experimental ↗';}
   // Poll without touching the pipeline-owned directory. Validate fully before replacing the scene.
   let polling = false,
-    lastData = isDemo ? "" : JSON.stringify(campus);
+    lastData = isDemo ? "" : JSON.stringify(campus,(key,value)=>key==='photographicRegistry'?undefined:value);
   window.setInterval(async () => {
     if (polling) return;
     polling = true;
     try {
       const incoming = await fetchCampus(),
-        signature = JSON.stringify(incoming);
+        signature = JSON.stringify(incoming,(key,value)=>key==='photographicRegistry'?undefined:value);
       if (signature !== lastData) {
-        install(incoming, false);
         lastData = signature;
-        notify("Campus data connected. Position reset to the new spawn.");
+        if(!isDemo&&started){notify('New campus geometry is published. Reload when ready; this walking session stays unchanged.');}
+        else{install(incoming,false);notify('Campus data connected.');}
       }
     } catch {
       /* Keep the last working world on bad or partial writes. */
@@ -257,7 +298,7 @@ async function start() {
       .requestPointerLock()
       ?.catch(() => notify("Click Start exploring to capture the mouse."));
   }
-  $("explore").onclick = lock;
+  $("explore").onclick = ()=>{if(new URLSearchParams(location.search).has('preview'))void visitPhotographicWalk();else lock();};
   $("resume").onclick = lock;
   canvas.onclick = () => {
     if (started && !locked() && !dialog.open) lock();
@@ -310,6 +351,7 @@ async function start() {
       holdComparison(false);
     keys.add(e.code);
     if (e.code === "Space" && !e.repeat) jumpBuffer = 0.15;
+    if(e.code==='KeyP'&&!e.repeat)setPreview(world.native?.viewMode!=='preview');
     if (e.code === "KeyR") respawn();
     if(developerMode&&e.code==='F8'&&!e.repeat){collisionDebug.set(!collisionDebug.enabled);$<HTMLInputElement>('developer-collisions').checked=collisionDebug.enabled;}
     if (e.code === "KeyF" && !e.repeat) {
@@ -365,8 +407,10 @@ async function start() {
   });
   const minimap = $<HTMLCanvasElement>("minimap"),
     ctx = minimap.getContext("2d")!;
+  const minimapDiagnostics={draws:0,lastDrawMs:0,width:0,height:0,paths:0,buildings:0};
   function map() {
     const rect=minimap.getBoundingClientRect(),ratio=Math.min(devicePixelRatio,2);
+    if(rect.width<1||rect.height<1)return;
     const desiredW=Math.round(rect.width*ratio),desiredH=Math.round(rect.height*ratio);
     if(minimap.width!==desiredW||minimap.height!==desiredH){minimap.width=desiredW;minimap.height=desiredH;}
     const w = minimap.width,
@@ -433,6 +477,7 @@ async function start() {
     ctx.fill();
     ctx.stroke();
     ctx.restore();
+    Object.assign(minimapDiagnostics,{draws:minimapDiagnostics.draws+1,lastDrawMs:performance.now(),width:w,height:h,paths:campus.paths.length,buildings:campus.buildings.length});
     const nearest = campus.landmarks.reduce<{ name: string; distance: number }>(
       (best, l) => {
         const d = Math.hypot(
@@ -520,10 +565,12 @@ async function start() {
     camera.rotation.set(pitch, yaw, 0);
     lighting.update(camera);
     world.vegetation.sunDirection.value.copy(lighting.direction);
+    world.native?.setViewCamera(camera);
+    world.nextgen?.setCamera(camera);
     world.update(current, dt);
     wireframe.update(world.group);
     collisionDebug.update(current,dt);
-    post.render(!!world.native&&(world.native.visuallyActive||world.native.mode!=='architecture'),[world.vegetation.group,collisionDebug.group]);
+    if(world.native?.renderPreview(renderer,camera)){post.active=false;const stats=world.native.snapshot().preview.compositor!;post.sceneCalls=stats.calls;post.sceneTriangles=stats.triangles;}else post.render(!!world.native&&(world.native.visuallyActive||world.native.mode==='mesh'),[world.vegetation.group,...(world.nextgen?[world.nextgen.vegetation.group]:[]),collisionDebug.group]);
     elapsed += realDt;
     frames++;
     uiTimer += dt;
@@ -532,7 +579,9 @@ async function start() {
       $("reconstruction-status").textContent = reconstruction.available
         ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : reconstruction.representation?.architectureReady ? "ARCHITECTURAL MODELS" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.mode==='architecture' ? 'READY' : reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
         : "";
+      if(world.nextgen?.enabled){$('source').textContent='NEXTGEN MESH WORLD · EXPERIMENTAL';}else if(world.native?.viewMode==='preview'){const s=world.native.snapshot();$('source').textContent=s.surfaceRendering.enabled&&s.surfaceRendering.activeIds.length?'LOCALIZED PHOTO SURFACES · EXPERIMENTAL':s.surfaceRendering.enabled&&s.surfaceRendering.loadingIds.length?'LOADING PHOTO SURFACES · WALKING ACTIVE':s.splatVisible?(s.preview.headingDifferenceDeg!==undefined&&s.preview.headingDifferenceDeg>60?'EXPERIMENTAL PHOTO · OBLIQUE / REVERSE':'EXPERIMENTAL PHOTO PREVIEW'):s.preview.groundGap!==undefined&&Math.abs(s.preview.groundGap)>1.75?'PREVIEW · GROUND MISMATCH · ARCHITECTURE':s.zones.find(z=>z.id===s.preview.candidateId)?.state==='loading'?'PREVIEW · LOADING · ARCHITECTURE':s.preview.direction&&!s.preview.direction.eligible?'PREVIEW · UNSUPPORTED DIRECTION · ARCHITECTURE':'PREVIEW · ARCHITECTURAL FALLBACK';}else $('source').textContent=isDemo?'SYNTHETIC CAMPUS':'CAMPUS DATA CONNECTED';
       map();
+      const diagnostic=world.native?.snapshot();const sortedFrames=[...frameTimes].sort((a,b)=>a-b);$('photo-diagnostics').textContent=`${diagnostic?.viewMode??'architectural'} · ${diagnostic?.zones.filter(z=>z.validated).length??0} validated candidates · p95 ${sortedFrames[Math.floor(sortedFrames.length*.95)]?.toFixed(1)??'—'} ms · SPZ ${((diagnostic?.residentBytes??0)/1048576).toFixed(1)} MiB · ${renderer.info.memory.textures} textures / ${renderer.info.memory.geometries} geometries · ${diagnostic?.zones.reduce((n,z)=>n+z.alignment.controlPoints.length,0)??0} alignment points`;
       $('developer-position').textContent=`X ${current.x.toFixed(2)} · Z ${current.z.toFixed(2)} · feet Y ${(current.y-.85).toFixed(2)} m · elevation ${(campus.origin.elevation+current.y-.85).toFixed(2)} m${fly?' · FLY':''}`;
       const representation=world.native?.snapshot().representation;
       $('representation-help').textContent=representation?.architectureReady?'Validated standalone models are the normal representation. Gaussian comparison is exclusive; hybrid stays disabled until alignment is validated.':'Clean geometry remains until standalone models are validated. Collision geometry stays independent of the visual mode.';
@@ -551,6 +600,7 @@ async function start() {
   }
   $("loading").hidden = true;
   welcome.hidden = false;
+  if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
   requestAnimationFrame(frame);
   // Small read-only diagnostics surface for integration checks and browser smoke tests.
   Object.assign(window, {
@@ -568,6 +618,7 @@ async function start() {
         infrastructure:world.infrastructure.snapshot(),
         collisionDebug:collisionDebug.snapshot(),
         navigation:{inside:world.infrastructure.allows(current.x,current.z)},
+        minimap:{...minimapDiagnostics,ageMs:performance.now()-minimapDiagnostics.lastDrawMs},
         developer:{enabled:developerMode,fly,wireframe:wireframe.enabled,buildingDestinations:campus.buildings.length},
         environment:{...world.environmentState(),lighting:lighting.snapshot(),post:post.snapshot(),render:{calls:post.sceneCalls,triangles:post.sceneTriangles,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries}},
         camera: {
@@ -579,8 +630,17 @@ async function start() {
           fps:
             frameTimes.length / (frameTimes.reduce((a, b) => a + b, 0) / 1000),
           samples: frameTimes.length,
+          frameMs:(()=>{const sorted=[...frameTimes].sort((a,b)=>a-b);return {mean:frameTimes.reduce((a,b)=>a+b,0)/Math.max(1,frameTimes.length),p50:sorted[Math.floor(sorted.length*.5)],p95:sorted[Math.floor(sorted.length*.95)],p99:sorted[Math.floor(sorted.length*.99)]};})(),
+          memory:{textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries,jsHeapBytes:(performance as Performance&{memory?:{usedJSHeapSize:number}}).memory?.usedJSHeapSize,compressedSplatBytes:world.native?.snapshot().residentBytes},
         },
       }),
+      samplePhotographicCoverage:()=>world.native?.sampleCoverage(renderer),setPreview,setVisualMode,releaseUnusedPhotography:()=>world.native?.releaseUnusedCandidates(),visitPhotographicWalk,selectPreviewVariant:(id:string)=>{$<HTMLSelectElement>('preview-variant').value=id;return setPreview(true);},
+      saveCamera,restoreCamera,listSavedCameras:()=>savedCameras.map(p=>({...p})),
+      setPhotographicMode:(mode:string)=>{if(developerMode)setPhotoMode(mode);},
+      setNextGenMode:(enabled:boolean)=>setVisualMode(enabled?'nextgen':'architectural'),
+      selectPhotoCandidate:(zone:string,id:string)=>developerMode&&world.native?.selectCandidate(zone,id),
+      preloadPhotoCandidate:(zone?:string,id?:string)=>developerMode?world.native?.preload(zone,id):false,
+      setReconstructionInspection:(bounds:boolean,points:boolean)=>developerMode&&world.native?.setInspection(bounds,points),
       respawn,
       visitPassage,
       holdComparison,

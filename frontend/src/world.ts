@@ -3,13 +3,17 @@ import R from "@dimforge/rapier3d-compat";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import type { Campus, Vec3 } from "./types";
 import { assetUrl } from "./data";
-import { NativeSplats, registration } from "./native-splats";
+import { registration } from "./native-splats";
+import {PhotographicWorld} from "./photographic-world";
 import {EnvironmentMaterials,pathSurface} from "./environment-materials";
 import {EnvironmentVegetation} from "./environment-vegetation";
 import {qualitySettings,type Quality} from "./environment-lighting";
 import {PedestrianInfrastructure,type CollisionRecord,type CollisionKind} from "./infrastructure";
 import {isWaterMesh} from "./pedestrian-geometry";
 import {ArchitecturalMaterials} from './architectural-materials';
+import {HedgeDetail} from './hedge-detail';
+import {AlignedMeshWorld} from './aligned-meshes';
+import {NextGenWorld} from './nextgen-world';
 import {batchArchitecture} from './architecture-batching';
 
 // Adapters own scene resources and physics. Future splat/zone renderers implement this interface.
@@ -24,7 +28,7 @@ export class CampusWorld implements WorldRenderer {
   active = true;
   ready = true;
   respawnBelow: number;
-  native?: NativeSplats;
+  native?: PhotographicWorld;private alignedMeshes?:AlignedMeshWorld;private hedgeDetail?:HedgeDetail;readonly nextgen?:NextGenWorld;
   readonly infrastructure:PedestrianInfrastructure;
   readonly collisionRecords:CollisionRecord[]=[];
   readonly environment:EnvironmentMaterials;
@@ -43,6 +47,7 @@ export class CampusWorld implements WorldRenderer {
     colliders: R.Collider[];
     persistent: boolean;
   }[] = [];
+  private vegetationRegistered=false;
   private water?: T.Mesh;
   private textureLoader = new T.TextureLoader(this.manager);
   constructor(
@@ -78,8 +83,10 @@ export class CampusWorld implements WorldRenderer {
     if(!data.terrain.modelUrl)this.infrastructure.activate(undefined,undefined,(x,z)=>this.height(x,z));
     this.vegetation=new EnvironmentVegetation(data);
     this.group.add(this.vegetation.group);
-    if (renderer) this.native = new NativeSplats(data, scene, renderer, warn);
+    if (renderer){this.native=new PhotographicWorld(data,scene,renderer,warn);this.alignedMeshes=new AlignedMeshWorld(scene,renderer,data.origin);if(!new URLSearchParams(location.search).has('legacyPhoto'))this.hedgeDetail=new HedgeDetail();}
+    if(renderer){this.nextgen=new NextGenWorld(data,scene,renderer,(x,z)=>this.sampleWalkableHeight(x,z));this.nextgen.register(this.group);}
     this.native?.registerGround(this.group);
+    this.native?.registerVisuals(this.group);
   }
   height(x: number, z: number) {
     const h = this.data.terrain.heightfield;
@@ -217,6 +224,7 @@ export class CampusWorld implements WorldRenderer {
       );
     }
     this.data.buildings.forEach((b, i) => {
+      const startChild=this.group.children.length;
       if (b.render === false) return;
       const cx = b.footprint.reduce((s, p) => s + p[0], 0) / b.footprint.length,
         cz = b.footprint.reduce((s, p) => s + p[1], 0) / b.footprint.length;
@@ -254,6 +262,7 @@ export class CampusWorld implements WorldRenderer {
             window.position.set(x, y, z);
           }
         }
+      this.group.children.slice(startChild).forEach(o=>o.userData.photographicFallback=true);
     });
     this.data.paths.forEach((path) => {
       if(path.type==='steps'&&this.data.assets.some(a=>a.id==='stairs-'+path.id))return;
@@ -377,10 +386,12 @@ export class CampusWorld implements WorldRenderer {
             this.group.add(root);
             if(terrain){
               this.infrastructure.activate(root,root.userData.sha256);
+              this.native?.setPhysicalGround(root.userData.sha256,(x,z)=>this.sampleWalkableHeight(x,z));
               root.updateWorldMatrix(true,true);
               root.traverse(o=>{if(o instanceof T.Mesh&&!isWaterMesh(o)){const old=o.geometry,cut=this.infrastructure.cutTerrain(old,o.matrixWorld);if(cut!==old){o.geometry=cut;old.dispose();}}});
               for(const old of this.streamed)if(old.root&&this.infrastructure.replacesAsset(old.root.userData.assetId)){old.colliders.forEach(c=>this.physics.removeCollider(c,true));old.colliders=[];}
               this.native?.registerGround(this.infrastructure.group);
+              this.native?.registerVisuals(this.infrastructure.group);
             }
             const id=root.userData.assetId??'terrain',kind:CollisionKind=(root.userData.assetType==='building'||root.userData.assetType==='reconstruction')?'building':root.userData.assetType==='stairs'?'staircase':'walkable';
             if(!this.infrastructure.replacesAsset(id))this.collide(root.userData.collider??root,item.colliders,kind,id);
@@ -407,6 +418,7 @@ export class CampusWorld implements WorldRenderer {
                 this.safetyCollider = undefined;
               }
             }
+            this.hedgeDetail?.register(root);this.native?.registerVisuals(root);this.alignedMeshes?.register(root);this.nextgen?.register(root);
           })
           .catch(() => {
             if (!this.active) return;
@@ -428,7 +440,7 @@ export class CampusWorld implements WorldRenderer {
           });
       }
       if (!terrain && distance > 300 && item.root) {
-        this.native?.releaseRoot(item.root);
+        this.nextgen?.release(item.root);this.alignedMeshes?.release(item.root);this.native?.releaseRoot(item.root);this.hedgeDetail?.release(item.root);
         this.release(item.root);
         item.root.removeFromParent();
         item.root = undefined;
@@ -436,16 +448,11 @@ export class CampusWorld implements WorldRenderer {
         item.colliders = [];
       }
     }
-    this.native?.update(
-      position,
-      this.streamed.flatMap((item) =>
-        item.root?.userData.assetId === registration.assetId
-          ? [item.root!]
-          : [],
-      ),
-      dt,
-      this.streamed.flatMap(item=>item.root&&this.data.representations?.some(r=>r.splatAssetId===registration.assetId&&r.assetIds.includes(item.root!.userData.assetId))?[item.root]:[]),
-    );
+    if(this.vegetation.ready&&!this.vegetationRegistered){this.native?.registerVisuals(this.vegetation.group);this.vegetationRegistered=true;}
+    if(this.infrastructure.needsSeamRepair)this.infrastructure.repairPhysicalSeam(this.collisionDebugRecords());
+    this.hedgeDetail?.update();this.alignedMeshes?.update(position);this.native?.setMeshExclusions(this.alignedMeshes?.exclusions??[]);
+    this.native?.update(position,this.streamed.flatMap(item=>item.root?[item.root]:[]),dt);
+    this.nextgen?.update(position,dt);if(this.nextgen?.enabled)this.vegetation.group.visible=!this.nextgen.replacesTrees;
     if (this.water)
       (this.water.material as T.MeshStandardMaterial).color.setHSL(
         0.53,
@@ -472,10 +479,13 @@ export class CampusWorld implements WorldRenderer {
       }
     });
   }
+  private groundHandles=new Set<number>();private groundHandlesAt=-10000;
+  sampleWalkableHeight(x:number,z:number){if(performance.now()-this.groundHandlesAt>1000){this.groundHandles=new Set(this.collisionDebugRecords().filter(r=>r.kind==='walkable'||r.kind==='staircase').map(r=>r.collider.handle));this.groundHandlesAt=performance.now();}const hit=this.physics.castRay(new R.Ray({x,y:200,z},{x:0,y:-1,z:0}),500,true,undefined,undefined,undefined,undefined,c=>this.groundHandles.has(c.handle));return hit?200-hit.timeOfImpact:undefined;}
   guardMovement(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){return this.infrastructure.guard(from,move);}
   collisionDebugRecords(){return [...this.collisionRecords,...this.infrastructure.records].filter(r=>r.collider.isValid());}
-  setQuality(q:Quality){const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
-  environmentState(){return {materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
+  setNextGen(enabled:boolean){this.native?.setSurfacePaletteEnabled(!enabled);this.nextgen?.setEnabled(enabled);this.environment.nextGen.value=Number(enabled);if(!enabled)this.vegetation.group.visible=true;}
+  setQuality(q:Quality){this.nextgen?.setQuality(q);this.hedgeDetail?.setQuality(q);const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
+  environmentState(){return {nextgen:this.nextgen?.snapshot(),hedgeDetail:this.hedgeDetail?.snapshot(),photogrammetry:this.alignedMeshes?.snapshot(),terrainVisuals:this.streamed.filter(i=>i.persistent&&!i.root?.userData.assetId).map(i=>({loaded:!!i.root,visible:i.root?.visible??false})),materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
   reconstructionState() {
     const item = this.streamed.find(
       (i) => i.root?.userData.assetId === registration.assetId,
@@ -488,7 +498,7 @@ export class CampusWorld implements WorldRenderer {
   }
   dispose() {
     this.active = false;
-    this.native?.dispose();
+    this.nextgen?.dispose();this.alignedMeshes?.dispose();this.native?.dispose();this.hedgeDetail?.dispose();
     this.infrastructure.dispose();
     this.vegetation.dispose();
     this.colliders.forEach((c) => this.physics.removeCollider(c, true));
