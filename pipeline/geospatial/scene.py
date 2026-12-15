@@ -19,7 +19,7 @@ from shapely.strtree import STRtree
 
 from acquisition import dem as dem_mod
 from acquisition import overpass, overture
-from common import PIPELINE_DIR, ensure_dirs, PROCESSED_DIR, log, now_iso, read_json, write_json
+from common import DATA_DIR, PIPELINE_DIR, ensure_dirs, PROCESSED_DIR, log, now_iso, read_json, write_json
 from geospatial.osm_parse import Feature, boundary_polygon, parse_elements
 from geospatial.projection import LocalFrame
 from geospatial.terrain import Heightfield, build_heightfield
@@ -76,8 +76,9 @@ def _refine_terrain(hf, paths, areas, buildings, cfg):
     from topo.refine import refine
     from topo.stairs_fix import clear_stairs
     stair_fixes = clear_stairs(paths, buildings)
+    from topo.corrections import ground_sample_files
     samples = []
-    for f in sorted(RECON_DIR.glob("*/ground_samples.json")):
+    for f in ground_sample_files(RECON_DIR):
         samples += read_json(f)["samples"]
     hd, det, rep = refine(hf, {"paths": paths, "areas": areas, "buildings": buildings}, samples)
     if det is None:
@@ -125,13 +126,14 @@ def _conform_reconstructed_ground(hf) -> list:
     """Walker-ground samples written by `integrate` (status estimated) refine the coarse DEM locally."""
     from common import RECON_DIR, read_json
     from geospatial.terrain import conform_to_ground_samples
+    from topo.corrections import ground_sample_files
     used = []
-    for f in sorted(RECON_DIR.glob("*/ground_samples.json")):
+    for f in ground_sample_files(RECON_DIR):
         g = read_json(f)
         n = conform_to_ground_samples(hf, g["samples"], g.get("full_m", 4.0), g.get("fade_m", 14.0))
         log.info("Terrain conformed to %d reconstructed ground samples from %s (%d cells)",
-                 len(g["samples"]), f.parent.name, n)
-        used.append({"file": f"data/reconstructions/{f.parent.name}/ground_samples.json",
+                 len(g["samples"]), f, n)
+        used.append({"file": str(f.relative_to(DATA_DIR.parent)).replace("\\", "/"),
                      "samples": len(g["samples"]), "cells": n, "status": "estimated"})
     return used
 
@@ -208,6 +210,8 @@ def process(cfg: dict) -> dict:
     terrain_ext = (float(np.max(corners_x[[0, 3]])), float(np.max(corners_z[[2, 3]])),
                    float(np.min(corners_x[[1, 2]])), float(np.min(corners_z[[0, 1]])))
     hf = build_heightfield(dem, frame, terrain_ext, cfg)
+    from topo.corrections import apply_dem_patches
+    dem_patches = apply_dem_patches(hf, frame)
     ground_sources = _conform_reconstructed_ground(hf)
     hf.to_npz(HEIGHTFIELD_PATH)
     log.info("Origin %.6f, %.6f elev %.1f m; terrain grid %dx%d @ %.1fm",
@@ -258,6 +262,7 @@ def process(cfg: dict) -> dict:
             "dem": [p.name for p in dem_paths],
             "dem_dataset": {k: v for k, v in dem.info.items()},
             "terrain_ground_samples": ground_sources,
+            "terrain_corrections": dem_patches,
             "terrain_detail": topo_info,
         },
         "buildings": buildings,

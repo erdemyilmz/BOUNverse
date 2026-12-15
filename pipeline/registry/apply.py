@@ -152,7 +152,8 @@ def apply_registry(buildings, paths, hf, frame, bc_cfg) -> list:
                  "after": {"area_m2": round(new.area, 1), "centroid": [round(new.centroid.x, 2), round(new.centroid.y, 2)]},
                  "iou_before_after": round(old.intersection(new).area / old.union(new).area, 3),
                  "centroid_shift_m": round(old.centroid.distance(new.centroid), 2)}
-        if b["id"] in protected:
+        release = cfg.get("release_protection_for_official_footprint", {})
+        if b["id"] in protected and r["id"] not in release:
             entry.update(applied=False, reason="protected: aligned Atlas reconstruction (audited transform and colliders)")
             changes.append(entry)
             continue
@@ -169,7 +170,8 @@ def apply_registry(buildings, paths, hf, frame, bc_cfg) -> list:
             restamp(b, new)
             b["footprintSource"] = "university GIS (cbs.bogazici.edu.tr ykr_yapi)"
             b["footprintStatus"] = "official"
-            entry.update(applied=True, reason=("official GIS polygon adopted for the architectural reconstruction"
+            entry.update(applied=True, reason=(release[r["id"]]["reason"] if r["id"] in release else
+                                               "official GIS polygon adopted for the architectural reconstruction"
                                                if r["id"] in forced else "registry footprint_differs; official GIS polygon adopted"))
         changes.append(entry)
 

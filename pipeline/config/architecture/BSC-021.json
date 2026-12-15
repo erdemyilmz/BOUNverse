@@ -1,885 +1,885 @@
 {
- "_doc": "Hamlin Hall, standalone architectural model (alternative to the photographic reconstruction). Passage face measured on the video orthophoto data/architecture/ortho/BSC-021_w01.jpg and data/architecture/ortho_ext/hamlin_pass_ext_w00.jpg; court face style seen at 30-45 m in frames t=425-446 s; the other two faces are inferred. Heights are above the lowest ground on the footprint (the passage's SE end).",
- "registryId": "BSC-021",
- "runtimeId": "osm-way-162852679",
- "name": "Hamlin Hall",
- "frame": {
-  "origin_xz": [
-   189.78,
-   77.04
-  ],
-  "u_dir_xz": [
-   27.1,
-   23.42
-  ],
-  "source": "runtime footprint: north corner (court/passage) toward the SE along the passage face"
- },
- "foundation_extra_m": 0.8,
- "blocks": [
-  {
-   "id": "main",
-   "is_rest": true,
-   "rect_uv": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "eave_m": 16.4,
-   "roof": {
-    "type": "mansard",
-    "lower_h_m": 3.9,
-    "inset_m": 1.3,
-    "overhang_v2": 0.3,
-    "dormers": {
-     "w": 1.75,
-     "h": 2.05,
-     "style": "segmental",
-     "rise": 0.42,
-     "win_w": 0.95,
-     "sill_above_eave": 0.35,
-     "set_back": 0.4
+  "_doc": "Hamlin Hall, standalone architectural model (alternative to the photographic reconstruction). Passage face measured on the video orthophoto data/architecture/ortho/BSC-021_w01.jpg and data/architecture/ortho_ext/hamlin_pass_ext_w00.jpg; court face style seen at 30-45 m in frames t=425-446 s; the other two faces are inferred. Heights are above the lowest ground on the footprint (the passage's SE end). v2 (2026-12-14): rebuilt on the official GIS footprint at the photographically validated scale.",
+  "registryId": "BSC-021",
+  "runtimeId": "osm-way-162852679",
+  "name": "Hamlin Hall",
+  "frame": {
+    "origin_xz": [
+      191.3,
+      79.4
+    ],
+    "u_dir_xz": [
+      23.6,
+      21.1
+    ],
+    "source": "GIS north corner (court/passage) toward the SE along the passage face (control.MAP['gis'])"
+  },
+  "foundation_extra_m": 0.8,
+  "blocks": [
+    {
+      "id": "main",
+      "is_rest": true,
+      "rect_uv": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eave_m": 15.4,
+      "roof": {
+        "type": "mansard",
+        "lower_h_m": 3.662,
+        "inset_m": 1.221,
+        "overhang_v2": 0.3,
+        "dormers": {
+          "w": 1.643,
+          "h": 1.925,
+          "style": "segmental",
+          "rise": 0.42,
+          "win_w": 0.892,
+          "sill_above_eave": 0.329,
+          "set_back": 0.376
+        }
+      },
+      "status": "observed (passage face) / inferred (rest)",
+      "source": "eave 13.6 m in reconstruction units above the passage = 16.4 m after scale correction; mansard and dormers seen in frames t=440-462 s; mansard height estimated from frame t=462 s"
     }
-   },
-   "status": "observed (passage face) / inferred (rest)",
-   "source": "eave 13.6 m in reconstruction units above the passage = 16.4 m after scale correction; mansard and dormers seen in frames t=440-462 s; mansard height estimated from frame t=462 s"
-  }
- ],
- "extras": [],
- "standalone": {
-  "asset_id": "arch-BSC-021",
-  "alternative_to": "recon-seg_TMsyf4WBJ9Q_385-500s",
-  "group": "hamlin-washburn",
-  "scale_note": "Facade layouts were measured on orthophotos made from the calibrated video (COLMAP poses mapped through the Atlas georeference). Along the passage the reconstruction is 0.816x the runtime footprints (Hamlin passage face 29.2 m vs 35.85 m; Washburn 16.8 m vs 20.56 m), so measured positions and heights are scaled by 1.226 to the footprint. The footprints, positions and the 9.1 m passage are unchanged. Evidence: data/architecture/hw/scale_check.json",
-  "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred.",
-  "inferred_details": [
-   "SE and SW facades: window rhythm repeated from the passage face",
-   "court (NW) facade: rhythm and central entrance placement inferred from distant frames",
-   "mansard height and dormer size: estimated",
-   "balconies on inferred faces: assumed like the passage face",
-   "stone grain: Albert Long rubble re-toned to Hamlin's measured colour"
+  ],
+  "extras": [],
+  "standalone": {
+    "asset_id": "arch-BSC-021",
+    "alternative_to": "recon-seg_TMsyf4WBJ9Q_385-500s",
+    "group": "hamlin-washburn",
+    "scale_note": "Facade layouts were measured on orthophotos of the old Atlas georeference. They were first scaled by 1.226 to fill the OSM outline; the GIS-validated registration (data/atlas_refined/alignment) gives 1.151 instead, so all measured lengths and heights are now x0.9390 of the v1 spec (kept in config/architecture/osm_footprint_v1/). Footprint: official GIS polygon (registry policy release_protection_for_official_footprint).",
+    "note": "Standalone architectural Hamlin Hall. Passage face measured from the video; court face style observed at distance; SE and SW faces inferred.",
+    "inferred_details": [
+      "SE and SW facades: window rhythm repeated from the passage face",
+      "court (NW) facade: rhythm and central entrance placement inferred from distant frames",
+      "mansard height and dormer size: estimated",
+      "balconies on inferred faces: assumed like the passage face",
+      "stone grain: Albert Long rubble re-toned to Hamlin's measured colour"
+    ]
+  },
+  "detail": {
+    "materials": {
+      "stone": "ham_stone",
+      "trim": "ham_trim",
+      "roof": "hw_slate",
+      "frame": "hw_frame",
+      "glass": "alh_glass",
+      "recess": "dark_recess",
+      "fascia": "hw_fascia",
+      "iron": "hw_iron"
+    },
+    "tiles_m": {
+      "stone": 16.0,
+      "trim": 4.0,
+      "roof": 4.0,
+      "frame": 1.0,
+      "glass": 1.0,
+      "recess": 1.0,
+      "fascia": 4.0,
+      "iron": 1.0
+    },
+    "plinth": {
+      "top_m": 0.563,
+      "out_m": 0.06
+    },
+    "string_courses": [
+      {
+        "y": 3.24,
+        "h": 0.188
+      },
+      {
+        "y": 6.902,
+        "h": 0.207
+      },
+      {
+        "y": 10.986,
+        "h": 0.3
+      }
+    ],
+    "cornice": {
+      "modillion_spacing_m": 0.7
+    },
+    "quoins": {
+      "from_m": 0.6,
+      "course_m": 0.36,
+      "long_m": 0.62,
+      "short_m": 0.36,
+      "out_m": 0.035
+    },
+    "faces": [
+      {
+        "id": "passage_face",
+        "side": "-v",
+        "at": 0.0,
+        "tol": 1.0,
+        "along": [
+          0.0,
+          33.664
+        ],
+        "status": "observed (video orthophoto, scale-corrected)",
+        "groups": [
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                31.551,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                20.752,
+                1.155
+              ],
+              [
+                23.851,
+                1.155
+              ],
+              [
+                26.856,
+                1.155
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.704,
+                "y1": 2.348,
+                "rise": 0.15,
+                "bars": [
+                  6,
+                  1
+                ]
+              }
+            ],
+            "surround": 0.12,
+            "teeth": false,
+            "sill": false,
+            "depth": 0.3,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                31.551,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                20.752,
+                1.155
+              ],
+              [
+                23.851,
+                1.155
+              ],
+              [
+                26.856,
+                1.155
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 4.075,
+                "y1": 6.198,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                31.551,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                20.752,
+                1.155
+              ],
+              [
+                23.851,
+                1.155
+              ],
+              [
+                26.856,
+                1.155
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.766,
+                "y1": 9.841,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                31.551,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                20.752,
+                1.155
+              ],
+              [
+                23.851,
+                1.155
+              ],
+              [
+                26.856,
+                1.155
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.55,
+                "y1": 13.71,
+                "bars": [
+                  2,
+                  3
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.254,
+                1.728
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 4.075,
+                "y1": 6.198,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.254,
+                1.728
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.766,
+                "y1": 9.841,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.254,
+                1.728
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.55,
+                "y1": 13.71,
+                "bars": [
+                  2,
+                  3
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.254,
+                1.84
+              ]
+            ],
+            "kind": "door",
+            "depth": 0.7,
+            "parts": [
+              {
+                "y0": 0.047,
+                "y1": 1.831,
+                "arch": true,
+                "bars": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "surround": 0.22,
+            "teeth": true,
+            "bridge": false
+          }
+        ],
+        "pilasters": [
+          [
+            4.845,
+            0.582,
+            "quoin"
+          ],
+          [
+            29.016,
+            0.582,
+            "quoin"
+          ]
+        ]
+      },
+      {
+        "id": "court_face",
+        "side": "-u",
+        "at": 0.0,
+        "tol": 1.0,
+        "along": [
+          0.0,
+          33.636
+        ],
+        "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
+        "groups": [
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                21.691,
+                1.155
+              ],
+              [
+                24.508,
+                1.155
+              ],
+              [
+                27.325,
+                1.155
+              ],
+              [
+                30.988,
+                1.38
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 0.704,
+                "y1": 2.348,
+                "rise": 0.15,
+                "bars": [
+                  6,
+                  1
+                ]
+              }
+            ],
+            "surround": 0.12,
+            "teeth": false,
+            "sill": false,
+            "depth": 0.3,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                21.691,
+                1.155
+              ],
+              [
+                24.508,
+                1.155
+              ],
+              [
+                27.325,
+                1.155
+              ],
+              [
+                30.988,
+                1.38
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 4.075,
+                "y1": 6.198,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                21.691,
+                1.155
+              ],
+              [
+                24.508,
+                1.155
+              ],
+              [
+                27.325,
+                1.155
+              ],
+              [
+                30.988,
+                1.38
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.766,
+                "y1": 9.841,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                2.648,
+                1.38
+              ],
+              [
+                6.338,
+                1.155
+              ],
+              [
+                9.108,
+                1.155
+              ],
+              [
+                11.935,
+                1.155
+              ],
+              [
+                21.691,
+                1.155
+              ],
+              [
+                24.508,
+                1.155
+              ],
+              [
+                27.325,
+                1.155
+              ],
+              [
+                30.988,
+                1.38
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.55,
+                "y1": 13.71,
+                "bars": [
+                  2,
+                  3
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.808,
+                1.84
+              ]
+            ],
+            "kind": "door",
+            "depth": 0.7,
+            "parts": [
+              {
+                "y0": 3.193,
+                "y1": 5.165,
+                "arch": true,
+                "bars": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "surround": 0.22,
+            "teeth": true,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.808,
+                1.728
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 7.766,
+                "y1": 9.841,
+                "arch": true,
+                "bars": [
+                  2,
+                  4
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.18,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                16.808,
+                1.728
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 11.55,
+                "y1": 13.71,
+                "bars": [
+                  2,
+                  3
+                ],
+                "balcony": {
+                  "depth": 0.45,
+                  "rail_m": 0.78
+                }
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          }
+        ],
+        "pilasters": [
+          [
+            4.845,
+            0.582,
+            "quoin"
+          ],
+          [
+            28.79,
+            0.582,
+            "quoin"
+          ]
+        ]
+      }
+    ],
+    "inferred": {
+      "bay_m": 2.817,
+      "edge_m": 1.502,
+      "min_wall_m": 3.756,
+      "storeys": [
+        {
+          "top_m": 2.441,
+          "parts": [
+            {
+              "y0": 0.704,
+              "y1": 2.348,
+              "rise": 0.15,
+              "bars": [
+                6,
+                1
+              ]
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.127
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.12
+        },
+        {
+          "top_m": 6.761,
+          "parts": [
+            {
+              "y0": 4.075,
+              "y1": 6.198,
+              "arch": true,
+              "bars": [
+                2,
+                4
+              ],
+              "balcony": {
+                "depth": 0.45,
+                "rail_m": 0.78
+              }
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.155
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.18
+        },
+        {
+          "top_m": 10.423,
+          "parts": [
+            {
+              "y0": 7.766,
+              "y1": 9.841,
+              "arch": true,
+              "bars": [
+                2,
+                4
+              ],
+              "balcony": {
+                "depth": 0.45,
+                "rail_m": 0.78
+              }
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.155
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.18
+        },
+        {
+          "top_m": 13.71,
+          "parts": [
+            {
+              "y0": 11.55,
+              "y1": 13.71,
+              "bars": [
+                2,
+                3
+              ],
+              "balcony": {
+                "depth": 0.45,
+                "rail_m": 0.78
+              }
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.155
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.2
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "kind": "video",
+      "id": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "use": "calibrated frames t=385-500 s (COLMAP poses), orthophotos and measurements"
+    },
+    {
+      "kind": "reconstruction",
+      "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "use": "georeference, scale check"
+    }
   ]
- },
- "detail": {
-  "materials": {
-   "stone": "ham_stone",
-   "trim": "ham_trim",
-   "roof": "hw_slate",
-   "frame": "hw_frame",
-   "glass": "alh_glass",
-   "recess": "dark_recess",
-   "fascia": "hw_fascia",
-   "iron": "hw_iron"
-  },
-  "tiles_m": {
-   "stone": 16.0,
-   "trim": 4.0,
-   "roof": 4.0,
-   "frame": 1.0,
-   "glass": 1.0,
-   "recess": 1.0,
-   "fascia": 4.0,
-   "iron": 1.0
-  },
-  "plinth": {
-   "top_m": 0.6,
-   "out_m": 0.06
-  },
-  "string_courses": [
-   {
-    "y": 3.45,
-    "h": 0.2
-   },
-   {
-    "y": 7.35,
-    "h": 0.22
-   },
-   {
-    "y": 11.7,
-    "h": 0.32
-   }
-  ],
-  "cornice": {
-   "modillion_spacing_m": 0.7
-  },
-  "quoins": {
-   "from_m": 0.6,
-   "course_m": 0.36,
-   "long_m": 0.62,
-   "short_m": 0.36,
-   "out_m": 0.035
-  },
-  "faces": [
-   {
-    "id": "passage_face",
-    "side": "-v",
-    "at": 0.0,
-    "tol": 1.0,
-    "along": [
-     0,
-     35.85
-    ],
-    "status": "observed (video orthophoto, scale-corrected)",
-    "groups": [
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        33.6,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        22.1,
-        1.23
-       ],
-       [
-        25.4,
-        1.23
-       ],
-       [
-        28.6,
-        1.23
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 0.75,
-        "y1": 2.5,
-        "rise": 0.15,
-        "bars": [
-         6,
-         1
-        ]
-       }
-      ],
-      "surround": 0.12,
-      "teeth": false,
-      "sill": false,
-      "depth": 0.3,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        33.6,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        22.1,
-        1.23
-       ],
-       [
-        25.4,
-        1.23
-       ],
-       [
-        28.6,
-        1.23
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 4.34,
-        "y1": 6.6,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        33.6,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        22.1,
-        1.23
-       ],
-       [
-        25.4,
-        1.23
-       ],
-       [
-        28.6,
-        1.23
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 8.27,
-        "y1": 10.48,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        33.6,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        22.1,
-        1.23
-       ],
-       [
-        25.4,
-        1.23
-       ],
-       [
-        28.6,
-        1.23
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 12.3,
-        "y1": 14.6,
-        "bars": [
-         2,
-         3
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.31,
-        1.84
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 4.34,
-        "y1": 6.6,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.31,
-        1.84
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 8.27,
-        "y1": 10.48,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.31,
-        1.84
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 12.3,
-        "y1": 14.6,
-        "bars": [
-         2,
-         3
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.31,
-        1.96
-       ]
-      ],
-      "kind": "door",
-      "depth": 0.7,
-      "parts": [
-       {
-        "y0": 0.05,
-        "y1": 1.95,
-        "arch": true,
-        "bars": [
-         2,
-         2
-        ]
-       }
-      ],
-      "surround": 0.22,
-      "teeth": true,
-      "bridge": false
-     }
-    ],
-    "pilasters": [
-     [
-      5.16,
-      0.62,
-      "quoin"
-     ],
-     [
-      30.9,
-      0.62,
-      "quoin"
-     ]
-    ]
-   },
-   {
-    "id": "court_face",
-    "side": "-u",
-    "at": 0.0,
-    "tol": 1.0,
-    "along": [
-     0,
-     35.82
-    ],
-    "status": "inferred (style seen at 30-45 m in frames t=425-446 s)",
-    "groups": [
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        23.1,
-        1.23
-       ],
-       [
-        26.1,
-        1.23
-       ],
-       [
-        29.1,
-        1.23
-       ],
-       [
-        33.0,
-        1.47
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 0.75,
-        "y1": 2.5,
-        "rise": 0.15,
-        "bars": [
-         6,
-         1
-        ]
-       }
-      ],
-      "surround": 0.12,
-      "teeth": false,
-      "sill": false,
-      "depth": 0.3,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        23.1,
-        1.23
-       ],
-       [
-        26.1,
-        1.23
-       ],
-       [
-        29.1,
-        1.23
-       ],
-       [
-        33.0,
-        1.47
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 4.34,
-        "y1": 6.6,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        23.1,
-        1.23
-       ],
-       [
-        26.1,
-        1.23
-       ],
-       [
-        29.1,
-        1.23
-       ],
-       [
-        33.0,
-        1.47
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 8.27,
-        "y1": 10.48,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        2.82,
-        1.47
-       ],
-       [
-        6.75,
-        1.23
-       ],
-       [
-        9.7,
-        1.23
-       ],
-       [
-        12.71,
-        1.23
-       ],
-       [
-        23.1,
-        1.23
-       ],
-       [
-        26.1,
-        1.23
-       ],
-       [
-        29.1,
-        1.23
-       ],
-       [
-        33.0,
-        1.47
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 12.3,
-        "y1": 14.6,
-        "bars": [
-         2,
-         3
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.9,
-        1.96
-       ]
-      ],
-      "kind": "door",
-      "depth": 0.7,
-      "parts": [
-       {
-        "y0": 3.4,
-        "y1": 5.5,
-        "arch": true,
-        "bars": [
-         2,
-         2
-        ]
-       }
-      ],
-      "surround": 0.22,
-      "teeth": true,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.9,
-        1.84
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 8.27,
-        "y1": 10.48,
-        "arch": true,
-        "bars": [
-         2,
-         4
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.18,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        17.9,
-        1.84
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 12.3,
-        "y1": 14.6,
-        "bars": [
-         2,
-         3
-        ],
-        "balcony": {
-         "depth": 0.45,
-         "rail_m": 0.78
-        }
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     }
-    ],
-    "pilasters": [
-     [
-      5.16,
-      0.62,
-      "quoin"
-     ],
-     [
-      30.66,
-      0.62,
-      "quoin"
-     ]
-    ]
-   }
-  ],
-  "inferred": {
-   "bay_m": 3.0,
-   "edge_m": 1.6,
-   "min_wall_m": 4.0,
-   "storeys": [
-    {
-     "top_m": 2.6,
-     "parts": [
-      {
-       "y0": 0.75,
-       "y1": 2.5,
-       "rise": 0.15,
-       "bars": [
-        6,
-        1
-       ]
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.2
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.12
-    },
-    {
-     "top_m": 7.2,
-     "parts": [
-      {
-       "y0": 4.34,
-       "y1": 6.6,
-       "arch": true,
-       "bars": [
-        2,
-        4
-       ],
-       "balcony": {
-        "depth": 0.45,
-        "rail_m": 0.78
-       }
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.23
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.18
-    },
-    {
-     "top_m": 11.1,
-     "parts": [
-      {
-       "y0": 8.27,
-       "y1": 10.48,
-       "arch": true,
-       "bars": [
-        2,
-        4
-       ],
-       "balcony": {
-        "depth": 0.45,
-        "rail_m": 0.78
-       }
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.23
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.18
-    },
-    {
-     "top_m": 14.6,
-     "parts": [
-      {
-       "y0": 12.3,
-       "y1": 14.6,
-       "bars": [
-        2,
-        3
-       ],
-       "balcony": {
-        "depth": 0.45,
-        "rail_m": 0.78
-       }
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.23
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.2
-    }
-   ]
-  }
- },
- "sources": [
-  {
-   "kind": "video",
-   "id": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
-   "use": "calibrated frames t=385-500 s (COLMAP poses), orthophotos and measurements"
-  },
-  {
-   "kind": "reconstruction",
-   "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
-   "use": "georeference, scale check"
-  }
- ]
 }

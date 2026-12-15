@@ -1,402 +1,402 @@
 {
- "_doc": "Washburn Hall, standalone architectural model (alternative to the photographic reconstruction). The passage face is measured on the video orthophoto data/architecture/ortho_ext/wash_pass_ext_w02.jpg (vines hide much of it); the court faces were seen at 15-40 m in frames t=446-460 s; style (white dressed stone frame, grey rubble panels, heavy bracketed cornice, mansard with curved-pediment dormers) observed; most window positions inferred. Heights are above the lowest ground on the footprint.",
- "registryId": "BSC-018",
- "runtimeId": "osm-way-162852663",
- "name": "Washburn Hall",
- "frame": {
-  "origin_xz": [
-   189.21,
-   64.31
-  ],
-  "u_dir_xz": [
-   15.44,
-   13.58
-  ],
-  "source": "runtime footprint: west corner along the passage face to the south-east"
- },
- "foundation_extra_m": 0.8,
- "blocks": [
-  {
-   "id": "main",
-   "is_rest": true,
-   "rect_uv": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "eave_m": 18.3,
-   "roof": {
-    "type": "mansard",
-    "lower_h_m": 4.2,
-    "inset_m": 1.4,
-    "overhang_v2": 0.3,
-    "dormers": {
-     "w": 2.0,
-     "h": 2.3,
-     "style": "bonnet",
-     "rise": 0.5,
-     "win_w": 1.0,
-     "sill_above_eave": 0.45,
-     "set_back": 0.45
+  "_doc": "Washburn Hall, standalone architectural model (alternative to the photographic reconstruction). The passage face is measured on the video orthophoto data/architecture/ortho_ext/wash_pass_ext_w02.jpg (vines hide much of it); the court faces were seen at 15-40 m in frames t=446-460 s; style (white dressed stone frame, grey rubble panels, heavy bracketed cornice, mansard with curved-pediment dormers) observed; most window positions inferred. Heights are above the lowest ground on the footprint. v2 (2026-12-14): rebuilt on the official GIS footprint at the photographically validated scale.",
+  "registryId": "BSC-018",
+  "runtimeId": "osm-way-162852663",
+  "name": "Washburn Hall",
+  "frame": {
+    "origin_xz": [
+      191.2,
+      65.6
+    ],
+    "u_dir_xz": [
+      14.2,
+      12.8
+    ],
+    "source": "GIS west corner along the passage face to the south-east (control.MAP['gis'])"
+  },
+  "foundation_extra_m": 0.8,
+  "blocks": [
+    {
+      "id": "main",
+      "is_rest": true,
+      "rect_uv": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "eave_m": 17.184,
+      "roof": {
+        "type": "mansard",
+        "lower_h_m": 3.944,
+        "inset_m": 1.315,
+        "overhang_v2": 0.3,
+        "dormers": {
+          "w": 1.878,
+          "h": 2.16,
+          "style": "bonnet",
+          "rise": 0.5,
+          "win_w": 0.939,
+          "sill_above_eave": 0.423,
+          "set_back": 0.423
+        }
+      },
+      "status": "observed (eave, roof form) / estimated (mansard height)",
+      "source": "cornice at 15.3 reconstruction units above base by the passage = 18.3 m after scale correction; mansard and dormers in frames t=446-460 s"
     }
-   },
-   "status": "observed (eave, roof form) / estimated (mansard height)",
-   "source": "cornice at 15.3 reconstruction units above base by the passage = 18.3 m after scale correction; mansard and dormers in frames t=446-460 s"
-  }
- ],
- "extras": [],
- "standalone": {
-  "asset_id": "arch-BSC-018",
-  "alternative_to": "recon-seg_TMsyf4WBJ9Q_385-500s",
-  "group": "hamlin-washburn",
-  "scale_note": "Facade layouts were measured on orthophotos made from the calibrated video (COLMAP poses mapped through the Atlas georeference). Along the passage the reconstruction is 0.816x the runtime footprints (Hamlin passage face 29.2 m vs 35.85 m; Washburn 16.8 m vs 20.56 m), so measured positions and heights are scaled by 1.226 to the footprint. The footprints, positions and the 9.1 m passage are unchanged. Evidence: data/architecture/hw/scale_check.json",
-  "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style.",
-  "inferred_details": [
-   "window positions on all faces except the passage face's upper floors",
-   "basement windows on the low (SE) side",
-   "uniform eave over the whole T plan (the rear wing may differ)",
-   "court-side exterior stair not modelled",
-   "dormer ornament simplified to a curved crest",
-   "grey panel stone grain and white stone tone estimated"
-  ]
- },
- "detail": {
-  "materials": {
-   "stone": "wash_stone",
-   "trim": "wash_trim",
-   "roof": "hw_slate",
-   "frame": "hw_frame",
-   "glass": "alh_glass",
-   "recess": "dark_recess",
-   "fascia": "hw_fascia",
-   "iron": "hw_iron"
-  },
-  "tiles_m": {
-   "stone": 16.0,
-   "trim": 4.0,
-   "roof": 4.0,
-   "frame": 1.0,
-   "glass": 1.0,
-   "recess": 1.0,
-   "fascia": 4.0,
-   "iron": 1.0
-  },
-  "plinth": {
-   "top_m": 1.0,
-   "out_m": 0.08
-  },
-  "string_courses": [
-   {
-    "y": 4.6,
-    "h": 0.35,
-    "out": 0.1
-   },
-   {
-    "y": 9.4,
-    "h": 0.45,
-    "out": 0.1
-   },
-   {
-    "y": 14.2,
-    "h": 0.5,
-    "out": 0.12
-   }
   ],
-  "cornice": {
-   "modillion_spacing_m": 0.5
-  },
-  "quoins": {
-   "from_m": 0.6,
-   "course_m": 0.4,
-   "long_m": 0.75,
-   "short_m": 0.45,
-   "out_m": 0.04
-  },
-  "faces": [
-   {
-    "id": "passage_face",
-    "side": "+v",
-    "at": 0.0,
-    "tol": 1.0,
-    "along": [
-     0,
-     20.56
-    ],
-    "status": "observed (video orthophoto, scale-corrected; ground floor partly hidden by vines)",
-    "groups": [
-     {
-      "lights": [
-       [
-        6.21,
-        1.15
-       ],
-       [
-        8.61,
-        1.15
-       ],
-       [
-        10.26,
-        1.15
-       ],
-       [
-        11.87,
-        1.15
-       ],
-       [
-        14.19,
-        1.15
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 10.5,
-        "y1": 13.0,
-        "bars": [
-         2,
-         3
-        ]
-       }
-      ],
-      "surround": 0.24,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        6.21,
-        1.15
-       ],
-       [
-        8.61,
-        1.15
-       ],
-       [
-        10.26,
-        1.15
-       ],
-       [
-        11.87,
-        1.15
-       ],
-       [
-        14.19,
-        1.15
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 15.0,
-        "y1": 17.0,
-        "bars": [
-         2,
-         2
-        ]
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        6.21,
-        1.15
-       ],
-       [
-        8.61,
-        1.15
-       ],
-       [
-        14.19,
-        1.15
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 5.6,
-        "y1": 8.0,
-        "rise": 0.2,
-        "bars": [
-         2,
-         3
-        ]
-       }
-      ],
-      "surround": 0.24,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        18.2,
-        1.0
-       ]
-      ],
-      "parts": [
-       {
-        "y0": 5.4,
-        "y1": 7.9,
-        "bars": [
-         6,
-         1
-        ]
-       }
-      ],
-      "surround": 0.2,
-      "teeth": false,
-      "bridge": false
-     },
-     {
-      "lights": [
-       [
-        11.8,
-        1.6
-       ]
-      ],
-      "kind": "door",
-      "depth": 0.6,
-      "parts": [
-       {
-        "y0": 4.5,
-        "y1": 8.0,
-        "bars": [
-         2,
-         2
-        ]
-       }
-      ],
-      "surround": 0.3,
-      "teeth": true,
-      "bridge": false
-     }
-    ],
-    "pilasters": [
-     [
-      5.0,
-      0.75,
-      "plain"
-     ],
-     [
-      15.6,
-      0.75,
-      "plain"
-     ]
+  "extras": [],
+  "standalone": {
+    "asset_id": "arch-BSC-018",
+    "alternative_to": "recon-seg_TMsyf4WBJ9Q_385-500s",
+    "group": "hamlin-washburn",
+    "scale_note": "Facade layouts were measured on orthophotos of the old Atlas georeference. They were first scaled by 1.226 to fill the OSM outline; the GIS-validated registration (data/atlas_refined/alignment) gives 1.151 instead, so all measured lengths and heights are now x0.9390 of the v1 spec (kept in config/architecture/osm_footprint_v1/). Footprint: official GIS polygon (registry policy release_protection_for_official_footprint).",
+    "note": "Standalone architectural Washburn Hall. Storey heights, eave and the passage-face window columns measured from the video; most other openings inferred in the observed style.",
+    "inferred_details": [
+      "window positions on all faces except the passage face's upper floors",
+      "basement windows on the low (SE) side",
+      "uniform eave over the whole T plan (the rear wing may differ)",
+      "court-side exterior stair not modelled",
+      "dormer ornament simplified to a curved crest",
+      "grey panel stone grain and white stone tone estimated"
     ]
-   }
-  ],
-  "inferred": {
-   "bay_m": 2.6,
-   "edge_m": 1.5,
-   "min_wall_m": 3.0,
-   "pilasters": {
-    "spacing_m": 7.8,
-    "w": 0.75,
-    "style": "plain"
-   },
-   "storeys": [
-    {
-     "top_m": 3.6,
-     "parts": [
-      {
-       "y0": 2.0,
-       "y1": 3.6,
-       "rise": 0.15,
-       "bars": [
-        5,
-        1
-       ]
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.0
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.15
-    },
-    {
-     "top_m": 8.2,
-     "parts": [
-      {
-       "y0": 5.6,
-       "y1": 8.0,
-       "rise": 0.2,
-       "bars": [
-        2,
-        3
-       ]
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.15
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.24
-    },
-    {
-     "top_m": 13.0,
-     "parts": [
-      {
-       "y0": 10.5,
-       "y1": 13.0,
-       "bars": [
-        2,
-        3
-       ]
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.15
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.24
-    },
-    {
-     "top_m": 17.0,
-     "parts": [
-      {
-       "y0": 15.0,
-       "y1": 17.0,
-       "bars": [
-        2,
-        2
-       ]
-      }
-     ],
-     "lights": [
-      [
-       0.0,
-       1.15
-      ]
-     ],
-     "teeth": false,
-     "surround": 0.2
-    }
-   ]
-  }
- },
- "sources": [
-  {
-   "kind": "video",
-   "id": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
-   "use": "calibrated frames t=385-500 s (COLMAP poses), orthophotos and measurements"
   },
-  {
-   "kind": "reconstruction",
-   "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
-   "use": "georeference, scale check"
-  }
- ]
+  "detail": {
+    "materials": {
+      "stone": "wash_stone",
+      "trim": "wash_trim",
+      "roof": "hw_slate",
+      "frame": "hw_frame",
+      "glass": "alh_glass",
+      "recess": "dark_recess",
+      "fascia": "hw_fascia",
+      "iron": "hw_iron"
+    },
+    "tiles_m": {
+      "stone": 16.0,
+      "trim": 4.0,
+      "roof": 4.0,
+      "frame": 1.0,
+      "glass": 1.0,
+      "recess": 1.0,
+      "fascia": 4.0,
+      "iron": 1.0
+    },
+    "plinth": {
+      "top_m": 0.939,
+      "out_m": 0.08
+    },
+    "string_courses": [
+      {
+        "y": 4.319,
+        "h": 0.329,
+        "out": 0.094
+      },
+      {
+        "y": 8.827,
+        "h": 0.423,
+        "out": 0.094
+      },
+      {
+        "y": 13.334,
+        "h": 0.47,
+        "out": 0.113
+      }
+    ],
+    "cornice": {
+      "modillion_spacing_m": 0.5
+    },
+    "quoins": {
+      "from_m": 0.6,
+      "course_m": 0.4,
+      "long_m": 0.75,
+      "short_m": 0.45,
+      "out_m": 0.04
+    },
+    "faces": [
+      {
+        "id": "passage_face",
+        "side": "+v",
+        "at": 0.0,
+        "tol": 1.0,
+        "along": [
+          0.0,
+          19.306
+        ],
+        "status": "observed (video orthophoto, scale-corrected; ground floor partly hidden by vines)",
+        "groups": [
+          {
+            "lights": [
+              [
+                5.831,
+                1.08
+              ],
+              [
+                8.085,
+                1.08
+              ],
+              [
+                9.634,
+                1.08
+              ],
+              [
+                11.146,
+                1.08
+              ],
+              [
+                13.325,
+                1.08
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 9.86,
+                "y1": 12.207,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.24,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                5.831,
+                1.08
+              ],
+              [
+                8.085,
+                1.08
+              ],
+              [
+                9.634,
+                1.08
+              ],
+              [
+                11.146,
+                1.08
+              ],
+              [
+                13.325,
+                1.08
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 14.085,
+                "y1": 15.963,
+                "bars": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                5.831,
+                1.08
+              ],
+              [
+                8.085,
+                1.08
+              ],
+              [
+                13.325,
+                1.08
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 5.258,
+                "y1": 7.512,
+                "rise": 0.2,
+                "bars": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "surround": 0.24,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                17.09,
+                0.939
+              ]
+            ],
+            "parts": [
+              {
+                "y0": 5.071,
+                "y1": 7.418,
+                "bars": [
+                  6,
+                  1
+                ]
+              }
+            ],
+            "surround": 0.2,
+            "teeth": false,
+            "bridge": false
+          },
+          {
+            "lights": [
+              [
+                11.08,
+                1.502
+              ]
+            ],
+            "kind": "door",
+            "depth": 0.6,
+            "parts": [
+              {
+                "y0": 4.226,
+                "y1": 7.512,
+                "bars": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "surround": 0.3,
+            "teeth": true,
+            "bridge": false
+          }
+        ],
+        "pilasters": [
+          [
+            4.695,
+            0.704,
+            "plain"
+          ],
+          [
+            14.649,
+            0.704,
+            "plain"
+          ]
+        ]
+      }
+    ],
+    "inferred": {
+      "bay_m": 2.441,
+      "edge_m": 1.409,
+      "min_wall_m": 2.817,
+      "pilasters": {
+        "spacing_m": 7.324,
+        "w": 0.704,
+        "style": "plain"
+      },
+      "storeys": [
+        {
+          "top_m": 3.38,
+          "parts": [
+            {
+              "y0": 1.878,
+              "y1": 3.38,
+              "rise": 0.15,
+              "bars": [
+                5,
+                1
+              ]
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              0.939
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.15
+        },
+        {
+          "top_m": 7.7,
+          "parts": [
+            {
+              "y0": 5.258,
+              "y1": 7.512,
+              "rise": 0.2,
+              "bars": [
+                2,
+                3
+              ]
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.08
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.24
+        },
+        {
+          "top_m": 12.207,
+          "parts": [
+            {
+              "y0": 9.86,
+              "y1": 12.207,
+              "bars": [
+                2,
+                3
+              ]
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.08
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.24
+        },
+        {
+          "top_m": 15.963,
+          "parts": [
+            {
+              "y0": 14.085,
+              "y1": 15.963,
+              "bars": [
+                2,
+                2
+              ]
+            }
+          ],
+          "lights": [
+            [
+              0.0,
+              1.08
+            ]
+          ],
+          "teeth": false,
+          "surround": 0.2
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "kind": "video",
+      "id": "https://www.youtube.com/watch?v=TMsyf4WBJ9Q",
+      "use": "calibrated frames t=385-500 s (COLMAP poses), orthophotos and measurements"
+    },
+    {
+      "kind": "reconstruction",
+      "id": "recon-seg_TMsyf4WBJ9Q_385-500s",
+      "use": "georeference, scale check"
+    }
+  ]
 }
