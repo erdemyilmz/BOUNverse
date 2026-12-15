@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "origin": {
+    "lat": 41.08413696,
+    "lon": 29.05080132,
+    "elevation": 101.118
+  },
+  "zones": [
+    {
+      "id": "nextgen-delit-BSC-018",
+      "validated": false,
+      "experimental": true,
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "bounds": {
+        "min": [
+          190.4004669189453,
+          -23.236154556274414,
+          40.20588684082031
+        ],
+        "max": [
+          228.5090789794922,
+          2.640000104904175,
+          79.22845458984375
+        ]
+      },
+      "replaceAssetIds": [
+        "arch-BSC-018"
+      ],
+      "materialNames": [
+        "stone"
+      ],
+      "levels": [
+        {
+          "distance": 0,
+          "url": "environment/nextgen/architecture/BSC-018-delit-lod0.glb",
+          "sha256": "49488eeb2455cb4a6b3e6152c76942a06eee3b55edda4c2e9b1a9728c60be3c2"
+        },
+        {
+          "distance": 55,
+          "url": "environment/nextgen/architecture/BSC-018-delit-lod1.glb",
+          "sha256": "3ffd84be91886db208187f54f1341af72b3b12fa33805ef1d5d874dc2cc2e296"
+        }
+      ],
+      "releaseDistance": 220
+    },
+    {
+      "id": "nextgen-delit-BSC-021",
+      "validated": false,
+      "experimental": true,
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "bounds": {
+        "min": [
+          167.7770538330078,
+          -23.948505401611328,
+          78.58495330810547
+        ],
+        "max": [
+          215.908203125,
+          1.3910002708435059,
+          126.89278411865234
+        ]
+      },
+      "replaceAssetIds": [
+        "arch-BSC-021"
+      ],
+      "materialNames": [
+        "stone"
+      ],
+      "levels": [
+        {
+          "distance": 0,
+          "url": "environment/nextgen/architecture/BSC-021-delit-lod0.glb",
+          "sha256": "3ad8cd13b6652bf2dc1d145631498aa1dea008480cd1e491e3691c12d2bbfbb3"
+        },
+        {
+          "distance": 55,
+          "url": "environment/nextgen/architecture/BSC-021-delit-lod1.glb",
+          "sha256": "9915c4070ab6c8803a77e603042afc63d054ae482d531b2b8c1503a9c7469597"
+        }
+      ],
+      "releaseDistance": 220
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source": "data\\raw\\dem\\Copernicus_DSM_COG_10_N41_00_E029_00_DEM.tif",
+  "sha256": "ae60579da4bcbc68cd853a22e70f46c2164a7360a4c53d7dc559a7434ad68e0d",
+  "origin": {
+    "lat": 41.08413696,
+    "lon": 29.05080132,
+    "elevation": 101.118
+  },
+  "cellMetres": 60,
+  "localTerrainBounds": [
+    [
+      -595.9772338867188,
+      -538.8016357421875
+    ],
+    [
+      628.0227661132812,
+      717.1983642578125
+    ]
+  ],
+  "radiusMetres": 4200,
+  "collision": false,
+  "attribution": "Produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010-2014 and \u00a9 Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "note": "Distant DSM terrain and sea-level context; no surveyed individual distant buildings or synthetic campus colliders."
+}
