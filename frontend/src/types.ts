@@ -9,6 +9,7 @@ export interface PlayableBoundary {polygon:Vec2[];holes?:Vec2[][];source?:string
 export interface TopographyBinding {origin:Campus['origin'];terrainUrl:string;terrainSha256:string}
 export interface BuildingRepresentation {id:string;splatAssetId:string;assetIds:string[];validated:boolean;hybridValidated?:boolean}
 export interface Campus {
+  photographicRegistry?:import('./photographic-contract').PhotographicRegistry;
   schemaVersion: 1;
   origin: { lat: number; lon: number; elevation: number };
   spawn: { x: number; y: number; z: number };

@@ -21,7 +21,7 @@ export function assetUrl(path: string) {
     throw new Error("Asset URL must be relative to /campus/");
   return `/campus/${path}`;
 }
-export async function fetchCampus(): Promise<Campus> {
+async function fetchCampusData(): Promise<Campus> {
   const response = await fetch("/campus/campus.json", {
     cache: "no-store",
     signal: AbortSignal.timeout(8000),
@@ -37,4 +37,11 @@ export async function fetchCampus(): Promise<Campus> {
     if(!binding||binding.terrainUrl!==campus.terrain.modelUrl||['lat','lon','elevation'].some(k=>Math.abs(binding.origin[k]-campus.origin[k as keyof typeof campus.origin])>1e-7))return campus;
     return parseCampus({...campus,areas:bundle.areas,connections:bundle.connections,structures:bundle.structures,playableBoundary:bundle.playableBoundary,topographyBinding:binding,topographyDeferred:bundle.deferred});
   }catch{return campus;}
+}
+
+/** Optional renderer contract; invalid metadata cannot replace a working campus. */
+export async function fetchCampus():Promise<Campus>{
+ const campus=await fetchCampusData();
+ try{const response=await fetch('/reconstruction-zones.json',{cache:'no-store',signal:AbortSignal.timeout(3000)});if(response.ok){const {validatePhotographicRegistry}=await import('./photographic-contract');const registry=validatePhotographicRegistry(await response.json());if(['lat','lon','elevation'].every(k=>Math.abs(registry.origin[k as keyof typeof registry.origin]-campus.origin[k as keyof typeof campus.origin])<1e-7))campus.photographicRegistry=registry;else console.warn('Photographic registry origin mismatch; retaining architecture.');}}
+ catch(error){console.warn('Optional photographic registry rejected; preserving campus.',error);}return campus;
 }
