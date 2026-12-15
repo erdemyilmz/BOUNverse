@@ -1,0 +1,1275 @@
+{
+  "version": 1,
+  "origin": {
+    "lat": 41.08413696,
+    "lon": 29.05080132,
+    "elevation": 101.118
+  },
+  "transform": {
+    "position": [
+      168,
+      -13,
+      75
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "atlas": "surfaces/colour-atlas.png",
+  "patches": [
+    {
+      "id": "BSC-018-0",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        197.65,
+        60.77
+      ],
+      "b": [
+        207.68,
+        49.21
+      ],
+      "normal": [
+        -0.7547095802227722,
+        -0.656059028990507
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "KM__KM_0117.png",
+        "KM__KM_0182.png",
+        "KM__KM_0176.png",
+        "KM__KM_0055.png",
+        "KM__KM_0175.png",
+        "KM__KM_0056.png",
+        "KM__KM_0173.png",
+        "KM__KM_0171.png",
+        "KM__KM_0169.png",
+        "KM__KM_0057.png",
+        "KM__KM_0065.png",
+        "KM__KM_0124.png",
+        "TMsyf4WBJ9Q_t00457333.png",
+        "TMsyf4WBJ9Q_t00457666.png",
+        "TMsyf4WBJ9Q_t00458000.png",
+        "TMsyf4WBJ9Q_t00458333.png",
+        "TMsyf4WBJ9Q_t00457000.png",
+        "TMsyf4WBJ9Q_t00456666.png",
+        "TMsyf4WBJ9Q_t00458666.png",
+        "TMsyf4WBJ9Q_t00455666.png"
+      ],
+      "colourSupportFraction": 0.23909378051757812,
+      "atlasRect": [
+        0.0,
+        0.0,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-1",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        196.32,
+        70.46
+      ],
+      "b": [
+        191.2,
+        65.63
+      ],
+      "normal": [
+        -0.6858183529273761,
+        0.7277727576572105
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00469000.png",
+        "TMsyf4WBJ9Q_t00468666.png",
+        "TMsyf4WBJ9Q_t00468333.png",
+        "TMsyf4WBJ9Q_t00468000.png",
+        "TMsyf4WBJ9Q_t00467666.png",
+        "TMsyf4WBJ9Q_t00467333.png",
+        "TMsyf4WBJ9Q_t00467000.png",
+        "TMsyf4WBJ9Q_t00466666.png",
+        "TMsyf4WBJ9Q_t00466333.png",
+        "TMsyf4WBJ9Q_t00466000.png",
+        "TMsyf4WBJ9Q_t00465666.png",
+        "TMsyf4WBJ9Q_t00465333.png",
+        "TMsyf4WBJ9Q_t00465000.png",
+        "TMsyf4WBJ9Q_t00463333.png",
+        "TMsyf4WBJ9Q_t00463000.png",
+        "TMsyf4WBJ9Q_t00462666.png",
+        "TMsyf4WBJ9Q_t00462333.png",
+        "TMsyf4WBJ9Q_t00462000.png",
+        "TMsyf4WBJ9Q_t00461666.png",
+        "TMsyf4WBJ9Q_t00461333.png"
+      ],
+      "colourSupportFraction": 0.5808467864990234,
+      "atlasRect": [
+        0.25,
+        0.0,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-2",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        191.2,
+        65.63
+      ],
+      "b": [
+        196.53,
+        59.86
+      ],
+      "normal": [
+        -0.7349145951499602,
+        -0.6781596698680703
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "KM__KM_0117.png",
+        "KM__KM_0185.png",
+        "KM__KM_0184.png",
+        "KM__KM_0183.png",
+        "KM__KM_0182.png",
+        "KM__KM_0055.png",
+        "KM__KM_0056.png",
+        "KM__KM_0176.png",
+        "TMsyf4WBJ9Q_t00459333.png",
+        "TMsyf4WBJ9Q_t00459666.png",
+        "KM__KM_0175.png",
+        "TMsyf4WBJ9Q_t00460000.png",
+        "TMsyf4WBJ9Q_t00459000.png",
+        "TMsyf4WBJ9Q_t00460333.png",
+        "TMsyf4WBJ9Q_t00458666.png",
+        "KM__KM_0173.png",
+        "TMsyf4WBJ9Q_t00458333.png",
+        "TMsyf4WBJ9Q_t00460666.png",
+        "KM__KM_0171.png"
+      ],
+      "colourSupportFraction": 0.5851802825927734,
+      "atlasRect": [
+        0.5,
+        0.0,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-3",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        204.79,
+        46.6
+      ],
+      "b": [
+        209.8,
+        41.01
+      ],
+      "normal": [
+        -0.7454759996828624,
+        -0.6665324702494523
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [],
+      "colourSupportFraction": 0,
+      "atlasRect": [
+        0.75,
+        0.0,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-4",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        207.68,
+        49.21
+      ],
+      "b": [
+        204.79,
+        46.6
+      ],
+      "normal": [
+        -0.6704266189587991,
+        0.7419758409756164
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "KM__KM_0117.png",
+        "TMsyf4WBJ9Q_t00459000.png",
+        "TMsyf4WBJ9Q_t00458666.png",
+        "TMsyf4WBJ9Q_t00458333.png",
+        "TMsyf4WBJ9Q_t00458000.png",
+        "KM__KM_0055.png",
+        "TMsyf4WBJ9Q_t00457666.png",
+        "TMsyf4WBJ9Q_t00457333.png",
+        "KM__KM_0056.png",
+        "TMsyf4WBJ9Q_t00457000.png",
+        "TMsyf4WBJ9Q_t00456666.png",
+        "KM__KM_0176.png",
+        "KM__KM_0175.png",
+        "KM__KM_0173.png",
+        "TMsyf4WBJ9Q_t00455666.png",
+        "KM__KM_0171.png",
+        "KM__KM_0169.png",
+        "TMsyf4WBJ9Q_t00455000.png"
+      ],
+      "colourSupportFraction": 0.1487712860107422,
+      "atlasRect": [
+        0.0,
+        0.125,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-5",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        205.44,
+        78.42
+      ],
+      "b": [
+        200.02,
+        73.72
+      ],
+      "normal": [
+        -0.656059028990507,
+        0.7547095802227721
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00477333.png",
+        "TMsyf4WBJ9Q_t00477000.png",
+        "TMsyf4WBJ9Q_t00476666.png",
+        "TMsyf4WBJ9Q_t00476333.png",
+        "TMsyf4WBJ9Q_t00476000.png",
+        "TMsyf4WBJ9Q_t00475666.png",
+        "TMsyf4WBJ9Q_t00475333.png",
+        "TMsyf4WBJ9Q_t00475000.png",
+        "TMsyf4WBJ9Q_t00474666.png",
+        "TMsyf4WBJ9Q_t00474333.png",
+        "TMsyf4WBJ9Q_t00474000.png",
+        "TMsyf4WBJ9Q_t00473666.png",
+        "TMsyf4WBJ9Q_t00473333.png",
+        "HW__HW_0111.png",
+        "TMsyf4WBJ9Q_t00473000.png",
+        "HW__HW_0113.png",
+        "HW__HW_0109.png",
+        "HW__HW_0114.png",
+        "HW__HW_0110.png",
+        "TMsyf4WBJ9Q_t00471666.png"
+      ],
+      "colourSupportFraction": 0.6108512878417969,
+      "atlasRect": [
+        0.25,
+        0.125,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-6",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        219.84,
+        59.83
+      ],
+      "b": [
+        209.61,
+        71.32
+      ],
+      "normal": [
+        0.7466381822853914,
+        0.6652303546543608
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [],
+      "colourSupportFraction": 0,
+      "atlasRect": [
+        0.5,
+        0.125,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-018-7",
+      "kind": "facade",
+      "assetId": "arch-BSC-018",
+      "a": [
+        210.68,
+        72.43
+      ],
+      "b": [
+        205.44,
+        78.42
+      ],
+      "normal": [
+        0.753563392301638,
+        0.6573752457940956
+      ],
+      "minY": -18.668,
+      "maxY": -0.6679999999999993,
+      "width": 1.6,
+      "photographs": [
+        "HW__HW_0114.png",
+        "HW__HW_0110.png",
+        "HW__HW_0113.png",
+        "HW__HW_0111.png"
+      ],
+      "colourSupportFraction": 0.05379676818847656,
+      "atlasRect": [
+        0.75,
+        0.125,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-0",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        202.08,
+        89.77
+      ],
+      "b": [
+        194.4,
+        82.85
+      ],
+      "normal": [
+        0.6691306063588582,
+        -0.7431448254773942
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00479666.png",
+        "TMsyf4WBJ9Q_t00479000.png",
+        "TMsyf4WBJ9Q_t00478666.png",
+        "TMsyf4WBJ9Q_t00478333.png",
+        "KM__KM_0283.png",
+        "TMsyf4WBJ9Q_t00478000.png",
+        "KM__KM_0282.png",
+        "TMsyf4WBJ9Q_t00477666.png",
+        "KM__KM_0281.png",
+        "KM__KM_0280.png",
+        "TMsyf4WBJ9Q_t00477333.png",
+        "HW__HW_0048.png",
+        "HW__HW_0047.png",
+        "KM__KM_0279.png",
+        "HW__HW_0046.png",
+        "HW__HW_0045.png",
+        "KM__KM_0278.png",
+        "TMsyf4WBJ9Q_t00477000.png",
+        "KM__KM_0277.png",
+        "TMsyf4WBJ9Q_t00476666.png"
+      ],
+      "colourSupportFraction": 0.6519870758056641,
+      "atlasRect": [
+        0.0,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-1",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        211.33,
+        97.96
+      ],
+      "b": [
+        203.56,
+        91.02
+      ],
+      "normal": [
+        0.6665324702494524,
+        -0.7454759996828623
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00489000.png",
+        "HW__HW_0047.png",
+        "HW__HW_0048.png",
+        "TMsyf4WBJ9Q_t00487333.png",
+        "HW__HW_0054.png",
+        "HW__HW_0055.png",
+        "HW__HW_0056.png",
+        "HW__HW_0057.png",
+        "TMsyf4WBJ9Q_t00487000.png",
+        "TMsyf4WBJ9Q_t00486666.png",
+        "TMsyf4WBJ9Q_t00486333.png",
+        "TMsyf4WBJ9Q_t00486000.png",
+        "TMsyf4WBJ9Q_t00485666.png",
+        "TMsyf4WBJ9Q_t00485333.png",
+        "TMsyf4WBJ9Q_t00485000.png",
+        "TMsyf4WBJ9Q_t00484666.png",
+        "TMsyf4WBJ9Q_t00484333.png",
+        "TMsyf4WBJ9Q_t00484000.png",
+        "KM__KM_0293.png",
+        "KM__KM_0294.png"
+      ],
+      "colourSupportFraction": 0.6410636901855469,
+      "atlasRect": [
+        0.25,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-2",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        191.33,
+        79.4
+      ],
+      "b": [
+        188.51,
+        82.69
+      ],
+      "normal": [
+        -0.7592713073348807,
+        -0.650774217265851
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00468666.png",
+        "TMsyf4WBJ9Q_t00468333.png",
+        "TMsyf4WBJ9Q_t00469000.png",
+        "TMsyf4WBJ9Q_t00469333.png",
+        "TMsyf4WBJ9Q_t00468000.png",
+        "TMsyf4WBJ9Q_t00467666.png",
+        "TMsyf4WBJ9Q_t00469666.png",
+        "TMsyf4WBJ9Q_t00467333.png",
+        "TMsyf4WBJ9Q_t00467000.png",
+        "TMsyf4WBJ9Q_t00466666.png",
+        "TMsyf4WBJ9Q_t00466333.png",
+        "TMsyf4WBJ9Q_t00466000.png",
+        "TMsyf4WBJ9Q_t00465666.png",
+        "TMsyf4WBJ9Q_t00470000.png",
+        "TMsyf4WBJ9Q_t00465333.png",
+        "TMsyf4WBJ9Q_t00465000.png",
+        "TMsyf4WBJ9Q_t00470333.png",
+        "TMsyf4WBJ9Q_t00463333.png",
+        "TMsyf4WBJ9Q_t00463000.png",
+        "TMsyf4WBJ9Q_t00462666.png"
+      ],
+      "colourSupportFraction": 0.8415260314941406,
+      "atlasRect": [
+        0.5,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-3",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        188.82,
+        82.97
+      ],
+      "b": [
+        171.86,
+        102.02
+      ],
+      "normal": [
+        -0.7466381822853915,
+        -0.6652303546543608
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00445333.png",
+        "TMsyf4WBJ9Q_t00445000.png",
+        "TMsyf4WBJ9Q_t00444666.png",
+        "TMsyf4WBJ9Q_t00444333.png",
+        "TMsyf4WBJ9Q_t00444000.png",
+        "TMsyf4WBJ9Q_t00443666.png",
+        "TMsyf4WBJ9Q_t00443333.png",
+        "TMsyf4WBJ9Q_t00443000.png",
+        "TMsyf4WBJ9Q_t00442666.png",
+        "TMsyf4WBJ9Q_t00442333.png",
+        "TMsyf4WBJ9Q_t00442000.png",
+        "TMsyf4WBJ9Q_t00441666.png",
+        "TMsyf4WBJ9Q_t00441333.png",
+        "TMsyf4WBJ9Q_t00440666.png",
+        "TMsyf4WBJ9Q_t00439666.png",
+        "TMsyf4WBJ9Q_t00439333.png",
+        "TMsyf4WBJ9Q_t00439000.png",
+        "TMsyf4WBJ9Q_t00438666.png",
+        "TMsyf4WBJ9Q_t00438333.png",
+        "TMsyf4WBJ9Q_t00438000.png"
+      ],
+      "colourSupportFraction": 0.31325340270996094,
+      "atlasRect": [
+        0.75,
+        0.25,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-4",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        194.73,
+        82.45
+      ],
+      "b": [
+        191.33,
+        79.4
+      ],
+      "normal": [
+        0.6691306063588582,
+        -0.7431448254773942
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "KM__KM_0246.png",
+        "KM__KM_0244.png",
+        "TMsyf4WBJ9Q_t00474000.png",
+        "TMsyf4WBJ9Q_t00473666.png",
+        "TMsyf4WBJ9Q_t00473333.png",
+        "TMsyf4WBJ9Q_t00473000.png",
+        "KM__KM_0238.png",
+        "KM__KM_0236.png",
+        "KM__KM_0234.png",
+        "KM__KM_0233.png",
+        "TMsyf4WBJ9Q_t00471666.png",
+        "KM__KM_0231.png",
+        "KM__KM_0229.png",
+        "KM__KM_0227.png",
+        "TMsyf4WBJ9Q_t00471000.png",
+        "TMsyf4WBJ9Q_t00470666.png",
+        "TMsyf4WBJ9Q_t00470333.png",
+        "KM__KM_0202.png",
+        "KM__KM_0200.png",
+        "TMsyf4WBJ9Q_t00470000.png"
+      ],
+      "colourSupportFraction": 0.5149593353271484,
+      "atlasRect": [
+        0.0,
+        0.375,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-5",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        214.91,
+        100.53
+      ],
+      "b": [
+        211.62,
+        97.63
+      ],
+      "normal": [
+        0.6613118653236518,
+        -0.7501110696304596
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00494000.png",
+        "TMsyf4WBJ9Q_t00493666.png",
+        "TMsyf4WBJ9Q_t00493333.png",
+        "TMsyf4WBJ9Q_t00493000.png",
+        "TMsyf4WBJ9Q_t00492666.png",
+        "TMsyf4WBJ9Q_t00492333.png",
+        "TMsyf4WBJ9Q_t00492000.png",
+        "TMsyf4WBJ9Q_t00491666.png",
+        "TMsyf4WBJ9Q_t00491333.png",
+        "TMsyf4WBJ9Q_t00491000.png",
+        "TMsyf4WBJ9Q_t00490666.png",
+        "TMsyf4WBJ9Q_t00490333.png",
+        "TMsyf4WBJ9Q_t00490000.png",
+        "TMsyf4WBJ9Q_t00489666.png",
+        "TMsyf4WBJ9Q_t00489333.png",
+        "TMsyf4WBJ9Q_t00489000.png",
+        "KM__KM_0352.png",
+        "KM__KM_0293.png",
+        "KM__KM_0292.png",
+        "KM__KM_0294.png"
+      ],
+      "colourSupportFraction": 0.5447311401367188,
+      "atlasRect": [
+        0.25,
+        0.375,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "BSC-021-6",
+      "kind": "facade",
+      "assetId": "arch-BSC-021",
+      "a": [
+        171.56,
+        101.77
+      ],
+      "b": [
+        168.58,
+        105.12
+      ],
+      "normal": [
+        -0.7454759996828624,
+        -0.6665324702494523
+      ],
+      "minY": -17.851,
+      "maxY": 0.1490000000000009,
+      "width": 1.6,
+      "photographs": [],
+      "colourSupportFraction": 0.0,
+      "atlasRect": [
+        0.5,
+        0.375,
+        0.25,
+        0.125
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-0",
+      "kind": "ground",
+      "a": [
+        90.48,
+        58.05
+      ],
+      "b": [
+        102.11,
+        54.97
+      ],
+      "normal": [
+        0.2560067884798269,
+        0.9666749837728529
+      ],
+      "minY": -14.6,
+      "maxY": -14.66,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00387666.png",
+        "TMsyf4WBJ9Q_t00387333.png",
+        "TMsyf4WBJ9Q_t00387000.png",
+        "TMsyf4WBJ9Q_t00386666.png",
+        "TMsyf4WBJ9Q_t00386333.png",
+        "TMsyf4WBJ9Q_t00386000.png"
+      ],
+      "colourSupportFraction": 0.21294403076171875,
+      "atlasRect": [
+        0.75,
+        0.375,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-1",
+      "kind": "ground",
+      "a": [
+        102.11,
+        54.97
+      ],
+      "b": [
+        110.48,
+        55.95
+      ],
+      "normal": [
+        -0.11629043558750994,
+        0.993215250885158
+      ],
+      "minY": -14.66,
+      "maxY": -14.58,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00403000.png",
+        "TMsyf4WBJ9Q_t00402666.png",
+        "TMsyf4WBJ9Q_t00402333.png",
+        "TMsyf4WBJ9Q_t00402000.png"
+      ],
+      "colourSupportFraction": 0.11957550048828125,
+      "atlasRect": [
+        0.0,
+        0.5,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-2",
+      "kind": "ground",
+      "a": [
+        110.48,
+        55.95
+      ],
+      "b": [
+        122.27,
+        59.04
+      ],
+      "normal": [
+        -0.2535239165835308,
+        0.9673291186148316
+      ],
+      "minY": -14.58,
+      "maxY": -14.309999999999999,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00411000.png",
+        "TMsyf4WBJ9Q_t00410666.png",
+        "TMsyf4WBJ9Q_t00410333.png",
+        "TMsyf4WBJ9Q_t00410000.png",
+        "TMsyf4WBJ9Q_t00409666.png",
+        "TMsyf4WBJ9Q_t00409333.png"
+      ],
+      "colourSupportFraction": 0.27433013916015625,
+      "atlasRect": [
+        0.25,
+        0.5,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-3",
+      "kind": "ground",
+      "a": [
+        122.27,
+        59.04
+      ],
+      "b": [
+        133.99,
+        62.21
+      ],
+      "normal": [
+        -0.26109572826946587,
+        0.9653129133495715
+      ],
+      "minY": -14.309999999999999,
+      "maxY": -14.02,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00418333.png"
+      ],
+      "colourSupportFraction": 0.17119979858398438,
+      "atlasRect": [
+        0.5,
+        0.5,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-4",
+      "kind": "ground",
+      "a": [
+        133.99,
+        62.21
+      ],
+      "b": [
+        143.72,
+        63.59
+      ],
+      "normal": [
+        -0.14042407007428762,
+        0.9900914505962424
+      ],
+      "minY": -14.02,
+      "maxY": -13.87,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00427666.png",
+        "TMsyf4WBJ9Q_t00427333.png",
+        "TMsyf4WBJ9Q_t00427000.png",
+        "TMsyf4WBJ9Q_t00426666.png",
+        "TMsyf4WBJ9Q_t00426333.png"
+      ],
+      "colourSupportFraction": 0.13976669311523438,
+      "atlasRect": [
+        0.75,
+        0.5,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-5",
+      "kind": "ground",
+      "a": [
+        143.72,
+        63.59
+      ],
+      "b": [
+        152.91,
+        65.26
+      ],
+      "normal": [
+        -0.17879122404021722,
+        0.983887035287182
+      ],
+      "minY": -13.87,
+      "maxY": -13.78,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00434333.png",
+        "TMsyf4WBJ9Q_t00434000.png",
+        "TMsyf4WBJ9Q_t00433666.png",
+        "TMsyf4WBJ9Q_t00433333.png",
+        "TMsyf4WBJ9Q_t00433000.png"
+      ],
+      "colourSupportFraction": 0.23296737670898438,
+      "atlasRect": [
+        0.0,
+        0.625,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-6",
+      "kind": "ground",
+      "a": [
+        152.91,
+        65.26
+      ],
+      "b": [
+        163.24,
+        66.12
+      ],
+      "normal": [
+        -0.08296564095919917,
+        0.9965524082657314
+      ],
+      "minY": -13.78,
+      "maxY": -13.75,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00441333.png",
+        "TMsyf4WBJ9Q_t00440666.png"
+      ],
+      "colourSupportFraction": 0.11810684204101562,
+      "atlasRect": [
+        0.25,
+        0.625,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-7",
+      "kind": "ground",
+      "a": [
+        163.24,
+        66.12
+      ],
+      "b": [
+        174.22,
+        64.61
+      ],
+      "normal": [
+        0.13624047827199637,
+        0.9906757956466977
+      ],
+      "minY": -13.75,
+      "maxY": -13.59,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00449000.png",
+        "TMsyf4WBJ9Q_t00447666.png"
+      ],
+      "colourSupportFraction": 0.20964813232421875,
+      "atlasRect": [
+        0.5,
+        0.625,
+        0.25,
+        0.0625
+      ],
+      "source": "pilot"
+    },
+    {
+      "id": "ground-8",
+      "kind": "ground",
+      "a": [
+        174.22,
+        64.61
+      ],
+      "b": [
+        183.33,
+        66.33
+      ],
+      "normal": [
+        -0.18552577018590943,
+        0.9826393990660689
+      ],
+      "minY": -13.59,
+      "maxY": -13.75,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00455666.png",
+        "TMsyf4WBJ9Q_t00455000.png",
+        "TMsyf4WBJ9Q_t00454666.png",
+        "TMsyf4WBJ9Q_t00454333.png",
+        "KM__KM_0176.png"
+      ],
+      "colourSupportFraction": 0.3180389404296875,
+      "atlasRect": [
+        0.75,
+        0.625,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-9",
+      "kind": "ground",
+      "a": [
+        183.33,
+        66.33
+      ],
+      "b": [
+        188.08,
+        71.03
+      ],
+      "normal": [
+        -0.7033556304069443,
+        0.7108381371134007
+      ],
+      "minY": -13.75,
+      "maxY": -15.5,
+      "width": 1.8,
+      "photographs": [
+        "KM__KM_0188.png",
+        "KM__KM_0187.png",
+        "KM__KM_0186.png",
+        "KM__KM_0185.png",
+        "KM__KM_0184.png",
+        "TMsyf4WBJ9Q_t00458333.png",
+        "TMsyf4WBJ9Q_t00458000.png",
+        "TMsyf4WBJ9Q_t00457666.png",
+        "KM__KM_0183.png",
+        "TMsyf4WBJ9Q_t00457333.png",
+        "KM__KM_0055.png",
+        "KM__KM_0182.png",
+        "KM__KM_0056.png"
+      ],
+      "colourSupportFraction": 0.22592926025390625,
+      "atlasRect": [
+        0.0,
+        0.75,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-10",
+      "kind": "ground",
+      "a": [
+        188.08,
+        71.03
+      ],
+      "b": [
+        195.82,
+        78.34
+      ],
+      "normal": [
+        -0.6866235329637176,
+        0.7270131525498166
+      ],
+      "minY": -15.5,
+      "maxY": -15.92,
+      "width": 1.8,
+      "photographs": [
+        "KM__KM_0238.png",
+        "TMsyf4WBJ9Q_t00470666.png",
+        "KM__KM_0236.png",
+        "KM__KM_0234.png",
+        "KM__KM_0233.png",
+        "TMsyf4WBJ9Q_t00470333.png",
+        "KM__KM_0231.png",
+        "KM__KM_0229.png",
+        "TMsyf4WBJ9Q_t00470000.png",
+        "KM__KM_0227.png",
+        "TMsyf4WBJ9Q_t00469666.png",
+        "TMsyf4WBJ9Q_t00469333.png",
+        "TMsyf4WBJ9Q_t00469000.png",
+        "KM__KM_0202.png",
+        "KM__KM_0188.png",
+        "TMsyf4WBJ9Q_t00462333.png",
+        "TMsyf4WBJ9Q_t00462000.png",
+        "TMsyf4WBJ9Q_t00461666.png",
+        "TMsyf4WBJ9Q_t00461333.png",
+        "KM__KM_0187.png"
+      ],
+      "colourSupportFraction": 0.5306663513183594,
+      "atlasRect": [
+        0.25,
+        0.75,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-11",
+      "kind": "ground",
+      "a": [
+        195.82,
+        78.34
+      ],
+      "b": [
+        200.65,
+        82.45
+      ],
+      "normal": [
+        -0.6480602586978749,
+        0.7615890631413003
+      ],
+      "minY": -15.92,
+      "maxY": -18.0,
+      "width": 1.8,
+      "photographs": [
+        "KM__KM_0317.png",
+        "KM__KM_0313.png",
+        "KM__KM_0329.png",
+        "KM__KM_0318.png",
+        "KM__KM_0326.png",
+        "KM__KM_0297.png",
+        "KM__KM_0307.png",
+        "KM__KM_0321.png",
+        "KM__KM_0281.png",
+        "KM__KM_0280.png",
+        "KM__KM_0279.png",
+        "KM__KM_0278.png",
+        "KM__KM_0277.png",
+        "KM__KM_0271.png",
+        "KM__KM_0269.png"
+      ],
+      "colourSupportFraction": 0.5249137878417969,
+      "atlasRect": [
+        0.5,
+        0.75,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-12",
+      "kind": "ground",
+      "a": [
+        200.65,
+        82.45
+      ],
+      "b": [
+        208.79,
+        89.75
+      ],
+      "normal": [
+        -0.6676499125360761,
+        0.744475381923788
+      ],
+      "minY": -18.0,
+      "maxY": -17.950000000000003,
+      "width": 1.8,
+      "photographs": [
+        "HW__HW_0110.png",
+        "TMsyf4WBJ9Q_t00485333.png",
+        "TMsyf4WBJ9Q_t00485000.png",
+        "TMsyf4WBJ9Q_t00484666.png",
+        "KM__KM_0352.png",
+        "KM__KM_0351.png",
+        "KM__KM_0350.png",
+        "KM__KM_0349.png",
+        "TMsyf4WBJ9Q_t00484333.png",
+        "KM__KM_0348.png",
+        "TMsyf4WBJ9Q_t00481333.png",
+        "TMsyf4WBJ9Q_t00481666.png",
+        "TMsyf4WBJ9Q_t00481000.png",
+        "TMsyf4WBJ9Q_t00480666.png",
+        "TMsyf4WBJ9Q_t00479666.png",
+        "TMsyf4WBJ9Q_t00479000.png",
+        "TMsyf4WBJ9Q_t00478666.png",
+        "TMsyf4WBJ9Q_t00478333.png",
+        "TMsyf4WBJ9Q_t00478000.png",
+        "KM__KM_0329.png"
+      ],
+      "colourSupportFraction": 0.6106719970703125,
+      "atlasRect": [
+        0.75,
+        0.75,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-13",
+      "kind": "ground",
+      "a": [
+        208.79,
+        89.75
+      ],
+      "b": [
+        216.7,
+        96.65
+      ],
+      "normal": [
+        -0.6573572412426794,
+        0.7535790982941432
+      ],
+      "minY": -17.950000000000003,
+      "maxY": -17.87,
+      "width": 1.8,
+      "photographs": [
+        "TMsyf4WBJ9Q_t00492666.png",
+        "TMsyf4WBJ9Q_t00492333.png",
+        "TMsyf4WBJ9Q_t00492000.png",
+        "TMsyf4WBJ9Q_t00491666.png",
+        "TMsyf4WBJ9Q_t00491333.png"
+      ],
+      "colourSupportFraction": 0.1970977783203125,
+      "atlasRect": [
+        0.0,
+        0.875,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    },
+    {
+      "id": "ground-14",
+      "kind": "ground",
+      "a": [
+        216.7,
+        96.65
+      ],
+      "b": [
+        218.69,
+        98.64
+      ],
+      "normal": [
+        -0.707106781186545,
+        0.70710678118655
+      ],
+      "minY": -17.87,
+      "maxY": -17.87,
+      "width": 1.8,
+      "photographs": [
+        "HW__HW_0167.png",
+        "HW__HW_0166.png",
+        "HW__HW_0165.png",
+        "HW__HW_0164.png",
+        "HW__HW_0163.png",
+        "HW__HW_0162.png",
+        "HW__HW_0161.png"
+      ],
+      "colourSupportFraction": 0.21921157836914062,
+      "atlasRect": [
+        0.25,
+        0.875,
+        0.25,
+        0.0625
+      ],
+      "source": "multiview"
+    }
+  ],
+  "sources": [
+    {
+      "id": "pilot",
+      "url": "local_pilot/local_pilot_compact.spz",
+      "sha256": "2bd3e37f13a3f0d78f41d1b3804cc889881b020071cd56963b1ad4e22691bf5d"
+    },
+    {
+      "id": "multiview",
+      "url": "local_multiview/local_multiview_compact.spz",
+      "sha256": "b1aacfb7f68a291d57f1cace655e36abb8944f66a4095e131765944c118c294d"
+    },
+    {
+      "id": "pilot-surfaces",
+      "url": "surfaces/pilot-surfaces.spz",
+      "sha256": "fa8beea041de700e82ce45c748fbc1bbb09bd7b491e6225bdc0f77bb95d7d309",
+      "bytes": 7156717,
+      "splats": 331884
+    },
+    {
+      "id": "multiview-surfaces",
+      "url": "surfaces/multiview-surfaces.spz",
+      "sha256": "b1fdf9af76ea44e0e20ab21d6e93db03aec411cbd62d1170b2fee2f417117be2",
+      "bytes": 17459474,
+      "splats": 793589
+    }
+  ],
+  "validation": "experimental source-supported surface partition; not unrestricted geographic validation",
+  "method": "Calibrated images on existing GIS facade planes and near-walk ground; people/sky/green masks and Gaussian distance/colour agreement. No geometry reconstruction."
+}
