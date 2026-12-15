@@ -1,0 +1,1015 @@
+{
+  "_doc": "Independent checks of the GIS-based registration (2026-12-14).\n\nThe similarity that places the photographic model was fitted to three Hamlin/Washburn corners and four facade lines\n(atlas_refined/control.py). Here it is tested against evidence NOT used in that fit:\n\n  facades   every other building edge (official GIS footprints, cbs.bogazici.edu.tr ykr_yapi, and OSM) that the walk\n            sees: signed distance from the edge to the photographed wall (COLMAP points 1-9 m above the walker ground,\n            within 3 m of the edge, between its ends). 0 = the wall stands on the mapped line.\n  paths     mapped footway centrelines vs the camera walk (lateral offset where the walk follows the path).\n  vertical  camera height above the photographic ground (scale cue independent of any map).\nThe same evidence is evaluated under the OSM-based fit (scale 1.19), so the two candidate registrations can be\ncompared on equal terms.\n",
+  "registrations": {
+    "gis": {
+      "facades_vs_gis": [
+        {
+          "in_fit": false,
+          "building": "BSC-018",
+          "name": "Washburn Hall",
+          "source": "gis",
+          "edge": 18,
+          "a": [
+            204.79,
+            46.6
+          ],
+          "b": [
+            209.8,
+            41.01
+          ],
+          "length_m": 7.5,
+          "camera_distance_m": 32.8,
+          "points": 33,
+          "offset_m": -3.39,
+          "spread_m": 0.18
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-018",
+          "name": "Washburn Hall",
+          "source": "gis",
+          "edge": 29,
+          "a": [
+            205.44,
+            78.42
+          ],
+          "b": [
+            201.82,
+            75.31
+          ],
+          "length_m": 4.8,
+          "camera_distance_m": 6.2,
+          "points": 2436,
+          "offset_m": 0.09,
+          "spread_m": 0.1
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 22,
+          "a": [
+            214.91,
+            100.53
+          ],
+          "b": [
+            211.62,
+            97.62
+          ],
+          "length_m": 4.4,
+          "camera_distance_m": 4.1,
+          "points": 1849,
+          "offset_m": 0.17,
+          "spread_m": 0.1
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 24,
+          "a": [
+            211.33,
+            97.97
+          ],
+          "b": [
+            203.56,
+            91.01
+          ],
+          "length_m": 10.4,
+          "camera_distance_m": 4.5,
+          "points": 4768,
+          "offset_m": 0.13,
+          "spread_m": 0.11
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 28,
+          "a": [
+            202.08,
+            89.77
+          ],
+          "b": [
+            194.4,
+            82.85
+          ],
+          "length_m": 10.3,
+          "camera_distance_m": 4.4,
+          "points": 8575,
+          "offset_m": 0.2,
+          "spread_m": 0.11
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 30,
+          "a": [
+            194.73,
+            82.45
+          ],
+          "b": [
+            191.33,
+            79.4
+          ],
+          "length_m": 4.6,
+          "camera_distance_m": 3.8,
+          "points": 3325,
+          "offset_m": 0.12,
+          "spread_m": 0.1
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 0,
+          "a": [
+            150.22,
+            14.76
+          ],
+          "b": [
+            174.1,
+            35.9
+          ],
+          "length_m": 31.9,
+          "camera_distance_m": 40.5,
+          "points": 32,
+          "offset_m": 3.02,
+          "spread_m": 0.24
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 2,
+          "a": [
+            172.7,
+            37.51
+          ],
+          "b": [
+            182.74,
+            46.08
+          ],
+          "length_m": 13.2,
+          "camera_distance_m": 22.8,
+          "points": 69,
+          "offset_m": 1.48,
+          "spread_m": 0.36
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 4,
+          "a": [
+            184.32,
+            44.63
+          ],
+          "b": [
+            191.49,
+            51.19
+          ],
+          "length_m": 9.7,
+          "camera_distance_m": 18.4,
+          "points": 97,
+          "offset_m": 1.38,
+          "spread_m": 0.39
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 5,
+          "a": [
+            191.49,
+            51.19
+          ],
+          "b": [
+            201.89,
+            38.92
+          ],
+          "length_m": 16.1,
+          "camera_distance_m": 25.1,
+          "points": 55,
+          "offset_m": -1.2,
+          "spread_m": 0.23
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-057",
+          "name": "Albert Long Hall",
+          "source": "gis",
+          "edge": 3,
+          "a": [
+            152.02,
+            111.63
+          ],
+          "b": [
+            157.43,
+            105.17
+          ],
+          "length_m": 8.4,
+          "camera_distance_m": 42.4,
+          "points": 36,
+          "offset_m": 1.1,
+          "spread_m": 0.3
+        }
+      ],
+      "facades_vs_osm": [
+        {
+          "in_fit": true,
+          "building": "osm-way-162852663",
+          "name": "Washburn Hall",
+          "source": "osm",
+          "edge": 0,
+          "a": [
+            189.21,
+            64.31
+          ],
+          "b": [
+            204.65,
+            77.89
+          ],
+          "length_m": 20.6,
+          "camera_distance_m": 5.9,
+          "points": 2600,
+          "offset_m": 1.54,
+          "spread_m": 0.09
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852663",
+          "name": "Washburn Hall",
+          "source": "osm",
+          "edge": 11,
+          "a": [
+            196.49,
+            56.11
+          ],
+          "b": [
+            189.21,
+            64.31
+          ],
+          "length_m": 11.0,
+          "camera_distance_m": 11.0,
+          "points": 347,
+          "offset_m": -2.49,
+          "spread_m": 0.29
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 0,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "length_m": 29.4,
+          "camera_distance_m": 43.0,
+          "points": 20,
+          "offset_m": 3.71,
+          "spread_m": 0.21
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 2,
+          "a": [
+            171.58,
+            35.09
+          ],
+          "b": [
+            182.97,
+            45.34
+          ],
+          "length_m": 15.3,
+          "camera_distance_m": 24.3,
+          "points": 60,
+          "offset_m": 2.28,
+          "spread_m": 0.37
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 4,
+          "a": [
+            185.44,
+            42.62
+          ],
+          "b": [
+            191.06,
+            47.68
+          ],
+          "length_m": 7.6,
+          "camera_distance_m": 21.1,
+          "points": 37,
+          "offset_m": -0.62,
+          "spread_m": 0.38
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 5,
+          "a": [
+            191.06,
+            47.68
+          ],
+          "b": [
+            201.55,
+            36.12
+          ],
+          "length_m": 15.6,
+          "camera_distance_m": 27.5,
+          "points": 9,
+          "offset_m": 0.16,
+          "spread_m": 0.13
+        },
+        {
+          "in_fit": true,
+          "building": "osm-way-162852679",
+          "name": "Hamlin Hall",
+          "source": "osm",
+          "edge": 1,
+          "a": [
+            189.78,
+            77.04
+          ],
+          "b": [
+            216.88,
+            100.46
+          ],
+          "length_m": 35.8,
+          "camera_distance_m": 2.6,
+          "points": 21854,
+          "offset_m": -1.33,
+          "spread_m": 0.2
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-350966143",
+          "name": "Dodge Hall",
+          "source": "osm",
+          "edge": 1,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "length_m": 29.4,
+          "camera_distance_m": 43.0,
+          "points": 20,
+          "offset_m": 3.71,
+          "spread_m": 0.21
+        }
+      ],
+      "summary_independent_vs_gis": {
+        "edges": 6,
+        "median_m": 1.24,
+        "mean_m": 0.4,
+        "rms_m": 2.14,
+        "abs_p90_m": 3.21
+      },
+      "summary_independent_vs_osm": {
+        "edges": 6,
+        "median_m": 1.22,
+        "mean_m": 1.12,
+        "rms_m": 2.56,
+        "abs_p90_m": 3.71
+      },
+      "summary_fit_edges_vs_gis": {
+        "edges": 5,
+        "rms_m": 0.15
+      },
+      "summary_fit_edges_vs_osm": {
+        "edges": 2,
+        "rms_m": 1.44
+      },
+      "paths": [
+        {
+          "path": "osm-way-162767832",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 48,
+          "lateral_offset_median_m": -0.59,
+          "abs_p90_m": 1.28
+        },
+        {
+          "path": "osm-way-162852652",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 25,
+          "lateral_offset_median_m": 1.35,
+          "abs_p90_m": 1.65
+        },
+        {
+          "path": "osm-way-162852654",
+          "type": "steps",
+          "width_m": 2.5,
+          "cameras": 31,
+          "lateral_offset_median_m": 0.68,
+          "abs_p90_m": 0.98
+        },
+        {
+          "path": "osm-way-162852667",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 75,
+          "lateral_offset_median_m": 1.57,
+          "abs_p90_m": 2.3
+        },
+        {
+          "path": "osm-way-162852684",
+          "type": "steps",
+          "width_m": 2.5,
+          "cameras": 61,
+          "lateral_offset_median_m": 1.0,
+          "abs_p90_m": 1.52
+        },
+        {
+          "path": "osm-way-162767827",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 20,
+          "lateral_offset_median_m": -0.12,
+          "abs_p90_m": 1.93
+        },
+        {
+          "path": "osm-way-167447111",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 21,
+          "lateral_offset_median_m": 0.71,
+          "abs_p90_m": 2.03
+        },
+        {
+          "path": "osm-way-708771294",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 100,
+          "lateral_offset_median_m": 0.97,
+          "abs_p90_m": 2.07
+        }
+      ],
+      "camera_y_span_m": 4.62
+    },
+    "osm": {
+      "facades_vs_gis": [
+        {
+          "in_fit": false,
+          "building": "BSC-018",
+          "name": "Washburn Hall",
+          "source": "gis",
+          "edge": 16,
+          "a": [
+            197.65,
+            60.77
+          ],
+          "b": [
+            207.68,
+            49.21
+          ],
+          "length_m": 15.3,
+          "camera_distance_m": 21.5,
+          "points": 127,
+          "offset_m": 0.11,
+          "spread_m": 0.3
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-018",
+          "name": "Washburn Hall",
+          "source": "gis",
+          "edge": 18,
+          "a": [
+            204.79,
+            46.6
+          ],
+          "b": [
+            209.8,
+            41.01
+          ],
+          "length_m": 7.5,
+          "camera_distance_m": 32.7,
+          "points": 31,
+          "offset_m": -1.68,
+          "spread_m": 0.27
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-018",
+          "name": "Washburn Hall",
+          "source": "gis",
+          "edge": 29,
+          "a": [
+            205.44,
+            78.42
+          ],
+          "b": [
+            201.82,
+            75.31
+          ],
+          "length_m": 4.8,
+          "camera_distance_m": 6.3,
+          "points": 2217,
+          "offset_m": 0.04,
+          "spread_m": 0.12
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 21,
+          "a": [
+            211.89,
+            103.88
+          ],
+          "b": [
+            214.91,
+            100.53
+          ],
+          "length_m": 4.5,
+          "camera_distance_m": 5.6,
+          "points": 64,
+          "offset_m": -2.27,
+          "spread_m": 0.2
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 22,
+          "a": [
+            214.91,
+            100.53
+          ],
+          "b": [
+            211.62,
+            97.62
+          ],
+          "length_m": 4.4,
+          "camera_distance_m": 3.5,
+          "points": 1282,
+          "offset_m": -0.52,
+          "spread_m": 0.12
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 24,
+          "a": [
+            211.33,
+            97.97
+          ],
+          "b": [
+            203.56,
+            91.01
+          ],
+          "length_m": 10.4,
+          "camera_distance_m": 4.1,
+          "points": 4110,
+          "offset_m": -0.44,
+          "spread_m": 0.13
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 28,
+          "a": [
+            202.08,
+            89.77
+          ],
+          "b": [
+            194.4,
+            82.85
+          ],
+          "length_m": 10.3,
+          "camera_distance_m": 4.1,
+          "points": 9226,
+          "offset_m": -0.16,
+          "spread_m": 0.14
+        },
+        {
+          "in_fit": true,
+          "building": "BSC-021",
+          "name": "Hamlin Hall",
+          "source": "gis",
+          "edge": 30,
+          "a": [
+            194.73,
+            82.45
+          ],
+          "b": [
+            191.33,
+            79.4
+          ],
+          "length_m": 4.6,
+          "camera_distance_m": 3.8,
+          "points": 2139,
+          "offset_m": -0.06,
+          "spread_m": 0.14
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 0,
+          "a": [
+            150.22,
+            14.76
+          ],
+          "b": [
+            174.1,
+            35.9
+          ],
+          "length_m": 31.9,
+          "camera_distance_m": 38.0,
+          "points": 18,
+          "offset_m": 1.23,
+          "spread_m": 0.29
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 2,
+          "a": [
+            172.7,
+            37.51
+          ],
+          "b": [
+            182.74,
+            46.08
+          ],
+          "length_m": 13.2,
+          "camera_distance_m": 20.8,
+          "points": 70,
+          "offset_m": 1.24,
+          "spread_m": 0.39
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 4,
+          "a": [
+            184.32,
+            44.63
+          ],
+          "b": [
+            191.49,
+            51.19
+          ],
+          "length_m": 9.7,
+          "camera_distance_m": 17.3,
+          "points": 107,
+          "offset_m": 3.54,
+          "spread_m": 0.31
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-041",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "gis",
+          "edge": 5,
+          "a": [
+            191.49,
+            51.19
+          ],
+          "b": [
+            201.89,
+            38.92
+          ],
+          "length_m": 16.1,
+          "camera_distance_m": 24.5,
+          "points": 57,
+          "offset_m": -3.44,
+          "spread_m": 0.26
+        },
+        {
+          "in_fit": false,
+          "building": "BSC-057",
+          "name": "Albert Long Hall",
+          "source": "gis",
+          "edge": 3,
+          "a": [
+            152.02,
+            111.63
+          ],
+          "b": [
+            157.43,
+            105.17
+          ],
+          "length_m": 8.4,
+          "camera_distance_m": 44.6,
+          "points": 9,
+          "offset_m": 3.66,
+          "spread_m": 0.18
+        }
+      ],
+      "facades_vs_osm": [
+        {
+          "in_fit": true,
+          "building": "osm-way-162852663",
+          "name": "Washburn Hall",
+          "source": "osm",
+          "edge": 0,
+          "a": [
+            189.21,
+            64.31
+          ],
+          "b": [
+            204.65,
+            77.89
+          ],
+          "length_m": 20.6,
+          "camera_distance_m": 6.1,
+          "points": 2472,
+          "offset_m": 1.39,
+          "spread_m": 0.1
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852663",
+          "name": "Washburn Hall",
+          "source": "osm",
+          "edge": 7,
+          "a": [
+            210.52,
+            39.17
+          ],
+          "b": [
+            205.54,
+            44.78
+          ],
+          "length_m": 7.5,
+          "camera_distance_m": 34.5,
+          "points": 31,
+          "offset_m": -2.44,
+          "spread_m": 0.2
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852663",
+          "name": "Washburn Hall",
+          "source": "osm",
+          "edge": 11,
+          "a": [
+            196.49,
+            56.11
+          ],
+          "b": [
+            189.21,
+            64.31
+          ],
+          "length_m": 11.0,
+          "camera_distance_m": 11.1,
+          "points": 286,
+          "offset_m": -0.23,
+          "spread_m": 0.24
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 0,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "length_m": 29.4,
+          "camera_distance_m": 40.5,
+          "points": 14,
+          "offset_m": 3.78,
+          "spread_m": 0.2
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 2,
+          "a": [
+            171.58,
+            35.09
+          ],
+          "b": [
+            182.97,
+            45.34
+          ],
+          "length_m": 15.3,
+          "camera_distance_m": 22.4,
+          "points": 76,
+          "offset_m": 1.39,
+          "spread_m": 0.41
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 4,
+          "a": [
+            185.44,
+            42.62
+          ],
+          "b": [
+            191.06,
+            47.68
+          ],
+          "length_m": 7.6,
+          "camera_distance_m": 20.0,
+          "points": 90,
+          "offset_m": 2.67,
+          "spread_m": 0.38
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-162852671",
+          "name": "Henrietta Washburn Hall (Student Activities Building)",
+          "source": "osm",
+          "edge": 5,
+          "a": [
+            191.06,
+            47.68
+          ],
+          "b": [
+            201.55,
+            36.12
+          ],
+          "length_m": 15.6,
+          "camera_distance_m": 26.8,
+          "points": 34,
+          "offset_m": -0.9,
+          "spread_m": 0.11
+        },
+        {
+          "in_fit": true,
+          "building": "osm-way-162852679",
+          "name": "Hamlin Hall",
+          "source": "osm",
+          "edge": 1,
+          "a": [
+            189.78,
+            77.04
+          ],
+          "b": [
+            216.88,
+            100.46
+          ],
+          "length_m": 35.8,
+          "camera_distance_m": 2.3,
+          "points": 20076,
+          "offset_m": -1.73,
+          "spread_m": 0.25
+        },
+        {
+          "in_fit": false,
+          "building": "osm-way-350966143",
+          "name": "Dodge Hall",
+          "source": "osm",
+          "edge": 1,
+          "a": [
+            152.11,
+            12.78
+          ],
+          "b": [
+            173.83,
+            32.6
+          ],
+          "length_m": 29.4,
+          "camera_distance_m": 40.5,
+          "points": 14,
+          "offset_m": 3.78,
+          "spread_m": 0.2
+        }
+      ],
+      "summary_independent_vs_gis": {
+        "edges": 8,
+        "median_m": 0.67,
+        "mean_m": 0.3,
+        "rms_m": 2.47,
+        "abs_p90_m": 3.58
+      },
+      "summary_independent_vs_osm": {
+        "edges": 7,
+        "median_m": 1.39,
+        "mean_m": 1.15,
+        "rms_m": 2.52,
+        "abs_p90_m": 3.78
+      },
+      "summary_fit_edges_vs_gis": {
+        "edges": 5,
+        "rms_m": 0.31
+      },
+      "summary_fit_edges_vs_osm": {
+        "edges": 2,
+        "rms_m": 1.57
+      },
+      "paths": [
+        {
+          "path": "osm-way-162767832",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 44,
+          "lateral_offset_median_m": -1.11,
+          "abs_p90_m": 1.62
+        },
+        {
+          "path": "osm-way-162852652",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 21,
+          "lateral_offset_median_m": 1.61,
+          "abs_p90_m": 1.71
+        },
+        {
+          "path": "osm-way-162852654",
+          "type": "steps",
+          "width_m": 2.5,
+          "cameras": 30,
+          "lateral_offset_median_m": 0.41,
+          "abs_p90_m": 0.73
+        },
+        {
+          "path": "osm-way-162852667",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 70,
+          "lateral_offset_median_m": -0.24,
+          "abs_p90_m": 1.84
+        },
+        {
+          "path": "osm-way-162852684",
+          "type": "steps",
+          "width_m": 2.5,
+          "cameras": 54,
+          "lateral_offset_median_m": 1.28,
+          "abs_p90_m": 1.61
+        },
+        {
+          "path": "osm-way-162852676",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 18,
+          "lateral_offset_median_m": -0.45,
+          "abs_p90_m": 1.76
+        },
+        {
+          "path": "osm-way-167447111",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 36,
+          "lateral_offset_median_m": 0.52,
+          "abs_p90_m": 2.08
+        },
+        {
+          "path": "osm-way-708771294",
+          "type": "footway",
+          "width_m": 2.2,
+          "cameras": 86,
+          "lateral_offset_median_m": -0.64,
+          "abs_p90_m": 2.28
+        }
+      ],
+      "camera_y_span_m": 4.77
+    }
+  }
+}

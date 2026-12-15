@@ -1,0 +1,205 @@
+{
+  "gis": {
+    "source": "gis",
+    "scale_relative_to_old_georef": 1.151232872933218,
+    "rotation_deg": 3.1722626824861266,
+    "translation": [
+      -27.824891402157903,
+      -27.57513731784752
+    ],
+    "R": [
+      [
+        0.9984676707937332,
+        -0.055338145792368225
+      ],
+      [
+        0.055338145792368294,
+        0.9984676707937331
+      ]
+    ],
+    "reconstruction_corners_old_local": {
+      "W_corner": [
+        194.405,
+        70.273
+      ],
+      "N_corner_hamlin": [
+        195.232,
+        82.223
+      ],
+      "S_corner": [
+        207.363,
+        80.736
+      ]
+    },
+    "map_corners": {
+      "W_corner": [
+        191.2,
+        65.6
+      ],
+      "N_corner_hamlin": [
+        191.3,
+        79.4
+      ],
+      "S_corner": [
+        205.4,
+        78.4
+      ]
+    },
+    "corner_residuals_m": {
+      "W_corner": 0.04103541144321517,
+      "N_corner_hamlin": 0.05591806400243365,
+      "S_corner": 0.04021783882542591
+    },
+    "corner_rms_m": 0.04628970164043746,
+    "leave_one_out": {
+      "W_corner": {
+        "scale": 1.156584439952651,
+        "residual_m": 0.15665029806690295
+      },
+      "N_corner_hamlin": {
+        "scale": 1.147908333836203,
+        "residual_m": 0.11495765364125574
+      },
+      "S_corner": {
+        "scale": 1.152124167716598,
+        "residual_m": 0.15983478032673545
+      }
+    },
+    "faces": {
+      "W_SW": {
+        "points": 3143,
+        "line_rms_reconstruction_m": 0.126,
+        "offset_to_map_line_median_m": 0.03,
+        "angle_to_map_deg": 0.06
+      },
+      "W_NW": {
+        "points": 631,
+        "line_rms_reconstruction_m": 0.158,
+        "offset_to_map_line_median_m": -0.128,
+        "angle_to_map_deg": 1.38
+      },
+      "H_NE": {
+        "points": 5079,
+        "line_rms_reconstruction_m": 0.159,
+        "offset_to_map_line_median_m": 0.066,
+        "angle_to_map_deg": 0.36
+      },
+      "H_NW": {
+        "points": 3422,
+        "line_rms_reconstruction_m": 0.149,
+        "offset_to_map_line_median_m": -0.634,
+        "angle_to_map_deg": 8.52
+      }
+    },
+    "passage_gap": {
+      "reconstruction_old_m": 8.777389601927718,
+      "map_m": 10.221097943485342,
+      "implied_scale": 1.1644803759469162
+    }
+  },
+  "osm": {
+    "source": "osm",
+    "scale_relative_to_old_georef": 1.1900317904073858,
+    "rotation_deg": 4.230358597054485,
+    "translation": [
+      -34.78657970638449,
+      -36.64690192258084
+    ],
+    "R": [
+      [
+        0.9972755314225892,
+        -0.0737666213527028
+      ],
+      [
+        0.0737666213527029,
+        0.9972755314225891
+      ]
+    ],
+    "reconstruction_corners_old_local": {
+      "W_corner": [
+        194.412,
+        70.271
+      ],
+      "N_corner_hamlin": [
+        195.258,
+        82.177
+      ],
+      "S_corner": [
+        207.343,
+        80.729
+      ]
+    },
+    "map_corners": {
+      "W_corner": [
+        189.2,
+        64.3
+      ],
+      "N_corner_hamlin": [
+        189.8,
+        77.0
+      ],
+      "S_corner": [
+        204.7,
+        77.9
+      ]
+    },
+    "corner_residuals_m": {
+      "W_corner": 0.7483609054915094,
+      "N_corner_hamlin": 1.0225618277344122,
+      "S_corner": 0.7338722144448203
+    },
+    "corner_rms_m": 0.8454279317879512,
+    "leave_one_out": {
+      "W_corner": {
+        "scale": 1.2264141379848457,
+        "residual_m": 2.865255450688598
+      },
+      "N_corner_hamlin": {
+        "scale": 1.2398904460719926,
+        "residual_m": 2.0969344888343686
+      },
+      "S_corner": {
+        "scale": 1.0652181674035233,
+        "residual_m": 2.921823610890883
+      }
+    },
+    "faces": {
+      "W_SW": {
+        "points": 3144,
+        "line_rms_reconstruction_m": 0.129,
+        "offset_to_map_line_median_m": -0.411,
+        "angle_to_map_deg": 1.93
+      },
+      "W_NW": {
+        "points": 631,
+        "line_rms_reconstruction_m": 0.163,
+        "offset_to_map_line_median_m": -0.728,
+        "angle_to_map_deg": 13.68
+      },
+      "H_NE": {
+        "points": 5082,
+        "line_rms_reconstruction_m": 0.152,
+        "offset_to_map_line_median_m": 1.437,
+        "angle_to_map_deg": 2.65
+      },
+      "H_NW": {
+        "points": 3412,
+        "line_rms_reconstruction_m": 0.153,
+        "offset_to_map_line_median_m": -1.175,
+        "angle_to_map_deg": 7.22
+      }
+    },
+    "passage_gap": {
+      "reconstruction_old_m": 8.721622298369294,
+      "map_m": 9.201828892515005,
+      "implied_scale": 1.055059320126199
+    }
+  },
+  "independent_scale_cues": {
+    "camera_height_old_units_m": 1.0368044309327615,
+    "camera_height_if_gis_scale_m": 1.1936033436926132,
+    "quad_footway_icp_scale_relative_to_old": 1.1790222691285148,
+    "note": "handheld/chest action camera; 1.2-1.6 m is plausible, which favours a scale near 1.1-1.4x the old georef"
+  },
+  "old_georef_scale": 0.856524110862381
+}

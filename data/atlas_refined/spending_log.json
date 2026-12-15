@@ -1,0 +1,107 @@
+{
+  "iteration": "refined Atlas pilot 2026-12-14",
+  "authorised_usd": "about 10-20; ask Erdem before exceeding 20",
+  "hard_cap_usd": 20.0,
+  "price_sources": "Spending log and budget guard for the refined Atlas pilot (iteration authorised 2026-12-14: ~$10-20).\n\nEvery submitted Atlas request is appended to data/atlas_refined/spending_log.json before waiting on it.\nKnown prices (docs.atlas.worldlabs.ai/posed-images-to-splats, read 2026-12-14): refined posedImages2Splats\n5,000 credits ($5), draft 500 credits ($0.50), failed runs free, 1,000 credits per USD (Billing page).\nimages2PosedRGBD, atlasGenerate and splats2Mesh have no public price (the rate card is only shown in the\nsigned-in Atlas settings), so they are logged as unknown and counted with a conservative placeholder.\n",
+  "entries": [
+    {
+      "at": "2026-12-14T08:12:28+00:00",
+      "task": "images2PosedRGBD",
+      "operationId": "f08f89e2ba674baba081587df3d4bdf2",
+      "purpose": "cameras + dense depth for training frames TMsyf4WBJ9Q_t00385000.jpg..TMsyf4WBJ9Q_t00430333.jpg",
+      "frames": 48,
+      "usd_known": null,
+      "usd_placeholder": 0.5,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:17:46+00:00"
+    },
+    {
+      "at": "2026-12-14T08:14:48+00:00",
+      "task": "images2PosedRGBD",
+      "operationId": "76ea056d373646049ac32df9c26ffcb7",
+      "purpose": "cameras + dense depth for training frames TMsyf4WBJ9Q_t00430666.jpg..TMsyf4WBJ9Q_t00465333.jpg",
+      "frames": 48,
+      "usd_known": null,
+      "usd_placeholder": 0.5,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:20:04+00:00"
+    },
+    {
+      "at": "2026-12-14T08:17:25+00:00",
+      "task": "images2PosedRGBD",
+      "operationId": "8f82010404de4671af73c6a960fedc5b",
+      "purpose": "cameras + dense depth for training frames TMsyf4WBJ9Q_t00466333.jpg..TMsyf4WBJ9Q_t00500000.jpg",
+      "frames": 48,
+      "usd_known": null,
+      "usd_placeholder": 0.5,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:22:26+00:00"
+    },
+    {
+      "at": "2026-12-14T08:35:34+00:00",
+      "task": "posedImages2Splats:draft",
+      "operationId": "f11ece5e691f4597a24b9c06b22f66b4",
+      "purpose": "draft check of camera/depth/mask conventions (observed frames only, 32 evenly spaced)",
+      "frames": 32,
+      "usd_known": 0.5,
+      "usd_placeholder": null,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:36:19+00:00"
+    },
+    {
+      "at": "2026-12-14T08:53:30+00:00",
+      "task": "posedImages2Splats:refined",
+      "operationId": "f15f89d3a95e4f31885b1129bb809a98",
+      "purpose": "refined candidate C1: 144 observed frames only (sky masks, ROI, COLMAP cameras, aligned Atlas depth)",
+      "frames": 144,
+      "usd_known": 5.0,
+      "usd_placeholder": null,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T09:17:39+00:00"
+    },
+    {
+      "at": "2026-12-14T08:53:50+00:00",
+      "task": "atlasGenerate",
+      "operationId": "5a47d4e94135452684e4062f8e10d055",
+      "purpose": "INFERRED reverse/side views for passage_court (16 targets, 11 observed context frames)",
+      "frames": 16,
+      "usd_known": null,
+      "usd_placeholder": 1.0,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:54:37+00:00"
+    },
+    {
+      "at": "2026-12-14T08:54:01+00:00",
+      "task": "atlasGenerate",
+      "operationId": "a9af8e5633444cf5b3cf15e0f7e0edf4",
+      "purpose": "INFERRED reverse/side views for guney_meydan (16 targets, 11 observed context frames)",
+      "frames": 16,
+      "usd_known": null,
+      "usd_placeholder": 1.0,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T08:55:38+00:00"
+    },
+    {
+      "at": "2026-12-14T09:30:57+00:00",
+      "task": "posedImages2Splats:refined",
+      "operationId": "aadcfba6b80c4022b263cbca19f7293a",
+      "purpose": "refined candidate C2: 144 observed frames, v2 masks (sun, glare, depthless pale sky excluded) after C1 diverged in the sunlit passage",
+      "frames": 144,
+      "usd_known": 5.0,
+      "usd_placeholder": null,
+      "status": "succeeded",
+      "finished_at": "2026-12-14T09:52:05+00:00"
+    },
+    {
+      "at": "2026-12-14T10:08:00+00:00",
+      "task": "posedImages2Splats:refined",
+      "operationId": null,
+      "purpose": "diagnostic C3 (passage chunk with Atlas own cameras): NOT SUBMITTED, Atlas answered 402 CREDITS_UNAVAILABLE; nothing charged",
+      "frames": 48,
+      "usd_known": 0.0,
+      "usd_placeholder": null,
+      "status": "refused_402_credits_unavailable"
+    }
+  ],
+  "note_after_402": "The Atlas account ran out of available credits (or hit its spend limit) after C2. Known charges: $10.50; three images2PosedRGBD and two atlasGenerate calls are unpriced (logged at $3.50 placeholder). The real total is on the Atlas billing page."
+}

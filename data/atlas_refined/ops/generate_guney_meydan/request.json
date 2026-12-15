@@ -1,0 +1,800 @@
+{
+  "contextFrames": [
+    {
+      "imageAsset": {
+        "assetId": "asset_23124dddb8524024b7dd2b4b3f4c09e0"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -77.51887285150589,
+            -0.40616499150381813,
+            -16.954278266148535
+          ],
+          "quaternion": [
+            0.13276839899251958,
+            -0.43709927171017804,
+            0.026141336362669253,
+            0.8891756909815792
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_5e5756c7a2cb4cd089dfab6e72a3f452"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_af0bed1125b04f44bdec155c54d7642b"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_b934bc40d1704f2bb81bdf6120e68594"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -71.87441374924103,
+            -0.47618096391698117,
+            -21.003395150676127
+          ],
+          "quaternion": [
+            0.13946040827659978,
+            -0.5136933524881576,
+            0.023299726585275304,
+            0.8462429065427095
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_a0e7384fb6034a23ae259d2a89c74fa8"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_66af56607e124d62adefb4941223bda4"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_b36ee32af5c34cb5a30408eb0acddb55"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -65.83554431622065,
+            -0.48595270663912515,
+            -20.009344999817046
+          ],
+          "quaternion": [
+            -0.035291576878421806,
+            0.9738408490554296,
+            -0.1751612220542029,
+            -0.1403818065167737
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_d4e4e098247e4ad8aa7cc4060cd14f54"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_a6b42142ff7847e39cc82cfdc9eb5e31"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_14222dbdfd1a48dabf58ce60ad34b1f0"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -57.5188158609904,
+            -0.3915906492769281,
+            -19.04770534337071
+          ],
+          "quaternion": [
+            0.12503809965928023,
+            -0.6419270627042448,
+            0.0396503000768934,
+            0.7554620926991035
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_cc80249bac3c4c0e9e53c950bc296ac7"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_df761dc1664b43e19873d08bcea29c67"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_d851cb27f786421ca5be5813a6d352a3"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -51.64284963614196,
+            -0.19830909175822242,
+            -18.441008449530997
+          ],
+          "quaternion": [
+            -0.11063671000960973,
+            0.7878269276618168,
+            -0.09154091318637851,
+            -0.5989227927389271
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_9133bfede6e04380895ee6134c52b1ae"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_b0187d7aa06049dea9eb3f6e6b3b6d02"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_6df36bd91e8f4eebbda610f4e95516c0"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -44.40993669407828,
+            -0.06840404594692018,
+            -15.575945884896086
+          ],
+          "quaternion": [
+            -0.1279013817390718,
+            0.7460518701293565,
+            -0.05010560635205599,
+            -0.6515652475675933
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_192c8f65f9e94874a3d08e5fe90bd6f4"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_beaecfe29bd642d1bf9f0dcf6bb5fa47"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_70981405a42c4f21aba5eb2656deab7f"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -34.94090695807378,
+            0.17629489556027877,
+            -12.999767368826895
+          ],
+          "quaternion": [
+            -0.11588979953584125,
+            0.7429402167841905,
+            -0.06331335469366775,
+            -0.6562018041468922
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_614a3b4044ce4f8eb896d719caf40a81"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_ca76b638f13c4bfea8be528d5511eeac"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_596cc0f3361745658b7248cc1a61e1c3"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -28.44468125667217,
+            0.23020961014733032,
+            -11.957234075238958
+          ],
+          "quaternion": [
+            -0.11542845876901463,
+            0.7288906300496678,
+            -0.0668094659901009,
+            -0.6715141216580078
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_3ba2e139282e45c8af8c3b878af0b0c1"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_7e3c2a195d024790952fed8932a529af"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_fbda9289e1a44157bbefde4636231d35"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -21.939354665195083,
+            0.3126564325583061,
+            -10.99517314056537
+          ],
+          "quaternion": [
+            -0.12493333966094483,
+            0.7319378652569305,
+            -0.0748729138129795,
+            -0.6656220164789056
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_677d8e963485493d90d3f850f193b806"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_1865e645152f41b58ee126a11cb37a8d"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_78ffad7be44a489eb97f6321814a439c"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -16.89879622631821,
+            0.3977905416619123,
+            -10.11735977542395
+          ],
+          "quaternion": [
+            -0.11275041997312879,
+            0.7520929550991386,
+            -0.10145791085171764,
+            -0.6413655915402174
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_fb1a22f35c2b4b90a1d38e0505bb36fd"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_f983a5f6e6bc4e5f957bdb252e32096d"
+        }
+      }
+    },
+    {
+      "imageAsset": {
+        "assetId": "asset_9bc4f001ac504ef586275684b56319d1"
+      },
+      "camera": {
+        "extrinsics": {
+          "coordinateSystem": "rub",
+          "position": [
+            -9.076761520186778,
+            0.40089523897312773,
+            -8.80516155329643
+          ],
+          "quaternion": [
+            -0.11932439039507893,
+            0.7048607790048607,
+            -0.06760306699462248,
+            -0.6959617786993941
+          ]
+        },
+        "intrinsics": {
+          "fx": 604.79878323384,
+          "fy": 574.8228533557597,
+          "cx": 640.0,
+          "cy": 360.0,
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "depth": {
+        "depthAsset": {
+          "assetId": "asset_5c024e6d6d894be0be7ed4fcb0aced2d"
+        },
+        "confidenceAsset": {
+          "assetId": "asset_94fe65a6418a4267b646ff950af9ce79"
+        }
+      }
+    }
+  ],
+  "targetCameras": [
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -77.51887285150589,
+          -0.40616499150381813,
+          -16.954278266148535
+        ],
+        "quaternion": [
+          0.02614133636266926,
+          0.8891756909815792,
+          -0.13276839899251958,
+          0.4370992717101781
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -74.21120371057141,
+          -0.4538064171329488,
+          -19.441475322320898
+        ],
+        "quaternion": [
+          0.012366305296305329,
+          0.8865519553943415,
+          -0.13910155690203363,
+          0.4410481399430435
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -66.00676125369625,
+          -0.48982686099116535,
+          -20.198681899663413
+        ],
+        "quaternion": [
+          -0.16524642153261504,
+          0.5078768163486939,
+          -0.06173646863563404,
+          -0.8431745774313772
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -65.83554431622065,
+          -0.48595270663912515,
+          -20.009344999817046
+        ],
+        "quaternion": [
+          -0.1751612220542029,
+          -0.14038180651677365,
+          0.03529157687842179,
+          -0.9738408490554296
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -62.75357683985615,
+          -0.4698707130049833,
+          -19.328090193513475
+        ],
+        "quaternion": [
+          -0.035230807569112566,
+          0.9877976973855439,
+          -0.13716326549109117,
+          0.06481309927527011
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -55.6819636192553,
+          -0.2955138661503476,
+          -19.163333535118582
+        ],
+        "quaternion": [
+          0.052795405090892956,
+          0.7367369079992742,
+          -0.11023517325237138,
+          0.6650410364563808
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -51.64284963614196,
+          -0.19830909175822242,
+          -18.441008449530997
+        ],
+        "quaternion": [
+          -0.14296116836606193,
+          0.1335753947981539,
+          0.013502767425867326,
+          -0.9805801311039148
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -45.726841317649445,
+          -0.11935203133217342,
+          -15.961569199148443
+        ],
+        "quaternion": [
+          -0.06845193011179465,
+          -0.6242777729836768,
+          0.11618133728747253,
+          -0.7694761154763711
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -39.54370947101967,
+          0.08628911658097493,
+          -14.098966018554904
+        ],
+        "quaternion": [
+          -0.049270708672679416,
+          0.9879921730524541,
+          -0.12734421980361757,
+          0.0723001586207781
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -34.94090695807378,
+          0.17629489556027877,
+          -12.999767368826895
+        ],
+        "quaternion": [
+          -0.06331335469366776,
+          -0.6562018041468922,
+          0.11588979953584125,
+          -0.7429402167841905
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -31.27053687154219,
+          0.18609646057759832,
+          -12.36696017476612
+        ],
+        "quaternion": [
+          -0.07267849840865845,
+          -0.6669989474948684,
+          0.12180910814068406,
+          -0.731432007150201
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -27.06444602881632,
+          0.2873317891278262,
+          -11.805529738431261
+        ],
+        "quaternion": [
+          -0.12545466226096652,
+          0.033032771974587316,
+          0.03984351824015693,
+          -0.9907484331286667
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -21.939354665195083,
+          0.3126564325583061,
+          -10.99517314056537
+        ],
+        "quaternion": [
+          -0.07487291381297953,
+          -0.6656220164789057,
+          0.12493333966094484,
+          -0.7319378652569306
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -18.71120977422558,
+          0.3400161442001277,
+          -10.509209506549112
+        ],
+        "quaternion": [
+          -0.016059889447752704,
+          0.9883288553584665,
+          -0.1377468635647669,
+          0.06303931467599566
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -13.286876372179734,
+          0.43586335627781025,
+          -9.367620127613392
+        ],
+        "quaternion": [
+          -0.09085032361615661,
+          -0.6489511830187784,
+          0.10528921577760145,
+          -0.7480125412038927
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "extrinsics": {
+        "coordinateSystem": "rub",
+        "position": [
+          -9.076761520186778,
+          0.40089523897312773,
+          -8.80516155329643
+        ],
+        "quaternion": [
+          -0.0676030669946225,
+          -0.6959617786993941,
+          0.11932439039507893,
+          -0.7048607790048607
+        ]
+      },
+      "intrinsics": {
+        "fx": 604.79878323384,
+        "fy": 574.8228533557597,
+        "cx": 640.0,
+        "cy": 360.0,
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "prompt": "Outdoor university campus on a clear early-spring morning. A paved pedestrian passage runs between two nineteenth-century three-storey buildings of grey rusticated stone with slate mansard roofs, dormers, arched windows and iron railings. Before it lies a large lawn square with cobblestone and concrete paths, bare deciduous trees, cedars, umbrella pines, trimmed shrubs, benches and green bins. Past the passage is a fenced basketball court and cafe tables, with the Bosphorus in the distance.",
+  "enhancePrompt": false,
+  "returnDepth": true
+}

@@ -1,0 +1,26 @@
+{
+  "face": "W_NW",
+  "label": "Washburn north-west face",
+  "texel_m": 0.04,
+  "size_px": [
+    818,
+    425
+  ],
+  "plane_campus_local": {
+    "bottom_left": [
+      189.955,
+      -16.509,
+      66.851
+    ],
+    "bottom_right": [
+      212.613,
+      -16.509,
+      43.213
+    ],
+    "height_m": 17.0,
+    "note": "image row 0 = top (bottom + height); column 0 = bottom_left end"
+  },
+  "frames_used": 83,
+  "coverage": 0.6725988781820796,
+  "evidence": "observed photographs (weighted median of up to 6 frontal, unoccluded views)"
+}
