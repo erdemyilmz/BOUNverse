@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "candidate.json": {
+      "sha256": "6d248590e7ae1e52c44cc677712a5c0609c198e0462a4351af68454c397aefc6",
+      "bytes": 3121
+    },
+    "transform.json": {
+      "sha256": "27601aab40489931eb86a801e736a83fed1704dcbdf659f3b861452d21bb3c35",
+      "bytes": 6793
+    },
+    "viewing_regions.json": {
+      "sha256": "6898f6be6e8c7fe61cf657aa92a31921e87253158ade4a941427091d4d821c96",
+      "bytes": 25665
+    },
+    "bounds.json": {
+      "sha256": "d23d3ccf077a980917c307b959a828395f611cda9202243154fe24722cbaa0e1",
+      "bytes": 1088
+    },
+    "ground_field.json": {
+      "sha256": "2241c22d4f5bf060f3dcf85b035f2f66552a576b2c13d603171e0b9a2f7b8a00",
+      "bytes": 649540
+    },
+    "physics_refs.json": {
+      "sha256": "387a9d826d7350e01ab41a6b933c95689cea5a2df32e8eb36541e402951ae318",
+      "bytes": 2243
+    }
+  },
+  "variants": {
+    "hybrid": {
+      "sha256": "12d48644083ab2be6575b20b1856e10253912653b0f990e114c293b3315054a8",
+      "bytes": 23263908,
+      "header": [
+        1347635022,
+        2,
+        1402924,
+        0,
+        12,
+        64,
+        0
+      ]
+    },
+    "hybrid_conformed": {
+      "sha256": "6c64fd843b8646648cbe4187c1882db73041461e68d2864714ec0f956cb465a4",
+      "bytes": 23281402,
+      "header": [
+        1347635022,
+        2,
+        1402924,
+        0,
+        12,
+        64,
+        0
+      ]
+    }
+  },
+  "terrain": {
+    "url": "models/terrain/terrain.glb",
+    "sha256": "1e8a1a7d2d8e260ea3ff0dde2d73e377549ca9fe14cffa3b831c80d9b9c46a2a",
+    "publishedPhysicsSha256": "1e8a1a7d2d8e260ea3ff0dde2d73e377549ca9fe14cffa3b831c80d9b9c46a2a",
+    "matchesPublished": true
+  }
+}

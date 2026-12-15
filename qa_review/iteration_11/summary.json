@@ -1,0 +1,15 @@
+{
+  "collidersIdenticalAcrossModes": true,
+  "stairTrialsPassed": 6,
+  "stairTrials": 6,
+  "recordedCourtPass": true,
+  "recordedWalkPasses": [
+    true,
+    true
+  ],
+  "finalUILoadMs": 3160,
+  "sourceHashesIdentical": true,
+  "fullColliderGeometryHash": "6fa2e0f04942801e00d814b4acec892e59f02c8748f2840a2f4745dad9150bc9",
+  "serializedColliderBytes": 34716031,
+  "regressions": "Final code: build, 42 unit tests, browser/streaming, campus, native splats, selector/pitch checks and complete collider geometry proof passed"
+}

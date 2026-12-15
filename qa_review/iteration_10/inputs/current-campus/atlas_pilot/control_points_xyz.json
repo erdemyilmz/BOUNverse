@@ -1,0 +1,761 @@
+{
+  "_doc": "XYZ control points (campus local metres, x east, y up, z south). visual = photographic evidence (calibrated COLMAP model of TMsyf4WBJ9Q 385-500 s in the GIS registration); map = official GIS / OSM; physical = terrain, colliders and in-game physics probes after the 2026-12-14 correction.",
+  "registration": {
+    "plan_scale_relative_to_old_georef": 1.151232872933218,
+    "rotation_deg": 3.1722626824861266,
+    "translation_xz": [
+      -27.824891402157903,
+      -27.57513731784752
+    ],
+    "ty_m": 1.6086,
+    "corner_rms_m": 0.04628970164043746,
+    "W_to_campus_offset": [
+      168.0,
+      -13.0,
+      75.0
+    ]
+  },
+  "camera_height_m": {
+    "median": 1.237,
+    "p10_p90": [
+      1.136,
+      1.368
+    ]
+  },
+  "points": [
+    {
+      "id": "corner-W_corner",
+      "kind": "building corner (used in fit)",
+      "map_xyz": [
+        191.2,
+        -15.376,
+        65.6
+      ],
+      "map_source": "official GIS footprint corner (cbs.bogazici.edu.tr ykr_yapi); y = corrected terrain at the corner",
+      "visual_xz": [
+        191.161,
+        65.586
+      ],
+      "visual_source": "intersection of RANSAC wall lines fitted to COLMAP points (photographed facades)",
+      "residual_plan_m": 0.041,
+      "leave_one_out_m": 0.157
+    },
+    {
+      "id": "corner-N_corner_hamlin",
+      "kind": "building corner (used in fit)",
+      "map_xyz": [
+        191.3,
+        -15.602,
+        79.4
+      ],
+      "map_source": "official GIS footprint corner (cbs.bogazici.edu.tr ykr_yapi); y = corrected terrain at the corner",
+      "visual_xz": [
+        191.35,
+        79.375
+      ],
+      "visual_source": "intersection of RANSAC wall lines fitted to COLMAP points (photographed facades)",
+      "residual_plan_m": 0.056,
+      "leave_one_out_m": 0.115
+    },
+    {
+      "id": "corner-S_corner",
+      "kind": "building corner (used in fit)",
+      "map_xyz": [
+        205.4,
+        -18.115,
+        78.4
+      ],
+      "map_source": "official GIS footprint corner (cbs.bogazici.edu.tr ykr_yapi); y = corrected terrain at the corner",
+      "visual_xz": [
+        205.389,
+        78.439
+      ],
+      "visual_source": "intersection of RANSAC wall lines fitted to COLMAP points (photographed facades)",
+      "residual_plan_m": 0.04,
+      "leave_one_out_m": 0.16
+    },
+    {
+      "id": "facade-BSC-021-e17",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        213.265,
+        -14.802,
+        99.08
+      ],
+      "edge_xz": [
+        [
+          214.91,
+          100.53
+        ],
+        [
+          211.62,
+          97.63
+        ]
+      ],
+      "points": 1848,
+      "camera_distance_m": 4.1,
+      "visual_minus_physical_m": 0.17,
+      "visual_spread_m": 0.1,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-021 (GIS footprint extruded)"
+    },
+    {
+      "id": "facade-BSC-021-e19",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        207.445,
+        -14.812,
+        94.49
+      ],
+      "edge_xz": [
+        [
+          211.33,
+          97.96
+        ],
+        [
+          203.56,
+          91.02
+        ]
+      ],
+      "points": 4768,
+      "camera_distance_m": 4.5,
+      "visual_minus_physical_m": 0.13,
+      "visual_spread_m": 0.11,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-021 (GIS footprint extruded)"
+    },
+    {
+      "id": "facade-BSC-021-e23",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        198.24,
+        -14.772,
+        86.31
+      ],
+      "edge_xz": [
+        [
+          202.08,
+          89.77
+        ],
+        [
+          194.4,
+          82.85
+        ]
+      ],
+      "points": 8577,
+      "camera_distance_m": 4.4,
+      "visual_minus_physical_m": 0.2,
+      "visual_spread_m": 0.11,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-021 (GIS footprint extruded)"
+    },
+    {
+      "id": "facade-BSC-021-e25",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        193.03,
+        -12.969,
+        80.925
+      ],
+      "edge_xz": [
+        [
+          194.73,
+          82.45
+        ],
+        [
+          191.33,
+          79.4
+        ]
+      ],
+      "points": 3326,
+      "camera_distance_m": 3.8,
+      "visual_minus_physical_m": 0.12,
+      "visual_spread_m": 0.1,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-021 (GIS footprint extruded)"
+    },
+    {
+      "id": "facade-BSC-018-e0",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        202.73,
+        -13.981,
+        76.07
+      ],
+      "edge_xz": [
+        [
+          205.44,
+          78.42
+        ],
+        [
+          200.02,
+          73.72
+        ]
+      ],
+      "points": 2974,
+      "camera_distance_m": 6.3,
+      "visual_minus_physical_m": 0.1,
+      "visual_spread_m": 0.11,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-018 (GIS footprint extruded)"
+    },
+    {
+      "id": "facade-BSC-018-e9",
+      "kind": "facade (wall face)",
+      "map_xyz": [
+        193.76,
+        -12.546,
+        68.045
+      ],
+      "edge_xz": [
+        [
+          196.32,
+          70.46
+        ],
+        [
+          191.2,
+          65.63
+        ]
+      ],
+      "points": 1353,
+      "camera_distance_m": 5.9,
+      "visual_minus_physical_m": -0.11,
+      "visual_spread_m": 0.16,
+      "sign": "positive = photographed wall outside the collider face",
+      "physical": "collider arch-BSC-018 (GIS footprint extruded)"
+    },
+    {
+      "id": "independent-BSC-041-e0",
+      "kind": "facade, independent check (not in fit)",
+      "name": "Henrietta Washburn Hall (Student Activities Building)",
+      "map_xyz": [
+        162.16,
+        -12.592,
+        25.33
+      ],
+      "points": 32,
+      "camera_distance_m": 40.5,
+      "visual_minus_map_m": 3.02,
+      "visual_spread_m": 0.24,
+      "reliability": "low: sparse points at 18-45 m"
+    },
+    {
+      "id": "independent-BSC-041-e2",
+      "kind": "facade, independent check (not in fit)",
+      "name": "Henrietta Washburn Hall (Student Activities Building)",
+      "map_xyz": [
+        177.72,
+        -10.949,
+        41.795
+      ],
+      "points": 69,
+      "camera_distance_m": 22.8,
+      "visual_minus_map_m": 1.48,
+      "visual_spread_m": 0.36,
+      "reliability": "low: sparse points at 18-45 m"
+    },
+    {
+      "id": "independent-BSC-041-e4",
+      "kind": "facade, independent check (not in fit)",
+      "name": "Henrietta Washburn Hall (Student Activities Building)",
+      "map_xyz": [
+        187.905,
+        -11.074,
+        47.91
+      ],
+      "points": 97,
+      "camera_distance_m": 18.4,
+      "visual_minus_map_m": 1.38,
+      "visual_spread_m": 0.39,
+      "reliability": "low: sparse points at 18-45 m"
+    },
+    {
+      "id": "independent-BSC-041-e5",
+      "kind": "facade, independent check (not in fit)",
+      "name": "Henrietta Washburn Hall (Student Activities Building)",
+      "map_xyz": [
+        196.69,
+        -11.916,
+        45.055
+      ],
+      "points": 55,
+      "camera_distance_m": 25.1,
+      "visual_minus_map_m": -1.2,
+      "visual_spread_m": 0.23,
+      "reliability": "low: sparse points at 18-45 m"
+    },
+    {
+      "id": "independent-BSC-057-e3",
+      "kind": "facade, independent check (not in fit)",
+      "name": "Albert Long Hall",
+      "map_xyz": [
+        154.725,
+        -10.581,
+        108.4
+      ],
+      "points": 36,
+      "camera_distance_m": 42.4,
+      "visual_minus_map_m": 1.1,
+      "visual_spread_m": 0.3,
+      "reliability": "low: sparse points at 18-45 m"
+    },
+    {
+      "id": "ground-t385",
+      "kind": "walker ground",
+      "walk_time_s": [
+        385.0,
+        390.0
+      ],
+      "visual_xyz": [
+        96.5,
+        -14.9,
+        55.5
+      ],
+      "samples": 7,
+      "terrain_before_minus_visual_m": -2.58,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.0,
+      "ingame_probes": 2
+    },
+    {
+      "id": "ground-t390",
+      "kind": "walker ground",
+      "walk_time_s": [
+        390.0,
+        395.0
+      ],
+      "visual_xyz": [
+        98.5,
+        -14.96,
+        53.5
+      ],
+      "samples": 27,
+      "terrain_before_minus_visual_m": -2.46,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.03,
+      "ingame_probes": 7
+    },
+    {
+      "id": "ground-t395",
+      "kind": "walker ground",
+      "walk_time_s": [
+        395.0,
+        400.0
+      ],
+      "visual_xyz": [
+        101.5,
+        -14.96,
+        54.0
+      ],
+      "samples": 12,
+      "terrain_before_minus_visual_m": -2.72,
+      "terrain_after_minus_visual_m": 0.02,
+      "ingame_floor_minus_visual_m": 0.01,
+      "ingame_probes": 3
+    },
+    {
+      "id": "ground-t400",
+      "kind": "walker ground",
+      "walk_time_s": [
+        400.0,
+        405.0
+      ],
+      "visual_xyz": [
+        104.5,
+        -14.86,
+        55.5
+      ],
+      "samples": 21,
+      "terrain_before_minus_visual_m": -3.16,
+      "terrain_after_minus_visual_m": -0.0,
+      "ingame_floor_minus_visual_m": -0.01,
+      "ingame_probes": 4
+    },
+    {
+      "id": "ground-t405",
+      "kind": "walker ground",
+      "walk_time_s": [
+        405.0,
+        410.0
+      ],
+      "visual_xyz": [
+        109.5,
+        -14.71,
+        55.5
+      ],
+      "samples": 29,
+      "terrain_before_minus_visual_m": -3.54,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.05,
+      "ingame_probes": 7
+    },
+    {
+      "id": "ground-t410",
+      "kind": "walker ground",
+      "walk_time_s": [
+        410.0,
+        415.0
+      ],
+      "visual_xyz": [
+        116.5,
+        -14.47,
+        56.5
+      ],
+      "samples": 41,
+      "terrain_before_minus_visual_m": -3.93,
+      "terrain_after_minus_visual_m": -0.0,
+      "ingame_floor_minus_visual_m": 0.04,
+      "ingame_probes": 9
+    },
+    {
+      "id": "ground-t415",
+      "kind": "walker ground",
+      "walk_time_s": [
+        415.0,
+        420.0
+      ],
+      "visual_xyz": [
+        122.5,
+        -14.31,
+        59.5
+      ],
+      "samples": 31,
+      "terrain_before_minus_visual_m": -4.18,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.02,
+      "ingame_probes": 8
+    },
+    {
+      "id": "ground-t420",
+      "kind": "walker ground",
+      "walk_time_s": [
+        420.0,
+        425.0
+      ],
+      "visual_xyz": [
+        128.5,
+        -14.15,
+        61.5
+      ],
+      "samples": 36,
+      "terrain_before_minus_visual_m": -4.36,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.05,
+      "ingame_probes": 8
+    },
+    {
+      "id": "ground-t425",
+      "kind": "walker ground",
+      "walk_time_s": [
+        425.0,
+        430.0
+      ],
+      "visual_xyz": [
+        136.5,
+        -13.97,
+        62.5
+      ],
+      "samples": 47,
+      "terrain_before_minus_visual_m": -4.2,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.04,
+      "ingame_probes": 10
+    },
+    {
+      "id": "ground-t430",
+      "kind": "walker ground",
+      "walk_time_s": [
+        430.0,
+        435.0
+      ],
+      "visual_xyz": [
+        143.5,
+        -13.91,
+        63.5
+      ],
+      "samples": 53,
+      "terrain_before_minus_visual_m": -3.73,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.04,
+      "ingame_probes": 13
+    },
+    {
+      "id": "ground-t435",
+      "kind": "walker ground",
+      "walk_time_s": [
+        435.0,
+        440.0
+      ],
+      "visual_xyz": [
+        150.5,
+        -13.88,
+        63.5
+      ],
+      "samples": 45,
+      "terrain_before_minus_visual_m": -2.9,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.04,
+      "ingame_probes": 10
+    },
+    {
+      "id": "ground-t440",
+      "kind": "walker ground",
+      "walk_time_s": [
+        440.0,
+        445.0
+      ],
+      "visual_xyz": [
+        156.5,
+        -13.78,
+        66.5
+      ],
+      "samples": 37,
+      "terrain_before_minus_visual_m": -0.24,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.0,
+      "ingame_probes": 10
+    },
+    {
+      "id": "ground-t445",
+      "kind": "walker ground",
+      "walk_time_s": [
+        445.0,
+        450.0
+      ],
+      "visual_xyz": [
+        164.5,
+        -13.78,
+        66.5
+      ],
+      "samples": 51,
+      "terrain_before_minus_visual_m": 0.3,
+      "terrain_after_minus_visual_m": 0.0,
+      "ingame_floor_minus_visual_m": 0.01,
+      "ingame_probes": 11
+    },
+    {
+      "id": "ground-t450",
+      "kind": "walker ground",
+      "walk_time_s": [
+        450.0,
+        455.0
+      ],
+      "visual_xyz": [
+        171.5,
+        -13.68,
+        65.0
+      ],
+      "samples": 54,
+      "terrain_before_minus_visual_m": 0.17,
+      "terrain_after_minus_visual_m": -0.0,
+      "ingame_floor_minus_visual_m": 0.02,
+      "ingame_probes": 12
+    },
+    {
+      "id": "ground-t455",
+      "kind": "walker ground",
+      "walk_time_s": [
+        455.0,
+        460.0
+      ],
+      "visual_xyz": [
+        177.5,
+        -13.65,
+        65.5
+      ],
+      "samples": 35,
+      "terrain_before_minus_visual_m": 0.14,
+      "terrain_after_minus_visual_m": -0.01,
+      "ingame_floor_minus_visual_m": 0.03,
+      "ingame_probes": 8
+    },
+    {
+      "id": "ground-t460",
+      "kind": "walker ground",
+      "walk_time_s": [
+        460.0,
+        465.0
+      ],
+      "visual_xyz": [
+        181.5,
+        -13.55,
+        67.5
+      ],
+      "samples": 5,
+      "terrain_before_minus_visual_m": 0.07,
+      "terrain_after_minus_visual_m": -0.04,
+      "ingame_floor_minus_visual_m": -0.04,
+      "ingame_probes": 1
+    },
+    {
+      "id": "ground-t470",
+      "kind": "walker ground",
+      "walk_time_s": [
+        470.0,
+        475.0
+      ],
+      "visual_xyz": [
+        191.5,
+        -15.45,
+        73.5
+      ],
+      "samples": 37,
+      "terrain_before_minus_visual_m": 0.71,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.01,
+      "ingame_probes": 9
+    },
+    {
+      "id": "ground-t475",
+      "kind": "walker ground",
+      "walk_time_s": [
+        475.0,
+        480.0
+      ],
+      "visual_xyz": [
+        196.5,
+        -15.82,
+        77.5
+      ],
+      "samples": 11,
+      "terrain_before_minus_visual_m": 0.92,
+      "terrain_after_minus_visual_m": -0.01,
+      "ingame_floor_minus_visual_m": 0.02,
+      "ingame_probes": 3
+    },
+    {
+      "id": "ground-t485",
+      "kind": "walker ground",
+      "walk_time_s": [
+        485.0,
+        490.0
+      ],
+      "visual_xyz": [
+        205.5,
+        -17.98,
+        87.5
+      ],
+      "samples": 29,
+      "terrain_before_minus_visual_m": 0.98,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.02,
+      "ingame_probes": 5
+    },
+    {
+      "id": "ground-t490",
+      "kind": "walker ground",
+      "walk_time_s": [
+        490.0,
+        495.0
+      ],
+      "visual_xyz": [
+        210.5,
+        -17.98,
+        91.5
+      ],
+      "samples": 38,
+      "terrain_before_minus_visual_m": 0.99,
+      "terrain_after_minus_visual_m": -0.0,
+      "ingame_floor_minus_visual_m": 0.07,
+      "ingame_probes": 9
+    },
+    {
+      "id": "ground-t495",
+      "kind": "walker ground",
+      "walk_time_s": [
+        495.0,
+        500.0
+      ],
+      "visual_xyz": [
+        216.0,
+        -17.93,
+        96.5
+      ],
+      "samples": 38,
+      "terrain_before_minus_visual_m": 0.98,
+      "terrain_after_minus_visual_m": 0.01,
+      "ingame_floor_minus_visual_m": 0.02,
+      "ingame_probes": 9
+    },
+    {
+      "id": "level-osm-way-162852693",
+      "kind": "observed level surface (court)",
+      "visual_y": -18.51,
+      "spread_m": 0.39,
+      "points": 230,
+      "applied_to_terrain": true
+    },
+    {
+      "id": "stair-osm-way-162852654",
+      "kind": "staircase ends",
+      "ends": [
+        {
+          "xyz_physical": [
+            183.013,
+            -13.56,
+            65.216
+          ],
+          "visual_ground_y": -13.59
+        },
+        {
+          "xyz_physical": [
+            186.727,
+            -15.105,
+            68.592
+          ],
+          "visual_ground_y": null
+        }
+      ],
+      "stepCount": 10,
+      "rise_physical_m": -1.54
+    },
+    {
+      "id": "stair-osm-way-162852684",
+      "kind": "staircase ends",
+      "ends": [
+        {
+          "xyz_physical": [
+            186.727,
+            -15.105,
+            68.592
+          ],
+          "visual_ground_y": null
+        },
+        {
+          "xyz_physical": [
+            200.365,
+            -17.376,
+            80.263
+          ],
+          "visual_ground_y": null
+        }
+      ],
+      "stepCount": 14,
+      "rise_physical_m": -2.27
+    },
+    {
+      "id": "stair-osm-way-167449858",
+      "kind": "staircase ends",
+      "ends": [
+        {
+          "xyz_physical": [
+            186.063,
+            -13.638,
+            61.94
+          ],
+          "visual_ground_y": null
+        },
+        {
+          "xyz_physical": [
+            195.138,
+            -14.182,
+            51.012
+          ],
+          "visual_ground_y": null
+        }
+      ],
+      "stepCount": 3,
+      "rise_physical_m": -0.54
+    }
+  ]
+}
