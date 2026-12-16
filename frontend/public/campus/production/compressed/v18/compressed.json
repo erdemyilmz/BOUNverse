@@ -1,0 +1,540 @@
+{
+ "schema": "bounverse.compressed.v1",
+ "step": "18A",
+ "requires": [
+  "MeshoptDecoder",
+  "KTX2Loader (basis transcoder)"
+ ],
+ "assets": {
+  "stonepine_a": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_a_lod0.glb",
+    "bytes": 373852,
+    "sha256": "5f52e9e91b7da9cdf0b32336f9c87c3c1cae923cea34b0036a6d726b5a6fb063"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_a_lod1.glb",
+    "bytes": 110708,
+    "sha256": "b74c3882213fdd40926e0d730fae6dd762bb7fdc669e1a462c25e176d14ad440"
+   }
+  },
+  "stonepine_b": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_b_lod0.glb",
+    "bytes": 284720,
+    "sha256": "04a067e9640e1634a042d37221bb011ce20c653590d41a123a426b26943ab7d3"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_b_lod1.glb",
+    "bytes": 83648,
+    "sha256": "cb0c655b3e6bf6476041eb99d56720cb6028f5ed07a349ddc9cd4624408fdfe8"
+   }
+  },
+  "stonepine_c": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_c_lod0.glb",
+    "bytes": 338956,
+    "sha256": "2dafd3e6bde84c3eb3b9c636af8c64c434afb7ff6d3b63fe22470922ed75507c"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_c_lod1.glb",
+    "bytes": 100076,
+    "sha256": "af2528165ae735a45a28946ba3a5732334084ed6e4ec3366b74cfa2d8ef5e0ad"
+   }
+  },
+  "stonepine_young": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_young_lod0.glb",
+    "bytes": 249228,
+    "sha256": "e87179af50ff1bcfb790fc7d02243713aae1189799ddaad3444181d7a6391dc2"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_stonepine/stonepine_young_lod1.glb",
+    "bytes": 52220,
+    "sha256": "748878a646f813eee8d077447a59c36637dc57768ebd5049e8f1b57ec3478821"
+   }
+  },
+  "plane_a": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_plane/plane_a_lod0.glb",
+    "bytes": 1311744,
+    "sha256": "cc743fe027f3a98ea68609124eadf282554c822b88396c8a201a6748af9a9843"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_plane/plane_a_lod1.glb",
+    "bytes": 250892,
+    "sha256": "ce6108a4bb0b37ea59f998caa77bde565009ac4fc6c967d2c801e5702a155c0a"
+   }
+  },
+  "plane_b": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_plane/plane_b_lod0.glb",
+    "bytes": 1086996,
+    "sha256": "e2f26442774181e9c6b02ad4d159f04bc37ec26525c1ca78e6aa6dbf6248b305"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_plane/plane_b_lod1.glb",
+    "bytes": 207184,
+    "sha256": "acbc357fc30c5dc378fcb0f10407fa95677bae80c141c9511cbe9e5c81caf24b"
+   }
+  },
+  "plane_old": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_plane/plane_old_lod0.glb",
+    "bytes": 1571212,
+    "sha256": "000c45bd5d18ccc37ff808bc56d3a6926ba8252d9e3f951bbdbc2f50b9ee600d"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_plane/plane_old_lod1.glb",
+    "bytes": 297536,
+    "sha256": "d773fadb6395809a6ad4aac3abd256a72ae3935a3db1b21a2d2a71bde04dafbb"
+   }
+  },
+  "plane_young": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_plane/plane_young_lod0.glb",
+    "bytes": 644272,
+    "sha256": "4d1f2e463532c1972ff5f168bc36e30647bbd21355f3b26cd26a26e0257cc2ac"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_plane/plane_young_lod1.glb",
+    "bytes": 125220,
+    "sha256": "3780884f2b75ba4d85178e170c5c4de9c4f415f8b0821fbce726fe07aa2f2750"
+   }
+  },
+  "cypress_procedural": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_procedural_lod0.glb",
+    "bytes": 234492,
+    "sha256": "d6a556061e7a8100336ba285a42748667c0ab75c968404ac5548a496dfdb93a8"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_procedural_lod1.glb",
+    "bytes": 75764,
+    "sha256": "2c51e9e481a1b56f76cdbdb1c6b5d1a3fce825b51ab2aec63c7ac55748a74124"
+   }
+  },
+  "cypress_b": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_b_lod0.glb",
+    "bytes": 150140,
+    "sha256": "396bc9d07f1534a315a37c90b219be379771ba24c96bf96fef5a0320ba067073"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_b_lod1.glb",
+    "bytes": 50852,
+    "sha256": "9493c61743f6e4ccfe459a82bcb0e12394cb3e87b8ef67de6fbd933876e1d48e"
+   }
+  },
+  "cypress_c": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_c_lod0.glb",
+    "bytes": 318244,
+    "sha256": "4837c5bb8d595cd190b42dd98485203e09fed15cae2d43ee1f692f3043888d64"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_cypress/cypress_c_lod1.glb",
+    "bytes": 99580,
+    "sha256": "03ca112491386317b01c8d7e26130f10f50f445ddfb863c44a535b9d1fab0e36"
+   }
+  },
+  "broadleaf_a": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_a_lod0.glb",
+    "bytes": 577272,
+    "sha256": "361ffd861f13c962848cece1c7de58c3423910b95f31928d6494129015ede9a1"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_a_lod1.glb",
+    "bytes": 103096,
+    "sha256": "efc9859868a46b4ed1491260ebff6a219e1339bfa04fca0ac92e5b2e4085817b"
+   }
+  },
+  "broadleaf_b": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_b_lod0.glb",
+    "bytes": 454128,
+    "sha256": "8e462f66f13cd575f478fb8995fa0f0cb6b260f6edc8648064a0e12774ef44a7"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_b_lod1.glb",
+    "bytes": 81244,
+    "sha256": "ec35eb403d984e093c175717d5846bf4f835667dbccaee061f10d5b16ba4bc54"
+   }
+  },
+  "broadleaf_young": {
+   "lod0": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_young_lod0.glb",
+    "bytes": 319364,
+    "sha256": "bdcb543979d91e0353f0c92a053ab387977c2b549dacacb5564fc0d38c27beab"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/tree_broadleaf/broadleaf_young_lod1.glb",
+    "bytes": 53560,
+    "sha256": "9ac06c8acea2b72e9f6d052a0dbb5b1da5cfd4596c2c8cc4c8b6652d670523cf"
+   }
+  },
+  "veg_lawn_short": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/lawn_short_lod0.glb",
+    "bytes": 136984,
+    "sha256": "c0df3d1e971cd23974d55b88da5e4f54fc529aab2d5c8d3b472f7b7460af6013"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/lawn_short_lod1.glb",
+    "bytes": 33872,
+    "sha256": "90cc4aaa08c22443519f13884c95264c0e7d20e2e624c36b3afdfa3036358368"
+   }
+  },
+  "veg_grass_long": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/grass_long_lod0.glb",
+    "bytes": 38984,
+    "sha256": "d8d15fa60ff6653dd9f500a741a8b285d9e0ddb8fad87feb6ea44539974f56bf"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/grass_long_lod1.glb",
+    "bytes": 8976,
+    "sha256": "3646781348cda8fac132f026f1d8e1bf7d214799b7b9ad853f1dd438d2f9383d"
+   }
+  },
+  "veg_grass_dry": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/grass_dry_lod0.glb",
+    "bytes": 37308,
+    "sha256": "f305442b4e016f59d843da1e148ab2a193c34cbeb4921b18dc9ab21c6350c622"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/grass_dry_lod1.glb",
+    "bytes": 8768,
+    "sha256": "b3d70b532808b380769a1b31e0c116a21b68c9cdd6e201225f5b918dfbcbe926"
+   }
+  },
+  "veg_clover": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/clover_lod0.glb",
+    "bytes": 16312,
+    "sha256": "ed813d9217aa4390dc383deffe85fe60fcf07bea50a7523680b3bf43d276a229"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/clover_lod1.glb",
+    "bytes": 7528,
+    "sha256": "b7cb806b2b42cb51250bfee76c516016c08dea7a63e66cef601684464d9b7723"
+   }
+  },
+  "veg_weed_dandelion": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/weed_dandelion_lod0.glb",
+    "bytes": 7236,
+    "sha256": "bb46b91e39c9df9a180dc030d8b7e47c38715c8472d7ed07efe0902d45dcc241"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/weed_dandelion_lod1.glb",
+    "bytes": 4440,
+    "sha256": "b4ebb2f78b4a14490678fd16dae7e8ff4541acd0934ca71d0a2e1921c6b028a6"
+   }
+  },
+  "veg_weed_lanceolate": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/weed_lanceolate_lod0.glb",
+    "bytes": 6320,
+    "sha256": "b894559aef8abf17cd974f942a5fb3e484dd2b78e9d24e66bf34c872f5922768"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/weed_lanceolate_lod1.glb",
+    "bytes": 4444,
+    "sha256": "84b1905e7d7e7ddbfb74238619b9c3369ec413382c4dc8a5a49fd039df597690"
+   }
+  },
+  "veg_shrub_low": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/shrub_low_lod0.glb",
+    "bytes": 38784,
+    "sha256": "b3b3fd7d1e7f373b66746a599703055a5d3c85411db9c17a5750afc8d908107f"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/shrub_low_lod1.glb",
+    "bytes": 16132,
+    "sha256": "07bd2818310c06b0e34ccc3ca40745902ece1d5570af8e58729c6dc72e4aee16"
+   }
+  },
+  "veg_ground_cover": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/ground_cover_lod0.glb",
+    "bytes": 34308,
+    "sha256": "dae94f4cb406e9cd1eaaf83208112c41f0857f75e759ae49c156e17e2dafda72"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/ground_cover_lod1.glb",
+    "bytes": 14308,
+    "sha256": "5f57f4051bd46cb38acb7d83ad58d29cd57fc1adc85ebfaa54b73f0e5ec13724"
+   }
+  },
+  "veg_litter_plane": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/litter_plane_lod0.glb",
+    "bytes": 17968,
+    "sha256": "6ba65d1a2796c69cb14fe83cf873a2a6dc450a5f3bb609f245add2d5e4a93134"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/litter_plane_lod1.glb",
+    "bytes": 8580,
+    "sha256": "c59c93effe6d3cb0afa9107669e1b67f518b929b8cdb9703e1aa55b9e150bc2a"
+   }
+  },
+  "veg_litter_mixed": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/litter_mixed_lod0.glb",
+    "bytes": 20012,
+    "sha256": "ba9f96248044371aca5936ce7939d7e87e0998c86fd27d8ee3a051d0598c8bb7"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/litter_mixed_lod1.glb",
+    "bytes": 9396,
+    "sha256": "43e718194ddf23499a664799a791b28f4d60ce526e0beb5538ed6087dfc2843c"
+   }
+  },
+  "veg_litter_needles": {
+   "lod0": {
+    "url": "production/compressed/v18/library/ground_veg/litter_needles_lod0.glb",
+    "bytes": 22060,
+    "sha256": "27befc5b825de23a2f02decccc337988ae33582910cf87bf8b7759783de42cc6"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/library/ground_veg/litter_needles_lod1.glb",
+    "bytes": 10016,
+    "sha256": "e3a50bd3beb966a1e8807636eb9e8d4af14bf1b8efd1ebaf948f6c22f030fe55"
+   }
+  },
+  "guney-decals": {
+   "lod0": {
+    "url": "production/compressed/v18/decals/guney_decals_lod0.glb",
+    "bytes": 1008668,
+    "sha256": "cb9a4fcad1ce7170a70564d5d2f627d7c37f9443e23cbc4c3e1d26ef91668337"
+   },
+   "lod1": {
+    "url": "production/compressed/v18/decals/guney_decals_lod1.glb",
+    "bytes": 774108,
+    "sha256": "c38ca4e40b540b638df13f1893d4229be5bec419b190099f06a92f0553f429e8"
+   }
+  }
+ },
+ "lightmaps": {
+  "BSC-021_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-021_lod0.ktx2",
+   "bytes": 10201838,
+   "sha256": "616bbfbeef5155c291cd9897e56580db6ecda08d5dbd3b5eb96b6e08e6314e58",
+   "master": "production/lightmaps/v18/BSC-021_lod0.hdr",
+   "masterSha256": "2b9e2d77d6069fe9cc6f72577d6ff87ceb9a5e973078ffa7f94af6cbb68c38f6",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-021_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-021_lod1.ktx2",
+   "bytes": 2576416,
+   "sha256": "e1b3c76251c606e7393611682834feadd5276d3cf76481ca53e56b744d8760bc",
+   "master": "production/lightmaps/v18/BSC-021_lod1.hdr",
+   "masterSha256": "0535c0666665f7cd874fde5258e96e4fd3755c90f620f40b026faba5d882e6b7",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-018_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-018_lod0.ktx2",
+   "bytes": 10240825,
+   "sha256": "a2fd36732f6018faece88d2b5c454e5fca20966b0b14198c8cf1b531e7f52cc1",
+   "master": "production/lightmaps/v18/BSC-018_lod0.hdr",
+   "masterSha256": "f02b1521a37f636cfa81a03a53289c37180a8a8d34cbbbaef08cc414c5e48c13",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-018_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-018_lod1.ktx2",
+   "bytes": 2779605,
+   "sha256": "b335e3c13ed3c6e3cbb332a96c80f4ff63898296e029d527b051fbd81890eaf8",
+   "master": "production/lightmaps/v18/BSC-018_lod1.hdr",
+   "masterSha256": "4f496bdf2bfa4053b1ed3632c0cf85e0215f7ed22f60f7bcce0194b91ca1c217",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-057_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-057_lod0.ktx2",
+   "bytes": 11478778,
+   "sha256": "d0bce1b344ffaffda11eaecd05a07151fabf6ba8fc45d0b8b0b98f94d4d7d418",
+   "master": "production/lightmaps/v18/BSC-057_lod0.hdr",
+   "masterSha256": "21f680cbaa06c9c2827c46ee2374eb1b6bf6c852e27e94d6329e17b361a72c6b",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-057_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-057_lod1.ktx2",
+   "bytes": 2713837,
+   "sha256": "87fcd557fd8ccdd7b80926caba092b237e08d3f5e0a66da65972631f582c31bf",
+   "master": "production/lightmaps/v18/BSC-057_lod1.hdr",
+   "masterSha256": "3c4ba332c622b16522c2fc3e55118228ad6035dc053b9cd785eaac3ae0430479",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-050_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-050_lod0.ktx2",
+   "bytes": 10181297,
+   "sha256": "641d97b70a638c48d04f98672af27a5f81535335df1c891c991118a20809bb0c",
+   "master": "production/lightmaps/v18/BSC-050_lod0.hdr",
+   "masterSha256": "7530fd03b886635149de11a8ca5f1230200d7b8c9cb4b348a9cef550d4ebb590",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-050_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-050_lod1.ktx2",
+   "bytes": 2411312,
+   "sha256": "0eb20a8295b0f6ad5487dbfddcdb7579b13b869b44b70f6cfbb88dcd01b2cac1",
+   "master": "production/lightmaps/v18/BSC-050_lod1.hdr",
+   "masterSha256": "6635010e035264112a51f648f788dccccdfa085344c680c6b8fd425bb44e68fd",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-053_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-053_lod0.ktx2",
+   "bytes": 7501572,
+   "sha256": "b59e78aab9e267b7077ba3fc7316350840489f8c92f3735048241045d44ad7cb",
+   "master": "production/lightmaps/v18/BSC-053_lod0.hdr",
+   "masterSha256": "59bb69ddd6a02e36af960eab5330c4081a368d55b3b476e5951352a6fa8a141d",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-053_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-053_lod1.ktx2",
+   "bytes": 2262292,
+   "sha256": "d11a6546235fe9ddf1084e4630fcbf1fe148b2523497ba95b900609cb7eb4178",
+   "master": "production/lightmaps/v18/BSC-053_lod1.hdr",
+   "masterSha256": "354e62e9188adcd3d2300eacbfab6eb4b31982e6dd0d6e3e5832694a61a34178",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-041_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-041_lod0.ktx2",
+   "bytes": 8530386,
+   "sha256": "eda357842f498e7769cd9a3416298e8bd687e83957fefe153ff8d6a7ed9d1eb0",
+   "master": "production/lightmaps/v18/BSC-041_lod0.hdr",
+   "masterSha256": "59565c968b32fa6eb3fe8784f4a0fb701d542758d14b9b168e21e406c3e018bb",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-041_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-041_lod1.ktx2",
+   "bytes": 2466625,
+   "sha256": "4332d78519fa801c4619d025825ab0bfb20c5d34db34a964b416462da5adb18b",
+   "master": "production/lightmaps/v18/BSC-041_lod1.hdr",
+   "masterSha256": "b88085413774db10b4938067727110b4381ada93b6ba57491d34fec429168e2e",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-048_lod0": {
+   "url": "production/compressed/v18/lightmaps/BSC-048_lod0.ktx2",
+   "bytes": 6837703,
+   "sha256": "4882b1b8ddbe7d47bdbbe2e66ba4fd00aa6d24c320a6b5982b91b2b23d822247",
+   "master": "production/lightmaps/v18/BSC-048_lod0.hdr",
+   "masterSha256": "01a47c144a4028888ff8dd8c430ef5c60fe0dd42898b35b148eb741c56653864",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "BSC-048_lod1": {
+   "url": "production/compressed/v18/lightmaps/BSC-048_lod1.ktx2",
+   "bytes": 1884688,
+   "sha256": "a324229abfee15e5cea2e01a20f2fbb7ebfbeb0ff911d7e8cc33c46248bebc06",
+   "master": "production/lightmaps/v18/BSC-048_lod1.hdr",
+   "masterSha256": "000d9ec626c9ce75f494a2b393af6a2c43be223b34a6538e67f2d2d3aecfb63b",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "guney_ground_lod0": {
+   "url": "production/compressed/v18/lightmaps/guney_ground_lod0.ktx2",
+   "bytes": 8801804,
+   "sha256": "de685f6edd8c16cb08ca92ea9a5893858127fa9c81dee522b2167b798ac8515a",
+   "master": "production/lightmaps/v18/guney_ground_lod0.hdr",
+   "masterSha256": "a273e6a4607a7d1272a8f97f0437bffeaa5dc0def1ac8d5e67a054c041b49218",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  },
+  "guney_ground_lod1": {
+   "url": "production/compressed/v18/lightmaps/guney_ground_lod1.ktx2",
+   "bytes": 2409942,
+   "sha256": "987f028bbf0de7d2c456bed93bbdc1cf64c66e88ac4d7423a6a9d640bcfe7718",
+   "master": "production/lightmaps/v18/guney_ground_lod1.hdr",
+   "masterSha256": "b432907e39be940c083f53628f15e045f2714fd071c8c8bd62079334e0f85d3e",
+   "encoding": "ktx2-rgba16f",
+   "vkFormat": "R16G16B16A16_SFLOAT",
+   "supercompression": "zstd 19",
+   "colorSpace": "linear",
+   "rows": "row 0 = top (same orientation as the .hdr master); set flipY false as for the HDR"
+  }
+ },
+ "measurements": {
+  "trees": {
+   "master_MB": 103.1,
+   "meshopt_MB": 67.0,
+   "meshopt_ktx2_MB": 53.3,
+   "wind_preserved_all": true
+  },
+  "shared_textures": {
+   "png_MB": 22.48,
+   "ktx2_MB": 12.22,
+   "gpu_png_MB": 165.0,
+   "gpu_ktx2_MB": 41.2,
+   "psnr_rgb_min_db": 30.23
+  },
+  "lightmaps": {
+   "rgbe_MB": 123.0,
+   "rgbe_gzip_MB": 100.7,
+   "ktx2_rgba16f_zstd_MB": 93.3,
+   "rgbm8_png_MB": 71.0,
+   "rgbm8_rel_err_p99_max": 0.00397,
+   "rgba16f_rel_err_p99_max": 0.0
+  }
+ },
+ "details": "experiments/nextgen/work/v18/compressed/compression18.json (published copy: compressed/v18/compression18.json)"
+}
