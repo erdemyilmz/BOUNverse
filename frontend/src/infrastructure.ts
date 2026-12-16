@@ -103,7 +103,7 @@ export class PedestrianInfrastructure {
     line([[-length/2,-width/2],[length/2,-width/2],[length/2,width/2],[-length/2,width/2],[-length/2,-width/2]]);line([[0,-width/2],[0,width/2]]);
     const circle=(x:number,y:number,r:number)=>line(Array.from({length:65},(_,i)=>[x+r*Math.cos(i/64*Math.PI*2),y+r*Math.sin(i/64*Math.PI*2)] as Vec2));circle(0,0,1.8);
     if(a.sport==='basketball'){for(const sign of [-1,1]){line([[sign*length/2,-2.45],[sign*(length/2-5.8),-2.45],[sign*(length/2-5.8),2.45],[sign*length/2,2.45]]);circle(sign*(length/2-5.8),0,1.8);}}else if(a.sport==='tennis'){line([[-6.4,-width/2],[6.4,-width/2],[6.4,width/2],[-6.4,width/2],[-6.4,-width/2]]);line([[-6.4,0],[6.4,0]]);}
-    const g=geometry(markingVertices,markingIndices),mesh=new T.Mesh(g,white);mesh.userData.reconstructionGround=true;this.group.add(mesh);this.ownedGeometries.add(g);
+    const g=geometry(markingVertices,markingIndices),mesh=new T.Mesh(g,white);mesh.name='court-markings-'+a.id;mesh.userData.productionKeep=true;mesh.userData.reconstructionGround=true;this.group.add(mesh);this.ownedGeometries.add(g);
   }
   private addStructure(s:Structure){
     if(!s.height&&!s.topLine)return;
@@ -128,16 +128,22 @@ export class PedestrianInfrastructure {
   replacesAsset(id:string){return this.active&&this.activeConnections.some(c=>c.enabled!==false&&c.assetId===id&&c.kind==='staircase'&&c.collisionMode!=='steps');}
   supportHeight(x:number,z:number){return this.coverage(x,z)?.height(x,z)??this.samplerHeight(x,z);}
   private coverage(x:number,z:number){for(const f of this.floors){if(!f.collidable||!f.bounds.containsPoint(new T.Vector2(x,z))||!f.contains(x,z))continue;if(this.floors.some(h=>h.collidable&&h.priority>f.priority&&h.bounds.containsPoint(new T.Vector2(x,z))&&h.contains(x,z,.35)))continue;return f;}return undefined;}
-  cutTerrain(source:T.BufferGeometry,matrix:T.Matrix4){if(!this.active||!this.floors.length)return source;const g=source.clone(),p=g.attributes.position,index=g.index?.array??Uint32Array.from({length:p.count},(_,i)=>i),keep:number[]=[],v=new T.Vector3();
+  private visualHoleTriangles=0;
+  cutTerrain(source:T.BufferGeometry,matrix:T.Matrix4){if(!this.active||!this.floors.length)return source;const g=source.clone(),p=g.attributes.position,index=g.index?.array??Uint32Array.from({length:p.count},(_,i)=>i),keep:number[]=[],restore:number[]=[],v=new T.Vector3();
+    const holes=(this.data.areas??[]).filter(a=>a.enabled!==false).flatMap(a=>(a.holes??[]).map(r=>new T.Box2().setFromPoints(r.map(p=>new T.Vector2(...p)))));
     const points=[new T.Vector3(),new T.Vector3(),new T.Vector3()];
     for(let i=0;i<index.length;i+=3){let covered=true;for(let k=0;k<3;k++){v.fromBufferAttribute(p,index[i+k]).applyMatrix4(matrix);points[k].copy(v);if(!this.coverage(v.x,v.z)){covered=false;break;}}
       // Vertices alone miss narrow gaps between priority regions. Retain source
       // terrain across seams unless the edges and centre are supported as well.
       if(covered){for(const [a,b]of [[0,1],[1,2],[2,0]]){v.copy(points[a]).add(points[b]).multiplyScalar(.5);if(!this.coverage(v.x,v.z)){covered=false;break;}}if(covered){v.copy(points[0]).add(points[1]).add(points[2]).multiplyScalar(1/3);covered=!!this.coverage(v.x,v.z);}}
-      if(!covered)keep.push(index[i],index[i+1],index[i+2]);}g.setIndex(keep);return g;}
+      if(!covered)keep.push(index[i],index[i+1],index[i+2]);else if(holes.some(b=>Math.min(...points.map(p=>p.x))<=b.max.x&&Math.max(...points.map(p=>p.x))>=b.min.x&&Math.min(...points.map(p=>p.z))<=b.max.y&&Math.max(...points.map(p=>p.z))>=b.min.y))restore.push(index[i],index[i+1],index[i+2]);}
+    // Collision indices stay identical. Restore only a separate visual copy of
+    // removed terrain triangles bordering holes; paving above still covers paths.
+    if(restore.length){const copy=source.clone();copy.setIndex(restore);const visual=copy.toNonIndexed();copy.dispose();visual.applyMatrix4(matrix);visual.computeVertexNormals();const mesh=new T.Mesh(visual,this.materials.surface('grass'));mesh.name='terrain-cut-hole-repair';mesh.userData.reconstructionGround=true;mesh.receiveShadow=true;this.group.add(mesh);this.ownedGeometries.add(visual);this.visualHoleTriangles+=restore.length/3;}
+    g.setIndex(keep);return g;}
   allows(x:number,z:number){const boundary=this.boundary;if(boundary?!insidePolygon(x,z,boundary.polygon,boundary.holes):!this.fallbackBounds.containsPoint(new T.Vector2(x,z)))return false;if(this.sampler?.water(x,z)){return !!(this.data.connections??[]).find(c=>c.waterCrossing&&nearestPolyline(x,z,c.points).distance<c.width/2);}return true;}
   guard(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){if(this.allows(from.x+move.x,from.z+move.z))return move;const xOk=this.allows(from.x+move.x,from.z),zOk=this.allows(from.x,from.z+move.z);if(xOk&&zOk)return Math.abs(move.x)>=Math.abs(move.z)?{x:move.x,y:move.y,z:0}:{x:0,y:move.y,z:move.z};return {x:xOk?move.x:0,y:move.y,z:zOk?move.z:0};}
   boundaryRing(){return this.boundary?.polygon??[[this.fallbackBounds.min.x,this.fallbackBounds.min.y],[this.fallbackBounds.max.x,this.fallbackBounds.min.y],[this.fallbackBounds.max.x,this.fallbackBounds.max.y],[this.fallbackBounds.min.x,this.fallbackBounds.max.y]] as Vec2[];}
-  snapshot(){return {active:this.active,binding:this.bindingStatus,areas:this.data.areas?.filter(a=>a.enabled!==false).length??0,connections:this.floors.filter(f=>f.kind==='staircase'||f.id.startsWith('walk')||f.id==='recorded-passage').length,structures:this.data.structures?.length??0,walkableColliders:this.records.filter(r=>r.kind==='walkable'||r.kind==='staircase').length,boundaryColliders:this.records.filter(r=>r.kind==='boundary').length,waterIsNonWalkable:true,deferred:this.data.topographyDeferred??[]};}
+  snapshot(){return {active:this.active,binding:this.bindingStatus,visualHoleTriangles:this.visualHoleTriangles,areas:this.data.areas?.filter(a=>a.enabled!==false).length??0,connections:this.floors.filter(f=>f.kind==='staircase'||f.id.startsWith('walk')||f.id==='recorded-passage').length,structures:this.data.structures?.length??0,walkableColliders:this.records.filter(r=>r.kind==='walkable'||r.kind==='staircase').length,boundaryColliders:this.records.filter(r=>r.kind==='boundary').length,waterIsNonWalkable:true,deferred:this.data.topographyDeferred??[]};}
   dispose(){this.physicsColliders.forEach(c=>{if(c.isValid())this.physics.removeCollider(c,true);});this.ownedGeometries.forEach(g=>g.dispose());this.ownedMaterials.forEach(m=>m.dispose());this.group.removeFromParent();this.group.clear();}
 }
