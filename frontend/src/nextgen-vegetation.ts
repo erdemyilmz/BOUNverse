@@ -1,3 +1,6 @@
+import type {ProductionStore,ProductionAsset} from './production-assets';
+import {LivingMeadow} from './living-meadow';
+import {EnvironmentWind} from './environment-wind';
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
@@ -6,6 +9,7 @@ import type {Quality} from './environment-lighting';
 import {stableSeed,treeAppearance} from './environment-vegetation';
 import {hedgeRegions} from './hedge-regions';
 import {hardSurfaceAt} from './ground-cover';
+import {GrassExclusionIndex} from './grass-exclusions';
 
 type Part={geometry:T.BufferGeometry;material:T.Material|T.Material[]};
 type Plant={matrix:T.Matrix4;position:T.Vector3;pine:boolean;seed:number};
@@ -18,7 +22,7 @@ const hash=(x:number,z:number)=>{let h=Math.imul(x|0,374761393)^Math.imul(z|0,66
 export class NextGenVegetation {
  readonly group=new T.Group();ready=false;error='';loadMs=0;grassReady=false;
  private started=false;private active=true;private enabled=false;private quality:Quality='medium';
- private clock={value:0};private grassRange={value:30};
+ private meadow?:LivingMeadow;private clock={value:0};private windStrength={value:1};setWind(enabled:boolean){this.windStrength.value=Number(enabled);this.options.wind?.configure({enabled});}private grassRange={value:30};
  private models=new Map<string,Part[]>();private batches:Batch[]=[];private plants:Plant[]=[];
  private shrubs:{mesh:T.InstancedMesh;plants:{matrix:T.Matrix4;position:T.Vector3}[]}[]=[];
  private roots=new Set<T.Object3D>();private hedges=new Map<T.Object3D,Hedge[]>();
@@ -26,12 +30,14 @@ export class NextGenVegetation {
  private geometries=new Set<T.BufferGeometry>();private materials=new Set<T.Material>();private textures=new Set<T.Texture>();
  private last=new T.Vector3(Infinity,0,0);private elapsed=0;
  private camera?:T.Camera;private frustum=new T.Frustum();private lastRotation=new T.Quaternion();
- private terrain?:T.Mesh;private land?:{pixels:Uint8ClampedArray;width:number;height:number;u:T.Vector3;v:T.Vector3};
- constructor(private data:Campus,private ground:(x:number,z:number)=>number|undefined){this.group.name='nextgen-detailed-vegetation';this.group.visible=false;}
+ private exclusion?:GrassExclusionIndex;private terrain?:T.Mesh;private land?:{pixels:Uint8ClampedArray;width:number;height:number;u:T.Vector3;v:T.Vector3};
+ constructor(private data:Campus,private ground:(x:number,z:number)=>number|undefined,private options:{grassOnly?:boolean;wind?:EnvironmentWind}={}){this.group.name='nextgen-detailed-vegetation';this.group.visible=false;if(options.wind){this.meadow=new LivingMeadow(options.wind,ground,(x,z)=>this.isLawn(x,z),data);this.group.add(this.meadow.group);}}
+ attachNative(store:ProductionStore,assets:ProductionAsset[],prepare?:(mesh:T.InstancedMesh)=>Promise<void>){void this.meadow?.attachNative(store,assets,prepare);}
  setEnabled(enabled:boolean){this.enabled=enabled;this.group.visible=enabled;if(enabled&&!this.started)void this.load();this.updateHedges();}
- setQuality(quality:Quality){this.quality=quality;this.grassRange.value=quality==='low'?18:quality==='high'?38:28;this.last.setScalar(Infinity);}
+ setQuality(quality:Quality){this.quality=quality;this.meadow?.setQuality(quality);this.grassRange.value=quality==='ultra'?55:quality==='low'?18:quality==='high'?38:28;this.last.setScalar(Infinity);}
  setCamera(camera:T.Camera){this.camera=camera;}
  private async load(){this.started=true;const start=performance.now();try{
+  if(this.options.grassOnly){this.exclusion=new GrassExclusionIndex(this.data);this.ready=true;void this.buildGrass();this.loadMs=performance.now()-start;return;}
   const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   await Promise.all(['tree_small_02','pine_sapling_small'].flatMap(name=>[0,1].map(async tier=>{
    const model=await loader.loadAsync(`/environment/nextgen/vegetation/${name}-lod${tier}.glb`);
@@ -47,13 +53,13 @@ export class NextGenVegetation {
   if(!this.active){this.dispose();return;}this.buildHedgeCanopy();this.buildTrees();this.ready=true;for(const root of this.roots)this.buildHedges(root);void this.buildGrass();this.loadMs=performance.now()-start;
  }catch(error){this.error=String(error);}}
  private wind(material:T.Material,grass:boolean){
-  material.onBeforeCompile=shader=>{shader.uniforms.ngWindTime=this.clock;shader.uniforms.ngGrassRange=this.grassRange;
-   shader.vertexShader='uniform float ngWindTime;uniform float ngGrassRange;varying float ngPlantDistance;\n'+shader.vertexShader;
+  material.onBeforeCompile=shader=>{shader.uniforms.ngWindTime=this.clock;shader.uniforms.ngWindStrength=this.windStrength;shader.uniforms.ngGrassRange=this.grassRange;
+   shader.vertexShader='uniform float ngWindTime;uniform float ngWindStrength;uniform float ngGrassRange;varying float ngPlantDistance;\n'+shader.vertexShader;
    shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
     vec3 ngCentre=(modelMatrix*instanceMatrix*vec4(0,0,0,1)).xyz;ngPlantDistance=distance(cameraPosition,ngCentre);
     float ngWeight=pow(clamp(position.y,0.0,1.0),2.0);float ngPhase=ngCentre.x*.37+ngCentre.z*.23;
-    transformed.x+=sin(ngWindTime*1.1+ngPhase+position.y*1.9)*ngWeight*${grass?'.065':'.012'};
-    transformed.z+=cos(ngWindTime*.83+ngPhase)*ngWeight*${grass?'.035':'.008'};`);
+    transformed.x+=sin(ngWindTime*1.1+ngPhase+position.y*1.9)*ngWeight*${grass?'.065':'.012'}*ngWindStrength;
+    transformed.z+=cos(ngWindTime*.83+ngPhase)*ngWeight*${grass?'.035':'.008'}*ngWindStrength;`);
    if(grass){shader.fragmentShader='uniform float ngGrassRange;varying float ngPlantDistance;\n'+shader.fragmentShader;shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
     float ngFade=1.0-smoothstep(ngGrassRange-7.0,ngGrassRange,ngPlantDistance);float ngNoise=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));if(ngNoise>ngFade)discard;`);}
   };material.customProgramCacheKey=()=>`nextgen-plant-wind-${grass}`;
@@ -68,7 +74,7 @@ export class NextGenVegetation {
    const capacity=Math.max(1,this.plants.filter(p=>p.pine===pine).length),mesh=new T.InstancedMesh(part.geometry,part.material,capacity);mesh.count=0;mesh.castShadow=true;mesh.receiveShadow=true;mesh.name=`nextgen-${pine?'pine':'broadleaf'}-lod${tier}`;this.group.add(mesh);this.batches.push({mesh,part,tier,pine,capacity});
   }
  }
- register(root:T.Object3D){if(this.roots.has(root))return;this.roots.add(root);root.traverse(o=>{if(o instanceof T.Mesh&&o.name==='terrain'){this.terrain=o;void this.readLandcover(o);}});if(this.ready)this.buildHedges(root);}
+ register(root:T.Object3D){if(this.roots.has(root))return;this.roots.add(root);root.traverse(o=>{if(o instanceof T.Mesh&&o.name==='terrain'){this.terrain=o;void this.readLandcover(o);}});if(this.ready&&!this.options.grassOnly)this.buildHedges(root);}
  private async readLandcover(mesh:T.Mesh){try{
   const texture=await new T.TextureLoader().loadAsync('/campus/textures/landcover.png');if(!this.active){texture.dispose();return;}
   const image=texture.image as HTMLImageElement,canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const ctx=canvas.getContext('2d',{willReadFrequently:true})!;ctx.drawImage(image,0,0);texture.dispose();
@@ -84,6 +90,7 @@ export class NextGenVegetation {
  }
  isLawn(x:number,z:number){return this.green(x,z)&&!this.buildingOrPath(x,z);}
  private buildingOrPath(x:number,z:number){
+  if(this.exclusion)return this.exclusion.blocked(x,z);
   if(hardSurfaceAt(this.data.areas??[],x,z))return true;
   for(const b of this.data.buildings){let inside=false;for(let i=0,j=b.footprint.length-1;i<b.footprint.length;j=i++){const a=b.footprint[i],c=b.footprint[j];if((a[1]>z)!==(c[1]>z)&&x<(c[0]-a[0])*(z-a[1])/(c[1]-a[1])+a[0])inside=!inside;}if(inside)return true;}
   for(const path of this.data.paths)for(let i=1;i<path.points.length;i++){const a=path.points[i-1],b=path.points[i],dx=b[0]-a[0],dz=b[2]-a[2],u=T.MathUtils.clamp(((x-a[0])*dx+(z-a[2])*dz)/(dx*dx+dz*dz||1),0,1);if(Math.hypot(x-a[0]-dx*u,z-a[2]-dz*u)<path.width/2+.3)return true;}return false;
@@ -94,7 +101,7 @@ export class NextGenVegetation {
   const plants=this.data.vegetation.filter(p=>p.type==='shrub').map(p=>{const h=stableSeed(p.id),position=new T.Vector3(...p.position),size=.9+(h%45)/100;return {position,matrix:new T.Matrix4().compose(position,new T.Quaternion().setFromAxisAngle(up,h%6283/1000),new T.Vector3(size,size,size))};});
   if(plants.length){const mesh=new T.InstancedMesh(geometry,leaf.material,plants.length);mesh.count=0;mesh.name='nextgen-registered-shrubs';mesh.castShadow=mesh.receiveShadow=true;this.group.add(mesh);this.shrubs.push({mesh,plants});}
  }
- private async buildGrass(){if(this.grassBuilding||this.grassReady||!this.land||!this.ready)return;this.grassBuilding=true;
+ private async buildGrass(){if(this.grassBuilding||this.grassReady||!this.land||!this.ready)return;this.grassBuilding=true;if(this.meadow){await this.meadow.build();this.grassReady=this.meadow.ready;this.grassBuilding=false;return;}
   // Curved/tapered geometry represents short maintained lawn, rather than
   // instancing a library display row of wild/dead/seedling specimens.
   const positions:number[]=[],uv:number[]=[],indices:number[]=[];
@@ -104,7 +111,8 @@ export class NextGenVegetation {
   const geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.Float32BufferAttribute(positions,3));geometry.setAttribute('uv',new T.Float32BufferAttribute(uv,2));geometry.setIndex(indices);geometry.computeVertexNormals();this.geometries.add(geometry);
   const material=new T.MeshStandardMaterial({name:'nextgen-curved-lawn-blades',color:0x688443,roughness:.96,metalness:0,side:T.DoubleSide,envMapIntensity:.8});this.wind(material,true);this.materials.add(material);
   const buckets=new Map<string,T.Matrix4[]>();let probes=0;
-  for(let z=-25;z<165;z+=.65)for(let x=45;x<260;x+=.65){
+  const spacing=this.options.grassOnly?.46:.65;
+  for(let z=-25;z<165;z+=spacing)for(let x=45;x<260;x+=spacing){
    if(!this.active)return;if(++probes%350===0)await new Promise<void>(r=>setTimeout(r,0));
    const px=x+(hash(Math.round(x*100),Math.round(z*100))-.5)*.62,pz=z+(hash(Math.round(z*37),Math.round(x*61))-.5)*.62;
    if(!this.green(px,pz)||this.buildingOrPath(px,pz))continue;const height=this.ground(px,pz);if(height===undefined)continue;
@@ -128,16 +136,16 @@ export class NextGenVegetation {
   }this.hedges.set(root,result);this.updateHedges();
  }
  private updateHedges(){for(const hedges of this.hedges.values())for(const h of hedges){h.source.visible=h.visible;h.source.material=this.enabled&&this.ready?h.core:h.original;h.parts.forEach(m=>m.visible=this.enabled&&this.ready);}}
- update(position:T.Vector3,dt:number){this.clock.value+=dt;if(!this.enabled||!this.ready)return;this.elapsed+=dt;const turned=this.camera&&Math.abs(this.camera.quaternion.dot(this.lastRotation))<.99999;if(position.distanceToSquared(this.last)<1&&this.elapsed<.25&&!turned)return;this.last.copy(position);this.elapsed=0;if(this.camera){this.camera.updateMatrixWorld();this.lastRotation.copy(this.camera.quaternion);this.frustum.setFromProjectionMatrix(new T.Matrix4().multiplyMatrices(this.camera.projectionMatrix,this.camera.matrixWorldInverse));}
+ update(position:T.Vector3,dt:number){this.clock.value+=dt;if(!this.enabled||!this.ready)return;this.elapsed+=dt;const turned=this.camera&&Math.abs(this.camera.quaternion.dot(this.lastRotation))<.99999;if(position.distanceToSquared(this.last)<1&&this.elapsed<.25&&!turned)return;this.last.copy(position);this.elapsed=0;this.meadow?.update(position,this.camera);if(this.camera){this.camera.updateMatrixWorld();this.lastRotation.copy(this.camera.quaternion);this.frustum.setFromProjectionMatrix(new T.Matrix4().multiplyMatrices(this.camera.projectionMatrix,this.camera.matrixWorldInverse));}
   const near=this.quality==='low'?20:this.quality==='high'?55:35,far=this.quality==='low'?110:this.quality==='high'?200:155;
   const visible=this.plants.filter(p=>p.position.distanceTo(position)<far&&(!this.camera||this.frustum.intersectsSphere(new T.Sphere(p.position.clone().add(new T.Vector3(0,5,0)),10))));
   for(const batch of this.shrubs){const selected=batch.plants.filter(p=>p.position.distanceTo(position)<Math.min(far,100)&&(!this.camera||this.frustum.intersectsSphere(new T.Sphere(p.position.clone().add(new T.Vector3(0,.6,0)),2))));selected.forEach((p,i)=>batch.mesh.setMatrixAt(i,p.matrix));batch.mesh.count=selected.length;batch.mesh.visible=selected.length>0;batch.mesh.castShadow=this.quality!=='low';batch.mesh.instanceMatrix.needsUpdate=true;batch.mesh.computeBoundingSphere();}
   for(const batch of this.batches){let count=0;for(const plant of visible){if(plant.pine!==batch.pine)continue;const d=plant.position.distanceTo(position);if(batch.tier===0?d>near:d<=near)continue;batch.mesh.setMatrixAt(count,plant.matrix);const n=(plant.seed%100)/100;batch.mesh.setColorAt(count,new T.Color().setRGB(.9+n*.1,.94+n*.06,.85+n*.1));count++;}batch.mesh.count=count;batch.mesh.visible=count>0;batch.mesh.castShadow=this.quality!=='low'&&batch.tier===0;batch.mesh.instanceMatrix.needsUpdate=true;if(batch.mesh.instanceColor)batch.mesh.instanceColor.needsUpdate=true;batch.mesh.computeBoundingSphere();}
   const hedgeRange=this.quality==='low'?7:this.quality==='high'?24:14;
   for(const hedges of this.hedges.values())for(const hedge of hedges){const selected=hedge.instances.filter(matrix=>{const e=matrix.elements;return Math.hypot(e[12]-position.x,e[14]-position.z)<hedgeRange&&(!this.camera||this.frustum.intersectsSphere(new T.Sphere(new T.Vector3(e[12],e[13]+1,e[14]),2)));});for(const mesh of hedge.parts){selected.forEach((matrix,i)=>mesh.setMatrixAt(i,matrix));mesh.count=selected.length;mesh.visible=selected.length>0;mesh.castShadow=this.quality!=='low';mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();}}
-  for(const chunk of this.grassChunks){const d=Math.hypot(chunk.centre.x-position.x,chunk.centre.z-position.z);chunk.mesh.visible=d<this.grassRange.value+6;chunk.mesh.count=this.quality==='low'?Math.ceil(chunk.mesh.instanceMatrix.count*.5):chunk.mesh.instanceMatrix.count;}
+  for(const chunk of this.grassChunks){const d=Math.hypot(chunk.centre.x-position.x,chunk.centre.z-position.z);chunk.mesh.visible=d<this.grassRange.value+6;chunk.mesh.count=this.options.grassOnly&&this.quality!=='ultra'?Math.ceil(chunk.mesh.instanceMatrix.count*(this.quality==='low'?.27:this.quality==='medium'?.52:.75)):this.quality==='low'?Math.ceil(chunk.mesh.instanceMatrix.count*.5):chunk.mesh.instanceMatrix.count;}
  }
  release(root:T.Object3D){this.roots.delete(root);for(const h of this.hedges.get(root)??[]){h.source.visible=h.visible;h.source.material=h.original;h.parts.forEach(m=>{m.removeFromParent();m.dispose();});}this.hedges.delete(root);}
- snapshot(){return {enabled:this.enabled,ready:this.ready,error:this.error,loadMs:this.loadMs,trees:this.plants.length,treeInstances:this.batches.map(b=>({pine:b.pine,tier:b.tier,count:b.mesh.count})),grassReady:this.grassReady,grassClumps:this.grassChunks.reduce((n,c)=>n+c.mesh.instanceMatrix.count,0),visibleGrass:this.grassChunks.filter(c=>c.mesh.visible).reduce((n,c)=>n+c.mesh.count,0),grassDistance:this.grassRange.value,hedgeSources:[...this.hedges.values()].reduce((n,a)=>n+a.length,0),collisionGeometryUnchanged:true};}
- dispose(){this.active=false;this.enabled=false;this.updateHedges();for(const root of [...this.roots])this.release(root);this.group.traverse(o=>{if(o instanceof T.InstancedMesh)o.dispose();});this.group.removeFromParent();this.geometries.forEach(g=>g.dispose());this.materials.forEach(m=>m.dispose());this.textures.forEach(t=>t.dispose());}
+ snapshot(){return {enabled:this.enabled,ready:this.ready,error:this.error,loadMs:this.loadMs,trees:this.plants.length,treeInstances:this.batches.map(b=>({pine:b.pine,tier:b.tier,count:b.mesh.count})),grassReady:this.grassReady,meadow:this.meadow?.snapshot(),grassClumps:this.grassChunks.reduce((n,c)=>n+c.mesh.instanceMatrix.count,0),visibleGrass:this.grassChunks.filter(c=>c.mesh.visible).reduce((n,c)=>n+c.mesh.count,0),grassDistance:this.grassRange.value,hedgeSources:[...this.hedges.values()].reduce((n,a)=>n+a.length,0),collisionGeometryUnchanged:true};}
+ dispose(){this.meadow?.dispose();this.active=false;this.enabled=false;this.updateHedges();for(const root of [...this.roots])this.release(root);this.group.traverse(o=>{if(o instanceof T.InstancedMesh)o.dispose();});this.group.removeFromParent();this.geometries.forEach(g=>g.dispose());this.materials.forEach(m=>m.dispose());this.textures.forEach(t=>t.dispose());}
 }

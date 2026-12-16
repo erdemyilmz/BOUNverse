@@ -67,7 +67,9 @@ export class EnvironmentVegetation {
   private active=true;private plants:Plant[]=[];private batches:Batch[]=[];private textures:T.Texture[]=[];
   private last=new T.Vector3(Infinity,Infinity,Infinity);private elapsed=0;private near=42;private far=130;private shadows=true;private anisotropy=8;
   private geometries=new Set<T.BufferGeometry>();private materials=new Set<T.Material>();
-  private modelCounts:number[]=[];
+  private modelCounts:number[]=[];private replacement?:(position:T.Vector3)=>boolean;
+  setVisualReplacement(predicate?:((position:T.Vector3)=>boolean)){this.replacement=predicate;this.last.setScalar(Infinity);}
+  invalidateVisuals(){this.last.setScalar(Infinity);}
   constructor(private data:Campus){this.group.name='environment-instanced-vegetation';if(data.vegetation.length)void this.load();else this.ready=true;}
   private async load(){
     const start=performance.now();try{
@@ -124,7 +126,7 @@ export class EnvironmentVegetation {
     this.wind.time.value+=dt;if(!this.ready)return;this.elapsed+=dt;if(position.distanceToSquared(this.last)<.25&&this.elapsed<.25)return;this.last.copy(position);this.elapsed=0;
     this.batches.forEach(b=>b.count=0);
     for(const plant of this.plants){const distance=position.distanceTo(plant.position),ranges=lodRanges(distance,this.near,this.far),end=1-T.MathUtils.smoothstep(distance,620,760);
-      if(end===0)continue;
+      if(end===0||this.replacement?.(plant.position))continue;
       for(const b of this.batches){if(b.model!==plant.model)continue;const [lo,hi]=ranges[b.tier];if(hi-lo<.001)continue;const i=b.count++;b.mesh.setMatrixAt(i,plant.matrix);b.mesh.setColorAt(i,plant.color);b.range.setXY(i,lo,lo+(hi-lo)*end);}
     }
     this.batches.forEach(b=>{b.mesh.count=b.count;b.mesh.visible=b.count>0;b.mesh.castShadow=this.shadows&&b.tier<2;b.mesh.instanceMatrix.needsUpdate=true;if(b.mesh.instanceColor)b.mesh.instanceColor.needsUpdate=true;b.range.needsUpdate=true;});
