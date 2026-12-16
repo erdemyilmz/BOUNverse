@@ -1,6 +1,6 @@
 {
  "schema": "bounverse.production.v1",
- "generated": "2026-12-15T08:40:19+00:00",
+ "generated": "2026-12-15T21:59:52+00:00",
  "frame": {
   "units": "metres",
   "axes": "campus local: X east, Y up, Z south",
@@ -9,13 +9,22 @@
    "lon": 29.05080132,
    "elevation": 101.118
   },
-  "buildings": "GLB vertices are relative to `position` (same convention and position as campus.json arch-* assets)",
+  "buildings": "GLB vertices are relative to `position`; for the three new buildings `assetId` is the campus placeholder they replace (hide it, and also `alsoReplaces`)",
   "ground": "GLB vertices are absolute campus-local coordinates (position [0,0,0])",
   "library": "GLB origin = ground contact point, Y up, metres; place with your own transform"
  },
  "compression": {
   "meshes": "KHR_mesh_quantization (int8 normals, uint16 TEXCOORD_1, uint8 COLOR_0); required extension, supported by three.js GLTFLoader",
-  "textures": "JPEG (colour, normal, ORM), PNG only for alpha cards. KTX2/Basis not produced here (needs an external encoder binary); the textures are power-of-two and can be transcoded without changes"
+  "textures": "JPEG (colour, normal, ORM), PNG only for alpha cards. KTX2/Basis not produced here (needs an external encoder binary); the textures are power-of-two and can be transcoded without changes",
+  "lightmaps": "Radiance RGBE (.hdr), linear float; LOD0 2048 px, LOD1 1024 px; KTX2/BC6H would cut the size ~4x but needs an external encoder",
+  "step18": {
+   "index": "production/compressed/v18/compressed.json",
+   "trees": "meshopt + KTX2 (ETC1S colour, UASTC normal/ORM), shared textures per species; wind packed (see manifest.wind.packed)",
+   "atlases": "UASTC + zstd KTX2 (PSNR >= 30 dB normals, >= 35 dB colour after transcoding)",
+   "lightmaps": "R16G16B16A16_SFLOAT KTX2 + zstd, bit-exact to the RGBE masters, -24 % bytes",
+   "rejected": "8-bit RGBM/PNG lightmaps (-42 % bytes, p99 relative luminance error 0.4 %) need a fixed range assumption (8) and would clip a brighter future bake; not published",
+   "not_available": "UASTC-HDR / BC6H lightmaps need a Basis Universal HDR encoder that KTX-Software 4.4.2 does not ship"
+  }
  },
  "lod": {
   "lod0": "use below ~70 m camera distance",
@@ -26,7 +35,12 @@
   "vertex_colour": "masonry primitives carry COLOR_0 = photographed, de-lit albedo / 0.55 (linear). GLTFLoader enables vertexColors automatically; keep it on.",
   "ao": "masonry occlusionTexture uses TEXCOORD_1 (baked geometric AO, building + terrain). three.js maps it to aoMap channel 1 automatically.",
   "photo_atlas": "these assets already contain the photographic information; the runtime photo-atlas blend (photo-surfaces.ts) should be skipped for them to avoid double application",
-  "lighting": "calibrated under the app's lighting (AgX, daylight.hdr env 0.95, sun 3); trim albedo anchored at linear 0.42"
+  "lighting": "calibrated under the app's lighting (AgX, daylight.hdr env 0.95, sun 3); trim albedo anchored at linear 0.42",
+  "step17": {
+   "glass": "base colour = simplified interior atlas (inferred, 16 rooms), roughness map with smudges, faint normal; one interior cell per window",
+   "vertex_colour": "masonry COLOR_0 now also carries weathering (wall-foot damp, ledge grime, per-facade tone, mottling)",
+   "rt_suffix": "<name>_rt = runtime-lit copy of a lightmapped material, used by parts too small to lightmap"
+  }
  },
  "buildings": [
   {
@@ -52,15 +66,15 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/BSC-021_lod0.glb",
-     "bytes": 20407464,
-     "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81",
+     "url": "production/buildings/v17/BSC-021_lod0.glb",
+     "bytes": 21022760,
+     "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc",
      "triangles": 395777
     },
     "lod1": {
-     "url": "production/buildings/BSC-021_lod1.glb",
-     "bytes": 12646472,
-     "sha256": "5a1c40a0be8aa7c3f0238a677a921f6efa9c7652f7a1a84f8fc03df246fc377a",
+     "url": "production/buildings/v17/BSC-021_lod1.glb",
+     "bytes": 13647696,
+     "sha256": "63ae1759a19d86ce72fa4b32ee5b70f3bac5e9ccc30b0f01bb1ee5865676930e",
      "triangles": 179630
     }
    },
@@ -87,7 +101,51 @@
      0.3869999945163727
     ]
    },
-   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs",
+   "step17": {
+    "realism": "simplified window interiors (inferred), per-window glass roughness, per-facade stone offsets, weathering in COLOR_0, roof weathering",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-021_lod0.hdr",
+      "bytes": 13041435,
+      "sha256": "ca32d747f7b52ca7c444eda0d2432c041aa004d6d40c9540cb02b48d04edc493"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-021_lod1.hdr",
+      "bytes": 3270678,
+      "sha256": "9b5aca4f77d1a62eae058bec2b2338c2aa2d6d2d9260b327691c3f8b3358cac1"
+     }
+    },
+    "previous_lods_16A": {
+     "lod0": {
+      "url": "production/buildings/BSC-021_lod0.glb",
+      "bytes": 20407464,
+      "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81",
+      "triangles": 395777
+     },
+     "lod1": {
+      "url": "production/buildings/BSC-021_lod1.glb",
+      "bytes": 12646472,
+      "sha256": "5a1c40a0be8aa7c3f0238a677a921f6efa9c7652f7a1a84f8fc03df246fc377a",
+      "triangles": 179630
+     }
+    }
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-021_lod0.hdr",
+      "bytes": 13060511,
+      "sha256": "2b9e2d77d6069fe9cc6f72577d6ff87ceb9a5e973078ffa7f94af6cbb68c38f6"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-021_lod1.hdr",
+      "bytes": 3274701,
+      "sha256": "0535c0666665f7cd874fde5258e96e4fd3755c90f620f40b026faba5d882e6b7"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
   },
   {
    "assetId": "arch-BSC-018",
@@ -112,15 +170,15 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/BSC-018_lod0.glb",
-     "bytes": 15541772,
-     "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82",
+     "url": "production/buildings/v17/BSC-018_lod0.glb",
+     "bytes": 16268192,
+     "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071",
      "triangles": 259239
     },
     "lod1": {
-     "url": "production/buildings/BSC-018_lod1.glb",
-     "bytes": 9657812,
-     "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564",
+     "url": "production/buildings/v17/BSC-018_lod1.glb",
+     "bytes": 10740652,
+     "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f",
      "triangles": 108963
     }
    },
@@ -147,7 +205,51 @@
      0.3492000102996826
     ]
    },
-   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs",
+   "step17": {
+    "realism": "simplified window interiors (inferred), per-window glass roughness, per-facade stone offsets, weathering in COLOR_0, roof weathering",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-018_lod0.hdr",
+      "bytes": 13174435,
+      "sha256": "efb1d6de4a1200421f4da4b2f7cf86953a83fae149978021d8d6ad11a7e2a27e"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-018_lod1.hdr",
+      "bytes": 3412503,
+      "sha256": "7ac412f3723848705d56cec3223f835e41d2060a78eaaafe8f6271f07887c267"
+     }
+    },
+    "previous_lods_16A": {
+     "lod0": {
+      "url": "production/buildings/BSC-018_lod0.glb",
+      "bytes": 15541772,
+      "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82",
+      "triangles": 259239
+     },
+     "lod1": {
+      "url": "production/buildings/BSC-018_lod1.glb",
+      "bytes": 9657812,
+      "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564",
+      "triangles": 108963
+     }
+    }
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-018_lod0.hdr",
+      "bytes": 13180182,
+      "sha256": "f02b1521a37f636cfa81a03a53289c37180a8a8d34cbbbaef08cc414c5e48c13"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-018_lod1.hdr",
+      "bytes": 3423014,
+      "sha256": "4f496bdf2bfa4053b1ed3632c0cf85e0215f7ed22f60f7bcce0194b91ca1c217"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
   },
   {
    "assetId": "arch-BSC-057",
@@ -172,15 +274,15 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/BSC-057_lod0.glb",
-     "bytes": 10819556,
-     "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec",
+     "url": "production/buildings/v17/BSC-057_lod0.glb",
+     "bytes": 12025912,
+     "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1",
      "triangles": 175841
     },
     "lod1": {
-     "url": "production/buildings/BSC-057_lod1.glb",
-     "bytes": 6539196,
-     "sha256": "fb3372cc583a8b8305e39e4625c17a703402e1ae5d0928fae99bc0136558fb16",
+     "url": "production/buildings/v17/BSC-057_lod1.glb",
+     "bytes": 7003536,
+     "sha256": "91bd19fd3e98968200005705639ab771442160730bb5e683bbbc56726f5af1fb",
      "triangles": 70223
     }
    },
@@ -207,7 +309,51 @@
      0.3783999979496002
     ]
    },
-   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs",
+   "step17": {
+    "realism": "simplified window interiors (inferred), per-window glass roughness, per-facade stone offsets, weathering in COLOR_0, roof weathering",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-057_lod0.hdr",
+      "bytes": 13178129,
+      "sha256": "e1561a7291f04f022420a627f61a1830d7e7cb97f94e376344a6d7443968b99b"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-057_lod1.hdr",
+      "bytes": 3178264,
+      "sha256": "dfda97eed77e04a3d724824929ca981e4cafa4bf03dd41b1b5a4cdabc9f4e573"
+     }
+    },
+    "previous_lods_16A": {
+     "lod0": {
+      "url": "production/buildings/BSC-057_lod0.glb",
+      "bytes": 10819556,
+      "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec",
+      "triangles": 175841
+     },
+     "lod1": {
+      "url": "production/buildings/BSC-057_lod1.glb",
+      "bytes": 6539196,
+      "sha256": "fb3372cc583a8b8305e39e4625c17a703402e1ae5d0928fae99bc0136558fb16",
+      "triangles": 70223
+     }
+    }
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-057_lod0.hdr",
+      "bytes": 13196709,
+      "sha256": "21f680cbaa06c9c2827c46ee2374eb1b6bf6c852e27e94d6329e17b361a72c6b"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-057_lod1.hdr",
+      "bytes": 3186012,
+      "sha256": "3c4ba332c622b16522c2fc3e55118228ad6035dc053b9cd785eaac3ae0430479"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
   },
   {
    "assetId": "arch-BSC-050",
@@ -232,15 +378,15 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/BSC-050_lod0.glb",
-     "bytes": 20841552,
-     "sha256": "d1d3787899a7cb4c47aef53989b4716796178a6351a3bf1216de5b2fdeaaf7fa",
+     "url": "production/buildings/v17/BSC-050_lod0.glb",
+     "bytes": 22121724,
+     "sha256": "5663bfe5b165f46dd4590ccc27eba2342c9b0e1bf28479fbd0a1d1e5478d5432",
      "triangles": 387401
     },
     "lod1": {
-     "url": "production/buildings/BSC-050_lod1.glb",
-     "bytes": 12395316,
-     "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84",
+     "url": "production/buildings/v17/BSC-050_lod1.glb",
+     "bytes": 13461896,
+     "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352",
      "triangles": 153779
     }
    },
@@ -251,7 +397,332 @@
     "BSC-050_fascia": 0.0
    },
    "calibrated_albedo_medians_linear": {},
-   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs",
+   "step17": {
+    "realism": "simplified window interiors (inferred), per-window glass roughness, per-facade stone offsets, weathering in COLOR_0, roof weathering",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-050_lod0.hdr",
+      "bytes": 12686612,
+      "sha256": "04d043c6d6de34b9435a0697e3ab4405c69afe27998ab6486630b9eac91d5b61"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-050_lod1.hdr",
+      "bytes": 3051638,
+      "sha256": "254b506159a733f3261c2b60cc709dd8354659ba7fbf236290c5ff6a9235a683"
+     }
+    },
+    "previous_lods_16A": {
+     "lod0": {
+      "url": "production/buildings/BSC-050_lod0.glb",
+      "bytes": 20841552,
+      "sha256": "d1d3787899a7cb4c47aef53989b4716796178a6351a3bf1216de5b2fdeaaf7fa",
+      "triangles": 387401
+     },
+     "lod1": {
+      "url": "production/buildings/BSC-050_lod1.glb",
+      "bytes": 12395316,
+      "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84",
+      "triangles": 153779
+     }
+    }
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-050_lod0.hdr",
+      "bytes": 12645281,
+      "sha256": "7530fd03b886635149de11a8ca5f1230200d7b8c9cb4b348a9cef550d4ebb590"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-050_lod1.hdr",
+      "bytes": 3049994,
+      "sha256": "6635010e035264112a51f648f788dccccdfa085344c680c6b8fd425bb44e68fd"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852672",
+   "name": "Van Millingen Hall (Rectorate)",
+   "registryId": "BSC-053",
+   "replaces": "bldg-osm-way-162852672",
+   "alsoReplaces": [],
+   "position": [
+    69.88,
+    -16.784,
+    109.778
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-053_collider.glb",
+   "collider_note": "new collider from the architecture pipeline (footprint prism to the eaves); the campus placeholder collider of the same footprint can stay or be swapped",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v17/BSC-053_lod0.glb",
+     "bytes": 5745200,
+     "sha256": "40199b70932c76e2f7829f710a20ee8fb7ae044c65835f1f946255f582849b87",
+     "triangles": 62358
+    },
+    "lod1": {
+     "url": "production/buildings/v17/BSC-053_lod1.glb",
+     "bytes": 2090828,
+     "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e",
+     "triangles": 11766
+    }
+   },
+   "evidence": "inferred massing on the GIS footprint; facade materials and window style read from photographs (see sources); no photographic texture",
+   "placeholder_position": [
+    69.88,
+    -16.784,
+    109.778
+   ],
+   "sources": [
+    {
+     "kind": "photo",
+     "id": "Commons: South Campus Rectorate Building .jpg (Ks2754, CC BY-SA 4.0)",
+     "use": "facade style and colours; not used as texture"
+    },
+    {
+     "kind": "photo",
+     "id": "Commons: Boğaziçi University South Campus Detail.jpg (Ks2754, CC BY-SA 4.0)",
+     "use": "probable roof form and colour"
+    },
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 162852672",
+     "use": "plan geometry"
+    },
+    {
+     "kind": "texture",
+     "id": "Poly Haven white_plaster_rough_02 (CC0)",
+     "use": "plaster micro texture"
+    }
+   ],
+   "step17": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-053_lod0.hdr",
+      "bytes": 10484507,
+      "sha256": "6209a71bec94f80fbd59b5c060d88c45b6847cb0c3e9322873cdab17ec4a27f5"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-053_lod1.hdr",
+      "bytes": 2970643,
+      "sha256": "984203cd3973a73fecbea952598ce6778b49316f9d65c29240bf9e9288b98a8f"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-053.json"
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-053_lod0.hdr",
+      "bytes": 10552237,
+      "sha256": "59bb69ddd6a02e36af960eab5330c4081a368d55b3b476e5951352a6fa8a141d"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-053_lod1.hdr",
+      "bytes": 2973781,
+      "sha256": "354e62e9188adcd3d2300eacbfab6eb4b31982e6dd0d6e3e5832694a61a34178"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852671",
+   "name": "Henrietta Washburn Hall and Dodge Hall (Student Activities Building)",
+   "registryId": "BSC-041",
+   "replaces": "bldg-osm-way-162852671",
+   "alsoReplaces": [
+    "bldg-osm-way-350966143"
+   ],
+   "position": [
+    177.589,
+    -21.597,
+    25.168
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-041_collider.glb",
+   "collider_note": "new collider from the architecture pipeline (footprint prism to the eaves); the campus placeholder collider of the same footprint can stay or be swapped",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v17/BSC-041_lod0.glb",
+     "bytes": 5523496,
+     "sha256": "069c5ea562d151731a5839ca25e9a7dfc6f67cfb6ee79cbce8aa998093525f84",
+     "triangles": 31894
+    },
+    "lod1": {
+     "url": "production/buildings/v17/BSC-041_lod1.glb",
+     "bytes": 3912124,
+     "sha256": "99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7",
+     "triangles": 9718
+    }
+   },
+   "evidence": "inferred massing on the GIS footprint; facade materials and window style read from photographs (see sources); no photographic texture",
+   "placeholder_position": [
+    177.589,
+    -21.597,
+    25.168
+   ],
+   "sources": [
+    {
+     "kind": "photo",
+     "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/51/77 (Orta Kantin)",
+     "use": "wall and surround materials; not used as texture"
+    },
+    {
+     "kind": "photo",
+     "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/167/167 (aerial)",
+     "use": "roof material of the stone halls around the square"
+    },
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap ways 162852671 and 350966143",
+     "use": "plan geometry and the Dodge Hall wing"
+    }
+   ],
+   "step17": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-041_lod0.hdr",
+      "bytes": 11461197,
+      "sha256": "8248af6e0d323d4b19626fbd4e64c958be24533034da42fd47fee8dc04ac131d"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-041_lod1.hdr",
+      "bytes": 3014853,
+      "sha256": "abadf45695d14fe462cb8cc40993bb9a36757447f28d13661a8d3cc7ddf1cdb5"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-041.json",
+    "dodge_hall": "Dodge Hall (BSC-074, OSM way 350966143) lies entirely inside this footprint and is the 'dodge_hall' block of this model; its placeholder is enclosed by the new walls"
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-041_lod0.hdr",
+      "bytes": 11468083,
+      "sha256": "59565c968b32fa6eb3fe8784f4a0fb701d542758d14b9b168e21e406c3e018bb"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-041_lod1.hdr",
+      "bytes": 3020476,
+      "sha256": "b88085413774db10b4938067727110b4381ada93b6ba57491d34fec429168e2e"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852660",
+   "name": "Infirmary (Revir)",
+   "registryId": "BSC-048",
+   "replaces": "bldg-osm-way-162852660",
+   "alsoReplaces": [],
+   "position": [
+    203.342,
+    -26.127,
+    4.629
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-048_collider.glb",
+   "collider_note": "new collider from the architecture pipeline (footprint prism to the eaves); the campus placeholder collider of the same footprint can stay or be swapped",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v17/BSC-048_lod0.glb",
+     "bytes": 1347296,
+     "sha256": "6e2f6509672e404e7ef4c41fb06aa162466c1ef5719017f4171d3140f3d75c5d",
+     "triangles": 5992
+    },
+    "lod1": {
+     "url": "production/buildings/v17/BSC-048_lod1.glb",
+     "bytes": 1035896,
+     "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea",
+     "triangles": 1288
+    }
+   },
+   "evidence": "inferred massing on the GIS footprint; facade materials and window style read from photographs (see sources); no photographic texture",
+   "placeholder_position": [
+    203.342,
+    -26.127,
+    4.629
+   ],
+   "sources": [
+    {
+     "kind": "photo",
+     "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/73/126 (Revir)",
+     "use": "facade style and colours; not used as texture"
+    },
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 162852660",
+     "use": "plan geometry"
+    },
+    {
+     "kind": "texture",
+     "id": "Poly Haven white_plaster_rough_02 (CC0)",
+     "use": "render micro texture"
+    }
+   ],
+   "step17": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v17/BSC-048_lod0.hdr",
+      "bytes": 11400855,
+      "sha256": "fd7d8128d51bc36d8830b81f06c140d5da6a3069e9a1accc2628e329ff0899a4"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v17/BSC-048_lod1.hdr",
+      "bytes": 3035266,
+      "sha256": "99e0d272bfdbb5b87891d007162b7a1b49caef92f6d8ff7262b1bf2d5fcc1757"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-048.json"
+   },
+   "step18": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v18/BSC-048_lod0.hdr",
+      "bytes": 11264710,
+      "sha256": "01a47c144a4028888ff8dd8c430ef5c60fe0dd42898b35b148eb741c56653864"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v18/BSC-048_lod1.hdr",
+      "bytes": 2973214,
+      "sha256": "000d9ec626c9ce75f494a2b393af6a2c43be223b34a6538e67f2d2d3aecfb63b"
+     }
+    },
+    "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
   }
  ],
  "ground": {
@@ -269,14 +740,16 @@
   ],
   "lods": {
    "lod0": {
-    "url": "production/ground/guney_ground_lod0.glb",
-    "bytes": 5339008,
-    "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+    "url": "production/ground/v18/guney_ground_lod0.glb",
+    "bytes": 7682296,
+    "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0",
+    "triangles": 60711
    },
    "lod1": {
-    "url": "production/ground/guney_ground_lod1.glb",
-    "bytes": 1414516,
-    "sha256": "49198effce651c2bcb0378651f99295a0da4482c6cdb1c96cec0695f8eab818b"
+    "url": "production/ground/v18/guney_ground_lod1.glb",
+    "bytes": 2721336,
+    "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73",
+    "triangles": 29532
    }
   },
   "surfaces": {
@@ -395,7 +868,81 @@
    "stairs-osm-way-783830284"
   ],
   "render": "draped 3 cm above the corrected terrain; render after the terrain with polygonOffset (factor -1, units -4) and receiveShadow; it does not replace the terrain mesh or its colliders",
-  "replaces": "the experimental photogrammetric ground (campus/nextgen/groundpg_photo.glb, ground_photo.glb)"
+  "replaces": "the experimental photogrammetric ground (campus/nextgen/groundpg_photo.glb, ground_photo.glb)",
+  "step17": {
+   "previous_lods_16A": {
+    "lod0": {
+     "url": "production/ground/guney_ground_lod0.glb",
+     "bytes": 5339008,
+     "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+    },
+    "lod1": {
+     "url": "production/ground/guney_ground_lod1.glb",
+     "bytes": 1414516,
+     "sha256": "49198effce651c2bcb0378651f99295a0da4482c6cdb1c96cec0695f8eab818b"
+    }
+   },
+   "lightmap_files": {
+    "lod0": {
+     "url": "production/lightmaps/v17/guney_ground_lod0.hdr",
+     "bytes": 11460926,
+     "sha256": "43a7f7879b6bf96d5802fe987c027999401c15c53acd11ee15615f1567975a76"
+    },
+    "lod1": {
+     "url": "production/lightmaps/v17/guney_ground_lod1.hdr",
+     "bytes": 3054563,
+     "sha256": "201430366a3942f196d478817c8c8a2e96c7c11cb8926dfed1f07bb8256d39a3"
+    }
+   },
+   "albedo": "paving calibrated to weathered-paving albedo (concrete .26, setts .19, court .24, stairs .27 linear), darker wall-foot strips"
+  },
+  "step18": {
+   "previous_lods_17A": {
+    "lod0": {
+     "url": "production/ground/v18/guney_ground_lod0.glb",
+     "bytes": 7682296,
+     "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0",
+     "triangles": 60711
+    },
+    "lod1": {
+     "url": "production/ground/v18/guney_ground_lod1.glb",
+     "bytes": 2721336,
+     "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73",
+     "triangles": 29532
+    }
+   },
+   "lightmap_files": {
+    "lod0": {
+     "url": "production/lightmaps/v18/guney_ground_lod0.hdr",
+     "bytes": 12446501,
+     "sha256": "a273e6a4607a7d1272a8f97f0437bffeaa5dc0def1ac8d5e67a054c041b49218"
+    },
+    "lod1": {
+     "url": "production/lightmaps/v18/guney_ground_lod1.hdr",
+     "bytes": 3276530,
+     "sha256": "b432907e39be940c083f53628f15e045f2714fd071c8c8bd62079334e0f85d3e"
+    }
+   },
+   "supportConformed": "bounverse.runtime-support-reference.v1",
+   "lift_m": 0.015,
+   "validation": {
+    "lod0": {
+     "vertices_checked": 20794,
+     "max_abs_dev_m": 0.12208083599580988,
+     "p99_m": 2.5369522203177995e-06,
+     "over_5mm": 9
+    },
+    "lod1": {
+     "vertices_checked": 8076,
+     "max_abs_dev_m": 0.12208083599580988,
+     "p99_m": 4.5978565443860475e-06,
+     "over_5mm": 9
+    }
+   },
+   "method": "every paving vertex takes the height of the runtime support function that owns it (coverage order, padding and profiles as frontend/src/infrastructure.ts), queried from the running app; +0.015 m lift. Vertical curb faces where neighbouring floors differ by > 1 cm, skirts into the terrain at open edges. Staircase ramps are not paved over: the existing stair visuals stay and no stair geometry is made from collision ramps.",
+   "runtime": "skip conformGround for this file (vertices already sit on the support), or treat |delta| <= 0.02 m as conformed; collision is unchanged"
+  },
+  "supportConformed": "bounverse.runtime-support-reference.v1"
  },
  "library": [
   {
@@ -727,6 +1274,256 @@
    }
   },
   {
+   "id": "veg_clover",
+   "category": "grass",
+   "description": "clover / small trifoliate broadleaf patch (0.55 m), 2-8 cm",
+   "height_m": 0.078,
+   "footprint_m": 0.47,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/clover_lod0.glb",
+     "bytes": 16148,
+     "sha256": "91f7c09e3e2ec93051d00e3afa26891d38ed0c75f928c3ac08f1e72e372e22b4",
+     "triangles": 132
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/clover_lod1.glb",
+     "bytes": 7368,
+     "sha256": "2b53e698fda78bdb6e8ad4e12a903480d772474129a7ea8f18e49febc166621e",
+     "triangles": 46
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_grass_dry",
+   "category": "grass",
+   "description": "dry/cured grass tuft with seed heads, 20-50 cm",
+   "height_m": 0.477,
+   "footprint_m": 0.83,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/grass_dry_lod0.glb",
+     "bytes": 37144,
+     "sha256": "838ecc3c9f805e27bf5e724a9f1cfa375f8f558b831b85fd496e9cc05d2b40a4",
+     "triangles": 492
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/grass_dry_lod1.glb",
+     "bytes": 8608,
+     "sha256": "7e80c9cfb2bee6a2759d8625d0681a3d88a1e0d178f0772af76dcfcd4a7333fe",
+     "triangles": 58
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_grass_long",
+   "category": "grass",
+   "description": "longer irregular grass tuft (0.7 m) with seed heads, 20-55 cm",
+   "height_m": 0.48,
+   "footprint_m": 0.81,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/grass_long_lod0.glb",
+     "bytes": 38824,
+     "sha256": "90e4d11cc7585185e2c890f82b5e2debdd4f9fb55201fd041092476414451e52",
+     "triangles": 516
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/grass_long_lod1.glb",
+     "bytes": 8812,
+     "sha256": "1427666ab34e5971db02167d83e5c0b460510b82bf2f9b68464ec3129fc61463",
+     "triangles": 60
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_lawn_short",
+   "category": "grass",
+   "description": "short mown lawn clump (0.6 m), blades 3-9 cm",
+   "height_m": 0.082,
+   "footprint_m": 0.48,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/lawn_short_lod0.glb",
+     "bytes": 136824,
+     "sha256": "754f046aaac7d4a52640a5e7f754fc2262f14a00d3662859e54dbfd33fda9a76",
+     "triangles": 1070
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/lawn_short_lod1.glb",
+     "bytes": 33712,
+     "sha256": "bb2a6ff4ac19abf1787e08d2b5cf958c75d60299e66a72058c71890b9385a857",
+     "triangles": 192
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_ground_cover",
+   "category": "ground_cover",
+   "description": "small-leaved evergreen ground cover mat (1 m, ~10 cm high)",
+   "height_m": 0.198,
+   "footprint_m": 0.94,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/ground_cover_lod0.glb",
+     "bytes": 34144,
+     "sha256": "3c08956643971bec8e46f00bdca5a1abe12705ca7bb201abb2954bb69024e087",
+     "triangles": 308
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/ground_cover_lod1.glb",
+     "bytes": 14144,
+     "sha256": "94c49ce3a3a4180eec2e7f756357a1598f4a726f702b435bb9264201a3d43511",
+     "triangles": 112
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
    "id": "hedge_procedural",
    "category": "hedge",
    "description": "clipped hedge module 4.0 x 0.9 x 1.1 m, card-based (procedural)",
@@ -754,6 +1551,126 @@
    "derived_from": [
     "tree_small_02 foliage geometry (rendered to an alpha card)"
    ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_litter_mixed",
+   "category": "litter",
+   "description": "mixed fallen leaves (oak/maple/beech, 1.2 m patch)",
+   "height_m": 0.032,
+   "footprint_m": 1.06,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": null,
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/litter_mixed_lod0.glb",
+     "bytes": 19848,
+     "sha256": "64e59e79343c5bbb814cf4c59dd124a386f23a7271121fcaeb65eb80b2897683",
+     "triangles": 168
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/litter_mixed_lod1.glb",
+     "bytes": 9236,
+     "sha256": "232e3f211be8c2b6d4b5dd4a6b7befba3e6a77fde6a2f4a6ef26d60b7b923182",
+     "triangles": 64
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_litter_needles",
+   "category": "litter",
+   "description": "fallen pine needles (1.2 m patch) for under the stone pines",
+   "height_m": 0.042,
+   "footprint_m": 1.36,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": null,
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/litter_needles_lod0.glb",
+     "bytes": 21896,
+     "sha256": "90bb46c8f6ba47b96176e3a95a3754d3fba1be0a82d10d5ffcdb9e075fd23407",
+     "triangles": 188
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/litter_needles_lod1.glb",
+     "bytes": 9852,
+     "sha256": "8300d269298bdf01f17cc8ab6a3fc2053a862b5fd0a8dd18f8bb331a89352796",
+     "triangles": 70
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_litter_plane",
+   "category": "litter",
+   "description": "fallen dry plane-type leaves (1.2 m patch) for under the oriental planes",
+   "height_m": 0.055,
+   "footprint_m": 1.24,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": null,
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/litter_plane_lod0.glb",
+     "bytes": 17804,
+     "sha256": "0bb5f53aa3c1a20ebee0973bd56ce78b2c9992d5b441e1d815e63d96c54ba3a5",
+     "triangles": 148
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/litter_plane_lod1.glb",
+     "bytes": 8416,
+     "sha256": "7b1ce0bc85a7a1e3b95c5de8be6eebfc912afc4f7e13c3baa0bac63c10883f9d",
+     "triangles": 56
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
    "scale_from_source": 1.0,
    "source_files_sha256": null
   },
@@ -1006,6 +1923,56 @@
    }
   },
   {
+   "id": "veg_shrub_low",
+   "category": "shrub_low",
+   "description": "low small-leaved shrub dome (~1.1 x 0.75 m, boxwood-like, generic)",
+   "height_m": 0.879,
+   "footprint_m": 1.25,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/shrub_low_lod0.glb",
+     "bytes": 38620,
+     "sha256": "6787a8f1ae71c1e833e172f9ce4ae4ca5ca0abcfb56b6432e6cc766a5bfce4ef",
+     "triangles": 352
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/shrub_low_lod1.glb",
+     "bytes": 15972,
+     "sha256": "37848392f8e5e2d73bc82103792d5d3ce4fcb65a9439c0eadaf11dbec9dd1f82",
+     "triangles": 130
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
    "id": "metal_trash_can",
    "category": "street",
    "description": "metal bin",
@@ -1111,6 +2078,219 @@
     "street_lamp_02_arm_1k.jpg": "a1e2d654e7d5d48a1fdfbf720840192d171df54e5ea5f055145d0472d617eede",
     "street_lamp_02.bin": "e544c04855dcf728ff2724f691f6784690b8ba3ac323a9a332e56b271ffe1d7c",
     "street_lamp_02_nor_gl_1k.jpg": "fdd9fb26ca853020ed156fdd84e90ce3f9a68bf94edf71c0ffe72add67e316c6"
+   }
+  },
+  {
+   "id": "broadleaf_a",
+   "category": "tree_broadleaf",
+   "description": "broadleaf deciduous tree (generic, species not identified), 12 m, crown 11 m, variant 'a' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 12.04,
+   "crown_diameter_m": 11.47,
+   "trunk_base_radius_m": 0.26,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 12.04,
+    "crownRadiusM": 5.73,
+    "trunkFrequencyHz": 0.22,
+    "branchFrequencyHz": 0.6,
+    "flutterFrequencyHz": 3.2,
+    "maxTrunkBendRad": 0.03,
+    "maxBranchBendRad": 0.13,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod0.glb",
+     "bytes": 5023624,
+     "sha256": "eddccd4c193b38953c61ce132faa22bd4bd46d0b5c6b4daa6bbce6a99e4e7aaf",
+     "triangles": 53438
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod1.glb",
+     "bytes": 1080920,
+     "sha256": "c8200a0d5ffcfda9662afd42fb16a60ea571625d82d470c9d7aa998ae222ccaa",
+     "triangles": 7978
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (https://ambientcg.com/view?id=LeafSet024) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod0.glb",
+      "bytes": 5023624,
+      "sha256": "eddccd4c193b38953c61ce132faa22bd4bd46d0b5c6b4daa6bbce6a99e4e7aaf",
+      "triangles": 53438
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod1.glb",
+      "bytes": 1080920,
+      "sha256": "c8200a0d5ffcfda9662afd42fb16a60ea571625d82d470c9d7aa998ae222ccaa",
+      "triangles": 7978
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "broadleaf_b",
+   "category": "tree_broadleaf",
+   "description": "broadleaf deciduous tree (generic, species not identified), 11 m, crown 9 m, variant 'b' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 11.49,
+   "crown_diameter_m": 8.8,
+   "trunk_base_radius_m": 0.226,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 11.49,
+    "crownRadiusM": 4.4,
+    "trunkFrequencyHz": 0.22,
+    "branchFrequencyHz": 0.6,
+    "flutterFrequencyHz": 3.2,
+    "maxTrunkBendRad": 0.03,
+    "maxBranchBendRad": 0.13,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod0.glb",
+     "bytes": 4461192,
+     "sha256": "2b7bae836b9e85ed3ce07b522e1e785219a5ec6a94004e36dae42345f0eb7b8b",
+     "triangles": 41460
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod1.glb",
+     "bytes": 991716,
+     "sha256": "1aab451e77a5cfb383b199a97b33c4c8fcc09be50b974bc9a04f66878b0492e6",
+     "triangles": 6336
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (https://ambientcg.com/view?id=LeafSet024) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod0.glb",
+      "bytes": 4461192,
+      "sha256": "2b7bae836b9e85ed3ce07b522e1e785219a5ec6a94004e36dae42345f0eb7b8b",
+      "triangles": 41460
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod1.glb",
+      "bytes": 991716,
+      "sha256": "1aab451e77a5cfb383b199a97b33c4c8fcc09be50b974bc9a04f66878b0492e6",
+      "triangles": 6336
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "broadleaf_young",
+   "category": "tree_broadleaf",
+   "description": "broadleaf deciduous tree (generic, species not identified), 10 m, crown 8 m, variant 'young' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 10.15,
+   "crown_diameter_m": 7.67,
+   "trunk_base_radius_m": 0.176,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 10.15,
+    "crownRadiusM": 3.84,
+    "trunkFrequencyHz": 0.22,
+    "branchFrequencyHz": 0.6,
+    "flutterFrequencyHz": 3.2,
+    "maxTrunkBendRad": 0.03,
+    "maxBranchBendRad": 0.13,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod0.glb",
+     "bytes": 3826864,
+     "sha256": "4733e6157beba5e6f9cc763a6cfdaa833db52666fa0e45127a17dd286405975e",
+     "triangles": 27974
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod1.glb",
+     "bytes": 873092,
+     "sha256": "e1d59903ce57ecd9b2cc8aa0fd7d43281efff6741afd2a7ab26b93d499b577a8",
+     "triangles": 3570
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (https://ambientcg.com/view?id=LeafSet024) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod0.glb",
+      "bytes": 3826864,
+      "sha256": "4733e6157beba5e6f9cc763a6cfdaa833db52666fa0e45127a17dd286405975e",
+      "triangles": 27974
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod1.glb",
+      "bytes": 873092,
+      "sha256": "e1d59903ce57ecd9b2cc8aa0fd7d43281efff6741afd2a7ab26b93d499b577a8",
+      "triangles": 3570
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
    }
   },
   {
@@ -1280,35 +2460,883 @@
    }
   },
   {
-   "id": "cypress_procedural",
+   "id": "cypress_b",
    "category": "tree_cypress",
-   "description": "Mediterranean cypress, 12 m, card-based (procedural)",
-   "height_m": 12.0,
+   "description": "Italian cypress (Cupressus sempervirens), 9 m, crown 3 m, variant 'b' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 9.3,
+   "crown_diameter_m": 2.65,
+   "trunk_base_radius_m": 0.245,
    "license": "CC0-1.0",
    "license_url": "https://polyhaven.com/license",
    "authors": {
-    "Rob Tuytel": "photography",
-    "Rico Cilliers": "modeling"
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
    },
-   "source_page": "https://polyhaven.com/a/fir_tree_01",
+   "source_page": "https://polyhaven.com/a/metasequoia_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 9.3,
+    "crownRadiusM": 1.32,
+    "trunkFrequencyHz": 0.28,
+    "branchFrequencyHz": 0.9,
+    "flutterFrequencyHz": 2.0,
+    "maxTrunkBendRad": 0.035,
+    "maxBranchBendRad": 0.06,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_cypress/cypress_procedural_lod0.glb",
-     "bytes": 541624,
-     "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3",
-     "triangles": 3040
+     "url": "production/library/tree_cypress/v18/cypress_b_lod0.glb",
+     "bytes": 4552924,
+     "sha256": "7e71f5948cc0883cd776b595ca051c2108454c73d13238a0d8470eeff58fecf1",
+     "triangles": 14706
     },
     "lod1": {
-     "url": "production/library/tree_cypress/cypress_procedural_lod1.glb",
-     "bytes": 194660,
-     "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11",
-     "triangles": 1080
+     "url": "production/library/tree_cypress/v18/cypress_b_lod1.glb",
+     "bytes": 1328688,
+     "sha256": "1c8a33eb2beeb27f616fb1efe404ff3e219ae3017a5787d11b746d1593cad24e",
+     "triangles": 3244
     }
    },
    "derived_from": [
-    "fir_tree_01 foliage geometry (rendered to an alpha card)",
-    "fir_tree_01 bark texture"
+    "bark: Poly Haven metasequoia_bark (CC0)",
+    "foliage: ambientCG LeafSet019 (https://ambientcg.com/view?id=LeafSet019) (CC0)"
    ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_b_lod0.glb",
+      "bytes": 4552924,
+      "sha256": "7e71f5948cc0883cd776b595ca051c2108454c73d13238a0d8470eeff58fecf1",
+      "triangles": 14706
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_b_lod1.glb",
+      "bytes": 1328688,
+      "sha256": "1c8a33eb2beeb27f616fb1efe404ff3e219ae3017a5787d11b746d1593cad24e",
+      "triangles": 3244
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "cypress_c",
+   "category": "tree_cypress",
+   "description": "Italian cypress (Cupressus sempervirens), 18 m, crown 3 m, variant 'c' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 18.17,
+   "crown_diameter_m": 2.52,
+   "trunk_base_radius_m": 0.355,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/metasequoia_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 18.17,
+    "crownRadiusM": 1.26,
+    "trunkFrequencyHz": 0.28,
+    "branchFrequencyHz": 0.9,
+    "flutterFrequencyHz": 2.0,
+    "maxTrunkBendRad": 0.035,
+    "maxBranchBendRad": 0.06,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cypress/v18/cypress_c_lod0.glb",
+     "bytes": 5368388,
+     "sha256": "df3882d6a774cdaf94e759fc4214223ca3dde987fcf2a366a1f90fc763bc5e13",
+     "triangles": 34296
+    },
+    "lod1": {
+     "url": "production/library/tree_cypress/v18/cypress_c_lod1.glb",
+     "bytes": 1532884,
+     "sha256": "05110026491731bbe71b4a338ecddaa6ff78a968ad986108a6a4ffa2d857aca1",
+     "triangles": 7380
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven metasequoia_bark (CC0)",
+    "foliage: ambientCG LeafSet019 (https://ambientcg.com/view?id=LeafSet019) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_c_lod0.glb",
+      "bytes": 5368388,
+      "sha256": "df3882d6a774cdaf94e759fc4214223ca3dde987fcf2a366a1f90fc763bc5e13",
+      "triangles": 34296
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_c_lod1.glb",
+      "bytes": 1532884,
+      "sha256": "05110026491731bbe71b4a338ecddaa6ff78a968ad986108a6a4ffa2d857aca1",
+      "triangles": 7380
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "cypress_procedural",
+   "category": "tree_cypress",
+   "description": "Italian cypress (Cupressus sempervirens), 14 m, crown 3 m, variant 'a' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 13.53,
+   "crown_diameter_m": 2.7,
+   "trunk_base_radius_m": 0.3,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/metasequoia_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 13.53,
+    "crownRadiusM": 1.35,
+    "trunkFrequencyHz": 0.28,
+    "branchFrequencyHz": 0.9,
+    "flutterFrequencyHz": 2.0,
+    "maxTrunkBendRad": 0.035,
+    "maxBranchBendRad": 0.06,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cypress/v18/cypress_procedural_lod0.glb",
+     "bytes": 4957992,
+     "sha256": "393e66ecc7496a74685b703f8b3fd4be65b3d5a8d36e04d2f80633c7248b1b91",
+     "triangles": 24776
+    },
+    "lod1": {
+     "url": "production/library/tree_cypress/v18/cypress_procedural_lod1.glb",
+     "bytes": 1430928,
+     "sha256": "ce5b06851ac9391390fa6e499ad16c0dffcc51cecb59f2eddf6f5b1235b81ac6",
+     "triangles": 5450
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven metasequoia_bark (CC0)",
+    "foliage: ambientCG LeafSet019 (https://ambientcg.com/view?id=LeafSet019) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_procedural_lod0.glb",
+      "bytes": 4957992,
+      "sha256": "393e66ecc7496a74685b703f8b3fd4be65b3d5a8d36e04d2f80633c7248b1b91",
+      "triangles": 24776
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_procedural_lod1.glb",
+      "bytes": 1430928,
+      "sha256": "ce5b06851ac9391390fa6e499ad16c0dffcc51cecb59f2eddf6f5b1235b81ac6",
+      "triangles": 5450
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "plane_a",
+   "category": "tree_plane",
+   "description": "oriental plane (Platanus orientalis), 17 m, crown 17 m, variant 'a' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 17.06,
+   "crown_diameter_m": 17.41,
+   "trunk_base_radius_m": 0.48,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/bark_platanus",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 17.06,
+    "crownRadiusM": 8.7,
+    "trunkFrequencyHz": 0.15,
+    "branchFrequencyHz": 0.5,
+    "flutterFrequencyHz": 3.0,
+    "maxTrunkBendRad": 0.02,
+    "maxBranchBendRad": 0.12,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_plane/v18/plane_a_lod0.glb",
+     "bytes": 9226032,
+     "sha256": "f3fcc3604cb2ab07beb0f1fb18e4492284a70238167fd6a0a513cec54cbf034f",
+     "triangles": 142374
+    },
+    "lod1": {
+     "url": "production/library/tree_plane/v18/plane_a_lod1.glb",
+     "bytes": 1803908,
+     "sha256": "d4b2c1affef2c02761c7c7e8f7263fc16c09661d812b8930cfbd952a3420d179",
+     "triangles": 24722
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven bark_platanus (CC0)",
+    "foliage: ambientCG LeafSet027 (https://ambientcg.com/view?id=LeafSet027), recoloured to summer green (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_a_lod0.glb",
+      "bytes": 9226032,
+      "sha256": "f3fcc3604cb2ab07beb0f1fb18e4492284a70238167fd6a0a513cec54cbf034f",
+      "triangles": 142374
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_a_lod1.glb",
+      "bytes": 1803908,
+      "sha256": "d4b2c1affef2c02761c7c7e8f7263fc16c09661d812b8930cfbd952a3420d179",
+      "triangles": 24722
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "plane_b",
+   "category": "tree_plane",
+   "description": "oriental plane (Platanus orientalis), 18 m, crown 14 m, variant 'b' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 18.22,
+   "crown_diameter_m": 13.95,
+   "trunk_base_radius_m": 0.433,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/bark_platanus",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 18.22,
+    "crownRadiusM": 6.97,
+    "trunkFrequencyHz": 0.15,
+    "branchFrequencyHz": 0.5,
+    "flutterFrequencyHz": 3.0,
+    "maxTrunkBendRad": 0.02,
+    "maxBranchBendRad": 0.12,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_plane/v18/plane_b_lod0.glb",
+     "bytes": 7401208,
+     "sha256": "535937bf7c5c320b791139da0ba37ca80501b1e40f0c410fd52d5e7a65575487",
+     "triangles": 116254
+    },
+    "lod1": {
+     "url": "production/library/tree_plane/v18/plane_b_lod1.glb",
+     "bytes": 1611904,
+     "sha256": "7dd9dc8d449642ebf30f03bdb49b666c9fa7f874baba9d8a86cb633498d6dbaf",
+     "triangles": 20122
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven bark_platanus (CC0)",
+    "foliage: ambientCG LeafSet027 (https://ambientcg.com/view?id=LeafSet027), recoloured to summer green (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_b_lod0.glb",
+      "bytes": 7401208,
+      "sha256": "535937bf7c5c320b791139da0ba37ca80501b1e40f0c410fd52d5e7a65575487",
+      "triangles": 116254
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_b_lod1.glb",
+      "bytes": 1611904,
+      "sha256": "7dd9dc8d449642ebf30f03bdb49b666c9fa7f874baba9d8a86cb633498d6dbaf",
+      "triangles": 20122
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "plane_old",
+   "category": "tree_plane",
+   "description": "oriental plane (Platanus orientalis), 22 m, crown 18 m, variant 'old' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 22.42,
+   "crown_diameter_m": 17.92,
+   "trunk_base_radius_m": 0.527,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/bark_platanus",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 22.42,
+    "crownRadiusM": 8.96,
+    "trunkFrequencyHz": 0.15,
+    "branchFrequencyHz": 0.5,
+    "flutterFrequencyHz": 3.0,
+    "maxTrunkBendRad": 0.02,
+    "maxBranchBendRad": 0.12,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_plane/v18/plane_old_lod0.glb",
+     "bytes": 10890668,
+     "sha256": "60bf53ec3911d714d3e2062ad885941d150a06ebbedf02b8927a27d9393126ce",
+     "triangles": 177986
+    },
+    "lod1": {
+     "url": "production/library/tree_plane/v18/plane_old_lod1.glb",
+     "bytes": 2043296,
+     "sha256": "239163ece02a5f11eee17768948e79a4459ea878ff3285eee6c574515749814d",
+     "triangles": 30674
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven bark_platanus (CC0)",
+    "foliage: ambientCG LeafSet027 (https://ambientcg.com/view?id=LeafSet027), recoloured to summer green (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_old_lod0.glb",
+      "bytes": 10890668,
+      "sha256": "60bf53ec3911d714d3e2062ad885941d150a06ebbedf02b8927a27d9393126ce",
+      "triangles": 177986
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_old_lod1.glb",
+      "bytes": 2043296,
+      "sha256": "239163ece02a5f11eee17768948e79a4459ea878ff3285eee6c574515749814d",
+      "triangles": 30674
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "plane_young",
+   "category": "tree_plane",
+   "description": "oriental plane (Platanus orientalis), 13 m, crown 10 m, variant 'young' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 13.2,
+   "crown_diameter_m": 10.5,
+   "trunk_base_radius_m": 0.34,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/bark_platanus",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 13.2,
+    "crownRadiusM": 5.25,
+    "trunkFrequencyHz": 0.15,
+    "branchFrequencyHz": 0.5,
+    "flutterFrequencyHz": 3.0,
+    "maxTrunkBendRad": 0.02,
+    "maxBranchBendRad": 0.12,
+    "flutterAmplitudeM": 0.05,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_plane/v18/plane_young_lod0.glb",
+     "bytes": 5185764,
+     "sha256": "dccc04eba5281130918e37d38ab8ea5761565720093c739ed06fff3d92ae5a1b",
+     "triangles": 65106
+    },
+    "lod1": {
+     "url": "production/library/tree_plane/v18/plane_young_lod1.glb",
+     "bytes": 1235344,
+     "sha256": "a416ba6c0ee6f01325b725b04de12eaa4fabc3fe6faaeb616eccefc5566abbec",
+     "triangles": 11320
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven bark_platanus (CC0)",
+    "foliage: ambientCG LeafSet027 (https://ambientcg.com/view?id=LeafSet027), recoloured to summer green (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_young_lod0.glb",
+      "bytes": 5185764,
+      "sha256": "dccc04eba5281130918e37d38ab8ea5761565720093c739ed06fff3d92ae5a1b",
+      "triangles": 65106
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_young_lod1.glb",
+      "bytes": 1235344,
+      "sha256": "a416ba6c0ee6f01325b725b04de12eaa4fabc3fe6faaeb616eccefc5566abbec",
+      "triangles": 11320
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "stonepine_a",
+   "category": "tree_stonepine",
+   "description": "stone pine (Pinus pinea), 15 m, crown 14 m, variant 'a' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 15.19,
+   "crown_diameter_m": 13.82,
+   "trunk_base_radius_m": 0.36,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 15.19,
+    "crownRadiusM": 6.91,
+    "trunkFrequencyHz": 0.18,
+    "branchFrequencyHz": 0.55,
+    "flutterFrequencyHz": 2.2,
+    "maxTrunkBendRad": 0.025,
+    "maxBranchBendRad": 0.09,
+    "flutterAmplitudeM": 0.03,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_stonepine/v18/stonepine_a_lod0.glb",
+     "bytes": 5764044,
+     "sha256": "2626568e144a7e274944b92937a8942c0c93ed373c3776657b79445549f3ab19",
+     "triangles": 39558
+    },
+    "lod1": {
+     "url": "production/library/tree_stonepine/v18/stonepine_a_lod1.glb",
+     "bytes": 1699764,
+     "sha256": "b509c0e2a2547cbd5594fc3b204122ed5ca952a9a0959e6ae3a22fac5a4c98a2",
+     "triangles": 9612
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (https://polyhaven.com/a/pine_tree_01) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_a_lod0.glb",
+      "bytes": 5764044,
+      "sha256": "2626568e144a7e274944b92937a8942c0c93ed373c3776657b79445549f3ab19",
+      "triangles": 39558
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_a_lod1.glb",
+      "bytes": 1699764,
+      "sha256": "b509c0e2a2547cbd5594fc3b204122ed5ca952a9a0959e6ae3a22fac5a4c98a2",
+      "triangles": 9612
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "stonepine_b",
+   "category": "tree_stonepine",
+   "description": "stone pine (Pinus pinea), 12 m, crown 12 m, variant 'b' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 12.49,
+   "crown_diameter_m": 12.08,
+   "trunk_base_radius_m": 0.325,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 12.49,
+    "crownRadiusM": 6.04,
+    "trunkFrequencyHz": 0.18,
+    "branchFrequencyHz": 0.55,
+    "flutterFrequencyHz": 2.2,
+    "maxTrunkBendRad": 0.025,
+    "maxBranchBendRad": 0.09,
+    "flutterAmplitudeM": 0.03,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_stonepine/v18/stonepine_b_lod0.glb",
+     "bytes": 5334296,
+     "sha256": "2991a81228b78997c7c56eed8d1e2f3e81892e9b92027b56e0c3003fd5b1c3fa",
+     "triangles": 30334
+    },
+    "lod1": {
+     "url": "production/library/tree_stonepine/v18/stonepine_b_lod1.glb",
+     "bytes": 1580620,
+     "sha256": "eb25012e31afedb1d2a3d2ba519f372e29ce46b8f215b0735fd73550b2299d82",
+     "triangles": 7220
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (https://polyhaven.com/a/pine_tree_01) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_b_lod0.glb",
+      "bytes": 5334296,
+      "sha256": "2991a81228b78997c7c56eed8d1e2f3e81892e9b92027b56e0c3003fd5b1c3fa",
+      "triangles": 30334
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_b_lod1.glb",
+      "bytes": 1580620,
+      "sha256": "eb25012e31afedb1d2a3d2ba519f372e29ce46b8f215b0735fd73550b2299d82",
+      "triangles": 7220
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "stonepine_c",
+   "category": "tree_stonepine",
+   "description": "stone pine (Pinus pinea), 14 m, crown 14 m, variant 'c' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 13.82,
+   "crown_diameter_m": 13.75,
+   "trunk_base_radius_m": 0.383,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 13.82,
+    "crownRadiusM": 6.88,
+    "trunkFrequencyHz": 0.18,
+    "branchFrequencyHz": 0.55,
+    "flutterFrequencyHz": 2.2,
+    "maxTrunkBendRad": 0.025,
+    "maxBranchBendRad": 0.09,
+    "flutterAmplitudeM": 0.03,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_stonepine/v18/stonepine_c_lod0.glb",
+     "bytes": 5606552,
+     "sha256": "4590da233c0c0ce827f816690373454f14cbf5467eff81c285a40f9b6ba77d20",
+     "triangles": 37022
+    },
+    "lod1": {
+     "url": "production/library/tree_stonepine/v18/stonepine_c_lod1.glb",
+     "bytes": 1655396,
+     "sha256": "09e67f2e8c144b71044f5cfb1f0d5de7204a36aaa3e98ae96a6ae8e787f0e0a7",
+     "triangles": 8866
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (https://polyhaven.com/a/pine_tree_01) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_c_lod0.glb",
+      "bytes": 5606552,
+      "sha256": "4590da233c0c0ce827f816690373454f14cbf5467eff81c285a40f9b6ba77d20",
+      "triangles": 37022
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_c_lod1.glb",
+      "bytes": 1655396,
+      "sha256": "09e67f2e8c144b71044f5cfb1f0d5de7204a36aaa3e98ae96a6ae8e787f0e0a7",
+      "triangles": 8866
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "stonepine_young",
+   "category": "tree_stonepine",
+   "description": "stone pine (Pinus pinea), 11 m, crown 12 m, variant 'young' (Step 18A: space-colonisation branching, photographic foliage clusters)",
+   "height_m": 10.53,
+   "crown_diameter_m": 12.06,
+   "trunk_base_radius_m": 0.255,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 10.53,
+    "crownRadiusM": 6.03,
+    "trunkFrequencyHz": 0.18,
+    "branchFrequencyHz": 0.55,
+    "flutterFrequencyHz": 2.2,
+    "maxTrunkBendRad": 0.025,
+    "maxBranchBendRad": 0.09,
+    "flutterAmplitudeM": 0.03,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_stonepine/v18/stonepine_young_lod0.glb",
+     "bytes": 5151476,
+     "sha256": "2a92d645badae79cae339aa0d6bb46fa72b7184841a4b8f9c96fa35043f8b6f6",
+     "triangles": 25588
+    },
+    "lod1": {
+     "url": "production/library/tree_stonepine/v18/stonepine_young_lod1.glb",
+     "bytes": 1443128,
+     "sha256": "3f3f94a67cd395c392683e101e9f7913d5398f32c89223eaca7e4b925aef360a",
+     "triangles": 4316
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (https://polyhaven.com/a/pine_tree_01) (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "step18": {
+    "replaces_17A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_young_lod0.glb",
+      "bytes": 5151476,
+      "sha256": "2a92d645badae79cae339aa0d6bb46fa72b7184841a4b8f9c96fa35043f8b6f6",
+      "triangles": 25588
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_young_lod1.glb",
+      "bytes": 1443128,
+      "sha256": "3f3f94a67cd395c392683e101e9f7913d5398f32c89223eaca7e4b925aef360a",
+      "triangles": 4316
+     }
+    },
+    "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   }
+  },
+  {
+   "id": "veg_weed_dandelion",
+   "category": "weed",
+   "description": "dandelion-type rosette weed, leaves 10-20 cm",
+   "height_m": 0.062,
+   "footprint_m": 0.33,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/weed_dandelion_lod0.glb",
+     "bytes": 7076,
+     "sha256": "a0878df6113b98643b0ce3756b714077320127a273384de7eedef9099c9cc254",
+     "triangles": 56
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/weed_dandelion_lod1.glb",
+     "bytes": 4276,
+     "sha256": "d3af7fbaeffeadc84430b48af763319d4173dd2e9154b93ef784ca6c0108d0ee",
+     "triangles": 20
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "veg_weed_lanceolate",
+   "category": "weed",
+   "description": "lanceolate-leaf rosette weed (plantain-like), 12-25 cm",
+   "height_m": 0.189,
+   "footprint_m": 0.37,
+   "license": "CC0-1.0",
+   "license_url": "https://docs.ambientcg.com/license/",
+   "authors": {
+    "ambientCG": "photographed plant sprites (Foliage001-007, LeafSet020/024/026/027/030/012/028, PineNeedles001)"
+   },
+   "source_page": "https://ambientcg.com/",
+   "pivot": "patch centre on the ground, +Y up",
+   "alpha": "MASK 0.4, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "branchFrequencyHz": 1.2,
+    "flutterFrequencyHz": 3.5,
+    "maxBendRad": 0.35,
+    "attributes": {
+     "_WIND": "VEC4 u8 normalised: x sway weight (0 at the anchored root, what the 17A runtime already reads), y phase in cycles (per primary branch / per blade), z flutter weight, w branch weight (0 at branch base .. 1 at tip; 0 on the trunk). Trunk weight = (position.y / heightM)^1.5, computed in the shader",
+     "_BRANCH": "VEC4 float: xyz primary-branch pivot (blade base for grass), model space, metres; w stiffness 0 whippy .. 1 rigid"
+    },
+    "layout": "v1-final"
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/ground_veg/v18/weed_lanceolate_lod0.glb",
+     "bytes": 6156,
+     "sha256": "dcdc03d5d377ce5f93b4c12bc868c559d855110bcff9d3078e5bc434a8aa6d2d",
+     "triangles": 44
+    },
+    "lod1": {
+     "url": "production/library/ground_veg/v18/weed_lanceolate_lod1.glb",
+     "bytes": 4280,
+     "sha256": "bcc6c6b266a82be3847d5d6a0bdb435e99166f81f677647dac91dfa0a6b45f45",
+     "triangles": 20
+    }
+   },
+   "textures": [
+    "production/library/ground_veg/v18/textures/veg_color.png",
+    "production/library/ground_veg/v18/textures/veg_normal.png",
+    "production/library/ground_veg/v18/textures/veg_orm.png",
+    "production/library/ground_veg/v18/textures/veg_trans.png"
+   ],
+   "instancing": "GPU instancing; random yaw, scale 0.8-1.2; see ENVIRONMENT_ASSETS_HANDOFF_18A.md for densities",
+   "derived_from": null,
    "scale_from_source": 1.0,
    "source_files_sha256": null
   }
@@ -1368,8 +3396,53 @@
   }
  ],
  "not_included": {
-  "pine_tree_01, fir_tree_01 (Poly Haven)": "needles modelled as 7-17 million solid triangles; no browser-weight reduction preserves them. Keep the app's ez-tree umbrella pine / conifer for stone pines.",
+  "pine_tree_01, fir_tree_01 (Poly Haven)": "too heavy; replaced by the procedural stone pine (tree_stonepine) built from pine_sapling_small needle cards",
   "metal railings": "the architectural models already carry separate iron railings (BSC-021_iron); the court fence and stair railing are contract structures rendered by the app",
   "ktx2": "see compression.textures"
+ },
+ "lightmaps": "production/lightmaps/v18/lightmaps.json",
+ "step": "18A",
+ "decals": {
+  "assetId": "guney-decals",
+  "position": [
+   0,
+   0,
+   0
+  ],
+  "lods": {
+   "lod0": {
+    "url": "production/decals/v18/guney_decals_lod0.glb",
+    "bytes": 1008268,
+    "sha256": "c26faac80828c449546f8e98463dcca7d4f48fb8140bd6e0c2bb28b91d3316e6"
+   },
+   "lod1": {
+    "url": "production/decals/v18/guney_decals_lod1.glb",
+    "bytes": 773704,
+    "sha256": "dbe4aa8f973b97b92f380c9d6913266e84b61096831d37d05735e6742afb1b57"
+   }
+  },
+  "counts": {
+   "soil_ring": 58,
+   "leaf_litter": 94,
+   "tree_pit": 1,
+   "needle_mat": 27,
+   "wall_dirt": 145,
+   "wall_moss": 42,
+   "grass_edge": 294,
+   "paving_wear": 162
+  },
+  "collidable": false,
+  "render": "alpha-blended overlays on the v18 ground: polygonOffset factor -2 / units -8, depthWrite false, receive shadows, draw after the ground; strips (wall_dirt, wall_moss, grass_edge) repeat in U every 2 m",
+  "kinds": "soil rings / tree pits at registered tree positions, needle mats under umbrella pines, leaf litter under planes and broadleaf trees, wall-foot dirt (all production walls, traced from their own geometry) and moss (north-facing walls), grass-paving transitions (only where the runtime lawn mask is green), cracks and damp stains on concrete/asphalt; no exposed roots (no evidence)"
+ },
+ "lighting": "production/lighting/v18/lighting.json",
+ "wind": {
+  "schema": "bounverse.wind.v1",
+  "spec": "ENVIRONMENT_ASSETS_HANDOFF_18A.md section A",
+  "attributes": {
+   "_WIND": "VEC4 u8 normalised: x trunk weight (h/H)^1.5, y branch weight (0 at the branch base .. 1 at its tip), z flutter, w phase",
+   "_BRANCH": "VEC4 float: xyz pivot of the primary branch this vertex belongs to (model space, metres), w stiffness (trunk 0.85, branches 0.25-0.65)"
+  },
+  "packed": "compressed runtime files (production/compressed/v18) carry the same data as COLOR_1 (= _WIND) and TEXCOORD_1 float (pivot index, stiffness) with node.extras.windPivots, because gltfpack drops custom attributes"
  }
 }

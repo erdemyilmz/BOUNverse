@@ -1,0 +1,53 @@
+{
+ "schema": "bounverse.lighting-reference.v1",
+ "profile": "production-daylight-v1",
+ "app_values": {
+  "toneMapping": "Neutral",
+  "exposure": 1.0,
+  "environmentIntensity": 1.15,
+  "environmentRotationY": 0.35,
+  "sun": {
+   "intensity": 2.8,
+   "colour": "#fff3df",
+   "direction_three": [
+    0.65418,
+    0.73889,
+    0.16156
+   ]
+  },
+  "hemisphere": {
+   "intensity": 0.8,
+   "sky": "#e6ebed",
+   "ground": "#a49b84"
+  }
+ },
+ "sky_sunfree": {
+  "url": "production/lighting/v18/sky_sunfree.hdr",
+  "bytes": 1435119,
+  "sha256": "4de5a378f8af5f3001f34eb066c811fa3fff835b616cd81c565054a383c1f871",
+  "orientation": "three.js equirect, same as environment/sky/daylight.hdr (apply the app's 0.35 rad rotation)",
+  "method": "frontend/src/environment-lighting.ts makeSunless (cone pi/15, cap max(1, 0.08 peak), rows < 48 %)",
+  "capped_texels": 7,
+  "cap": 1001.3224959999999,
+  "peak": 12516.531199999998
+ },
+ "irradiance_up": {
+  "daylight_full": [
+   4.583,
+   4.808,
+   5.185
+  ],
+  "sunfree": [
+   1.595,
+   1.781,
+   2.421
+  ],
+  "sunfree_x_1.15": [
+   1.834,
+   2.048,
+   2.784
+  ],
+  "note": "linear RGB, three.js units, horizontal upward-facing surface, environment only"
+ },
+ "baked": "environment (sun-free, x1.15) as the sky term; sun 2.8 #fff3df only as the source of bounced light. Not baked: hemisphere light (the lightmap replaces all diffuse ambient on lightmapped materials, hemisphere included; on unbaked materials the hemisphere stays as the app sets it)"
+}

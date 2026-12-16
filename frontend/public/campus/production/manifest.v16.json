@@ -1,0 +1,1375 @@
+{
+ "schema": "bounverse.production.v1",
+ "generated": "2026-12-15T08:40:19+00:00",
+ "frame": {
+  "units": "metres",
+  "axes": "campus local: X east, Y up, Z south",
+  "origin": {
+   "lat": 41.08413696,
+   "lon": 29.05080132,
+   "elevation": 101.118
+  },
+  "buildings": "GLB vertices are relative to `position` (same convention and position as campus.json arch-* assets)",
+  "ground": "GLB vertices are absolute campus-local coordinates (position [0,0,0])",
+  "library": "GLB origin = ground contact point, Y up, metres; place with your own transform"
+ },
+ "compression": {
+  "meshes": "KHR_mesh_quantization (int8 normals, uint16 TEXCOORD_1, uint8 COLOR_0); required extension, supported by three.js GLTFLoader",
+  "textures": "JPEG (colour, normal, ORM), PNG only for alpha cards. KTX2/Basis not produced here (needs an external encoder binary); the textures are power-of-two and can be transcoded without changes"
+ },
+ "lod": {
+  "lod0": "use below ~70 m camera distance",
+  "lod1": "beyond ~70 m (buildings) / ~35 m (library props)"
+ },
+ "materials": {
+  "naming": "authored material name + '_photo' for masonry (e.g. ham_stone_photo, ham_trim_photo); glass/frame/iron/recess/roof keep the authored names, so architectural-materials.ts classifies them unchanged",
+  "vertex_colour": "masonry primitives carry COLOR_0 = photographed, de-lit albedo / 0.55 (linear). GLTFLoader enables vertexColors automatically; keep it on.",
+  "ao": "masonry occlusionTexture uses TEXCOORD_1 (baked geometric AO, building + terrain). three.js maps it to aoMap channel 1 automatically.",
+  "photo_atlas": "these assets already contain the photographic information; the runtime photo-atlas blend (photo-surfaces.ts) should be skipped for them to avoid double application",
+  "lighting": "calibrated under the app's lighting (AgX, daylight.hdr env 0.95, sun 3); trim albedo anchored at linear 0.42"
+ },
+ "buildings": [
+  {
+   "assetId": "arch-BSC-021",
+   "name": "Hamlin Hall",
+   "replaces": "arch-BSC-021",
+   "position": [
+    191.833,
+    -17.851,
+    102.904
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-021_collider.glb",
+   "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/BSC-021_lod0.glb",
+     "bytes": 20407464,
+     "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81",
+     "triangles": 395777
+    },
+    "lod1": {
+     "url": "production/buildings/BSC-021_lod1.glb",
+     "bytes": 12646472,
+     "sha256": "5a1c40a0be8aa7c3f0238a677a921f6efa9c7652f7a1a84f8fc03df246fc377a",
+     "triangles": 179630
+    }
+   },
+   "evidence": "observed",
+   "observed_share_by_part": {
+    "BSC-021_fascia": 0.1623,
+    "BSC-021_trim": 0.266,
+    "BSC-021_stone": 0.1653
+   },
+   "calibrated_albedo_medians_linear": {
+    "fascia": [
+     0.4171000123023987,
+     0.4059000015258789,
+     0.3682999908924103
+    ],
+    "trim": [
+     0.44999998807907104,
+     0.41999998688697815,
+     0.3700000047683716
+    ],
+    "stone": [
+     0.45879998803138733,
+     0.4372999966144562,
+     0.3869999945163727
+    ]
+   },
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+  },
+  {
+   "assetId": "arch-BSC-018",
+   "name": "Washburn Hall",
+   "replaces": "arch-BSC-018",
+   "position": [
+    209.121,
+    -18.668,
+    59.818
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-018_collider.glb",
+   "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/BSC-018_lod0.glb",
+     "bytes": 15541772,
+     "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82",
+     "triangles": 259239
+    },
+    "lod1": {
+     "url": "production/buildings/BSC-018_lod1.glb",
+     "bytes": 9657812,
+     "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564",
+     "triangles": 108963
+    }
+   },
+   "evidence": "observed",
+   "observed_share_by_part": {
+    "BSC-018_fascia": 0.1178,
+    "BSC-018_trim": 0.2335,
+    "BSC-018_stone": 0.2243
+   },
+   "calibrated_albedo_medians_linear": {
+    "fascia": [
+     0.44670000672340393,
+     0.42500001192092896,
+     0.39169999957084656
+    ],
+    "trim": [
+     0.44999998807907104,
+     0.41999998688697815,
+     0.3700000047683716
+    ],
+    "stone": [
+     0.4729999899864197,
+     0.4196000099182129,
+     0.3492000102996826
+    ]
+   },
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+  },
+  {
+   "assetId": "arch-BSC-057",
+   "name": "Albert Long Hall",
+   "replaces": "arch-BSC-057",
+   "position": [
+    153.366,
+    -14.272,
+    122.247
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-057_collider.glb",
+   "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/BSC-057_lod0.glb",
+     "bytes": 10819556,
+     "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec",
+     "triangles": 175841
+    },
+    "lod1": {
+     "url": "production/buildings/BSC-057_lod1.glb",
+     "bytes": 6539196,
+     "sha256": "fb3372cc583a8b8305e39e4625c17a703402e1ae5d0928fae99bc0136558fb16",
+     "triangles": 70223
+    }
+   },
+   "evidence": "observed",
+   "observed_share_by_part": {
+    "BSC-057_stone": 0.093,
+    "BSC-057_trim": 0.073,
+    "BSC-057_fascia": 0.0365
+   },
+   "calibrated_albedo_medians_linear": {
+    "stone": [
+     0.484499990940094,
+     0.42730000615119934,
+     0.3614000082015991
+    ],
+    "trim": [
+     0.44999998807907104,
+     0.41999998688697815,
+     0.3700000047683716
+    ],
+    "fascia": [
+     0.42829999327659607,
+     0.42250001430511475,
+     0.3783999979496002
+    ]
+   },
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+  },
+  {
+   "assetId": "arch-BSC-050",
+   "name": "Anderson Hall",
+   "replaces": "arch-BSC-050",
+   "position": [
+    43.458,
+    -9.896,
+    46.773
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-050_collider.glb",
+   "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/BSC-050_lod0.glb",
+     "bytes": 20841552,
+     "sha256": "d1d3787899a7cb4c47aef53989b4716796178a6351a3bf1216de5b2fdeaaf7fa",
+     "triangles": 387401
+    },
+    "lod1": {
+     "url": "production/buildings/BSC-050_lod1.glb",
+     "bytes": 12395316,
+     "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84",
+     "triangles": 153779
+    }
+   },
+   "evidence": "inferred (no footage reaches this building)",
+   "observed_share_by_part": {
+    "BSC-050_stone": 0.0,
+    "BSC-050_trim": 0.0,
+    "BSC-050_fascia": 0.0
+   },
+   "calibrated_albedo_medians_linear": {},
+   "inferred": "unobserved masonry: photographed part median colour (or a default limestone/rubble colour where the building was never filmed); stone texture: Hamlin's photo-derived rubble tile; window/door layout from the GIS architectural model, not from photographs"
+  }
+ ],
+ "ground": {
+  "assetId": "guney-ground",
+  "position": [
+   0,
+   0,
+   0
+  ],
+  "zone_xz": [
+   20,
+   0,
+   260,
+   180
+  ],
+  "lods": {
+   "lod0": {
+    "url": "production/ground/guney_ground_lod0.glb",
+    "bytes": 5339008,
+    "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+   },
+   "lod1": {
+    "url": "production/ground/guney_ground_lod1.glb",
+    "bytes": 1414516,
+    "sha256": "49198effce651c2bcb0378651f99295a0da4482c6cdb1c96cec0695f8eab818b"
+   }
+  },
+  "surfaces": {
+   "court": {
+    "area_m2": 533.6,
+    "triangles": 1199,
+    "texture": "concrete_floor_02",
+    "texture_real_size_m": 2.0,
+    "areas": [
+     "osm-way-162852693"
+    ],
+    "note": "sports court concrete surface (estimated)"
+   },
+   "cobblestone": {
+    "area_m2": 568.9,
+    "triangles": 1403,
+    "texture": "cobblestone_floor_08",
+    "texture_real_size_m": 2.0,
+    "areas": [
+     "gm-plaza-centre",
+     "gm-plaza-terrace",
+     "gm-roundabout-island"
+    ],
+    "note": "grey granite setts (photographed: Güney Meydan plaza, frames 410-447 s)"
+   },
+   "concrete": {
+    "area_m2": 8272.7,
+    "triangles": 24224,
+    "texture": "concrete_pavement",
+    "texture_real_size_m": 1.8,
+    "areas": [
+     "gm-footways-0",
+     "gm-footways-1",
+     "gm-footways-2",
+     "gm-footways-3",
+     "gm-footways-4",
+     "gm-footways-5",
+     "osm-way-740009362",
+     "osm-way-24797309",
+     "osm-way-24829581",
+     "osm-way-24829642",
+     "osm-way-162767836",
+     "osm-way-162767837",
+     "osm-way-162767845",
+     "osm-way-162767855",
+     "osm-way-162767862",
+     "osm-way-162852682",
+     "osm-way-162852691",
+     "osm-way-167449846",
+     "osm-way-167449872",
+     "osm-way-740006940",
+     "osm-way-746783198",
+     "osm-way-746783199",
+     "osm-way-746783200",
+     "osm-way-746783202",
+     "osm-way-746788643",
+     "osm-way-746805955",
+     "osm-way-746943576",
+     "osm-way-1462351954",
+     "osm-way-1462351955",
+     "osm-way-162767828",
+     "osm-way-162767832",
+     "osm-way-162852652",
+     "osm-way-162852655",
+     "osm-way-162852667",
+     "osm-way-167449847",
+     "osm-way-167449875",
+     "osm-way-215083939",
+     "osm-way-277633760",
+     "osm-way-277633761",
+     "osm-way-710082947",
+     "osm-way-710082948",
+     "osm-way-710082949",
+     "osm-way-710082950",
+     "osm-way-710082951",
+     "osm-way-744178319",
+     "osm-way-746783188",
+     "osm-way-746783190",
+     "osm-way-746783191",
+     "osm-way-746783192",
+     "osm-way-746783193",
+     "osm-way-746783194",
+     "osm-way-746783195",
+     "osm-way-746788645",
+     "osm-way-746796209",
+     "osm-way-162767826",
+     "osm-way-162767827",
+     "osm-way-162767838",
+     "osm-way-162767854",
+     "osm-way-162767863",
+     "osm-way-162852675",
+     "osm-way-162852676",
+     "osm-way-167447111",
+     "osm-way-230916916",
+     "osm-way-708771294",
+     "osm-way-746788642",
+     "estimated-hamlin-washburn-passage"
+    ],
+    "note": "concrete slab footways (photographed beside Hamlin/Washburn)"
+   }
+  },
+  "replaces_stair_assets": [
+   "stairs-osm-way-162767842",
+   "stairs-osm-way-162767847",
+   "stairs-osm-way-162852665",
+   "stairs-osm-way-162852674",
+   "stairs-osm-way-162852687",
+   "stairs-osm-way-167447114",
+   "stairs-osm-way-708770143",
+   "stairs-osm-way-746788632",
+   "stairs-osm-way-162852654",
+   "stairs-osm-way-162852684",
+   "stairs-osm-way-167449858",
+   "stairs-osm-way-710082946",
+   "stairs-osm-way-746783196",
+   "stairs-osm-way-783830284"
+  ],
+  "render": "draped 3 cm above the corrected terrain; render after the terrain with polygonOffset (factor -1, units -4) and receiveShadow; it does not replace the terrain mesh or its colliders",
+  "replaces": "the experimental photogrammetric ground (campus/nextgen/groundpg_photo.glb, ground_photo.glb)"
+ },
+ "library": [
+  {
+   "id": "modular_street_seating",
+   "category": "bench",
+   "description": "street seating",
+   "height_m": 0.95,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Stuart Attenborrow": "All"
+   },
+   "source_page": "https://polyhaven.com/a/modular_street_seating",
+   "lods": {
+    "lod0": {
+     "url": "production/library/bench/modular_street_seating_lod0.glb",
+     "bytes": 2522324,
+     "sha256": "6e478d8610b29e29220fbed568177785aece20c0793c09a6712db99e278f83aa",
+     "triangles": 25156
+    },
+    "lod1": {
+     "url": "production/library/bench/modular_street_seating_lod1.glb",
+     "bytes": 807240,
+     "sha256": "0d88d535fcf736b1e721fe48f621bb1c8fc73b2cf906dcfe556a06bad8be4b22",
+     "triangles": 8786
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "modular_street_seating_1k.gltf": "ae0c5b89927446dd3c3dc8fc021c5a6042448b785f340affaa132307d8a7b18d",
+    "modular_street_seating_supports_diff_1k.jpg": "3d2dc8a4ac499b540445be6277a1fa7c84fb7cdbf0fbe04d9738d806393393e4",
+    "modular_street_seating_armrests_nor_gl_1k.jpg": "1625c7492bfdc6fb97a49a09e5f958bfc62d46b7fc97bdcda97ba83fc13f18c4",
+    "modular_street_seating_timber_arm_1k.jpg": "07b108f3c6ee8afe56c9c23592d48f80344992bd0512080a1cc2bf37e7c7cb84",
+    "modular_street_seating_supports_nor_gl_1k.jpg": "5396d42fc24e0bf0e038767dc0548c4562b359930a9f8ade61897d18192ec929",
+    "modular_street_seating_timber_diff_1k.jpg": "2dce35474445e91743ec1e5a1ffbc405cdd3b7ec94be945d93d684e23e127be3",
+    "modular_street_seating_connectors_nor_gl_1k.jpg": "1debc33dce0a35acee944281a712b90ce3ba0a1914e0d30201dc45e4639ecd28",
+    "modular_street_seating_armrests_diff_1k.jpg": "1df79fcf237bcca5dcbd6af8e283e775125e723d2782dee3184550564905990f",
+    "modular_street_seating_supports_arm_1k.jpg": "8dbdaf063699c6d81319a9f0ac2fa5997236981fa703103fdadb008570df8de2",
+    "modular_street_seating_connectors_diff_1k.jpg": "0b869d0b8d85d89e79fdb74794a45532b64b32221272c3777089730ca9097003",
+    "modular_street_seating_armrests_arm_1k.jpg": "0016585de0b1d3accd9b204f912e76e03385901410e02e5c8dd3186333ff882f",
+    "modular_street_seating_timber_nor_gl_1k.jpg": "b7d0fff50ca56f12a3ebc3056c0c8104be84efce118a38094608d8e15af27d9a",
+    "modular_street_seating_connectors_arm_1k.jpg": "30af91ae8f610ce5ffc15289005b1e6eaf7e904048ad7cd129dcd6e68163512c",
+    "modular_street_seating.bin": "968558aa808b6cf74783b375d32a346a4de2ce9c118c0f17fba24c6999f03547"
+   }
+  },
+  {
+   "id": "painted_wooden_bench",
+   "category": "bench",
+   "description": "painted wooden bench",
+   "height_m": 0.89,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Kirill Sannikov": "All"
+   },
+   "source_page": "https://polyhaven.com/a/painted_wooden_bench",
+   "lods": {
+    "lod0": {
+     "url": "production/library/bench/painted_wooden_bench_lod0.glb",
+     "bytes": 576648,
+     "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd",
+     "triangles": 630
+    },
+    "lod1": {
+     "url": "production/library/bench/painted_wooden_bench_lod1.glb",
+     "bytes": 164304,
+     "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf",
+     "triangles": 630
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "painted_wooden_bench_1k.gltf": "2289ab82f3fe3045bf18f7b9541743d2c65b9f071cb34bbe424d2bc998f3e507",
+    "painted_wooden_bench_diff_1k.jpg": "9bc533313091ee71eaca5fa6334b71d27935d9d75311f64df6a53c28a67c435c",
+    "painted_wooden_bench_nor_gl_1k.jpg": "a0f53740d77fc61aac01de0b7e1ae6109445d1756839f739ae31fdf10c9911f2",
+    "painted_wooden_bench_arm_1k.jpg": "878785565eeff706b8f1e4db7e3d794a544e9cf0e56cee424d9a271ab4ead47e",
+    "painted_wooden_bench.bin": "5799bcb20924105cccd6424de8cdb8e67eb57fddc19c395befeac634a7b2e013"
+   }
+  },
+  {
+   "id": "bar_chair_round_01",
+   "category": "cafe",
+   "description": "bar chair",
+   "height_m": 0.75,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Dairon Sanchez": "All"
+   },
+   "source_page": "https://polyhaven.com/a/bar_chair_round_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/cafe/bar_chair_round_01_lod0.glb",
+     "bytes": 1356328,
+     "sha256": "355ad5a24ebebbe2b38d59c7cb04b1666e976303057656a39424591041b1fc2a",
+     "triangles": 14373
+    },
+    "lod1": {
+     "url": "production/library/cafe/bar_chair_round_01_lod1.glb",
+     "bytes": 959680,
+     "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd",
+     "triangles": 14373
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "bar_chair_round_01_1k.gltf": "6a8f92123245268cbb69fc96f305ee710b32a7a06761b143d3049eaabfcbdd32",
+    "bar_chair_round_01_arm_1k.jpg": "9f34b279bdd1527ec19fc3a3bb0ce374f0c0ba2dc05dfbd58f561bc317bd36c7",
+    "bar_chair_round_01.bin": "2bda85d89beb91097998b25293f10e72686b972aecffd2c14d1b5412cc1da276",
+    "bar_chair_round_01_diff_1k.jpg": "1b3912fe1102b4082d7421aeb2e2717d3ebe914d261700f8710c0fdb7d7463bb",
+    "bar_chair_round_01_nor_gl_1k.jpg": "91e4310863002228003d100be83e0524832e532d05f27ef8ed62675b116f0bd1"
+   }
+  },
+  {
+   "id": "gallinera_chair",
+   "category": "cafe",
+   "description": "café chair",
+   "height_m": 1.03,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Ulan Cabanilla": "All"
+   },
+   "source_page": "https://polyhaven.com/a/gallinera_chair",
+   "lods": {
+    "lod0": {
+     "url": "production/library/cafe/gallinera_chair_lod0.glb",
+     "bytes": 889348,
+     "sha256": "a06a8659477fe6eebc0d79ec01db45da8b05f899f2f5f21c66d34d43b85a7117",
+     "triangles": 11560
+    },
+    "lod1": {
+     "url": "production/library/cafe/gallinera_chair_lod1.glb",
+     "bytes": 465532,
+     "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278",
+     "triangles": 11560
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "gallinera_chair_1k.gltf": "0fd80d1f770fb6ce0be9ff1e07f925e18e582c8a55358d3c77d6e0fdb3f13536",
+    "gallinera_chair_nor_gl_1k.jpg": "6ebe996c33689b39c92a5ec14e86cfdce6e3364e1a62d8bd5fb4f9323b2d5be3",
+    "gallinera_chair_diff_1k.jpg": "5ef6f2564539bfe252583f4e8a979d6a6dd3f4b33f3fdff63af3c6885c2dcbe0",
+    "gallinera_chair_arm_1k.jpg": "2c19d3a3adc7260ddd9eec76bd0beef45148459740e2dd2fb7ac7d7035a96768",
+    "gallinera_chair.bin": "9e1b03d6aa8207f042e5ea47fc24ac6bb3c9d43df5bbe205731d9ea176040742"
+   }
+  },
+  {
+   "id": "gallinera_table",
+   "category": "cafe",
+   "description": "café table",
+   "height_m": 0.49,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Ulan Cabanilla": "All"
+   },
+   "source_page": "https://polyhaven.com/a/gallinera_table",
+   "lods": {
+    "lod0": {
+     "url": "production/library/cafe/gallinera_table_lod0.glb",
+     "bytes": 666592,
+     "sha256": "5a52c39d75ec36a43ab9ee83405b1bb81d62cea7039e8811a62551dc8b4aae7c",
+     "triangles": 5528
+    },
+    "lod1": {
+     "url": "production/library/cafe/gallinera_table_lod1.glb",
+     "bytes": 309532,
+     "sha256": "06d7d12a4a94e3b90c66cadccc7bf3a152e6a98d0998c73b5198729bafe22c83",
+     "triangles": 5528
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "gallinera_table_1k.gltf": "6254d8b51b9fbccc86a4978796ee5d3cb7d46a78cbf2b3090ec12d8c68176a67",
+    "gallinera_table_diff_1k.jpg": "c052ce237c9f5cc77b523ebd9a35b69b16017305c7b3bb919a31069519b873e5",
+    "gallinera_table_nor_gl_1k.jpg": "2cf4c803bf5be25c71dcf132dbfa48a479f06a07e93fe7ab75896ff28d34ce1e",
+    "gallinera_table_arm_1k.jpg": "7a23e58c0aa26fa69f4e17dc9626b8fd90a1845a4b63186407417d2ad3f720c3",
+    "gallinera_table.bin": "ba3f5e6f1b7ffcf82450f2b012f39055a8987485ce6c0227238adeec065c1a36"
+   }
+  },
+  {
+   "id": "outdoor_table_chair_set_01",
+   "category": "cafe",
+   "description": "café table and chairs",
+   "height_m": 0.86,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "James Ray Cock": "All"
+   },
+   "source_page": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/cafe/outdoor_table_chair_set_01_lod0.glb",
+     "bytes": 1133708,
+     "sha256": "c278c553b74e73a436e940c04eb4094ba4c657823cfc83606a42466947ae55e4",
+     "triangles": 9828
+    },
+    "lod1": {
+     "url": "production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+     "bytes": 615176,
+     "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0",
+     "triangles": 9828
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "outdoor_table_chair_set_01_1k.gltf": "1b718deb56a9f07b260a5f95926fb7caa5fd27918cacca283414c840e46415f2",
+    "outdoor_table_chair_set_01_table_nor_gl_1k.jpg": "e30e3f639bea22013149e73bcbaeb95805bf831c7b93b80ab83a33e42672b044",
+    "outdoor_table_chair_set_01_chair_arm_1k.jpg": "71ac20bb124af45c3ff2fc5eee11d7c9d277ac245ac14ee4ba87291bb768937d",
+    "outdoor_table_chair_set_01_table_arm_1k.jpg": "fecbe0e42db83d6f0ee8186afece1fd5c3a5834ff07926c00ac18468757d4377",
+    "outdoor_table_chair_set_01_table_diff_1k.jpg": "7743a55a3a646ebdd9969e72594cb8b94e318d38956f2172a5e6934609a68bf4",
+    "outdoor_table_chair_set_01.bin": "d62458c79c6c902d1195bff875e42bf7579c6b309c6b96f9cd7543af43170220",
+    "outdoor_table_chair_set_01_chair_nor_gl_1k.jpg": "9b57cd67775146b0865f3e5409b54661080625789042846569f7f65ab37258b3",
+    "outdoor_table_chair_set_01_chair_diff_1k.jpg": "60ed02a2c36098069235ad82937b2602e8940346f1d6a75c6386e78e03dbacb3"
+   }
+  },
+  {
+   "id": "round_wooden_table_01",
+   "category": "cafe",
+   "description": "round wooden table",
+   "height_m": 1.01,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Ulan Cabanilla": "All"
+   },
+   "source_page": "https://polyhaven.com/a/round_wooden_table_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/cafe/round_wooden_table_01_lod0.glb",
+     "bytes": 498704,
+     "sha256": "3783f21b348276bf1d084ee44c311e5f05440c749a562b1b5341105ba2822c5e",
+     "triangles": 8640
+    },
+    "lod1": {
+     "url": "production/library/cafe/round_wooden_table_01_lod1.glb",
+     "bytes": 301236,
+     "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc",
+     "triangles": 8640
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "round_wooden_table_01_1k.gltf": "dd09c1663b10d15a1fda12ba4f53743e8b8379b17254a78be22100d584738b48",
+    "round_wooden_table_01_nor_gl_1k.jpg": "5f80ed76e2eccaea8ab7c0cc9c85d29cc9b164aabfa2403304e1ec79dc47150c",
+    "round_wooden_table_01_arm_1k.jpg": "32b5056dc36e3081987c20cd03f15e73298266c1aff3e573b832e9dd0f8145b9",
+    "round_wooden_table_01_diff_1k.jpg": "d83659d8d584bbadf160760b825f990c6264901e33051643d19fcd389b0d19ae",
+    "round_wooden_table_01.bin": "c2635368bc86239a73fafdd8bce20b4261155ce7241e95e809a753ed4693f157"
+   }
+  },
+  {
+   "id": "grass_medium_01",
+   "category": "grass",
+   "description": "grass clump",
+   "height_m": 0.34,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rob Tuytel": "Photography",
+    "Rico Cilliers": "Modeling"
+   },
+   "source_page": "https://polyhaven.com/a/grass_medium_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/grass/grass_medium_01_lod0.glb",
+     "bytes": 1053820,
+     "sha256": "cc893bf4b5dd43fec94b45e10289a1e1675ef0850aa9bbf7a9b52bf8fab6b76d",
+     "triangles": 10065
+    },
+    "lod1": {
+     "url": "production/library/grass/grass_medium_01_lod1.glb",
+     "bytes": 464024,
+     "sha256": "89ebc25c6b31f2a92e35d44bd219079c0374ca5b7e94e4fb810d2467dea19bf6",
+     "triangles": 7301
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "grass_medium_01_1k.gltf": "3e5e2a314c94e16de54fd7c28e41709731fbd2b1613ab539f1544f622ddb6a85",
+    "grass_medium_01_nor_gl_1k.jpg": "cae298d3d1d7ff7c7e210ad8ac772b96706e356f9315a6b04fde373ce01ccf1e",
+    "grass_medium_01_diff_1k.jpg": "71495bd6a11fddcab0aaff38246fea1a7b802a705483f1c7cbca53955daa8050",
+    "grass_medium_01_arm_1k.jpg": "9a3a30f72bc02f4398967c5b08f2d20cce30bd423a2613b42a727034296fa3ae",
+    "grass_medium_01.bin": "f4587cabdb96a2e96d8be644923dc954a248edfaaa717a0ff224cacb898bee1f"
+   }
+  },
+  {
+   "id": "grass_medium_02",
+   "category": "grass",
+   "description": "grass clump",
+   "height_m": 0.41,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/grass_medium_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/grass/grass_medium_02_lod0.glb",
+     "bytes": 399312,
+     "sha256": "8b5babb8898376f30cd650534a433a89ebe7c5be2b49af7b25c160aad2b6a76e",
+     "triangles": 7842
+    },
+    "lod1": {
+     "url": "production/library/grass/grass_medium_02_lod1.glb",
+     "bytes": 134976,
+     "sha256": "d878cf1d33161f00d59fe9e76cbdd5a979ca9278df31f27c87cde617bfc8fbc7",
+     "triangles": 2320
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "grass_medium_02_1k.gltf": "7037f8d2dfc6aeec0bf72f4eeb96cfa3f6b3a5e6c6f0bc5de537c055b2fd5d04",
+    "grass_medium_02_nor_gl_1k.jpg": "0b464550366ed72a6cad9c357e19ac4c83fc9adc87272771479138129853b300",
+    "grass_medium_02_diff_1k.jpg": "91ae99005b449011aceb207a68a937258fd9bfd66ff367d344c50398b1df389c",
+    "grass_medium_02_arm_1k.jpg": "f0d57bfd95bff7710526b49d47cf2326ee3796e425639d53b983d1472480b57d",
+    "grass_medium_02.bin": "aa8493bc1544a89e08bf440c7ba361042bfe6ea48b1fefc7e4af2dfff42fdf4a"
+   }
+  },
+  {
+   "id": "hedge_procedural",
+   "category": "hedge",
+   "description": "clipped hedge module 4.0 x 0.9 x 1.1 m, card-based (procedural)",
+   "height_m": 1.1,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/tree_small_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/hedge/hedge_procedural_lod0.glb",
+     "bytes": 366648,
+     "sha256": "32a2d0fc48b66417d0ca965badcf8ec3f7aabfd98d3d2a2a62550b8a852300b1",
+     "triangles": 2200
+    },
+    "lod1": {
+     "url": "production/library/hedge/hedge_procedural_lod1.glb",
+     "bytes": 109680,
+     "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059",
+     "triangles": 640
+    }
+   },
+   "derived_from": [
+    "tree_small_02 foliage geometry (rendered to an alpha card)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  },
+  {
+   "id": "planter_box_01",
+   "category": "planter",
+   "description": "planter box",
+   "height_m": 0.42,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "James Ray Cock": "All"
+   },
+   "source_page": "https://polyhaven.com/a/planter_box_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/planter/planter_box_01_lod0.glb",
+     "bytes": 831652,
+     "sha256": "888680c0db0d1597d48cf10661b57facd630eddb019c7badd17f7459d67cd98c",
+     "triangles": 8094
+    },
+    "lod1": {
+     "url": "production/library/planter/planter_box_01_lod1.glb",
+     "bytes": 383524,
+     "sha256": "7d5b45de3862dadf5c837dcca0f98ba44df428c212aedc043a7e02c45f077191",
+     "triangles": 8094
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "planter_box_01_1k.gltf": "15c7ff7396d872e5cad6743c796ff0f42e1f3f831fd334a26aa1fdbd11834a1f",
+    "planter_box_01_nor_gl_1k.jpg": "7d2ad01fdfc8ea9e39af0ddc1db710380afad859dc3848302ff72d21a6e21a27",
+    "planter_box_01_arm_1k.jpg": "b80b08f88166360af32a076082daaed820f0d364a5bef0acea651485017ccbd6",
+    "planter_box_01.bin": "cc97bc9ee05a90c78e27ca575a83eba86955e863dea8a12826f6ff02c2c11db3",
+    "planter_box_01_diff_1k.jpg": "5ad77068bf07ca371e18322c04641754a7758f4479e2835b93f671b4a5143bee"
+   }
+  },
+  {
+   "id": "potted_plant_02",
+   "category": "planter",
+   "description": "potted plant",
+   "height_m": 0.84,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/potted_plant_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/planter/potted_plant_02_lod0.glb",
+     "bytes": 2294568,
+     "sha256": "5e51e92b4e68cb25181be5a839d5e7604d39388620cb92264b1dd97b84b0f58e",
+     "triangles": 69806
+    },
+    "lod1": {
+     "url": "production/library/planter/potted_plant_02_lod1.glb",
+     "bytes": 1242284,
+     "sha256": "e708644ebf0758acb6c84cc51f11aa75127b7d6aa8b90e60e13b1d15491f257f",
+     "triangles": 45689
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "potted_plant_02_1k.gltf": "c533dcce0d1aa4379eb7db04601a04983f8df2422b28578de922655a416e64a9",
+    "potted_plant_02_leaves_diff_1k.jpg": "3643dce6e6c0a9f40129bd837ec1a11802e8f43ea43cb29e58219d82e0ac632b",
+    "potted_plant_02.bin": "9c9812482c78a59789ed32fa842b4cbd9365e09c900c31ebb998e5efe627fe97",
+    "potted_plant_02_pot_rough_1k.jpg": "4e92ad8ee0f098050785d9a025e2c5a7d55bc7a7f7e1916cc7627fc7824a938f",
+    "potted_plant_02_leaves_rough_1k.jpg": "ac8959f70c0e91e77f3cd6fd3f73578b8aed64ac6c33fc34ac027a4e88276960",
+    "potted_plant_02_pot_diff_1k.jpg": "684949bf24821d7e951d46915366b5a388d2e4ccaaa9d5284e718c83604705e9",
+    "potted_plant_02_leaves_nor_gl_1k.jpg": "e0fe090ff7a511729c9bbe59df7288b400430fdab178529443dec75e0f06007d",
+    "potted_plant_02_pot_nor_gl_1k.jpg": "981a68721c8b7b9ac26b96d0210334599d5e8f529362f505082c071a0a58e86c"
+   }
+  },
+  {
+   "id": "rock_moss_set_01",
+   "category": "rock",
+   "description": "mossy rocks",
+   "height_m": 1.77,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Kless Gyzen": "All"
+   },
+   "source_page": "https://polyhaven.com/a/rock_moss_set_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/rock/rock_moss_set_01_lod0.glb",
+     "bytes": 1232064,
+     "sha256": "dedf487d7b45419ca1fe472f0c7624fbcf7885263be3abf72a3d4837772e1447",
+     "triangles": 39994
+    },
+    "lod1": {
+     "url": "production/library/rock/rock_moss_set_01_lod1.glb",
+     "bytes": 412112,
+     "sha256": "cda0d72b7f66838681d061574f2e934b47d80847e8920b9563774940e69d04bd",
+     "triangles": 13994
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "rock_moss_set_01_1k.gltf": "c36675aca9c6b2be7785c2534cf413b03ec82a5a2a5407a2b1c0cdb0346c9727",
+    "rock_moss_set_01_nor_gl_1k.jpg": "eb4aad3f207f1dc5b624d74ae240372171626a66912bd71adf7bd3e518181d6e",
+    "rock_moss_set_01.bin": "de8360e6175879aaf02c171911069cf5f1852547f9ca7f10e440085dbcc3315e",
+    "rock_moss_set_01_rough_1k.jpg": "4d6ec46623abd8e2cdb855f59c7ce31873ad61b36b60e4de579e9e776a497c6b",
+    "rock_moss_set_01_diff_1k.jpg": "40cea65d8aa4ee73a93b04af19963834d061eee9779c3fc2c1cba76eef812ccc"
+   }
+  },
+  {
+   "id": "shrub_01",
+   "category": "shrub",
+   "description": "dense shrub",
+   "height_m": 0.4,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/shrub_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/shrub/shrub_01_lod0.glb",
+     "bytes": 1410448,
+     "sha256": "21081cde0560f0c92c27d032f1774444d5144fbb840d9d445ee57f21a2591c87",
+     "triangles": 40703
+    },
+    "lod1": {
+     "url": "production/library/shrub/shrub_01_lod1.glb",
+     "bytes": 408576,
+     "sha256": "d75762de54207447ce869e25050d933663fa7764fc5ce78bcced55f180583a73",
+     "triangles": 11305
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "shrub_01_1k.gltf": "c3bb3340687d46c684b9dab82f5b2f92b7b0fe761842423d3c9e19f59a839393",
+    "shrub_01_nor_gl_1k.jpg": "076870a39a4e21a364cf94566e6dd1852a29045fdf1f23393637235b19d1c2e8",
+    "shrub_01.bin": "a8646f51386c84b12a6be8324dd0c2357c393c9108aac911847a203cf490b426",
+    "shrub_01_arm_1k.jpg": "8faecdc28d8f03ba0ac139be16e617e8bfd0778780ec1d7850812230378b89be",
+    "shrub_01_diff_1k.jpg": "fe60e639d694e1807c0a3ae97dd1d5a7e7b3f84e5fc32d0610b868ce48f36331"
+   }
+  },
+  {
+   "id": "shrub_02",
+   "category": "shrub",
+   "description": "shrub",
+   "height_m": 1.7,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/shrub_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/shrub/shrub_02_lod0.glb",
+     "bytes": 982308,
+     "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759",
+     "triangles": 27254
+    },
+    "lod1": {
+     "url": "production/library/shrub/shrub_02_lod1.glb",
+     "bytes": 287416,
+     "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39",
+     "triangles": 7206
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "shrub_02_1k.gltf": "99de0a70fe88ad414615cc8d8e020617c8512e2abfe08b911b153a6fcc40d93e",
+    "shrub_02_arm_1k.jpg": "7186bf604d5c02f873aef6de2346cc06b6fa48f47d054edbef36d2c3772c0890",
+    "shrub_02_nor_gl_1k.jpg": "54c24e433365d5410223b7ebd2b33042b80831f80976e10768114db5ef6911d7",
+    "shrub_02.bin": "5c1b79da1cfdbac90599542ccd1f75ba433a3a4d356b1ea03655adb39b0e2c96",
+    "shrub_02_diff_1k.jpg": "9956eff294034d70516d867e9668428a23d782feb3d4c34061dce5e44bacd5a8"
+   }
+  },
+  {
+   "id": "shrub_03",
+   "category": "shrub",
+   "description": "low shrub",
+   "height_m": 0.4,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/shrub_03",
+   "lods": {
+    "lod0": {
+     "url": "production/library/shrub/shrub_03_lod0.glb",
+     "bytes": 633396,
+     "sha256": "79547d75dab6346a93420286cea75b2ec453f9ec2133c5d4ed6879468479ba3c",
+     "triangles": 8287
+    },
+    "lod1": {
+     "url": "production/library/shrub/shrub_03_lod1.glb",
+     "bytes": 205392,
+     "sha256": "5d22ab9352d2545c97e83e23c52728aa4cd7f9a7ed63e77efafe9cb9bec8fbcc",
+     "triangles": 2325
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "shrub_03_1k.gltf": "b76d7c14bc027e834e82d3f984c32b5d060e62908aa90ff9420a637ca253a8ea",
+    "shrub_03.bin": "bf4df21e6d2a2bc5f00b4c9142f776171fe7da00cf960001825748067af542b6",
+    "shrub_03_arm_1k.jpg": "3e2b16812a623037138eedace958210c5f3443a827bbe69663045bba5612f815",
+    "shrub_03_diff_1k.jpg": "3cadc7aba46d3aabbd7d6d2b1d04aa32e2a7da0bc87c2d38ef3cb1ee42cb03ec",
+    "shrub_03_nor_gl_1k.jpg": "ff856bacfce859b8a7555dd9a3b92fbd36b2e775d486be71df485afb4235d6c9"
+   }
+  },
+  {
+   "id": "shrub_04",
+   "category": "shrub",
+   "description": "shrub",
+   "height_m": 0.22,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/shrub_04",
+   "lods": {
+    "lod0": {
+     "url": "production/library/shrub/shrub_04_lod0.glb",
+     "bytes": 969260,
+     "sha256": "ce8bbcbf9e85e0ca81cca6e26d730bb4e29adda6fe253bee886581bddf645a9a",
+     "triangles": 27327
+    },
+    "lod1": {
+     "url": "production/library/shrub/shrub_04_lod1.glb",
+     "bytes": 302316,
+     "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08",
+     "triangles": 8102
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "shrub_04_1k.gltf": "782832cbc57e96686b78c6ef9df6234c25f564f78421c8ed4bd42c3631f5aeae",
+    "shrub_04_nor_gl_1k.jpg": "200d791e0474495bfc876ba1c289dade669c6a5b124647c55bc840a875f6b51c",
+    "shrub_04_diff_1k.jpg": "0b0fa0a474753d13f3093858cea79d0de05da1e6a0c5d6e181cd351080980b6c",
+    "shrub_04_arm_1k.jpg": "d1085df021928b29b0f38dde7e58e9a2e304c4e8d838e390b37cf57f8aa492e8",
+    "shrub_04.bin": "cb442c39682e54cc63f912aa78ab17a03566f947a61adbbbaaa6473166744f01"
+   }
+  },
+  {
+   "id": "metal_trash_can",
+   "category": "street",
+   "description": "metal bin",
+   "height_m": 0.91,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "GurJas Studios": "All"
+   },
+   "source_page": "https://polyhaven.com/a/metal_trash_can",
+   "lods": {
+    "lod0": {
+     "url": "production/library/street/metal_trash_can_lod0.glb",
+     "bytes": 1752572,
+     "sha256": "c9d7af68144301652549064e37b09a558d0716e22f46715a6dcc0c1a2344b450",
+     "triangles": 13960
+    },
+    "lod1": {
+     "url": "production/library/street/metal_trash_can_lod1.glb",
+     "bytes": 737188,
+     "sha256": "f2d94aef2d77f211813eeeb87b348d1e608ec5a39925ceaa53acdd933ee7956f",
+     "triangles": 13960
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "metal_trash_can_1k.gltf": "ccdc55ecfe43db2174c9257891e92551882a874564bb9a7908cafc5268b46c0c",
+    "metal_trash_can_diff_1k.jpg": "920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f",
+    "metal_trash_can_rust_diff_1k.jpg": "51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1",
+    "metal_trash_can_arm_1k.jpg": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+    "metal_trash_can_rust_nor_gl_1k.jpg": "a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b",
+    "metal_trash_can_nor_gl_1k.jpg": "b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4",
+    "metal_trash_can.bin": "a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a",
+    "metal_trash_can_rust_arm_1k.jpg": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159"
+   }
+  },
+  {
+   "id": "street_lamp_01",
+   "category": "street",
+   "description": "street lamp",
+   "height_m": 3.87,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Josh Dean": "All"
+   },
+   "source_page": "https://polyhaven.com/a/street_lamp_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/street/street_lamp_01_lod0.glb",
+     "bytes": 1791056,
+     "sha256": "3a492518a1e1a347e4f0c2b1c9089287f5733eb784a06af3814880c56a16791d",
+     "triangles": 30610
+    },
+    "lod1": {
+     "url": "production/library/street/street_lamp_01_lod1.glb",
+     "bytes": 949484,
+     "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e",
+     "triangles": 30424
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "street_lamp_01_1k.gltf": "5d0358ede168b5e04547780b99d8e6d651cbe644e468e67cb505019047cbd5c8",
+    "street_lamp_01_arm_1k.jpg": "4b5487a6c7ee300c3cf5449629e01c35409e5c7ac1695edb9fe69d4821853c7c",
+    "street_lamp_01_diff_1k.jpg": "3e9d3471b33eb1f8075ed741c2b1932103598626d057ca12ef38005ea5fcb165",
+    "street_lamp_01_nor_gl_1k.jpg": "172af0fd7ed4999e9f520b9f56e1f357a6dba87adbd7b8aa87e0a0b95840c63d",
+    "street_lamp_01.bin": "c283db9b6d95835d9e8fc1692829acadcb21a0623b2daaa7231cec1440488401"
+   }
+  },
+  {
+   "id": "street_lamp_02",
+   "category": "street",
+   "description": "street lamp",
+   "height_m": 1.68,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Josh Dean": "All"
+   },
+   "source_page": "https://polyhaven.com/a/street_lamp_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/street/street_lamp_02_lod0.glb",
+     "bytes": 1610832,
+     "sha256": "186427c20fa64a988a289176e51ff9f47ecea3306a1a9910ccf0960e91fbf86f",
+     "triangles": 20338
+    },
+    "lod1": {
+     "url": "production/library/street/street_lamp_02_lod1.glb",
+     "bytes": 794188,
+     "sha256": "7fad5df54f68a15468bf6945347b23a1142494b33b1732734ed1c6216743eedf",
+     "triangles": 20152
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "street_lamp_02_1k.gltf": "3a8a42486c5dc4538a8b44aeeef502c64a1c9d0d42fa5610e37886c355337ff8",
+    "street_lamp_02_diff_1k.jpg": "19882567313dd43fef60f9fa41a4c55f81a957f9fee539e931fc36a32e386b6c",
+    "street_lamp_02_arm_1k.jpg": "a1e2d654e7d5d48a1fdfbf720840192d171df54e5ea5f055145d0472d617eede",
+    "street_lamp_02.bin": "e544c04855dcf728ff2724f691f6784690b8ba3ac323a9a332e56b271ffe1d7c",
+    "street_lamp_02_nor_gl_1k.jpg": "fdd9fb26ca853020ed156fdd84e90ce3f9a68bf94edf71c0ffe72add67e316c6"
+   }
+  },
+  {
+   "id": "island_tree_02",
+   "category": "tree_broadleaf",
+   "description": "mature broadleaf tree",
+   "height_m": 3.41,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rob Tuytel": "scanning, processing",
+    "Rico Cilliers": "cleanup, processing"
+   },
+   "source_page": "https://polyhaven.com/a/island_tree_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/island_tree_02_lod0.glb",
+     "bytes": 7890732,
+     "sha256": "4ac6dd70ed200582309fe1229ace5c109a179da1386e8826f4dde606f8d8a85b",
+     "triangles": 197807
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/island_tree_02_lod1.glb",
+     "bytes": 2815724,
+     "sha256": "c3ce3bccda2861d25745153cf198b8de457b08ca1d6a30ca61ba767d19c0266b",
+     "triangles": 86994
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "island_tree_02_1k.gltf": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d",
+    "island_tree_02_nor_gl_1k.jpg": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec",
+    "island_tree_02_diff_1k.jpg": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a",
+    "island_tree_02_arm_1k.jpg": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6",
+    "island_tree_02_leaves_nor_gl_1k.jpg": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8",
+    "island_tree_02_leaves_diff_1k.jpg": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8",
+    "island_tree_02_leaves_arm_1k.jpg": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037",
+    "island_tree_02_branches_nor_gl_1k.jpg": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+    "island_tree_02_branches_diff_1k.jpg": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d",
+    "island_tree_02_branches_arm_1k.jpg": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+    "island_tree_02.bin": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce"
+   }
+  },
+  {
+   "id": "island_tree_02_mature",
+   "category": "tree_broadleaf",
+   "description": "mature broadleaf tree, 9 m (island_tree_02 x2.6)",
+   "height_m": 8.86,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rob Tuytel": "scanning, processing",
+    "Rico Cilliers": "cleanup, processing"
+   },
+   "source_page": "https://polyhaven.com/a/island_tree_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+     "bytes": 7890788,
+     "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c",
+     "triangles": 197807
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+     "bytes": 2815788,
+     "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5",
+     "triangles": 86994
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 2.6,
+   "source_files_sha256": {
+    "island_tree_02_1k.gltf": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d",
+    "island_tree_02_nor_gl_1k.jpg": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec",
+    "island_tree_02_diff_1k.jpg": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a",
+    "island_tree_02_arm_1k.jpg": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6",
+    "island_tree_02_leaves_nor_gl_1k.jpg": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8",
+    "island_tree_02_leaves_diff_1k.jpg": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8",
+    "island_tree_02_leaves_arm_1k.jpg": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037",
+    "island_tree_02_branches_nor_gl_1k.jpg": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e",
+    "island_tree_02_branches_diff_1k.jpg": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d",
+    "island_tree_02_branches_arm_1k.jpg": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05",
+    "island_tree_02.bin": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce"
+   }
+  },
+  {
+   "id": "tree_small_02_mature",
+   "category": "tree_broadleaf",
+   "description": "mature broadleaf tree, 9 m (tree_small_02 x2.0)",
+   "height_m": 9.11,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/tree_small_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf/tree_small_02_mature_lod0.glb",
+     "bytes": 6131576,
+     "sha256": "86b37bdf8f1167c0ae70153934997ed784d93c5006c4cc1123cd9606d82d2eb4",
+     "triangles": 142349
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+     "bytes": 1749532,
+     "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421",
+     "triangles": 45735
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 2.0,
+   "source_files_sha256": {
+    "tree_small_02_1k.gltf": "3062a709614c05b80fdc1e56583998bc3cb1027b0d52f956c8ecfb882ff8ca6d",
+    "tree_small_02_branch_nor_gl_1k.jpg": "a2efae9e7fede259601188cd5cb7e561fc502bd87e04d862a9532b2d8e647a62",
+    "tree_small_02_branch_diff_1k.jpg": "a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb",
+    "tree_small_02_branch_arm_1k.jpg": "8968b46d76c67da09ebbf4eed04b8123c9e0ddf5b55d123968b35b32aa76d27a",
+    "tree_small_02_leaves_nor_gl_1k.jpg": "8c72e04fb23e16ae1df79c01385a638473d1dd4dede3d51e83d70153c129f09b",
+    "tree_small_02_leaves_diff_1k.jpg": "261e7d7a5ac7d2e16ea8823ff8510be8f3f615999724232994039ad2885e5c36",
+    "tree_small_02_leaves_arm_1k.jpg": "71f81374daf5a8f3e6eb2c694264a1769fdb0bea508178e4105618eecea83c3e",
+    "tree_small_02_nor_gl_1k.jpg": "9c83be074c950ea1b94c732c0c0291b53b9ba357f932d378bafe3ca3b4418871",
+    "tree_small_02_diff_1k.jpg": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404",
+    "tree_small_02_arm_1k.jpg": "891c5a1bb124292984b01558e9f2b0302d27d2fa3ccf9dfc6c34f9ea4ca24e6c",
+    "tree_small_02.bin": "8da6c3c389ad8748286d1b7488cd827f75ebdad9d8f59ef7dfb0916df5edc634"
+   }
+  },
+  {
+   "id": "tree_small_02",
+   "category": "tree_broadleaf_small",
+   "description": "small broadleaf tree",
+   "height_m": 4.56,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "source_page": "https://polyhaven.com/a/tree_small_02",
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_broadleaf_small/tree_small_02_lod0.glb",
+     "bytes": 6131508,
+     "sha256": "9cfa261f2f2077447a1a7b018e2b51b26d0b48dce18ba37e05531d2994a92b91",
+     "triangles": 142349
+    },
+    "lod1": {
+     "url": "production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+     "bytes": 1749464,
+     "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47",
+     "triangles": 45735
+    }
+   },
+   "derived_from": null,
+   "scale_from_source": 1.0,
+   "source_files_sha256": {
+    "tree_small_02_1k.gltf": "3062a709614c05b80fdc1e56583998bc3cb1027b0d52f956c8ecfb882ff8ca6d",
+    "tree_small_02_branch_nor_gl_1k.jpg": "a2efae9e7fede259601188cd5cb7e561fc502bd87e04d862a9532b2d8e647a62",
+    "tree_small_02_branch_diff_1k.jpg": "a71b768e330c0c6cca097e30314f6b4e842ef724a1370f6aab14b4434eec64cb",
+    "tree_small_02_branch_arm_1k.jpg": "8968b46d76c67da09ebbf4eed04b8123c9e0ddf5b55d123968b35b32aa76d27a",
+    "tree_small_02_leaves_nor_gl_1k.jpg": "8c72e04fb23e16ae1df79c01385a638473d1dd4dede3d51e83d70153c129f09b",
+    "tree_small_02_leaves_diff_1k.jpg": "261e7d7a5ac7d2e16ea8823ff8510be8f3f615999724232994039ad2885e5c36",
+    "tree_small_02_leaves_arm_1k.jpg": "71f81374daf5a8f3e6eb2c694264a1769fdb0bea508178e4105618eecea83c3e",
+    "tree_small_02_nor_gl_1k.jpg": "9c83be074c950ea1b94c732c0c0291b53b9ba357f932d378bafe3ca3b4418871",
+    "tree_small_02_diff_1k.jpg": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404",
+    "tree_small_02_arm_1k.jpg": "891c5a1bb124292984b01558e9f2b0302d27d2fa3ccf9dfc6c34f9ea4ca24e6c",
+    "tree_small_02.bin": "8da6c3c389ad8748286d1b7488cd827f75ebdad9d8f59ef7dfb0916df5edc634"
+   }
+  },
+  {
+   "id": "cypress_procedural",
+   "category": "tree_cypress",
+   "description": "Mediterranean cypress, 12 m, card-based (procedural)",
+   "height_m": 12.0,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Rob Tuytel": "photography",
+    "Rico Cilliers": "modeling"
+   },
+   "source_page": "https://polyhaven.com/a/fir_tree_01",
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cypress/cypress_procedural_lod0.glb",
+     "bytes": 541624,
+     "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3",
+     "triangles": 3040
+    },
+    "lod1": {
+     "url": "production/library/tree_cypress/cypress_procedural_lod1.glb",
+     "bytes": 194660,
+     "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11",
+     "triangles": 1080
+    }
+   },
+   "derived_from": [
+    "fir_tree_01 foliage geometry (rendered to an alpha card)",
+    "fir_tree_01 bark texture"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null
+  }
+ ],
+ "textures_cc0": [
+  {
+   "id": "cobblestone_floor_08",
+   "name": "Cobblestone Floor 08",
+   "source_page": "https://polyhaven.com/a/cobblestone_floor_08",
+   "license": "CC0-1.0",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "real_size_m": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "id": "concrete_pavement",
+   "name": "Concrete Pavement",
+   "source_page": "https://polyhaven.com/a/concrete_pavement",
+   "license": "CC0-1.0",
+   "authors": {
+    "Charlotte Baglioni": "All"
+   },
+   "real_size_m": [
+    1.8000000715255737,
+    1.8000000715255737
+   ]
+  },
+  {
+   "id": "granite_tile_04",
+   "name": "Granite Tile 04",
+   "source_page": "https://polyhaven.com/a/granite_tile_04",
+   "license": "CC0-1.0",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "real_size_m": [
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "name": "Concrete Floor 02",
+   "source_page": "https://polyhaven.com/a/concrete_floor_02",
+   "license": "CC0-1.0",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "real_size_m": [
+    2.0,
+    2.0
+   ]
+  }
+ ],
+ "not_included": {
+  "pine_tree_01, fir_tree_01 (Poly Haven)": "needles modelled as 7-17 million solid triangles; no browser-weight reduction preserves them. Keep the app's ez-tree umbrella pine / conifer for stone pines.",
+  "metal railings": "the architectural models already carry separate iron railings (BSC-021_iron); the court fence and stair railing are contract structures rendered by the app",
+  "ktx2": "see compression.textures"
+ }
+}
