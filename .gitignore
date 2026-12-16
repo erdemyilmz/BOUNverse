@@ -14,6 +14,11 @@ __pycache__/
 # Local recordings, downloaded tools and reproducible research intermediates.
 *.webm
 *.mp4
+qa_review/**/raw-frames/
+qa_review/iteration_19b/*.zip
+qa_review/iteration_19b/*.7z
+qa_review/iteration_19b/*.wav
+qa_review/iteration_19b/sfx/*.wav
 data/local_reconstruction/tools/
 data/local_reconstruction/datasets/
 data/local_reconstruction/extra/colmap/

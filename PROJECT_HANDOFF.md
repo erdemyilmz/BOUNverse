@@ -1,0 +1,272 @@
+# BOUNverse continuation handoff
+
+Prepared **16 December 2026, Europe/Istanbul**, after Step 18B. This handoff task changes documentation only. No application functionality, source assets, Git history or existing work is changed.
+
+## Start here
+
+Project: `C:\Users\serha\Documents\ChatGPT\bogazici openworld`.
+
+Primary objective: **near-photorealistic browser-based campus exploration with continuous, reliable movement in every direction**. Current results are richer and more alive, but not uniformly photographic or finished. Prioritize actual environmental quality over visibility counters, benchmark PSNR or tiny-scene FPS.
+
+- [Play Production daylight](http://127.0.0.1:5173/?production=1&v=18b)
+- [Developer inspection/wind controls](http://127.0.0.1:5173/?production=1&dev=1&v=18b)
+- [Final 18B QA](qa_review/iteration_18b/QA_REPORT.md) and [visual limitations](qa_review/iteration_18b/VISUAL_REVIEW.md)
+- [16 matched QHD comparisons](qa_review/iteration_18b/comparison.html)
+- [Continuous 4:35 QHD recording](qa_review/iteration_18b/after/walking-recorded/continuous-two-way-walk.webm)
+- [18B implementation notes](qa_review/iteration_18b/IMPLEMENTATION.md)
+
+The last verified dev-server process was PID 29124 on port 5173; this is historical process information, not an instruction to kill/reuse that PID. Verify the current listener. No backend/API key is needed for normal local gameplay.
+
+## Architecture and module map
+
+The frontend is a TypeScript/Vite application using Three.js 0.182.x, Rapier `@dimforge/rapier3d-compat` 0.19.x, Spark 2.4.0, Ajv and Playwright. It is not a React application. `frontend/package-lock.json` pins installed dependencies; inspect it before upgrading.
+
+| Area | Main files | Responsibility |
+|---|---|---|
+| App/controller/UI | `frontend/src/main.ts` | Renderer lifecycle, fixed-step first-person capsule simulation, mouse/WASD, sprint/jump, HUD/minimap, settings, polling, mode selection and developer API. |
+| Data validation | `frontend/src/data.ts`, `types.ts`, `contracts/campus.schema.json` | Safe campus/asset loading, backwards-compatible optional datasets, origin validation, synthetic fallback and retention of the last valid world. |
+| Physical world/base visuals | `world.ts`, `infrastructure.ts`, `pedestrian-geometry.ts` | Terrain/building colliders, streaming, walkable areas, stairs/ramps, terraces/courts, walls/fences, support queries and navigation boundaries. |
+| Original architecture | `architectural-materials.ts`, `architecture-batching.ts`, `environment-*` | Existing detailed campus meshes, reusable PBR materials, lighting and optimized base vegetation. |
+| Photographic systems | `photographic-world.ts`, `native-splats.ts`, `photographic-preview.ts`, `photo-surfaces.ts`, `reconstruction-region.ts`, `reconstruction-effects.ts` | Multiple candidate/zone registry, Spark lifecycle, clipping/filtering, experimental previews, localized surface composition and comparison. |
+| Generic aligned mesh loader | `aligned-meshes.ts` | Optional independently registered GLB LODs; separate from physics and the current production publication. |
+| Historical NextGen | `nextgen-world.ts`, `nextgen-masonry.ts`, `nextgen-detail.ts`, `nextgen-vegetation.ts` | Isolated Step 16B mode; reusable environment components also support Production. Do not confuse its masonry derivatives with full Production integration. |
+| Production orchestration | `production-world.ts` | Reads the actual production manifest, checks transforms, loads replacement buildings/ground/decals, controls visual ownership/fallback and binds optional bakes. |
+| Assets/streaming | `production-assets.ts`, `production-compression.ts`, `production-variants.ts` | Integrity checks, bounded queues, GLTF/Meshopt/KTX2 loading, preparation, shared Sources, compact variants, prefetch/disposal and display-row cropping. |
+| Production dressing | `production-library.ts`, `living-meadow.ts`, `grass-exclusions.ts`, `environment-wind.ts` | Evidenced prop/tree placements, instancing/LOD, lawn eligibility, native grass/microdetail and unified GPU wind/foliage lighting. |
+| Ground/ownership | `production-ground.ts`, `production-ground-v18.ts`, `production-masks.ts`, `production-batching.ts` | Legacy winding/conform support, non-destructive v18 validation, triangle-derived coverage, local visual suppression and railing/fence batching. |
+| Lighting/context | `environment-lighting.ts`, `daylight-analysis.ts`, `environment-post.ts`, `production-lightmaps.ts`, `production-atmosphere.ts` | HDR/sun calibration, optional AO, strict indirect maps and approximate distant terrain/urban/water context. |
+| Inspection | `developer-inspection.ts`, `collision-debug.ts`, inspection code in `main.ts` | Contacts/walkability/boundaries, wireframe, fly, building teleports, saved cameras, coordinates, bounds/alignment and diagnostics. |
+
+Data flow: startup validates `/campus/campus.json`, merges compatible optional infrastructure/photographic metadata, creates the independent physical world, then attaches visual representations. Missing/invalid initial geography uses `frontend/src/fixtures/demo.ts`; invalid later updates retain a working world. Campus polling is approximately 15 seconds; a valid geographical replacement can reset spawn. Registry-only photographic changes are excluded from the geographical signature and require deliberate activation/reload.
+
+`frontend/vite.config.ts` serves current `/campus/` and `/reconstruction-assets/` files dynamically with no-store headers while ignoring publisher writes for HMR. App source/rendering-owned public changes can still reload the app. This matters during QA.
+
+Coordinate frame: local metres, **X east, Y up, Z south**, relative to the published origin/elevation. Preserve positions, rotation, scale and original asset hashes. Do not assume a new publisher file has the same registration as an older similarly named candidate.
+
+## Development history and current status
+
+These are implementation milestones, not blanket acceptance of all visual targets. The history has overlapping A/publisher and B/frontend stages; use the reports for precise evidence.
+
+| Stage | Implemented / current disposition |
+|---|---|
+| Foundation and initial campus integration | Synthetic fallback, real campus validation/streaming, first-person Rapier movement, terrain/building collisions, minimap and controls. Real data is partly inferred and not an accurate digital twin. |
+| Initial QA and iterations 05–06 | Native Spark SPZ rendering; clean mesh/collider separation; region containment, sky/floaters/outlier filtering; PBR grounds, instanced vegetation, HDR sky and consistent Balanced shadow policy. |
+| Iterations 07–08 / resumed pedestrian work | Polygon areas, courts/terraces, retaining structures/fences, detailed visible stairs with independent smooth collision ramps, Hamlin–Washburn support improvements, world/water boundaries and developer tools. Minimap aspect correction is retained. See pedestrian contracts and QA. |
+| Iterations 09–11 / Step 13B | Reusable photographic zones; Atlas final hybrid variants; local Brush compact candidate; direction/position coverage experiments; control-point/camera tools, physical parity and continuous walking. Experimental candidates were not promoted merely because loading or held-out metrics improved. |
+| Step 15B | Removed whole-scene heading switches in localized photographic preview, added bounded facade/ground partitions and photo-colour fallback; isolated WebGPU study. Independent review found **zero coherent predominantly photographic samples out of 42**. Local detail could help, but source gaps/warping remained. |
+| Step 16B | Isolated conventional NextGen mode, reusable materials/vegetation and distant context. Preserved other modes. Photorealistic target remained incomplete; earlier dark materials/masonry derivatives are not the final production collection. |
+| Step 17B | Direct full production-manifest integration, 7 building replacements, evidenced environmental props, grounds/steps, ownership/batching, calibrated daylight, optional genuine UV2 indirect maps, Ultra and contextual Bosphorus scenery. Later publisher updates were integrated without editing masters. |
+| **Step 18B — current** | Actual 18A publication integrated: 49 registered library entries including 14 new tree appearances and 11 ground plants, 823 contextual decals, v18 support-conformed paving/embedded steps, compressed runtime variants and optional corrected lightmaps. Shared GPU branch wind, foliage calibration, near native grass/distant curved geometry, loading/LOD improvements and comprehensive actual-game QA are complete. Remaining visual defects below are explicit. |
+
+Current visual selector/API values: `architectural`, `nextgen`, `production`, `production-reference`, `production-baked`, `preview`, `comparison`. Use `production` as the reliable current visual baseline. `production-baked` remains labelled experimental. Architectural and synthetic fallback remain available; Gaussian comparison/preview are research modes. Existing hybrid support does not authorize unvalidated overlapping representations.
+
+## Rendering and critical decisions
+
+**Conventional photo-textured meshes are the coherent primary world.** Splats retain useful localized photographic detail and diagnostic value, but source coverage, registration and reverse/oblique defects prevented unrestricted replacement. Do not restore the old 220 m priority rule or swap the whole scene when the player turns.
+
+Keep **WebGL2**. Spark failed in the isolated WebGPU experiment with `getContext(...).getExtension is not a function`; existing `onBeforeCompile`, ShaderMaterial and mask/wind paths also do not transfer directly. The tiny two-model WebGPU FPS result is not a full-campus performance comparison. See [experiment](qa_review/iteration_15b/RENDERER_EXPERIMENT.md).
+
+Production daylight: Neutral tone mapping, exposure 1, HDR rotation 0.35, sun-suppressed IBL intensity 1.15, directional sun `fff3df` intensity 2.8. Hemisphere is **0 once HDR is ready**, avoiding duplicate sky diffuse. Older documents' 0.8 hemisphere describes a superseded profile. Legacy/reference modes keep their own comparison settings. Production bypasses global GTAO to avoid layering it over supplied AO. No cinematic bloom/blur is used to conceal asset defects.
+
+Optional irradiance matches exact GLB SHA/material/LOD/UV2 and lightmap/master SHA. Baked diffuse replaces ambient/hemisphere/IBL diffuse, with baked AO applied once; real-time direct sun and IBL specular remain. Both production-ground LODs actually bind in preset QA. A bake is not valid for a resident mesh whose geometry/UVs were altered after export.
+
+V18 ground declares `bounverse.runtime-support-reference.v1`, support +0.015 m. Its source vertices, curbs and stairs are **not flattened or rewritten**. Runtime checks slightly inset triangle-vertex probes to avoid float32 ownership ambiguity. `supportValidation.valid` accepts mostly usable visual coverage, not survey/alignment approval: current `alignmentComplete=false`, `reviewRequired=true`. Generic legacy conforming remains for old exports. Actual ground/step triangles generate local visual terrain masking; physical terrain stays active.
+
+### Wind/material contract traps
+
+- Native `_WIND` / loader `_wind`: normalized u8 VEC4 = sway, phase cycles, flutter weight, branch weight. `_BRANCH` / `_branch`: float VEC4 = model-space pivot XYZ and stiffness. Roots/litter carry zero motion. Per-asset `layout: v1-final` and the 18A handoff override contradictory older top-level descriptions.
+- Compact trees pack the same bytes in `COLOR_1` (`color_1`), with pivot index/stiffness in `TEXCOORD_1` (`uv1`). `windPivots` may be on a parent node. Pivots already use model metres after node position dequantization; restore them once.
+- **Expand quantized integer position/normal/tangent storage before baking transforms.** Writing transformed negative/metre values back to integers caused enormous stretched trees in an actual probe. Tests now cover this.
+- Preserve trunk-base origin on v18 trees. Bounding-box recentering moved irregular crowns/trunks up to ~2.9 m from registered positions.
+- World-space gusts and per-root/branch phases drive GPU deformation. Colour/depth/distance share source and uniforms. Profile height/bend/frequency are uniforms: per-species shader literals caused a large compilation burst. Matching capture program count fell from 290 to 133; cache differences prevent a controlled elapsed-time claim.
+- Installed GLTFLoader does **not** natively support `KHR_materials_diffuse_transmission`; the renderer adapter reads its linear alpha/colour contract and conserves frontal diffuse energy. Source tree transmission was near opaque, despite the handoff's nominal coefficient; reversible preview gain **0.35** limits it. This is provisional calibration, not measured botany.
+- Ground plants expose translucency only as a human-readable extras hint, so they use conservative wrap lighting pending an indexed/typed binding. Geometry, colour alpha, normal and ORM maps are consumed.
+- Explicit guards prevent `street` becoming a tree and `broadleaf_bark` becoming foliage. Do not regress these substring bugs. Reflective treatment is limited to explicitly identified glass/glazing, not arbitrary black openings.
+
+### Vegetation, atmosphere and streaming
+
+Tree appearances use existing registered/evidenced positions with instancing, near/far LOD and hysteresis; exact species are not inferred from generic source types. Grass eligibility uses landcover/path/building exclusions. Seeded 10 m lawn tiles use actual short-grass geometry near the eye and sparse curved silhouettes farther away, with stochastic density/LOD transitions. Clover, weeds, dry/edge grass, cover and litter are contextual dressing, not surveyed individual plants. Litter stays still. Fine lawn receives shadows but does not cast individual shadow maps. Authored regional decals replace the older overlapping detail layer after readiness.
+
+| Preset | Grass near/far | Density | Other behavior |
+|---|---|---|---|
+| Low | 8 / 20 m | 0.30 | Shorter ranges, shadows off, ground LOD1 |
+| Balanced (`medium`) | 14 / 35 m | 0.62 | Moderate range/shadows |
+| High | 19 / 48 m | 0.83 | Longer range/higher detail |
+| Ultra | 24 / 62 m | 1.00 | Highest nearby tree detail, 8K sun map, optional 4K sky |
+
+The sky, water micro-normals and distant-only height haze share consistent lighting/wind. Opposite-shore footprint data are geographically grounded, but urban heights, silhouettes and terrain vegetation are approximate. No fake moving cloud shadow was imposed on a static HDR sky.
+
+ProductionStore verifies GLB bytes/hashes, limits concurrent fetch/decode, serializes texture preparation across frames, precompiles colour/shadow programs, and predicts building LOD needs from motion. Compressed-buffer prefetch has a **48 MB budget**, not a total GPU-memory budget. Library/building LOD hysteresis and delayed disposal retain clean fallback during transitions. Compact variants use Meshopt and one shared KTX2 pool; decoded texture Sources are cached while GLTFs own correctly configured disposable clones. Native masters remain fallback. HDR half-float KTX2 lightmaps preserve the supplied dynamic range. No whole-collection preload is intentional; selected startup still costs ~88 MB in the measured scene.
+
+Monolithic SPZ files still decode as whole assets. Do not claim true Gaussian network paging/LOD merely because prefetch/unload is implemented. Original candidates are preserved, including Atlas final `hybrid.spz`/`hybrid_conformed.spz`, Brush compact/multiview and legacy references. C1 clean is **not** the final Atlas hybrid. Brush anchor `[168,-13,75]` must not be applied twice. Candidate identity, transform, hash, viewing regions and physics references must form one coherent package.
+
+## Physics, controls and diagnostics
+
+Rapier controls walkable terrain/building/structure colliders independently of visuals. The controller uses fixed 60 Hz simulation, interpolation, gravity, snap/autostep and slope constraints. Visible step geometry and invisible smooth stair ramps are separate. Do not make inaccessible photographic surfaces walkable to hide alignment problems.
+
+WASD/arrows move; mouse looks; Shift sprints; Space jumps; R resets; Esc releases pointer lock; F toggles FPS. Release pointer lock before interacting with settings. `?dev=1` in a Vite dev build enables collision/contact/boundary visualization, wireframe, fly (Space/C vertical), exterior-path building teleports, coordinates, saved cameras, reconstruction bounds/control points and wind controls. Normal representation switches must not teleport; explicit visits/inspection setup may.
+
+`window.bounverse` exposes `getState()`, `setVisualMode()`, performance reset/diagnostics, camera save/restore, photographic selection/coverage and wind methods. Some mutations are developer-only. Use existing interfaces; several QA scripts also use CDP frame breakpoints for read-only/internal inspection and initial pose setup. Check the actual source before relying on an old helper.
+
+Latest proof: **1,794 complete colliders** have identical serialized shapes/vertices/indices/heights/transforms/flags across 11 held visual/wind states. `world.ts` and `infrastructure.ts` also match the Step 17B baseline byte-for-byte. Counts can differ from older reports because of dataset/streaming context; compare full fixed-pose geometry, not a historic count alone.
+
+## Known limitations and next priorities
+
+1. **Ground/stair visual continuity — first priority.** Folded cobblestone/paving joins, abrupt stair/landing boundaries and cyan openings remain around the passage. Review [video sheet 2](qa_review/iteration_18b/video-review-2.jpg), especially samples 26–31. Of 95,553 paving vertex samples, p99 residual is 0.000262 m, but 180 exceed 0.02 m and maximum is 0.6073 m. Court residual is below a micrometre. Inspect source triangles, support-owner priority and terrain masking together; causal ownership is not fully isolated. Do not label it all a renderer bug or all a geographic bug without evidence. Ask Claude for owning support-region IDs, exact boundary policy and per-triangle residuals. Publisher flags stair `162852684` near (196.3,76.1) as up to ~0.8 m below visual terrain; actual continuous walking works, but visuals need review. The older seam near (169.9,66.4) had a narrow runtime repair; do not generalize it into broad new colliders.
+2. **Foliage/grass close-up realism.** Some sunlit/backlit clusters remain pale; leaf cards, bark/branch junction topology and repeating lawn tufts remain evident. Improve calibrated source transmittance, indexed ground-plant transmission, crown normals and source detail in coordination with Claude. Keep front/back lighting comparisons and restrained wind. Avoid saturation/exposure tricks or arbitrary decoration.
+3. **Movement stalls and startup.** Final Ultra unrecorded forward/return mean 142.3 / 109.7 FPS; p95 11.3 / 16.6 ms; p99 19.4 / 25.1 ms; worst 447.1 / 83.3 ms. No >500 ms frame in these route windows, but this is not locked 60 FPS. >50 ms events are less frequent than baseline, while the worst forward frame is slightly worse. Profile first-use geometry/texture upload, decoding, CPU lawn preparation and shader/LOD work rather than chasing warm stationary FPS. These are investigation targets, not proven attribution of every stall. Selected visual readiness rose from 17.16 to 25.11 s; physical walking starts around 7.81 s.
+4. **Bake acceptance.** Ground/contact patches remain conspicuous and mapped/runtime-lit detail can disagree. Technical hash/UV/energy checks pass, including both ground LODs, but keep `production-baked` experimental until matched visual review and ground alignment improve. Do not solve it by multiplying ambient/AO again.
+5. **Consistent coverage and context.** Keep improving the whole connected quad/passage/terrace/court in every heading. Tree LOD silhouette changes, sparse/repeated grass, white fallback buildings, simplified shoreline and inferred distant urban context still expose the prototype. Improve evidence-based assets/materials with configurable cost; do not move geography or promise an accurate digital twin.
+
+Latest QHD warm Ultra samples (15 s each, RTX 4080 Laptop/Chromium/ANGLE D3D11): quad 93.2 FPS, passage 219.4, backlit tree 215.3, grass close-up 121.1. These are RAF throughput samples, not GPU timer or physical display guarantees. Recorded walking is slower due to capture: 82.6 / 69.1 FPS. Video is **15 FPS encoding, ~9.7 distinct captured frames/s**, 274.9 s, not the renderer FPS. Object counts/JS heap/device-wide nvidia-smi are not precise per-app VRAM measurements.
+
+## Experiments and mistakes not to repeat
+
+- Broad/220 m splat activation, sky shells, stretched peripheral points, damaged captured mesh outside coverage, and unvalidated hybrid overlays obscured the campus. Keep bounded filtering and clean architectural fallback; never bypass validation flags for appearance.
+- Direction-dependent whole-scene swaps caused popping and did not create coherent photographic coverage. Step 15B removed them; do not restore them.
+- C1/draft/refined assets and final Atlas hybrid were confused historically. Inspect actual filenames, hashes and metadata; file existence/held-out PSNR is not unrestricted geographic/visual validation.
+- Early filmed/dark mesh albedo plus PBR lighting double-lit/darkened materials. Do not promote it by simply raising exposure or saturation. Original NextGen masonry derivatives are historical, not full production integration.
+- WebGPU's tiny-scene speed did not make Spark or onBeforeCompile compatible. Keep the isolated experiment isolated unless a new compatible end-to-end experiment proves otherwise.
+- Bounding-box tree recentering, integer geometry matrix baking, double-transformed packed pivots, per-profile shader literals and substring material/category matches caused real failures. Retain their fixes/tests.
+- Flattening v18 source ground like legacy ground damages curbs/steps and invalidates its bake. Conversely, a geometry hash alone does not certify physical alignment. Respect the review flags.
+- Double HDR sun, duplicate hemisphere sky, duplicated AO and reflective dark openings damage material consistency. Preserve current energy/color-space handling.
+- Recording live VP9 became unresponsive once; cause was not proven. The successful path captures bounded/ACKed CDP JPEG frames and encodes offline after timing. Packaged ffmpeg has a limited feature set; the system `ffmpeg` wrapper was unsuitable. Use the working helpers, not repeated blind encoder retries.
+- Source edits during live Playwright QA trigger Vite reloads and invalidate evidence. A quiet log is not proof of a hung browser: identify the active child task/process before killing anything.
+- Publisher updates arrived during 18B QA. Initial v17 and partial drop-in results are archived separately. Never mix them with final full-18A acceptance evidence or silently overwrite previous comparisons.
+
+## Evidence and contract index
+
+| Resource | Purpose / caveat |
+|---|---|
+| [18B report](qa_review/iteration_18b/QA_REPORT.md), [visual review](qa_review/iteration_18b/VISUAL_REVIEW.md), [implementation](qa_review/iteration_18b/IMPLEMENTATION.md) | Current primary evidence and implementation. |
+| `qa_review/iteration_18b/checks18.json`, `preset-check.json`, `geometry-proof.json`, `physical-source-parity.json` | Final checks, all four presets, both ground LOD bakes and complete physics parity. `checks.json`/`final-refresh.json` are older phases. |
+| `implementation-final.json`, `source-preservation.json`, `publication18/source-before.json` | Frozen frontend hashes and protected 334-file publisher snapshot. Historical manifest/license were independently republished by Claude; old manifest.v17 matches its earlier hash. |
+| `before/`, `after/`, `after.json`, `camera-parity.json`, `performance.json`, `walking-performance.json`, `quality-transition-performance.json` | Matched 16-camera QHD evidence, separate warm/transition/walking measurements. |
+| `phases/initial-v17`, `phases/partial-dropin18A`, `phases/uncalibrated18A`, `attempts/` | Historical/intermediate or failed attempts, not final acceptance. Preserve them. |
+| [17B report](qa_review/iteration_17b/QA_REPORT.md), [16B](qa_review/iteration_16b/QA_REPORT.md), [15B](qa_review/iteration_15b/QA_REPORT.md) | Production predecessor and rationale for the mesh-first direction. |
+| [Photographic zones](PHOTOGRAPHIC_ZONES.md), [regions](contracts/RECONSTRUCTION_REGIONS.md), [Gaussian integration](contracts/GAUSSIAN_SPLATS.md), [building representations](contracts/BUILDING_REPRESENTATIONS.md) | Registry, transforms, bounds, fallback/validation and historical experiments. Chronological sections contain superseded defaults. |
+| [Campus schema](contracts/campus.schema.json), [integration](contracts/INTEGRATION.md), [pedestrian contract](contracts/PEDESTRIAN_INFRASTRUCTURE.md), [topography handoff](contracts/TOPOGRAPHY_HANDOFF.md) | Shared, backwards-compatible geography/physical contracts. |
+| [Physical rendering](contracts/PHYSICAL_RENDERING.md), [environment rendering](contracts/ENVIRONMENT_RENDERING.md) | Earlier reusable rendering decisions; latest code/18B overrides historical lighting numbers. |
+| [18A publisher handoff](ENVIRONMENT_ASSETS_HANDOFF_18A.md), [shared rendering handoff](NEXTGEN_RENDERING_HANDOFF.md), [publisher REPORT18](experiments/nextgen/REPORT18.md) | Source export contract, publisher benchmarks and precise remaining Codex requests. Standalone author renders are not game QA. |
+| `frontend/public/campus/production/manifest.json` | Actual `bounverse.production.v1`, step 18A: 7 buildings, ground, 49 library entries, decals, compression/lighting/lightmap references. Read it before new integration. |
+| `production/compressed/v18/compressed.json` under `/campus/` | `bounverse.compressed.v1`: 26 compact asset variants with two LODs, 16 lightmap textures and exact master/hash references. |
+| `production/lightmaps/v18/lightmaps.json`, `production/lighting/v18/lighting.json` under `/campus/` | `bounverse.indirect.v1` (70 material/LOD bindings) and numeric lighting profile. |
+| `frontend/public/reconstruction-zones.json`, `frontend/src/reconstructions/*`, `frontend/public/reconstruction-assets/**` | Renderer-owned photographic registrations/pinned copies. No need to edit campus.json to add a candidate. |
+| `frontend/public/infrastructure/topography.json` | Renderer adapter tied to terrain SHA/origin; stale source disables support rather than silently using wrong terrain. |
+| [Production licenses](frontend/public/campus/production/LICENSES.md), [18A sources](frontend/public/campus/production/licenses18.json), [renderer credits](frontend/public/environment/production/SOURCES.md) | Preserve attribution. Do not relabel project building photography/geography as universally CC0. Basis/Three license copies are under renderer-owned `environment/production/basis/`. |
+
+Read source publications as immutable inputs. Use append-only/versioned exporter coordination where practical, fresh hashes and explicit metadata when Claude publishes replacements. Never rerun `experiments/nextgen/scripts/publish*.py`, asset generators or old QA implementation patch scripts as a setup step.
+
+## Running and testing
+
+PowerShell from the project root (Node 20.19+ or 22.12+; installed Node 24 was used). Dependencies are already installed in this workspace. Use `npm ci --prefix frontend` only for a fresh checkout with the lockfile/dependencies missing; do not reinstall/uprev unnecessarily.
+
+```powershell
+Set-Location 'C:\Users\serha\Documents\ChatGPT\bogazici openworld'
+# Check the existing server first; do not start a competing instance.
+Test-NetConnection 127.0.0.1 -Port 5173 -InformationLevel Quiet
+# Only if no project server is running:
+npm run dev --prefix frontend -- --port 5173 --strictPort
+```
+
+The server command occupies its terminal. Prefer reusing the existing server. Open Production using the URL above; `?nextgen=1` is the older mode, `?preview=1` the experimental photographic walk, and `?production=baked` the optional bake. Developer controls require Vite dev plus `dev=1`; do not assume they are enabled by production `vite preview`.
+
+Standard checks, with the server running for browser tests:
+
+```powershell
+npm test --prefix frontend
+npm run build --prefix frontend
+$env:PLAYWRIGHT_BROWSERS_PATH = Join-Path $PWD 'qa_review/.browser-cache'
+$env:BOUNVERSE_CHROMIUM = Join-Path $PWD 'qa_review/.browser-cache/chromium-1259/chrome-win64/chrome.exe'
+npm run test:browser --prefix frontend
+npm run test:campus --prefix frontend
+npm run test:splats --prefix frontend
+```
+
+Existing tests use that explicit executable when configured; otherwise some default to Microsoft Edge. If the local Chromium cache is genuinely absent, install Playwright's matching Chromium using the existing package rather than replacing dependencies. Expected missing-asset/corrupt-SPZ test requests can log 404s; judge assertions and exit status, not one console line. Browser suites use request-intercepted fixtures for some failures; `test:campus` reads/hashes real data. Optional `BOUNVERSE_CAMPUS_ROOT` selects a read-only snapshot; label it explicitly and clear it when testing the current publication. Latest 18B matched/route QA uses actual campus data, not a synthetic replacement.
+
+**Last application validation:** build and 70 unit tests passed; smoke/streaming, campus, native SPZ, wind UI/shadow, continuous unrecorded/recorded walking, physics parity, all presets and both ground-LOD lightmap bindings passed. These are the previous stage's results, not tests rerun for this documentation-only task.
+
+For a new visual iteration, copy/adapt helpers into a new QA directory so 18B evidence is preserved. `qa_review/iteration_18b/README.md` identifies the final sequence: `capture.mjs` with phase after, then `final18.ps1`, plus `presets.mjs`; encode recording only after GPU timing. The runner records unit/build rows but does not execute those commands itself: run them first. Check for intentional `PAUSE_QA` guards and stale dataset/environment overrides. Do not use old `run-checks.ps1`, `refresh-final.ps1`, `finish.py`, or archived patch/generator scripts as current setup.
+
+Final video path uses `walking-offline.mjs` plus `encode-recording.mjs` and the existing packaged `qa_review/.browser-cache/ffmpeg-1013/ffmpeg-win64.exe`. It preserves timestamps with prior-frame holds, no interpolation. Old baseline app copies, some with dependency junctions, exist only to reproduce older comparisons; do not delete or accidentally run them as the current app. Python helpers use `pipeline/.venv/Scripts/python.exe -X utf8`; avoid Windows default-encoding assumptions.
+
+## File ownership and collaboration
+
+| Owner / boundary | Scope |
+|---|---|
+| Claude / publisher | `pipeline/**`, `data/**`, `frontend/public/campus/**`, source assets/reference imagery and publishing scripts/reports under `experiments/nextgen/**`. Do not edit/reconstruct/overwrite them in routine frontend work. |
+| Codex / integration | Frontend runtime/tests, rendering-owned `public/environment/**`, `public/reconstruction-assets/**`, reconstruction registry/descriptors, `public/infrastructure/**`, and QA artifacts. Keep provenance and original bytes when copying assets. |
+| Shared coordination | `contracts/**`, `NEXTGEN_RENDERING_HANDOFF.md`, and this onboarding documentation. Backwards-compatible additions and exporter requirements must be explicit; use shared files rather than assuming an external message was sent. |
+
+Some current Git modifications belong to Claude, some to Codex and some predate 18B. A dirty path is not authority to overwrite it. The new historical building publications for BSC-041/048/053 are present in the working tree; existence alone does not prove registration/integration. Inspect the current manifest and source coordination before touching them.
+
+## Git and uncommitted work snapshot
+
+At handoff preparation, before adding these two documentation files:
+
+- Branch: **`codex/initial-import`**.
+- HEAD: **`386b8c1` — `test(qa): archive iteration 15b and 16b rendering verification`**.
+- **16 tracked files modified, unstaged; 9,992 untracked files.** Short status collapses many directories. Large QA/raw-frame archives account for most files. These counts describe this moment and will grow by the two handoff documents; inspect live Git state before continuing.
+- Step 17B/18B runtime modules, assets and QA are substantially **uncommitted**. A new conversation must use this workspace, not assume HEAD reproduces the current app. No commit, staging, stash, reset, deletion or cleanup was performed by the handoff task.
+
+Tracked modified paths:
+
+```text
+NEXTGEN_RENDERING_HANDOFF.md
+data/processed/architecture_assets.json
+experiments/nextgen/scripts/glb_writer.py
+frontend/public/campus/atlas_pilot/render.html
+frontend/public/campus/production/LICENSES.md
+frontend/public/campus/production/manifest.json
+frontend/src/environment-lighting.ts
+frontend/src/environment-vegetation.ts
+frontend/src/infrastructure.ts
+frontend/src/main.ts
+frontend/src/nextgen-detail.ts
+frontend/src/nextgen-vegetation.ts
+frontend/src/nextgen-world.ts
+frontend/src/world.ts
+frontend/tests/campus.mjs
+frontend/tests/smoke.mjs
+```
+
+Important untracked groups:
+
+- `ENVIRONMENT_ASSETS_HANDOFF_18A.md`; `data/architecture/` (29 files), `data/atlas_refined/` (50), `data/raw/` (20).
+- `experiments/nextgen/` (491): REPORT17/18, eval images/metadata and publishing/material/ground/tree/compression scripts. These are not disposable frontend scratch.
+- `frontend/public/campus/` (278): versioned production trees/ground/decals/bakes/compact variants/metadata and new historical model/collider assets.
+- `frontend/public/environment/` (15): rendering-owned production resources, transcoder/licenses/context.
+- **17 untracked runtime/test files in `frontend/src/`**: `environment-wind.ts`, `environment-wind.test.ts`, `grass-exclusions.ts`, `living-meadow.ts`, `production-assets.ts`, `production-atmosphere.ts`, `production-batching.ts`, `production-compression.ts`, `production-ground.ts`, `production-ground-v18.ts`, `production-library.ts`, `production-lightmaps.ts`, `production-masks.ts`, `production-variants.ts`, `production-world.ts`, `production.test.ts`, `production18.test.ts`.
+- `pipeline/config/architecture/` (3); `qa_review/iteration_17b/` (567); `qa_review/iteration_18b/` (8,521).
+
+**Concurrent publication work:** during this documentation task, 15 files under `experiments/nextgen/eval19/` and four additional asset-generation scripts appeared outside the handoff's edits. Thus the initial 9,992-file count is already historical (10,011 excluding these two new documents at the follow-up check). This work was not promoted, modified or integrated here. The production manifest and all 16 previously modified tracked files retained their initial hashes. Inspect the current experiments/publication/status before a subsequent stage; an eval19 directory alone is not evidence of a completed or validated runtime collection. Further concurrent writes may change these counts again.
+
+Use `git status --short`, `git status --porcelain=v1 -uall`, `git diff --stat`, and targeted file diffs for review. Do not `git add .` or commit source-owner assets/huge recordings blindly. Decide any future commit/archive/LFS policy with the owner; **do not clean or relocate files as part of resuming work**.
+
+## Suggested first actions in a new conversation
+
+### Git publication checkpoint
+
+The 16 December publication groups the current workspace snapshot into 18 commits on
+`codex/initial-import`, following GitHub's README update `c522840`. The Git snapshot
+above remains a historical record. This publication includes the Production runtime,
+versioned publisher assets, coordination documents and selected 17B/18B/19B evidence;
+including experimental work in Git does not promote it to visual or geographical
+validation. Later concurrent edits remain outside the frozen commit snapshot.
+
+Publication checks rerun successfully: 70 frontend unit tests, production build,
+smoke/streaming, actual-campus and native-splat browser suites. The campus and splat
+suites verified source asset preservation. Archived matched captures were reviewed;
+their original capture scripts were not rerun or overwritten.
+
+Videos, raw recording frames, downloaded audio archives, tools and previously excluded
+research intermediates remain local. Selected screenshots, reports, provenance and
+runtime audio assets are retained. Existing 18B visual limitations still apply; this
+Git publication adds no new visual-realism or performance acceptance claim.
+
+1. Read AGENTS and this handoff, then the final visual review and actual production manifest. Check Git status and the live server without altering them.
+2. Inspect the actual current game at matched quad, passage/stair, grass and tree viewpoints, including rotations. Verify what is visible/loaded rather than relying on the mode label.
+3. Agree the next bounded implementation objective from the priorities above. Ground continuity and calibrated foliage/source detail are higher-value than another whole-candidate splat experiment or post-processing pass.
+4. Coordinate source corrections through the existing shared handoff and immutable/versioned metadata. Keep physics/source assets independent and preserve fallback.
+5. Implement in rendering-owned code, then perform relevant functional, continuous-movement, matched-image and sustained-performance checks in a new QA iteration. Report unresolved visual defects honestly and update this handoff.
