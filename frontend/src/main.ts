@@ -1,3 +1,4 @@
+import {CampusAudio} from './campus-audio';
 import "./style.css";
 import * as T from "three";
 import R from "@dimforge/rapier3d-compat";
@@ -14,7 +15,7 @@ import {EnvironmentPost} from './environment-post';
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
- <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · experimental</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
+ <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · Step 16B</option><option value="production" selected>Production · daylight</option><option value="production-reference">Production · reference light</option><option value="production-baked">Production · baked indirect (experimental)</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
  <div id="loading"><div class="loader"></div><p>Opening the campus</p><small>Preparing the world & physics</small></div>
  <main id="welcome" hidden><div class="eyebrow"><span></span> A WORLD TO WANDER</div><h1>A little curiosity.<br>A whole campus.</h1><p id="intro">Explore a synthetic campus built for BOUNverse.<br>Walk the paths. Find your own way.</p><button id="explore" class="primary">Start exploring <span>↗</span></button><button id="explore-preview" hidden>Visit photographic preview · experimental ↗</button><div class="intro-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>↔</kbd> Look around</span></div><div class="demo-note" id="demo-note">SYNTHETIC DEMONSTRATION · NOT THE REAL UNIVERSITY</div></main>
  <div id="crosshair" hidden></div>
@@ -23,7 +24,7 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <div id="credits" hidden><a id="osm-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" hidden>© OpenStreetMap contributors</a><a href="/campus/ATTRIBUTION.txt" target="_blank" rel="noopener noreferrer">Campus data credits</a></div>
  <div id="notice" role="status" hidden></div>
  <div id="reconstruction-panel" hidden><span id="reconstruction-status"></span></div>
- <dialog id="settings"><div class="dialog-head"><div><div class="eyebrow">MAKE YOURSELF AT HOME</div><h2>Exploration settings</h2></div><button id="settings-close" aria-label="Close settings">×</button></div><label>Graphics<select id="quality"><option value="low">Low · battery friendly</option><option value="medium" selected>Balanced</option><option value="high">High · detailed shadows</option></select></label><label>Walking speed <output id="speed-label">4.5 m/s</output><input id="speed" type="range" min="2" max="9" step="0.5" value="4.5"/></label><label>Mouse sensitivity<input id="sensitivity" type="range" min="0.5" max="3" step="0.1" value="1"/></label><label class="check">Show FPS<input id="show-fps" type="checkbox"/></label><label class="check">Debug coordinates<input id="debug" type="checkbox"/></label><p class="settings-help">WASD / arrows to move · mouse to look<br>Shift to sprint · Space to jump · R to respawn<br>Esc to release the mouse · F to toggle FPS</p><button id="reset">↺ Reset position</button><button id="resume" class="primary">Return to campus ↗</button></dialog>`;
+ <dialog id="settings"><div class="dialog-head"><div><div class="eyebrow">MAKE YOURSELF AT HOME</div><h2>Exploration settings</h2></div><button id="settings-close" aria-label="Close settings">×</button></div><label>Graphics<select id="quality"><option value="low">Low · battery friendly</option><option value="medium" selected>Balanced</option><option value="high">High · detailed shadows</option><option value="ultra">Ultra · RTX / QHD</option></select></label><label>Walking speed <output id="speed-label">4.5 m/s</output><input id="speed" type="range" min="2" max="9" step="0.5" value="4.5"/></label><label>Mouse sensitivity<input id="sensitivity" type="range" min="0.5" max="3" step="0.1" value="1"/></label><label class="check">Show FPS<input id="show-fps" type="checkbox"/></label><label class="check">Debug coordinates<input id="debug" type="checkbox"/></label><p class="settings-help">WASD / arrows to move · mouse to look<br>Shift to sprint · Space to jump · R to respawn<br>Esc to release the mouse · F to toggle FPS</p><button id="reset">↺ Reset position</button><button id="resume" class="primary">Return to campus ↗</button></dialog>`;
 const $ = <T extends HTMLElement = HTMLElement>(id: string) =>
   document.getElementById(id) as T;
 const canvas = $<HTMLCanvasElement>("world"),
@@ -31,6 +32,7 @@ const canvas = $<HTMLCanvasElement>("world"),
   dialog = $<HTMLDialogElement>("settings");
 const developerMode=import.meta.env.DEV&&new URLSearchParams(location.search).has('dev');
 dialog.insertAdjacentHTML('beforeend',`<section id="developer-tools" hidden><h3>Developer inspection</h3><label class="check">Collision surfaces and contacts (F8)<input id="developer-collisions" type="checkbox"/></label><label class="check">Mesh wireframe<input id="developer-wireframe" type="checkbox"/></label><label class="check">Fly · Space up / C down<input id="developer-fly" type="checkbox"/></label><label>Registered building<select id="developer-building"></select></label><button id="developer-teleport">Visit exterior pedestrian path ↗</button><output id="developer-position"></output><p class="settings-help">Exiting fly restores your last walking position. Teleports use mapped exterior paths.</p></section>`);
+$("developer-tools").insertAdjacentHTML('beforeend',`<h3>Environmental wind</h3><label>Direction (campus degrees)<input id="wind-direction" type="range" min="0" max="360" value="31"/></label><label>Strength<input id="wind-strength" type="range" min="0" max="2" step="0.05" value="0.65"/></label><label>Travelling gusts<input id="wind-gusts" type="range" min="0" max="2" step="0.05" value="0.65"/></label><button id="wind-calm">Zero wind</button><button id="wind-breeze">Natural breeze</button><button id="wind-strong">Stronger gusts</button>`);
 $("developer-tools").hidden=!developerMode;
 $("developer-tools").appendChild($("debug").parentElement!);
 dialog.insertAdjacentHTML(
@@ -73,6 +75,7 @@ async function start() {
   camera.rotation.order = "YXZ";
   const lighting=new EnvironmentLighting(renderer,scene);
   const post=new EnvironmentPost(renderer,scene,camera);
+  const campusAudio=new CampusAudio(dialog);
   dialog.insertAdjacentHTML('beforeend','<section><h3>Rendering effects</h3><label class="check">Screen-space contact occlusion<input id="contact-ao" type="checkbox"/></label><label class="check">Subtle foliage wind<input id="foliage-wind" type="checkbox" checked/></label><p class="settings-help">Contact occlusion defaults on for Balanced/High. Native reconstruction comparisons bypass it.</p></section>');
   const sun=lighting.sun;
   let currentQuality:Quality='medium';
@@ -151,9 +154,9 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
-    if($<HTMLSelectElement>('visual-mode').value==='nextgen')setVisualMode('nextgen');
+    if(['nextgen','production','production-reference','production-baked'].includes($<HTMLSelectElement>('visual-mode').value))setVisualMode($<HTMLSelectElement>('visual-mode').value);
     post.setQuality(currentQuality);
-    $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
+    $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);world.production?.setWind($<HTMLInputElement>('foliage-wind').checked);world.nextgen?.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
     $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
     $("reconstruction-controls").hidden = !world.native?.available;
     $("reconstruction-panel").hidden = !world.native?.available;
@@ -202,6 +205,9 @@ async function start() {
   $<HTMLInputElement>('developer-collisions').onchange=e=>collisionDebug.set((e.target as HTMLInputElement).checked);
   $<HTMLInputElement>('developer-wireframe').onchange=e=>wireframe.set((e.target as HTMLInputElement).checked,world.group);
   $<HTMLInputElement>('developer-fly').onchange=e=>setFly((e.target as HTMLInputElement).checked);
+  function configureWind(settings:Partial<import('./environment-wind').WindSettings>){if(!developerMode)return false;if(settings.enabled!==undefined){world.vegetation.setWind(settings.enabled);world.nextgen?.vegetation.setWind(settings.enabled);}world.production?.wind.configure(settings);const s=world.production?.wind.snapshot();if(s){$<HTMLInputElement>('foliage-wind').checked=s.enabled;for(const [id,value]of [['direction',s.direction],['strength',s.strength],['gusts',s.gusts]] as const)$<HTMLInputElement>('wind-'+id).value=String(value);}return true;}
+  for(const id of ['direction','strength','gusts'])$<HTMLInputElement>('wind-'+id).oninput=e=>configureWind({[id]:Number((e.target as HTMLInputElement).value),enabled:true});
+  $('wind-calm').onclick=()=>configureWind({enabled:false});$('wind-breeze').onclick=()=>configureWind({enabled:true,strength:.65,gusts:.65});$('wind-strong').onclick=()=>configureWind({enabled:true,strength:1.2,gusts:1.4});
   $('developer-teleport').onclick=()=>teleportBuilding($<HTMLSelectElement>('developer-building').value);
   function holdComparison(held: boolean) {
     comparisonHeld = held;
@@ -239,7 +245,7 @@ async function start() {
   const refreshCameras=()=>{$<HTMLSelectElement>('camera-saved').replaceChildren(...savedCameras.map(p=>new Option(p.name,p.name)));};refreshCameras();
   function saveCamera(name:string){if(!developerMode||!name.trim())return false;name=name.trim().slice(0,80);const p={name,position:camera.position.toArray(),rotation:[pitch,yaw,0],fov:camera.fov};savedCameras=savedCameras.filter(p=>p.name!==name).concat(p).slice(-100);try{localStorage.setItem(cameraStorage,JSON.stringify(savedCameras));}catch{notify('Camera saved for this session; browser storage unavailable.');}refreshCameras();return true;}
   function restoreCamera(name:string){if(!developerMode)return false;const p=savedCameras.find(p=>p.name===name);if(!p)return false;if(fly)setFly(false);placePlayer(new T.Vector3(p.position[0],p.position[1]-.72,p.position[2]));yaw=p.rotation[1];pitch=p.rotation[0];camera.fov=p.fov;camera.updateProjectionMatrix();holdComparison(true);return true;}
-  function setPhotoMode(mode:string){world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
+  function setPhotoMode(mode:string){world.setProduction(false);lighting.setProduction('off');world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
   function refreshCandidates(){const zones=world.native?.snapshot().zones??[];$<HTMLSelectElement>('photo-candidate').replaceChildren(...zones.map(c=>new Option(`${c.zoneId} · ${c.label}${c.validated?' · validated':' · experimental'}`,JSON.stringify([c.zoneId,c.id]))));const previews=world.native?.entries.filter(e=>e.candidate.experimentalPreview?.enabled&&!e.candidate.surfacePatches)??[];for(const id of ['preview-variant','comparison-candidate']){const select=$<HTMLSelectElement>(id),previous=select.value;select.replaceChildren(...(id==='preview-variant'?[new Option('Recommended photographic candidate','auto')]:[]),...previews.map(e=>new Option(e.candidate.label,e.candidate.id)));select.value=Array.from(select.options).some(o=>o.value===previous)?previous:id==='preview-variant'?'auto':world.native?.recommendedPreviewId()??'';}}
   refreshCandidates();
   $<HTMLSelectElement>('photo-candidate').onchange=e=>{const [zone,id]=JSON.parse((e.target as HTMLSelectElement).value);world.native?.selectCandidate(zone,id);};
@@ -262,7 +268,7 @@ async function start() {
     if(fly)setFly(false);placePlayer(new T.Vector3(p[0],world.sampleWalkableHeight(p[0],p[2])!+.9,p[2]));const h=e.candidate.experimentalPreview!.observedHeadings.reduce((a,b)=>Math.hypot(a.x-p[0],a.z-p[2])<Math.hypot(b.x-p[0],b.z-p[2])?a:b);yaw=-h.yaw_deg*Math.PI/180;pitch=0;camera.position.copy(current).add(new T.Vector3(0,.72,0));
     lock();void world.native?.preload();return true;
   }
-  function setVisualMode(mode:string){if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
+  function setVisualMode(mode:string){if(mode.startsWith('production')){if(isDemo){$<HTMLSelectElement>('visual-mode').value=mode;return;}world.setNextGen(false);world.native?.setViewMode('architectural');world.setProduction(true);world.production?.setCalibrated(mode!=='production-reference');world.production?.lightmaps.setEnabled(mode==='production-baked');if(mode==='production-baked')void world.production?.refreshLightmaps().catch(console.warn);lighting.setNextGen(false);lighting.setProduction(mode==='production-reference'?'reference':'daylight');camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value=mode;$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}world.setProduction(false);lighting.setProduction('off');if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
   $<HTMLSelectElement>('visual-mode').onchange=e=>setVisualMode((e.target as HTMLSelectElement).value);
   $<HTMLSelectElement>('comparison-candidate').onchange=()=>setVisualMode('comparison');
   $('preview-visit').onclick=()=>void visitPhotographicWalk();
@@ -399,7 +405,7 @@ async function start() {
     post.setQuality(currentQuality);$<HTMLInputElement>('contact-ao').checked=post.enabled;
   };
   $<HTMLInputElement>('contact-ao').onchange=e=>post.enabled=(e.target as HTMLInputElement).checked;
-  $<HTMLInputElement>('foliage-wind').onchange=e=>world.vegetation.setWind((e.target as HTMLInputElement).checked);
+  $<HTMLInputElement>('foliage-wind').onchange=e=>{const value=(e.target as HTMLInputElement).checked;world.vegetation.setWind(value);world.nextgen?.vegetation.setWind(value);world.production?.setWind(value);};
   window.addEventListener("resize", () => {
     camera.aspect = innerWidth / innerHeight;
     camera.updateProjectionMatrix();
@@ -566,11 +572,12 @@ async function start() {
     lighting.update(camera);
     world.vegetation.sunDirection.value.copy(lighting.direction);
     world.native?.setViewCamera(camera);
-    world.nextgen?.setCamera(camera);
+    world.nextgen?.setCamera(camera);world.production?.setCamera(camera);
     world.update(current, dt);
+    campusAudio.update(world,current.x,current.z,yaw,grounded&&!fly&&!comparisonHeld,dt);
     wireframe.update(world.group);
     collisionDebug.update(current,dt);
-    if(world.native?.renderPreview(renderer,camera)){post.active=false;const stats=world.native.snapshot().preview.compositor!;post.sceneCalls=stats.calls;post.sceneTriangles=stats.triangles;}else post.render(!!world.native&&(world.native.visuallyActive||world.native.mode==='mesh'),[world.vegetation.group,...(world.nextgen?[world.nextgen.vegetation.group]:[]),collisionDebug.group]);
+    if(world.native?.renderPreview(renderer,camera)){post.active=false;const stats=world.native.snapshot().preview.compositor!;post.sceneCalls=stats.calls;post.sceneTriangles=stats.triangles;}else post.render(!!world.production?.enabled||!!world.native&&(world.native.visuallyActive||world.native.mode==='mesh'),[world.vegetation.group,...(world.nextgen?[world.nextgen.vegetation.group]:[]),collisionDebug.group]);
     elapsed += realDt;
     frames++;
     uiTimer += dt;
@@ -579,7 +586,7 @@ async function start() {
       $("reconstruction-status").textContent = reconstruction.available
         ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : reconstruction.representation?.architectureReady ? "ARCHITECTURAL MODELS" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.mode==='architecture' ? 'READY' : reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
         : "";
-      if(world.nextgen?.enabled){$('source').textContent='NEXTGEN MESH WORLD · EXPERIMENTAL';}else if(world.native?.viewMode==='preview'){const s=world.native.snapshot();$('source').textContent=s.surfaceRendering.enabled&&s.surfaceRendering.activeIds.length?'LOCALIZED PHOTO SURFACES · EXPERIMENTAL':s.surfaceRendering.enabled&&s.surfaceRendering.loadingIds.length?'LOADING PHOTO SURFACES · WALKING ACTIVE':s.splatVisible?(s.preview.headingDifferenceDeg!==undefined&&s.preview.headingDifferenceDeg>60?'EXPERIMENTAL PHOTO · OBLIQUE / REVERSE':'EXPERIMENTAL PHOTO PREVIEW'):s.preview.groundGap!==undefined&&Math.abs(s.preview.groundGap)>1.75?'PREVIEW · GROUND MISMATCH · ARCHITECTURE':s.zones.find(z=>z.id===s.preview.candidateId)?.state==='loading'?'PREVIEW · LOADING · ARCHITECTURE':s.preview.direction&&!s.preview.direction.eligible?'PREVIEW · UNSUPPORTED DIRECTION · ARCHITECTURE':'PREVIEW · ARCHITECTURAL FALLBACK';}else $('source').textContent=isDemo?'SYNTHETIC CAMPUS':'CAMPUS DATA CONNECTED';
+      if(world.production?.enabled){const p=world.production.snapshot();$('source').textContent=p.error?'PRODUCTION UNAVAILABLE · ARCHITECTURE':p.buildings.some(b=>b.error)||p.ground.error?'PRODUCTION · ARCHITECTURAL FALLBACK':p.lightmaps.state==='error'?'INDIRECT BAKE UNAVAILABLE · DAYLIGHT':p.lightmaps.applied>0?'PRODUCTION · BAKED INDIRECT':$<HTMLSelectElement>('visual-mode').value==='production-baked'?'PRODUCTION · INDIRECT BAKE NOT PUBLISHED':p.ground.ready?'PRODUCTION · PHOTO-TEXTURED MESHES':'PRODUCTION LOADING · WALKING ACTIVE';}else if(world.nextgen?.enabled){$('source').textContent='NEXTGEN MESH WORLD · EXPERIMENTAL';}else if(world.native?.viewMode==='preview'){const s=world.native.snapshot();$('source').textContent=s.surfaceRendering.enabled&&s.surfaceRendering.activeIds.length?'LOCALIZED PHOTO SURFACES · EXPERIMENTAL':s.surfaceRendering.enabled&&s.surfaceRendering.loadingIds.length?'LOADING PHOTO SURFACES · WALKING ACTIVE':s.splatVisible?(s.preview.headingDifferenceDeg!==undefined&&s.preview.headingDifferenceDeg>60?'EXPERIMENTAL PHOTO · OBLIQUE / REVERSE':'EXPERIMENTAL PHOTO PREVIEW'):s.preview.groundGap!==undefined&&Math.abs(s.preview.groundGap)>1.75?'PREVIEW · GROUND MISMATCH · ARCHITECTURE':s.zones.find(z=>z.id===s.preview.candidateId)?.state==='loading'?'PREVIEW · LOADING · ARCHITECTURE':s.preview.direction&&!s.preview.direction.eligible?'PREVIEW · UNSUPPORTED DIRECTION · ARCHITECTURE':'PREVIEW · ARCHITECTURAL FALLBACK';}else $('source').textContent=isDemo?'SYNTHETIC CAMPUS':'CAMPUS DATA CONNECTED';
       map();
       const diagnostic=world.native?.snapshot();const sortedFrames=[...frameTimes].sort((a,b)=>a-b);$('photo-diagnostics').textContent=`${diagnostic?.viewMode??'architectural'} · ${diagnostic?.zones.filter(z=>z.validated).length??0} validated candidates · p95 ${sortedFrames[Math.floor(sortedFrames.length*.95)]?.toFixed(1)??'—'} ms · SPZ ${((diagnostic?.residentBytes??0)/1048576).toFixed(1)} MiB · ${renderer.info.memory.textures} textures / ${renderer.info.memory.geometries} geometries · ${diagnostic?.zones.reduce((n,z)=>n+z.alignment.controlPoints.length,0)??0} alignment points`;
       $('developer-position').textContent=`X ${current.x.toFixed(2)} · Z ${current.z.toFixed(2)} · feet Y ${(current.y-.85).toFixed(2)} m · elevation ${(campus.origin.elevation+current.y-.85).toFixed(2)} m${fly?' · FLY':''}`;
@@ -600,12 +607,13 @@ async function start() {
   }
   $("loading").hidden = true;
   welcome.hidden = false;
-  if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
+  if(new URLSearchParams(location.search).has('production'))setVisualMode(new URLSearchParams(location.search).get('production')==='baked'?'production-baked':'production');else if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
   requestAnimationFrame(frame);
   // Small read-only diagnostics surface for integration checks and browser smoke tests.
   Object.assign(window, {
     bounverse: {
       getState: () => ({
+        audio:campusAudio.snapshot(),
         position: { ...body.translation() },
         grounded,
         isDemo,
@@ -637,6 +645,7 @@ async function start() {
       samplePhotographicCoverage:()=>world.native?.sampleCoverage(renderer),setPreview,setVisualMode,releaseUnusedPhotography:()=>world.native?.releaseUnusedCandidates(),visitPhotographicWalk,selectPreviewVariant:(id:string)=>{$<HTMLSelectElement>('preview-variant').value=id;return setPreview(true);},
       saveCamera,restoreCamera,listSavedCameras:()=>savedCameras.map(p=>({...p})),
       setPhotographicMode:(mode:string)=>{if(developerMode)setPhotoMode(mode);},
+      setEnvironmentalWind:configureWind,loadProductionLightmaps:(url:string)=>world.production?.lightmaps.publish(url),setProductionWind:(enabled:boolean)=>world.production?.setWind(enabled),
       setNextGenMode:(enabled:boolean)=>setVisualMode(enabled?'nextgen':'architectural'),
       selectPhotoCandidate:(zone:string,id:string)=>developerMode&&world.native?.selectCandidate(zone,id),
       preloadPhotoCandidate:(zone?:string,id?:string)=>developerMode?world.native?.preload(zone,id):false,

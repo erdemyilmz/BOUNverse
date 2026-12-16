@@ -49,6 +49,7 @@ try {
   assert.equal((await state()).grounded, true);
   await mkdir("test-results", { recursive: true });
   await page.screenshot({ path: "test-results/demo.png" });
+  await page.bringToFront();
   await page.click("#explore");
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.waitForFunction(() => !!document.pointerLockElement);
@@ -145,6 +146,7 @@ try {
   await page.waitForTimeout(800);
   assert.ok(glbRequests > 0, "GLTF requested automatically");
   assert.equal((await state()).grounded, true);
+  await page.bringToFront();
   await page.click("#explore");
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.keyboard.down("KeyW");

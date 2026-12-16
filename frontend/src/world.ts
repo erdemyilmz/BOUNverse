@@ -14,6 +14,7 @@ import {ArchitecturalMaterials} from './architectural-materials';
 import {HedgeDetail} from './hedge-detail';
 import {AlignedMeshWorld} from './aligned-meshes';
 import {NextGenWorld} from './nextgen-world';
+import {ProductionWorld} from './production-world';
 import {batchArchitecture} from './architecture-batching';
 
 // Adapters own scene resources and physics. Future splat/zone renderers implement this interface.
@@ -28,7 +29,7 @@ export class CampusWorld implements WorldRenderer {
   active = true;
   ready = true;
   respawnBelow: number;
-  native?: PhotographicWorld;private alignedMeshes?:AlignedMeshWorld;private hedgeDetail?:HedgeDetail;readonly nextgen?:NextGenWorld;
+  native?: PhotographicWorld;private alignedMeshes?:AlignedMeshWorld;private hedgeDetail?:HedgeDetail;readonly nextgen?:NextGenWorld;readonly production?:ProductionWorld;
   readonly infrastructure:PedestrianInfrastructure;
   readonly collisionRecords:CollisionRecord[]=[];
   readonly environment:EnvironmentMaterials;
@@ -84,7 +85,7 @@ export class CampusWorld implements WorldRenderer {
     this.vegetation=new EnvironmentVegetation(data);
     this.group.add(this.vegetation.group);
     if (renderer){this.native=new PhotographicWorld(data,scene,renderer,warn);this.alignedMeshes=new AlignedMeshWorld(scene,renderer,data.origin);if(!new URLSearchParams(location.search).has('legacyPhoto'))this.hedgeDetail=new HedgeDetail();}
-    if(renderer){this.nextgen=new NextGenWorld(data,scene,renderer,(x,z)=>this.sampleWalkableHeight(x,z));this.nextgen.register(this.group);}
+    if(renderer){this.nextgen=new NextGenWorld(data,scene,renderer,(x,z)=>this.sampleWalkableHeight(x,z));this.nextgen.register(this.group);this.production=new ProductionWorld(data,scene,renderer,(x,z)=>this.infrastructure.supportHeight(x,z),()=>this.vegetation.invalidateVisuals());this.production.register(this.group);}
     this.native?.registerGround(this.group);
     this.native?.registerVisuals(this.group);
   }
@@ -385,7 +386,7 @@ export class CampusWorld implements WorldRenderer {
             item.root = root;
             this.group.add(root);
             if(terrain){
-              this.infrastructure.activate(root,root.userData.sha256);
+              this.infrastructure.activate(root,root.userData.sha256);this.production?.register(this.infrastructure.group);
               this.native?.setPhysicalGround(root.userData.sha256,(x,z)=>this.sampleWalkableHeight(x,z));
               root.updateWorldMatrix(true,true);
               root.traverse(o=>{if(o instanceof T.Mesh&&!isWaterMesh(o)){const old=o.geometry,cut=this.infrastructure.cutTerrain(old,o.matrixWorld);if(cut!==old){o.geometry=cut;old.dispose();}}});
@@ -418,7 +419,7 @@ export class CampusWorld implements WorldRenderer {
                 this.safetyCollider = undefined;
               }
             }
-            this.hedgeDetail?.register(root);this.native?.registerVisuals(root);this.alignedMeshes?.register(root);this.nextgen?.register(root);
+            this.hedgeDetail?.register(root);this.native?.registerVisuals(root);this.alignedMeshes?.register(root);this.nextgen?.register(root);this.production?.register(root);
           })
           .catch(() => {
             if (!this.active) return;
@@ -440,7 +441,7 @@ export class CampusWorld implements WorldRenderer {
           });
       }
       if (!terrain && distance > 300 && item.root) {
-        this.nextgen?.release(item.root);this.alignedMeshes?.release(item.root);this.native?.releaseRoot(item.root);this.hedgeDetail?.release(item.root);
+        this.production?.release(item.root);this.nextgen?.release(item.root);this.alignedMeshes?.release(item.root);this.native?.releaseRoot(item.root);this.hedgeDetail?.release(item.root);
         this.release(item.root);
         item.root.removeFromParent();
         item.root = undefined;
@@ -452,7 +453,7 @@ export class CampusWorld implements WorldRenderer {
     if(this.infrastructure.needsSeamRepair)this.infrastructure.repairPhysicalSeam(this.collisionDebugRecords());
     this.hedgeDetail?.update();this.alignedMeshes?.update(position);this.native?.setMeshExclusions(this.alignedMeshes?.exclusions??[]);
     this.native?.update(position,this.streamed.flatMap(item=>item.root?[item.root]:[]),dt);
-    this.nextgen?.update(position,dt);if(this.nextgen?.enabled)this.vegetation.group.visible=!this.nextgen.replacesTrees;
+    this.production?.update(position,dt);if(this.production?.enabled){this.vegetation.group.visible=true;this.vegetation.update(position,0);}this.nextgen?.update(position,dt);if(this.nextgen?.enabled)this.vegetation.group.visible=!this.nextgen.replacesTrees;
     if (this.water)
       (this.water.material as T.MeshStandardMaterial).color.setHSL(
         0.53,
@@ -484,8 +485,9 @@ export class CampusWorld implements WorldRenderer {
   guardMovement(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){return this.infrastructure.guard(from,move);}
   collisionDebugRecords(){return [...this.collisionRecords,...this.infrastructure.records].filter(r=>r.collider.isValid());}
   setNextGen(enabled:boolean){this.native?.setSurfacePaletteEnabled(!enabled);this.nextgen?.setEnabled(enabled);this.environment.nextGen.value=Number(enabled);if(!enabled)this.vegetation.group.visible=true;}
-  setQuality(q:Quality){this.nextgen?.setQuality(q);this.hedgeDetail?.setQuality(q);const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
-  environmentState(){return {nextgen:this.nextgen?.snapshot(),hedgeDetail:this.hedgeDetail?.snapshot(),photogrammetry:this.alignedMeshes?.snapshot(),terrainVisuals:this.streamed.filter(i=>i.persistent&&!i.root?.userData.assetId).map(i=>({loaded:!!i.root,visible:i.root?.visible??false})),materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
+  setProduction(enabled:boolean){this.environment.lawn.setEnabled(enabled&&!this.synthetic);this.native?.setSurfacePaletteEnabled(!enabled);this.production?.setEnabled(enabled);this.alignedMeshes?.setEnabled(!enabled);this.environment.nextGen.value=Number(enabled);this.vegetation.setVisualReplacement(enabled?(position)=>!!this.production?.library.replacesPosition(position):undefined);}
+  setQuality(q:Quality){this.production?.setQuality(q);this.nextgen?.setQuality(q);this.hedgeDetail?.setQuality(q);const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
+  environmentState(){return {production:this.production?.snapshot(),nextgen:this.nextgen?.snapshot(),hedgeDetail:this.hedgeDetail?.snapshot(),photogrammetry:this.alignedMeshes?.snapshot(),terrainVisuals:this.streamed.filter(i=>i.persistent&&!i.root?.userData.assetId).map(i=>({loaded:!!i.root,visible:i.root?.visible??false})),materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
   reconstructionState() {
     const item = this.streamed.find(
       (i) => i.root?.userData.assetId === registration.assetId,
@@ -498,7 +500,7 @@ export class CampusWorld implements WorldRenderer {
   }
   dispose() {
     this.active = false;
-    this.nextgen?.dispose();this.alignedMeshes?.dispose();this.native?.dispose();this.hedgeDetail?.dispose();
+    this.production?.dispose();this.nextgen?.dispose();this.alignedMeshes?.dispose();this.native?.dispose();this.hedgeDetail?.dispose();
     this.infrastructure.dispose();
     this.vegetation.dispose();
     this.colliders.forEach((c) => this.physics.removeCollider(c, true));

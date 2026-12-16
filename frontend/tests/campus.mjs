@@ -55,6 +55,9 @@ try {
     null,
     { timeout: 60000 },
   );
+  // This regression checks the original Architectural pipeline and its status.
+  // Production-default loading/visuals have their own real-campus acceptance run.
+  await page.evaluate(() => window.bounverse.setVisualMode('architectural'));
   await page.waitForTimeout(2000);
   const initial = await state();
   assert.deepEqual(
