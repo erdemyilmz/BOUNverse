@@ -1,0 +1,109 @@
+{
+ "schema": "bounverse.lawn.v1",
+ "generated_at": "2026-12-16T06:51:26+00:00",
+ "zone": {
+  "x0": 20.0,
+  "z0": 0.0,
+  "x1": 260.0,
+  "z1": 180.0,
+  "metres_per_texel": 0.25,
+  "row0": "z0",
+  "col0": "x0"
+ },
+ "layers": {
+  "base": {
+   "source": "ambientCG Grass005",
+   "source_page": "https://ambientcg.com/view?id=Grass005",
+   "licence": "CC0-1.0",
+   "tile_m": 2.2,
+   "target_albedo_srgb": [
+    96,
+    118,
+    40
+   ],
+   "files": [
+    "base_albedo.jpg",
+    "base_normal.jpg",
+    "base_orh.jpg"
+   ]
+  },
+  "lush": {
+   "source": "ambientCG Grass001",
+   "source_page": "https://ambientcg.com/view?id=Grass001",
+   "licence": "CC0-1.0",
+   "tile_m": 2.4,
+   "target_albedo_srgb": [
+    70,
+    98,
+    36
+   ],
+   "files": [
+    "lush_albedo.jpg",
+    "lush_normal.jpg",
+    "lush_orh.jpg"
+   ]
+  },
+  "dry": {
+   "source": "ambientCG Grass003",
+   "source_page": "https://ambientcg.com/view?id=Grass003",
+   "licence": "CC0-1.0",
+   "tile_m": 2.6,
+   "target_albedo_srgb": [
+    124,
+    118,
+    62
+   ],
+   "files": [
+    "dry_albedo.jpg",
+    "dry_normal.jpg",
+    "dry_orh.jpg"
+   ]
+  },
+  "thin": {
+   "source": "ambientCG Ground037",
+   "source_page": "https://ambientcg.com/view?id=Ground037",
+   "licence": "CC0-1.0",
+   "tile_m": 2.0,
+   "target_albedo_srgb": [
+    98,
+    98,
+    60
+   ],
+   "files": [
+    "thin_albedo.jpg",
+    "thin_normal.jpg",
+    "thin_orh.jpg"
+   ]
+  },
+  "soil": {
+   "source": "Poly Haven park_dirt",
+   "source_page": "https://polyhaven.com/a/park_dirt",
+   "licence": "CC0-1.0",
+   "tile_m": 1.8,
+   "target_albedo_srgb": [
+    92,
+    78,
+    60
+   ],
+   "files": [
+    "soil_albedo.jpg",
+    "soil_normal.jpg",
+    "soil_orh.jpg"
+   ]
+  }
+ },
+ "control": {
+  "control_a": "R dry, G lush, B thin, A soil; base = 1 - sum",
+  "control_b": "R lawn coverage, G macro brightness (0.5 = x1, +-0.5 = +-50 %), B macro hue (0.5 neutral; +0.1 = yellower), A distance to lawn edge in metres x 25"
+ },
+ "stats": {
+  "lawn_m2": 15626.75,
+  "mean_weights": {
+   "dry": 0.18509960197228809,
+   "lush": 0.19834099994083423,
+   "thin": 0.07537180352120079,
+   "soil": 0.003936043242951719
+  },
+  "soil_texels_over_0.5_outside_1.4m_of_trunks": 0
+ }
+}
