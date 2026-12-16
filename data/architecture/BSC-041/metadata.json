@@ -1,0 +1,697 @@
+{
+  "registryId": "BSC-041",
+  "runtimeId": "osm-way-162852671",
+  "name": "Henrietta Washburn Hall and Dodge Hall (Student Activities Building)",
+  "generated_at": "2026-12-15T14:08:51+00:00",
+  "method": "inferred massing on the runtime footprint, split into the Dodge Hall wing (its own OSM way 350966143 lies inside this footprint) and the main hall; facade materials read from the university photo of the Orta Kantin entrance in this building",
+  "position": [
+    177.589,
+    -21.597,
+    25.168
+  ],
+  "footprint": {
+    "source": "runtime",
+    "status": null,
+    "area_m2": 935.9,
+    "uncovered_by_blocks_m2": 0.23
+  },
+  "ground": {
+    "min_y": -21.6,
+    "max_y": -13.96,
+    "foundation_below_base_m": 8.24
+  },
+  "blocks": [
+    {
+      "id": "dodge_hall",
+      "eave_m": 15.0,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 18.2,
+        "overhang": 0.5
+      },
+      "status": "inferred",
+      "source": "OSM way 350966143 (Dodge Hall, the gymnasium wing); height and roof not observed",
+      "area_m2": 474.5
+    },
+    {
+      "id": "centre",
+      "eave_m": 16.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 20.2,
+        "overhang": 0.5
+      },
+      "status": "inferred",
+      "source": "central range with the projecting bays of the footprint; inferred tallest part",
+      "area_m2": 344.3
+    },
+    {
+      "id": "rest",
+      "eave_m": 14.6,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "v",
+        "ridge_m": 17.4,
+        "overhang": 0.5
+      },
+      "status": "inferred",
+      "source": "eastern range",
+      "area_m2": 116.9
+    }
+  ],
+  "faces": [
+    {
+      "block": "dodge_hall",
+      "length_m": 0.41,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "dodge_hall",
+      "length_m": 29.4,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "dodge_hall",
+      "length_m": 15.94,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "dodge_hall",
+      "length_m": 29.68,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "dodge_hall",
+      "length_m": 0.35,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 18.76,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 0.07,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 3.68,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 15.29,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 2.95,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 16.9,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 2.6,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "centre",
+      "length_m": 15.35,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 7.57,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 0.07,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 5.4,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 5.46,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 3.16,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 7.37,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 15.61,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 0,
+  "inferred_face_count": 20,
+  "photo_textures": {},
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        161,
+        147,
+        132
+      ],
+      "status": "observed (photo)",
+      "source": "grey rubble stone, as Washburn Hall"
+    },
+    "trim": {
+      "rgb": [
+        218,
+        210,
+        198
+      ],
+      "status": "observed (photo)",
+      "source": "pale dressed stone surrounds"
+    },
+    "window": {
+      "rgb": [
+        70,
+        52,
+        46
+      ],
+      "status": "inferred",
+      "source": "dark timber frames"
+    },
+    "roof": {
+      "rgb": [
+        126,
+        65,
+        55
+      ],
+      "status": "inferred",
+      "source": "clay tiles, as the neighbouring stone halls in the official aerial photo"
+    }
+  },
+  "sources": [
+    {
+      "kind": "photo",
+      "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/51/77 (Orta Kantin)",
+      "use": "wall and surround materials; not used as texture"
+    },
+    {
+      "kind": "photo",
+      "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/167/167 (aerial)",
+      "use": "roof material of the stone halls around the square"
+    },
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap ways 162852671 and 350966143",
+      "use": "plan geometry and the Dodge Hall wing"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-041.glb",
+    "collider": "models/architecture/BSC-041_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "dodge_hall",
+        "side": "-u",
+        "length_m": 0.41,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "dodge_hall",
+        "side": "+v",
+        "length_m": 29.4,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "dodge_hall",
+        "side": "-u",
+        "length_m": 15.94,
+        "status": "inferred",
+        "face": null,
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "dodge_hall",
+        "side": "-v",
+        "length_m": 29.68,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "dodge_hall",
+        "side": "-u",
+        "length_m": 0.35,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "+u",
+        "length_m": 18.76,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "+v",
+        "length_m": 0.07,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "+u",
+        "length_m": 3.68,
+        "status": "inferred",
+        "face": null,
+        "openings": 4,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "+v",
+        "length_m": 15.29,
+        "status": "inferred",
+        "face": null,
+        "openings": 16,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "-u",
+        "length_m": 22.45,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "centre",
+        "side": "-v",
+        "length_m": 15.35,
+        "status": "inferred",
+        "face": null,
+        "openings": 16,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 7.57,
+        "status": "inferred",
+        "face": null,
+        "openings": 6,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 0.07,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 5.4,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 5.46,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 3.16,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 7.37,
+        "status": "inferred",
+        "face": null,
+        "openings": 6,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 15.61,
+        "status": "inferred",
+        "face": null,
+        "openings": 12,
+        "clocks": 0
+      }
+    ],
+    "triangles": 31894,
+    "materials": {
+      "stone": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 2048,
+        "block_m": 0.75,
+        "seed": 10,
+        "delight_sigma_m": 0.8,
+        "relief_mm": 14,
+        "roughness": [
+          0.7,
+          0.95
+        ],
+        "target_rgb": [
+          158,
+          144,
+          131
+        ],
+        "note": "Washburn grey panels: Albert Long grain (estimated); tone = Hamlin tone x Washburn/Hamlin ratio in frame t=456 s (estimated)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 16.0,
+        "source_density_px_per_m": 129.4,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                955,
+                710
+              ],
+              [
+                1285,
+                775
+              ],
+              [
+                1275,
+                1260
+              ],
+              [
+                935,
+                1225
+              ]
+            ],
+            "w_m": 2.6,
+            "h_m": 3.1,
+            "crop_px": [
+              12,
+              6,
+              310,
+              392
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T20:51:31+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          2048,
+          2048
+        ]
+      },
+      "trim": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 12,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.5,
+          0.75
+        ],
+        "target_rgb": [
+          214,
+          206,
+          194
+        ],
+        "note": "Washburn white dressed stone: grain from Albert Long, cream-white tone estimated from the sunlit video frames",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      },
+      "roof": {
+        "kind": "procedural (clay tile pattern)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "Anderson roof colour measured in HWS0S5J4CrM (v1 spec)",
+        "generated_at": "2026-12-13T18:16:52+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "Gates window colour (v1 spec)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 12,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.5,
+          0.75
+        ],
+        "target_rgb": [
+          214,
+          206,
+          194
+        ],
+        "note": "Washburn white dressed stone: grain from Albert Long, cream-white tone estimated from the sunlit video frames",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [],
+    "inferred_wall_count": 11,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}

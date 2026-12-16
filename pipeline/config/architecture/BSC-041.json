@@ -1,0 +1,323 @@
+{
+ "_doc": "Henrietta Washburn Hall (Student Activities Building) with Dodge Hall. The university photo of the Orta Kantin (geopoi/51/77), which the POI places inside this footprint, shows grey rubble stone with pale dressed surrounds, a segmental-arched timber door and barred rectangular windows. Everything else (storeys, heights, roofs, the split between Dodge Hall and the main hall) is inferred. The footprint falls 7.5 m across the site, so the downhill fronts show four storeys and the uphill fronts two.",
+ "registryId": "BSC-041",
+ "runtimeId": "osm-way-162852671",
+ "name": "Henrietta Washburn Hall and Dodge Hall (Student Activities Building)",
+ "method": "inferred massing on the runtime footprint, split into the Dodge Hall wing (its own OSM way 350966143 lies inside this footprint) and the main hall; facade materials read from the university photo of the Orta Kantin entrance in this building",
+ "frame": {
+  "origin_xz": [
+   162.7,
+   0.8
+  ],
+  "u_dir_xz": [
+   21.7,
+   19.8
+  ],
+  "source": "Dodge Hall south corner; u along the long side of the complex"
+ },
+ "texture_ppm": 32,
+ "foundation_extra_m": 0.6,
+ "blocks": [
+  {
+   "id": "dodge_hall",
+   "registryId": "BSC-074",
+   "rect_uv": [
+    -0.5,
+    -0.5,
+    29.7,
+    16.4
+   ],
+   "eave_m": 15.0,
+   "roof": {
+    "type": "hip",
+    "ridge_axis": "u",
+    "ridge_m": 18.2,
+    "overhang": 0.5
+   },
+   "status": "inferred",
+   "source": "OSM way 350966143 (Dodge Hall, the gymnasium wing); height and roof not observed"
+  },
+  {
+   "id": "centre",
+   "rect_uv": [
+    29.7,
+    -3.3,
+    45.05,
+    19.4
+   ],
+   "eave_m": 16.6,
+   "roof": {
+    "type": "hip",
+    "ridge_axis": "v",
+    "ridge_m": 20.2,
+    "overhang": 0.5
+   },
+   "status": "inferred",
+   "source": "central range with the projecting bays of the footprint; inferred tallest part"
+  },
+  {
+   "id": "rest",
+   "is_rest": true,
+   "rect_uv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "eave_m": 14.6,
+   "roof": {
+    "type": "hip",
+    "ridge_axis": "v",
+    "ridge_m": 17.4,
+    "overhang": 0.5
+   },
+   "status": "inferred",
+   "source": "eastern range"
+  }
+ ],
+ "extras": [],
+ "materials": {
+  "stone": {
+   "rgb": [
+    161,
+    147,
+    132
+   ],
+   "status": "observed (photo)",
+   "source": "grey rubble stone, as Washburn Hall"
+  },
+  "trim": {
+   "rgb": [
+    218,
+    210,
+    198
+   ],
+   "status": "observed (photo)",
+   "source": "pale dressed stone surrounds"
+  },
+  "window": {
+   "rgb": [
+    70,
+    52,
+    46
+   ],
+   "status": "inferred",
+   "source": "dark timber frames"
+  },
+  "roof": {
+   "rgb": [
+    126,
+    65,
+    55
+   ],
+   "status": "inferred",
+   "source": "clay tiles, as the neighbouring stone halls in the official aerial photo"
+  }
+ },
+ "procedural_facade": {
+  "bay_m": 3.8,
+  "plinth_m": 1.0,
+  "string_courses_m": [
+   4.6,
+   8.8,
+   13.0
+  ],
+  "storeys": [
+   {
+    "sill_m": 1.4,
+    "head_m": 3.6,
+    "windows_per_bay": 1,
+    "window_w_m": 1.45,
+    "arched": false
+   },
+   {
+    "sill_m": 5.6,
+    "head_m": 7.9,
+    "windows_per_bay": 1,
+    "window_w_m": 1.45,
+    "arched": false
+   },
+   {
+    "sill_m": 9.8,
+    "head_m": 12.1,
+    "windows_per_bay": 1,
+    "window_w_m": 1.45,
+    "arched": false
+   },
+   {
+    "sill_m": 13.6,
+    "head_m": 15.4,
+    "windows_per_bay": 1,
+    "window_w_m": 1.45,
+    "arched": false
+   }
+  ],
+  "status": "inferred"
+ },
+ "photo_facades": [],
+ "sources": [
+  {
+   "kind": "photo",
+   "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/51/77 (Orta Kantin)",
+   "use": "wall and surround materials; not used as texture"
+  },
+  {
+   "kind": "photo",
+   "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/167/167 (aerial)",
+   "use": "roof material of the stone halls around the square"
+  },
+  {
+   "kind": "footprint",
+   "id": "OpenStreetMap ways 162852671 and 350966143",
+   "use": "plan geometry and the Dodge Hall wing"
+  }
+ ],
+ "step": "17A",
+ "detail": {
+  "_doc": "Henrietta Washburn Hall (Student Activities Building) with Dodge Hall. The university photo of the Orta Kantin (geopoi/51/77), which the POI places inside this footprint, shows grey rubble stone with pale dressed surrounds, a segmental-arched timber door and barred rectangular windows. Everything else (storeys, heights, roofs, the split between Dodge Hall and the main hall) is inferred. The footprint falls 7.5 m across the site, so the downhill fronts show four storeys and the uphill fronts two.",
+  "materials": {
+   "stone": "wash_stone",
+   "trim": "wash_trim",
+   "roof": "and_roof",
+   "frame": "gates_frame",
+   "glass": "alh_glass",
+   "recess": "dark_recess",
+   "fascia": "wash_trim",
+   "clock": "alh_clock"
+  },
+  "tiles_m": {
+   "stone": 16.0,
+   "trim": 4.0,
+   "roof": 4.0,
+   "frame": 1.0,
+   "glass": 1.0,
+   "recess": 1.0,
+   "fascia": 1.0
+  },
+  "plinth": {
+   "top_m": 1.0,
+   "out_m": 0.06
+  },
+  "string_courses": [
+   {
+    "y": 4.6,
+    "h": 0.18,
+    "out": 0.07
+   },
+   {
+    "y": 8.8,
+    "h": 0.18,
+    "out": 0.07
+   },
+   {
+    "y": 13.0,
+    "h": 0.18,
+    "out": 0.07
+   }
+  ],
+  "cornice": {
+   "modillion_spacing_m": 0
+  },
+  "quoins": {},
+  "faces": [],
+  "inferred": {
+   "status": "inferred",
+   "bay_m": 3.8,
+   "edge_m": 1.4,
+   "min_wall_m": 3.5,
+   "storeys": [
+    {
+     "top_m": 3.6,
+     "lights": [
+      [
+       0.0,
+       1.45
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 1.4,
+       "y1": 3.6,
+       "bars": [
+        3,
+        3
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 7.9,
+     "lights": [
+      [
+       0.0,
+       1.45
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 5.6,
+       "y1": 7.9,
+       "bars": [
+        3,
+        3
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 12.1,
+     "lights": [
+      [
+       0.0,
+       1.45
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 9.8,
+       "y1": 12.1,
+       "bars": [
+        3,
+        3
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 15.4,
+     "lights": [
+      [
+       0.0,
+       1.45
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 13.6,
+       "y1": 15.4,
+       "bars": [
+        3,
+        3
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    }
+   ]
+  }
+ },
+ "notes": {
+  "replaces": [
+   "bldg-osm-way-162852671",
+   "bldg-osm-way-350966143"
+  ],
+  "dodge_hall": "block 'dodge_hall' is Dodge Hall (BSC-074)"
+ }
+}

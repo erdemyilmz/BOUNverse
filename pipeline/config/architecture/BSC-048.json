@@ -1,0 +1,244 @@
+{
+ "_doc": "Infirmary (Revir). The university photo shows a light grey rendered block with white two-light windows, a plinth and a flat roof with a projecting edge. Storey count downhill and all dimensions are inferred.",
+ "registryId": "BSC-048",
+ "runtimeId": "osm-way-162852660",
+ "name": "Infirmary (Revir)",
+ "method": "inferred massing on the runtime footprint; facade style read from the university photo (light grey render, white frames, plain flat roof with a projecting edge)",
+ "frame": {
+  "origin_xz": [
+   181.3,
+   5.9
+  ],
+  "u_dir_xz": [
+   42.69999999999999,
+   6.5
+  ],
+  "source": "runtime footprint (OpenStreetMap) long side"
+ },
+ "texture_ppm": 32,
+ "foundation_extra_m": 0.6,
+ "blocks": [
+  {
+   "id": "main",
+   "rect_uv": [
+    0,
+    0,
+    43.1,
+    9.1
+   ],
+   "eave_m": 9.6,
+   "roof": {
+    "type": "flat",
+    "overhang": 0.7
+   },
+   "status": "inferred",
+   "source": "one storey seen above a plinth from the uphill side (photo); the site falls 6 m, so the lower storeys are inferred"
+  },
+  {
+   "id": "rest",
+   "is_rest": true,
+   "rect_uv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "eave_m": 9.6,
+   "roof": {
+    "type": "flat"
+   },
+   "status": "inferred",
+   "source": "remainder"
+  }
+ ],
+ "extras": [],
+ "materials": {
+  "stone": {
+   "rgb": [
+    176,
+    180,
+    182
+   ],
+   "status": "observed (photo)",
+   "source": "light grey render"
+  },
+  "trim": {
+   "rgb": [
+    200,
+    202,
+    202
+   ],
+   "status": "inferred",
+   "source": "render bands"
+  },
+  "window": {
+   "rgb": [
+    226,
+    228,
+    226
+   ],
+   "status": "observed (photo)",
+   "source": "white frames"
+  },
+  "roof": {
+   "rgb": [
+    150,
+    150,
+    148
+   ],
+   "status": "inferred",
+   "source": "flat roof"
+  }
+ },
+ "procedural_facade": {
+  "bay_m": 3.4,
+  "plinth_m": 0.6,
+  "string_courses_m": [],
+  "storeys": [
+   {
+    "sill_m": 0.9,
+    "head_m": 2.9,
+    "windows_per_bay": 1,
+    "window_w_m": 1.5,
+    "arched": false
+   },
+   {
+    "sill_m": 4.0,
+    "head_m": 6.0,
+    "windows_per_bay": 1,
+    "window_w_m": 1.5,
+    "arched": false
+   },
+   {
+    "sill_m": 7.1,
+    "head_m": 8.9,
+    "windows_per_bay": 1,
+    "window_w_m": 1.5,
+    "arched": false
+   }
+  ],
+  "status": "inferred"
+ },
+ "photo_facades": [],
+ "sources": [
+  {
+   "kind": "photo",
+   "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/73/126 (Revir)",
+   "use": "facade style and colours; not used as texture"
+  },
+  {
+   "kind": "footprint",
+   "id": "OpenStreetMap way 162852660",
+   "use": "plan geometry"
+  },
+  {
+   "kind": "texture",
+   "id": "Poly Haven white_plaster_rough_02 (CC0)",
+   "use": "render micro texture"
+  }
+ ],
+ "step": "17A",
+ "detail": {
+  "_doc": "Infirmary (Revir). The university photo shows a light grey rendered block with white two-light windows, a plinth and a flat roof with a projecting edge. Storey count downhill and all dimensions are inferred.",
+  "materials": {
+   "stone": "p17_plaster_grey",
+   "trim": "p17_plaster_grey",
+   "roof": "gates_trim",
+   "frame": "p17_frame_white",
+   "glass": "alh_glass",
+   "recess": "dark_recess",
+   "fascia": "p17_frame_white",
+   "clock": "alh_clock"
+  },
+  "tiles_m": {
+   "stone": 4.0,
+   "trim": 4.0,
+   "roof": 4.0,
+   "frame": 1.0,
+   "glass": 1.0,
+   "recess": 1.0,
+   "fascia": 1.0
+  },
+  "plinth": {
+   "top_m": 0.6,
+   "out_m": 0.06
+  },
+  "string_courses": [],
+  "cornice": {
+   "modillion_spacing_m": 0
+  },
+  "quoins": {},
+  "faces": [],
+  "inferred": {
+   "status": "inferred",
+   "bay_m": 3.4,
+   "edge_m": 1.4,
+   "min_wall_m": 3.5,
+   "storeys": [
+    {
+     "top_m": 2.9,
+     "lights": [
+      [
+       0.0,
+       1.5
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 0.9,
+       "y1": 2.9,
+       "bars": [
+        1,
+        2
+       ]
+      }
+     ],
+     "surround": 0.0,
+     "teeth": false
+    },
+    {
+     "top_m": 6.0,
+     "lights": [
+      [
+       0.0,
+       1.5
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 4.0,
+       "y1": 6.0,
+       "bars": [
+        1,
+        2
+       ]
+      }
+     ],
+     "surround": 0.0,
+     "teeth": false
+    },
+    {
+     "top_m": 8.9,
+     "lights": [
+      [
+       0.0,
+       1.5
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 7.1,
+       "y1": 8.9,
+       "bars": [
+        1,
+        2
+       ]
+      }
+     ],
+     "surround": 0.0,
+     "teeth": false
+    }
+   ]
+  }
+ }
+}

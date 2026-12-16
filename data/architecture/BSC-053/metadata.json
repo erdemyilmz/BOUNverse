@@ -1,0 +1,437 @@
+{
+  "registryId": "BSC-053",
+  "runtimeId": "osm-way-162852672",
+  "name": "Van Millingen Hall (Rectorate)",
+  "generated_at": "2026-12-15T14:08:48+00:00",
+  "method": "inferred massing on the runtime footprint; facade style read from photographs (plaster, timber sash windows, dressed surrounds); no photographic texture",
+  "position": [
+    69.88,
+    -16.784,
+    109.778
+  ],
+  "footprint": {
+    "source": "runtime",
+    "status": null,
+    "area_m2": 542.9,
+    "uncovered_by_blocks_m2": 0.0
+  },
+  "ground": {
+    "min_y": -16.78,
+    "max_y": -14.13,
+    "foundation_below_base_m": 3.26
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "eave_m": 12.4,
+      "roof": {
+        "type": "hip",
+        "ridge_axis": "u",
+        "ridge_m": 16.6,
+        "overhang": 0.6
+      },
+      "status": "inferred",
+      "source": "three storeys over the 2.5 m slope (two full storeys and a third behind the ivy in the Commons photo); hipped clay roof as in Commons 'South Campus Detail' (identification of that building as the Rectorate is probable, not certain)",
+      "area_m2": 542.3
+    },
+    {
+      "id": "rest",
+      "eave_m": 12.4,
+      "roof": {
+        "type": "flat"
+      },
+      "status": "inferred",
+      "source": "remainder",
+      "area_m2": 0.6
+    }
+  ],
+  "faces": [
+    {
+      "block": "main",
+      "length_m": 7.27,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 22.74,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 18.05,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 30.07,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 18.05,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 30.07,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 22.74,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 7.27,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 18.05,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 30.07,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 30.08,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 18.05,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 0,
+  "inferred_face_count": 12,
+  "photo_textures": {},
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        206,
+        196,
+        172
+      ],
+      "status": "observed (photo)",
+      "source": "plaster between the ivy"
+    },
+    "trim": {
+      "rgb": [
+        222,
+        220,
+        212
+      ],
+      "status": "observed (photo)",
+      "source": "white surrounds"
+    },
+    "window": {
+      "rgb": [
+        88,
+        56,
+        40
+      ],
+      "status": "observed (photo)",
+      "source": "timber sash frames"
+    },
+    "roof": {
+      "rgb": [
+        126,
+        65,
+        55
+      ],
+      "status": "observed (photo, probable)",
+      "source": "clay tiles"
+    }
+  },
+  "sources": [
+    {
+      "kind": "photo",
+      "id": "Commons: South Campus Rectorate Building .jpg (Ks2754, CC BY-SA 4.0)",
+      "use": "facade style and colours; not used as texture"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Boğaziçi University South Campus Detail.jpg (Ks2754, CC BY-SA 4.0)",
+      "use": "probable roof form and colour"
+    },
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 162852672",
+      "use": "plan geometry"
+    },
+    {
+      "kind": "texture",
+      "id": "Poly Haven white_plaster_rough_02 (CC0)",
+      "use": "plaster micro texture"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-053.glb",
+    "collider": "models/architecture/BSC-053_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 30.01,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 18.05,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 30.07,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 18.05,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 30.07,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 30.01,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 18.05,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 30.07,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 30.08,
+        "status": "inferred",
+        "face": null,
+        "openings": 24,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 18.05,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      }
+    ],
+    "triangles": 62358,
+    "materials": {
+      "stone": {
+        "kind": "texture (CC0 plaster, tinted)",
+        "licence": "CC0 1.0",
+        "author": "Poly Haven",
+        "source_page": "https://polyhaven.com/a/white_plaster_rough_02",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256,
+        "colour_srgb": [
+          206,
+          196,
+          172
+        ],
+        "colour_source": "Van Millingen Hall wall between the ivy (Commons 'South Campus Rectorate Building', Ks2754, CC BY-SA 4.0), warm off-white",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "trim": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "roof": {
+        "kind": "procedural (clay tile pattern)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "Anderson roof colour measured in HWS0S5J4CrM (v1 spec)",
+        "generated_at": "2026-12-13T18:16:52+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          88,
+          56,
+          40
+        ],
+        "colour_source": "Rectorate sash frames, dark brown timber (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [],
+    "inferred_wall_count": 10,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}
