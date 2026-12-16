@@ -1,0 +1,11 @@
+{
+  "url": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:30];(way[\"building\"](41.073,29.067,41.101,29.096);way[\"landuse\"~\"forest|grass|meadow\"](41.073,29.067,41.101,29.096);way[\"natural\"=\"wood\"](41.073,29.067,41.101,29.096);way[\"leisure\"=\"park\"](41.073,29.067,41.101,29.096););out geom;",
+  "license": "ODbL-1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "sha256": "ded69069c0f36465c8e52c8d6118c35762fd4526a70dbf0309c6d68919816ef4",
+  "bytes": 3022301,
+  "elements": 4405,
+  "retrieved": "2026-12-15T12:43:08.035815+00:00"
+}

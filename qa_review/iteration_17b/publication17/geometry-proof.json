@@ -1,0 +1,213 @@
+{
+  "started": "2026-12-15T19:43:02.364Z",
+  "dataset": "Frozen corrected F04 terrain/campus; pinned final v2 hybrid files. Actual BOUNverse app, no standalone viewer.",
+  "captures": [],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "transforms": [
+    {
+      "assetId": "arch-BSC-021",
+      "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc",
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-057",
+      "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1",
+      "position": [
+        153.366,
+        -14.272,
+        122.247
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-050",
+      "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352",
+      "position": [
+        43.458,
+        -9.896,
+        46.773
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "bldg-osm-way-162852672",
+      "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e",
+      "position": [
+        69.88,
+        -16.784,
+        109.778
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "bldg-osm-way-162852660",
+      "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea",
+      "position": [
+        203.342,
+        -26.127,
+        4.629
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "guney-ground",
+      "sha256": "eb2830fca7fafee2bbb188bddd3d7205b6ed8597a4ca54f11042c24af5a4eeac",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "bldg-osm-way-162852671",
+      "sha256": "069c5ea562d151731a5839ca25e9a7dfc6f67cfb6ee79cbce8aa998093525f84",
+      "position": [
+        177.589,
+        -21.597,
+        25.168
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-018",
+      "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071",
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "mode": "architectural",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "nextgen",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "production-reference",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "production",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "production-baked",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "preview",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "comparison",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    },
+    {
+      "mode": "architectural",
+      "serializedBytes": 34861542,
+      "colliders": 1794,
+      "sha256": "f4855f5dd000c72e6121ad97b99f5fa4484c601c6b1cd2bc42e8bd8c2ec20c25"
+    }
+  ],
+  "finished": "2026-12-15T19:44:01.258Z"
+}

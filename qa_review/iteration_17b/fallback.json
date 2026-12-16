@@ -1,0 +1,2394 @@
+{
+  "recording": false,
+  "captures": [],
+  "errors": [],
+  "failures": [],
+  "state": {
+    "position": {
+      "x": 142.69000244140625,
+      "y": -13.133624076843262,
+      "z": 111.5999984741211
+    },
+    "grounded": true,
+    "isDemo": false,
+    "colliders": 1778,
+    "source": 1,
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "spawn": {
+      "x": 142.69,
+      "y": -13.91,
+      "z": 111.6
+    },
+    "respawnBelow": -132.61841583251953,
+    "reconstruction": {
+      "available": true,
+      "mode": "architecture",
+      "previewMode": false,
+      "previewWeight": 0,
+      "hashVerified": false,
+      "previewGroundAllowed": true,
+      "exclusiveArchitectureComparison": true,
+      "representation": {
+        "architectureReady": true,
+        "hybridReady": false,
+        "splatRequested": false,
+        "architectureVisible": true,
+        "configuredAssetIds": [
+          "arch-BSC-021",
+          "arch-BSC-018"
+        ],
+        "fallbackReason": ""
+      },
+      "state": "idle",
+      "error": "",
+      "loadMs": 0,
+      "fetchMs": 0,
+      "decodeMs": 0,
+      "decodedPackedBytes": 0,
+      "lod": "off",
+      "splats": 0,
+      "bytes": 0,
+      "splatVisible": false,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        200.052,
+        -19.031,
+        80.545,
+        1
+      ],
+      "rawToAsset": {
+        "position": [
+          2.8990511485918375,
+          5.682162006623347,
+          2.915615237488865
+        ],
+        "rotation": [
+          0,
+          2.6627281907601756,
+          0
+        ],
+        "scale": [
+          0.856524110862381,
+          0.856524110862381,
+          0.856524110862381
+        ]
+      },
+      "region": {
+        "id": "hamlin-washburn",
+        "opacity": 0,
+        "target": 0,
+        "viewDistance": 48.54540878883783,
+        "worldBounds": {
+          "min": [
+            164,
+            -25,
+            35
+          ],
+          "max": [
+            235,
+            4,
+            133
+          ]
+        }
+      },
+      "resourceDistance": 48.55183378555453,
+      "filtersEnabled": true,
+      "filterStats": {
+        "total": 0,
+        "clipped": 0,
+        "outliers": 0,
+        "retained": 0
+      },
+      "filterStatsEstimated": false,
+      "filterStatsSamples": 0,
+      "groundMaskEnabled": false,
+      "groundCells": 0,
+      "cleanFallbackVisible": true,
+      "damagedMeshVisible": false,
+      "viewMode": "architectural",
+      "zones": [
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-original",
+          "label": "Original Atlas · alignment limited",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": true,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 48.54540878883783,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 48.55183378555453,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-pilot-draft32",
+          "label": "Atlas pilot draft32 · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-pilot-draft32",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 50.93402726203129,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 50.93713414925536,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-pilot-refined144-clean",
+          "label": "Atlas refined144 C1 clean · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-pilot-refined144-clean",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 38.94555027322111,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 38.97306534878103,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-final-hybrid_conformed",
+          "label": "FINAL C2 + original · terrain-conformed",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-final-hybrid_conformed",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445245463929695,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-final-hybrid",
+          "label": "FINAL C2 + original · true photographic geometry",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-final-hybrid",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "brush-local-compact",
+          "label": "Local Brush compact · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "brush-local-compact",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "brush-local-multiview",
+          "label": "Local Brush multi-view · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "brush-local-multiview",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "surface-pilot",
+          "label": "Internal surface partition · pilot",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "surface-pilot",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": null,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "surface-multiview",
+          "label": "Internal surface partition · multiview",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "surface-multiview",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": null,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-refined-c2",
+          "label": "Atlas C2 · quad diagnostic",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-refined-c2",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256015521586,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        }
+      ],
+      "residentBytes": 0,
+      "surfaceRendering": {
+        "enabled": true,
+        "loadingIds": [],
+        "activeIds": [],
+        "palette": {
+          "ready": true,
+          "enabled": false,
+          "patches": 30,
+          "photoTexturedMeshes": 86,
+          "colourSupport": [
+            {
+              "id": "ground-0",
+              "kind": "ground",
+              "fraction": 0.21294403076171875,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-1",
+              "kind": "ground",
+              "fraction": 0.11957550048828125,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-2",
+              "kind": "ground",
+              "fraction": 0.27433013916015625,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-3",
+              "kind": "ground",
+              "fraction": 0.17119979858398438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-4",
+              "kind": "ground",
+              "fraction": 0.13976669311523438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-5",
+              "kind": "ground",
+              "fraction": 0.23296737670898438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-6",
+              "kind": "ground",
+              "fraction": 0.11810684204101562,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-7",
+              "kind": "ground",
+              "fraction": 0.20964813232421875,
+              "source": "pilot"
+            },
+            {
+              "id": "BSC-018-0",
+              "kind": "facade",
+              "fraction": 0.23909378051757812,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-1",
+              "kind": "facade",
+              "fraction": 0.5808467864990234,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-2",
+              "kind": "facade",
+              "fraction": 0.5851802825927734,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-3",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-4",
+              "kind": "facade",
+              "fraction": 0.1487712860107422,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-5",
+              "kind": "facade",
+              "fraction": 0.6108512878417969,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-6",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-7",
+              "kind": "facade",
+              "fraction": 0.05379676818847656,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-0",
+              "kind": "facade",
+              "fraction": 0.6519870758056641,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-1",
+              "kind": "facade",
+              "fraction": 0.6410636901855469,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-2",
+              "kind": "facade",
+              "fraction": 0.8415260314941406,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-3",
+              "kind": "facade",
+              "fraction": 0.31325340270996094,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-4",
+              "kind": "facade",
+              "fraction": 0.5149593353271484,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-5",
+              "kind": "facade",
+              "fraction": 0.5447311401367188,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-6",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-8",
+              "kind": "ground",
+              "fraction": 0.3180389404296875,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-9",
+              "kind": "ground",
+              "fraction": 0.22592926025390625,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-10",
+              "kind": "ground",
+              "fraction": 0.5306663513183594,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-11",
+              "kind": "ground",
+              "fraction": 0.5249137878417969,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-12",
+              "kind": "ground",
+              "fraction": 0.6106719970703125,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-13",
+              "kind": "ground",
+              "fraction": 0.1970977783203125,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-14",
+              "kind": "ground",
+              "fraction": 0.21921157836914062,
+              "source": "multiview"
+            }
+          ]
+        }
+      },
+      "rendererCount": 0,
+      "preview": {
+        "experimental": true,
+        "active": false,
+        "candidateId": "brush-local-multiview",
+        "terrainHash": "f04abf230f15a89f336535c060c299401a41e895b8124a9293ca8b6264973f5e",
+        "terrainMatchesPublished": true
+      },
+      "meshVisible": false,
+      "meshLoadMs": 6530.4000000059605
+    },
+    "infrastructure": {
+      "active": true,
+      "binding": "matched",
+      "areas": 15,
+      "connections": 38,
+      "structures": 2,
+      "walkableColliders": 53,
+      "boundaryColliders": 375,
+      "waterIsNonWalkable": true,
+      "deferred": [
+        {
+          "id": "osm-way-498371227",
+          "reason": "a pitch is level, but the 30 m DEM varies 7.9 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-498371228",
+          "reason": "a pitch is level, but the 30 m DEM varies 9.2 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-746783188",
+          "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+        },
+        {
+          "id": "lc-001",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "lc-002",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-003",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-004",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "node/7881101137",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101144",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101146",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101163",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103072",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103074",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103075",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103076",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783201",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783203",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746942597",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709452",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709453",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "rail-video-451.0",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        },
+        {
+          "id": "rail-video-465.3",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        }
+      ]
+    },
+    "collisionDebug": {
+      "enabled": false,
+      "missingGround": 0,
+      "groundSamples": 0,
+      "contacts": [
+        {
+          "point": {
+            "x": 142.69464111328125,
+            "y": -14.008767127990723,
+            "z": 111.59732818603516
+          },
+          "normal": {
+            "x": -0.014193235896527767,
+            "y": 0.9998667240142822,
+            "z": 0.008063597604632378
+          },
+          "collider": 5.3049895447e-313
+        }
+      ]
+    },
+    "navigation": {
+      "inside": true
+    },
+    "minimap": {
+      "draws": 29,
+      "lastDrawMs": 16478.60000000894,
+      "width": 218,
+      "height": 151,
+      "paths": 231,
+      "buildings": 233,
+      "ageMs": 129.29999999701977
+    },
+    "developer": {
+      "enabled": false,
+      "fly": false,
+      "wireframe": false,
+      "buildingDestinations": 233
+    },
+    "environment": {
+      "production": {
+        "enabled": true,
+        "error": "",
+        "manifestReady": true,
+        "source": "/campus/production/manifest.json",
+        "batching": {
+          "copiedRoots": 1,
+          "batches": [
+            {
+              "id": "production-batched-pedestrian-infrastructure",
+              "sourceMeshes": 848,
+              "mergedMeshes": 848,
+              "batches": 11,
+              "chunks": 4,
+              "sourceFilesUnchanged": true
+            }
+          ],
+          "originalGeometryRetained": true
+        },
+        "masking": {
+          "residentMaterials": 77,
+          "plantUniforms": 40,
+          "furnitureUniforms": 17,
+          "policy": "stable shader programs; ownership and support heights update uniforms"
+        },
+        "readyMs": 0,
+        "buildings": [
+          {
+            "id": "arch-BSC-021",
+            "loaded": false,
+            "visible": false,
+            "loading": false,
+            "error": "Error: Production integrity mismatch: production/buildings/BSC-021_lod0.glb"
+          },
+          {
+            "id": "arch-BSC-018",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "arch-BSC-057",
+            "level": "lod0",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "arch-BSC-050",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          }
+        ],
+        "base": {
+          "enabled": true,
+          "experimental": true,
+          "representation": "conventional delit textured meshes",
+          "directionDependent": false,
+          "gaussianEnhancements": false,
+          "meshes": [
+            {
+              "id": "nextgen-delit-BSC-018",
+              "level": -1,
+              "loaded": false,
+              "visible": false,
+              "loading": false,
+              "error": "",
+              "validated": false,
+              "experimental": true
+            },
+            {
+              "id": "nextgen-delit-BSC-021",
+              "level": -1,
+              "loaded": false,
+              "visible": false,
+              "loading": false,
+              "error": "",
+              "validated": false,
+              "experimental": true
+            }
+          ],
+          "vegetation": {
+            "enabled": true,
+            "ready": true,
+            "error": "",
+            "loadMs": 3.2000000029802322,
+            "trees": 0,
+            "treeInstances": [],
+            "grassReady": false,
+            "grassClumps": 0,
+            "visibleGrass": 0,
+            "grassDistance": 28,
+            "hedgeSources": 0,
+            "collisionGeometryUnchanged": true
+          },
+          "detail": {
+            "ready": true,
+            "error": "",
+            "woodMaterials": 0,
+            "soilPatches": 0,
+            "groundMicrodetailBuilt": false,
+            "collisionGeometryUnchanged": true
+          },
+          "context": {
+            "loaded": true,
+            "loading": false,
+            "error": "",
+            "source": "existing Copernicus DSM, visual only, 60 m distant grid; sea datum and lower sky complete the panorama"
+          },
+          "materialPolicy": "confidence-masked partially delit albedo + calibrated stone normal/ARM + physical daylight; no unlit baked-photo promotion"
+        },
+        "atmosphere": {
+          "ready": true,
+          "error": "",
+          "mappedBuildings": 4287,
+          "forestParkCanopies": 2526,
+          "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+          "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+          "quality": "medium"
+        },
+        "ground": {
+          "ready": true,
+          "level": "lod0",
+          "error": "",
+          "conform": {
+            "vertices": 17528,
+            "adjusted": 17379,
+            "maxDelta": 1.0664892578124991,
+            "unresolved": 0,
+            "reversedFaces": 66,
+            "degenerateFaces": 0,
+            "ms": 652.6000000089407
+          }
+        },
+        "library": {
+          "registered": 25,
+          "placed": 98,
+          "revision": 23,
+          "assets": [
+            {
+              "id": "modular_street_seating",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "painted_wooden_bench",
+              "placements": 6,
+              "nativeBounds": [
+                1.1649435758590698,
+                0.8892914652824402,
+                0.4965430945158005
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 6
+            },
+            {
+              "id": "bar_chair_round_01",
+              "placements": 2,
+              "nativeBounds": [
+                0.4831501990556717,
+                0.7505484819412231,
+                0.48599570989608765
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "gallinera_chair",
+              "placements": 4,
+              "nativeBounds": [
+                0.5807991623878479,
+                1.033689022064209,
+                0.6038820445537567
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "gallinera_table",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "outdoor_table_chair_set_01",
+              "placements": 5,
+              "nativeBounds": [
+                0.7416651546955109,
+                0.8585816025733948,
+                1.7173197269439697
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "round_wooden_table_01",
+              "placements": 2,
+              "nativeBounds": [
+                1.3993489742279053,
+                1.005021333694458,
+                1.3993489146232605
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "grass_medium_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "grass_medium_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "hedge_procedural",
+              "placements": 11,
+              "nativeBounds": [
+                4.647016763687134,
+                1.9836693108081818,
+                1.769587516784668
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 7
+            },
+            {
+              "id": "planter_box_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "potted_plant_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "rock_moss_set_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_02",
+              "placements": 9,
+              "nativeBounds": [
+                1.299165964126587,
+                1.3945788890123367,
+                2.2739163637161255
+              ],
+              "variantBand": [
+                -0.45081064660581827,
+                0.8670936596752846
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 6
+            },
+            {
+              "id": "shrub_03",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_04",
+              "placements": 11,
+              "nativeBounds": [
+                0.5752676576375961,
+                0.3636852726340294,
+                0.15602026879787445
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 11
+            },
+            {
+              "id": "metal_trash_can",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "street_lamp_01",
+              "placements": 4,
+              "nativeBounds": [
+                0.7043362259864807,
+                3.8705554008483887,
+                0.5713303983211517
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "street_lamp_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "island_tree_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "island_tree_02_mature",
+              "placements": 19,
+              "nativeBounds": [
+                10.73673152923584,
+                8.783265312202275,
+                10.390961170196533
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 4
+            },
+            {
+              "id": "tree_small_02_mature",
+              "placements": 19,
+              "nativeBounds": [
+                5.165388107299805,
+                9.121866542845964,
+                8.361717224121094
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "tree_small_02",
+              "placements": 2,
+              "nativeBounds": [
+                2.5826940536499023,
+                4.560933271422982,
+                4.180858612060547
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "cypress_procedural",
+              "placements": 4,
+              "nativeBounds": [
+                2.6601392030715942,
+                12.178614616394043,
+                2.825679063796997
+              ],
+              "loaded": [
+                "lod0",
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 1
+            }
+          ]
+        },
+        "loading": {
+          "bytes": 58867328,
+          "inFlight": 0,
+          "queued": 0,
+          "requests": [
+            {
+              "url": "production/buildings/BSC-018_lod1.glb",
+              "bytes": 9657812,
+              "fetchMs": 3894.2000000029802,
+              "decodeMs": 2799.2000000029802,
+              "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564"
+            },
+            {
+              "url": "production/buildings/BSC-057_lod0.glb",
+              "bytes": 10819556,
+              "fetchMs": 5391.5999999940395,
+              "decodeMs": 920.1000000089407,
+              "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec"
+            },
+            {
+              "url": "production/buildings/BSC-050_lod1.glb",
+              "bytes": 12395316,
+              "fetchMs": 142,
+              "decodeMs": 183.59999999403954,
+              "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84"
+            },
+            {
+              "url": "production/ground/guney_ground_lod0.glb",
+              "bytes": 5339008,
+              "fetchMs": 109.29999999701977,
+              "decodeMs": 186.59999999403954,
+              "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+            },
+            {
+              "url": "production/library/bench/painted_wooden_bench_lod1.glb",
+              "bytes": 164304,
+              "fetchMs": 59,
+              "decodeMs": 177.30000001192093,
+              "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf"
+            },
+            {
+              "url": "production/library/bench/painted_wooden_bench_lod0.glb",
+              "bytes": 576648,
+              "fetchMs": 138.40000000596046,
+              "decodeMs": 197.20000000298023,
+              "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd"
+            },
+            {
+              "url": "production/library/cafe/bar_chair_round_01_lod1.glb",
+              "bytes": 959680,
+              "fetchMs": 160.3999999910593,
+              "decodeMs": 39.20000000298023,
+              "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd"
+            },
+            {
+              "url": "production/library/cafe/gallinera_chair_lod1.glb",
+              "bytes": 465532,
+              "fetchMs": 21.5,
+              "decodeMs": 45.5,
+              "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278"
+            },
+            {
+              "url": "production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+              "bytes": 615176,
+              "fetchMs": 56.900000005960464,
+              "decodeMs": 68.5,
+              "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0"
+            },
+            {
+              "url": "production/library/cafe/round_wooden_table_01_lod1.glb",
+              "bytes": 301236,
+              "fetchMs": 51.5,
+              "decodeMs": 72.29999999701977,
+              "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc"
+            },
+            {
+              "url": "production/library/hedge/hedge_procedural_lod1.glb",
+              "bytes": 109680,
+              "fetchMs": 27.799999997019768,
+              "decodeMs": 66.59999999403954,
+              "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059"
+            },
+            {
+              "url": "production/library/shrub/shrub_02_lod1.glb",
+              "bytes": 287416,
+              "fetchMs": 25.399999991059303,
+              "decodeMs": 69.80000001192093,
+              "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39"
+            },
+            {
+              "url": "production/library/shrub/shrub_02_lod0.glb",
+              "bytes": 982308,
+              "fetchMs": 64.1000000089407,
+              "decodeMs": 49.19999998807907,
+              "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759"
+            },
+            {
+              "url": "production/library/shrub/shrub_04_lod1.glb",
+              "bytes": 302316,
+              "fetchMs": 65.09999999403954,
+              "decodeMs": 54.29999999701977,
+              "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08"
+            },
+            {
+              "url": "production/library/street/street_lamp_01_lod1.glb",
+              "bytes": 949484,
+              "fetchMs": 57.70000000298023,
+              "decodeMs": 2014.6000000089407,
+              "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e"
+            },
+            {
+              "url": "production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+              "bytes": 2815788,
+              "fetchMs": 299.5,
+              "decodeMs": 1776.7999999970198,
+              "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5"
+            },
+            {
+              "url": "production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+              "bytes": 1749532,
+              "fetchMs": 65.30000001192093,
+              "decodeMs": 246.69999998807907,
+              "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421"
+            },
+            {
+              "url": "production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+              "bytes": 7890788,
+              "fetchMs": 144.5,
+              "decodeMs": 244.29999999701977,
+              "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c"
+            },
+            {
+              "url": "production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+              "bytes": 1749464,
+              "fetchMs": 115.70000000298023,
+              "decodeMs": 297.79999999701977,
+              "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47"
+            },
+            {
+              "url": "production/library/tree_cypress/cypress_procedural_lod0.glb",
+              "bytes": 541624,
+              "fetchMs": 339.5,
+              "decodeMs": 53,
+              "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3"
+            },
+            {
+              "url": "production/library/tree_cypress/cypress_procedural_lod1.glb",
+              "bytes": 194660,
+              "fetchMs": 43.70000000298023,
+              "decodeMs": 369.70000000298023,
+              "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11"
+            }
+          ]
+        },
+        "lightmaps": {
+          "state": "unpublished",
+          "error": "",
+          "entries": 0,
+          "enabled": false,
+          "applied": 0,
+          "policy": "indirect-only linear irradiance replaces hemisphere/ambient/IBL diffuse; direct sun and IBL specular retained; baked AO not multiplied twice"
+        },
+        "physics": "existing independent colliders; no production visual creates physics"
+      },
+      "nextgen": {
+        "enabled": false,
+        "experimental": true,
+        "representation": "conventional delit textured meshes",
+        "directionDependent": false,
+        "gaussianEnhancements": false,
+        "meshes": [
+          {
+            "id": "nextgen-delit-BSC-018",
+            "level": -1,
+            "loaded": false,
+            "visible": false,
+            "loading": false,
+            "error": "",
+            "validated": false,
+            "experimental": true
+          },
+          {
+            "id": "nextgen-delit-BSC-021",
+            "level": -1,
+            "loaded": false,
+            "visible": false,
+            "loading": false,
+            "error": "",
+            "validated": false,
+            "experimental": true
+          }
+        ],
+        "vegetation": {
+          "enabled": false,
+          "ready": false,
+          "error": "",
+          "loadMs": 0,
+          "trees": 0,
+          "treeInstances": [],
+          "grassReady": false,
+          "grassClumps": 0,
+          "visibleGrass": 0,
+          "grassDistance": 28,
+          "hedgeSources": 0,
+          "collisionGeometryUnchanged": true
+        },
+        "detail": {
+          "ready": false,
+          "error": "",
+          "woodMaterials": 2,
+          "soilPatches": 0,
+          "groundMicrodetailBuilt": false,
+          "collisionGeometryUnchanged": true
+        },
+        "context": {
+          "loaded": false,
+          "loading": false,
+          "error": "",
+          "source": "existing Copernicus DSM, visual only, 60 m distant grid; sea datum and lower sky complete the panorama"
+        },
+        "materialPolicy": "confidence-masked partially delit albedo + calibrated stone normal/ARM + physical daylight; no unlit baked-photo promotion"
+      },
+      "hedgeDetail": {
+        "batches": 3,
+        "leaves": 15000,
+        "density": 0.7,
+        "collisionGeometryUnchanged": true
+      },
+      "photogrammetry": [],
+      "terrainVisuals": [
+        {
+          "loaded": true,
+          "visible": true
+        }
+      ],
+      "materials": {
+        "textures": 20,
+        "materials": 8,
+        "pending": 0,
+        "failed": [],
+        "contactOcclusion": true
+      },
+      "architecture": {
+        "materials": 108,
+        "textures": 92,
+        "glass": 5,
+        "stone": 10,
+        "recess": 2,
+        "anisotropy": 8,
+        "authoredMapsPreserved": true
+      },
+      "vegetation": {
+        "ready": true,
+        "error": "",
+        "loadMs": 2732.5,
+        "plants": 1264,
+        "appearances": [
+          "broadleaf",
+          "umbrella",
+          "conifer"
+        ],
+        "windAmplitude": 0.12,
+        "windClock": 5.273900000002991,
+        "nearDistance": 42,
+        "farDistance": 130,
+        "batches": 21,
+        "instancesByTier": [
+          7,
+          56,
+          1204
+        ]
+      },
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 660.0999999940395,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "post": {
+        "requested": true,
+        "active": false,
+        "method": "half-resolution GTAO, 0.65 m radius",
+        "gaussianBypass": true,
+        "bloom": false,
+        "blur": false
+      },
+      "render": {
+        "calls": 159,
+        "triangles": 2653252,
+        "textures": 290,
+        "geometries": 212
+      }
+    },
+    "camera": {
+      "position": [
+        142.69000244140625,
+        -12.413666179656968,
+        111.5999984741211
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "fov": 62
+    },
+    "performance": {
+      "fps": 237.36055067647766,
+      "samples": 300,
+      "frameMs": {
+        "mean": 4.212999999999999,
+        "p50": 2.899999999999636,
+        "p95": 8.300000000001091,
+        "p99": 8.400000000001455
+      },
+      "memory": {
+        "textures": 290,
+        "geometries": 212,
+        "jsHeapBytes": 477605099,
+        "compressedSplatBytes": 0
+      }
+    }
+  },
+  "original": {
+    "visible": true,
+    "colliders": 1
+  },
+  "pass": true
+}

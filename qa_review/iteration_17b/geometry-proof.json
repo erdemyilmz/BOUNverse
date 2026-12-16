@@ -1,0 +1,156 @@
+{
+  "started": "2026-12-15T14:25:43.861Z",
+  "dataset": "Frozen corrected F04 terrain/campus; pinned final v2 hybrid files. Actual BOUNverse app, no standalone viewer.",
+  "captures": [],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "transforms": [
+    {
+      "assetId": "arch-BSC-021",
+      "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81",
+      "position": [
+        191.833,
+        -17.851,
+        102.904
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-050",
+      "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84",
+      "position": [
+        43.458,
+        -9.896,
+        46.773
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-057",
+      "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec",
+      "position": [
+        153.366,
+        -14.272,
+        122.247
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "guney-ground",
+      "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "assetId": "arch-BSC-018",
+      "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82",
+      "position": [
+        209.121,
+        -18.668,
+        59.818
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "mode": "architectural",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "nextgen",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "production-reference",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "production",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "production-baked",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "preview",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "comparison",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    },
+    {
+      "mode": "architectural",
+      "serializedBytes": 34861541,
+      "colliders": 1794,
+      "sha256": "023f391dbb3aef4d055be0771ad1871cb30ccb821c8a9eede2f6af3f4b4d215d"
+    }
+  ],
+  "finished": "2026-12-15T14:26:42.182Z"
+}

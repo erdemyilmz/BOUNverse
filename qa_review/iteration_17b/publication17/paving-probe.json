@@ -1,0 +1,49 @@
+{
+  "recording": false,
+  "captures": [],
+  "errors": [],
+  "failures": [],
+  "result": [
+    {
+      "name": "terrain-cut-hole-repair",
+      "point": [
+        120.94521374068295,
+        -14.458813810641228,
+        55.488403804098766
+      ],
+      "material": "environment-grass",
+      "hasMask": true,
+      "originalRestored": false,
+      "hasClip": true,
+      "metadata": {
+        "reconstructionGround": true
+      }
+    },
+    {
+      "name": "nextgen-sea-level-visual-only",
+      "point": [
+        411.4990474993104,
+        -101.11800000000001,
+        14.77524972171944
+      ],
+      "material": "",
+      "hasMask": false,
+      "originalRestored": false,
+      "hasClip": false,
+      "metadata": {}
+    },
+    {
+      "name": "nextgen-lower-sky-hemisphere",
+      "point": [
+        6604.735015804789,
+        -1948.2827128148822,
+        -853.0369797173892
+      ],
+      "material": "",
+      "hasMask": false,
+      "originalRestored": false,
+      "hasClip": false,
+      "metadata": {}
+    }
+  ]
+}

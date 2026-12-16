@@ -1,0 +1,511 @@
+{
+  "started": "2026-12-15T13:21:33.912Z",
+  "dataset": "Frozen corrected F04 terrain/campus; pinned final v2 hybrid files. Actual BOUNverse app, no standalone viewer.",
+  "captures": [],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "consoleErrors": [],
+  "renderer": {
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "calls": 1257,
+    "triangles": 2399632
+  },
+  "draws": [
+    [
+      "scene / ",
+      2212
+    ],
+    [
+      "nextgen-real-grass / nextgen-curved-lawn-blades",
+      46
+    ],
+    [
+      "environment-instanced-vegetation / ",
+      40
+    ],
+    [
+      "guney-plants / ",
+      26
+    ],
+    [
+      "environment-instanced-vegetation / environment-bark",
+      20
+    ],
+    [
+      "environment-instanced-vegetation / environment-foliage",
+      20
+    ],
+    [
+      "arch-BSC-021 / ",
+      14
+    ],
+    [
+      "arch-BSC-057 / ",
+      12
+    ],
+    [
+      "scene / environment-concrete",
+      12
+    ],
+    [
+      "guney-hardscape / ",
+      10
+    ],
+    [
+      "guney-furniture / ",
+      10
+    ],
+    [
+      "environment-instanced-vegetation / environment-multiview-tree",
+      10
+    ],
+    [
+      "arch-BSC-050 / ",
+      8
+    ],
+    [
+      "guney-ground / ground_stairs_stone",
+      8
+    ],
+    [
+      "scene / environment-cobblestone",
+      8
+    ],
+    [
+      "arch-BSC-018 / ",
+      6
+    ],
+    [
+      "guney-ground / ",
+      6
+    ],
+    [
+      "nextgen-visual-world / ",
+      6
+    ],
+    [
+      "production-batched-bldg-osm-way-162852683 / ",
+      4
+    ],
+    [
+      "production-batched-bldg-osm-way-746783197 / ",
+      4
+    ],
+    [
+      "production-batched-bldg-osm-way-162852671 / ",
+      4
+    ],
+    [
+      "production-batched-bldg-osm-way-350966143 / ",
+      4
+    ],
+    [
+      "production-mapped-opposite-shore / ",
+      4
+    ],
+    [
+      "guney-furniture / metal_dark",
+      4
+    ],
+    [
+      "production-batched-bldg-gis-yapi-108 / ",
+      2
+    ],
+    [
+      "production-library-shrub_02-lod0 / ",
+      2
+    ],
+    [
+      "production-library-hedge_procedural-lod0 / ",
+      2
+    ],
+    [
+      "scene / BackgroundCubeMaterial",
+      2
+    ],
+    [
+      "nextgen-lower-sky-hemisphere / ",
+      2
+    ],
+    [
+      "nextgen-sea-level-visual-only / ",
+      2
+    ],
+    [
+      "stairs-osm-way-748974020 / environment-stone",
+      2
+    ],
+    [
+      "scene / sea",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-162852671 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-162852671 / roof",
+      2
+    ],
+    [
+      "guney-hardscape / setts_granite",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-162852660 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-162852660 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-167449862 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-167449862 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-277630503 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-277630503 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-350966143 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-350966143 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-738177372 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-738177372 / roof",
+      2
+    ],
+    [
+      "arch-BSC-018 / hw_frame",
+      2
+    ],
+    [
+      "arch-BSC-018 / hw_slate",
+      2
+    ],
+    [
+      "arch-BSC-018 / hw_fascia_photo",
+      2
+    ],
+    [
+      "arch-BSC-018 / wash_trim_photo",
+      2
+    ],
+    [
+      "arch-BSC-018 / wash_stone_photo",
+      2
+    ],
+    [
+      "arch-BSC-018 / alh_glass",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746788646 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746788646 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746789615 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746789615 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746912646 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746912646 / roof",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746907534 / walls",
+      2
+    ],
+    [
+      "production-batched-bldg-osm-way-746907534 / roof",
+      2
+    ],
+    [
+      "guney-ground / ground_court",
+      2
+    ],
+    [
+      "guney-ground / ground_cobblestone",
+      2
+    ],
+    [
+      "guney-ground / ground_concrete",
+      2
+    ],
+    [
+      "production-library-painted_wooden_bench-lod1 / painted_wooden_bench",
+      2
+    ],
+    [
+      "production-library-hedge_procedural-lod1 / hedge_foliage",
+      2
+    ],
+    [
+      "production-library-shrub_02-lod1 / shrub_02",
+      2
+    ],
+    [
+      "production-library-shrub_02-lod0 / shrub_02",
+      2
+    ],
+    [
+      "production-library-shrub_04-lod1 / shrub_04",
+      2
+    ],
+    [
+      "production-library-island_tree_02_mature-lod1 / island_tree_02_leaves",
+      2
+    ],
+    [
+      "production-library-island_tree_02_mature-lod1 / island_tree_02",
+      2
+    ],
+    [
+      "production-library-island_tree_02_mature-lod1 / island_tree_02_branches",
+      2
+    ],
+    [
+      "production-library-tree_small_02_mature-lod1 / tree_small_02_branches",
+      2
+    ],
+    [
+      "production-library-tree_small_02_mature-lod1 / tree_small_02_leaves",
+      2
+    ],
+    [
+      "production-library-tree_small_02_mature-lod1 / tree_small_02_trunk",
+      2
+    ],
+    [
+      "nextgen-ground-and-furniture-detail / nextgen-natural-soil",
+      2
+    ],
+    [
+      "nextgen-ground-and-furniture-detail / ",
+      2
+    ],
+    [
+      "production-library-hedge_procedural-lod0 / hedge_foliage",
+      2
+    ],
+    [
+      "arch-BSC-021 / hw_iron",
+      2
+    ],
+    [
+      "arch-BSC-021 / dark_recess",
+      2
+    ],
+    [
+      "arch-BSC-021 / hw_frame",
+      2
+    ],
+    [
+      "arch-BSC-021 / hw_slate",
+      2
+    ],
+    [
+      "arch-BSC-021 / hw_fascia_photo",
+      2
+    ],
+    [
+      "arch-BSC-021 / ham_trim_photo",
+      2
+    ],
+    [
+      "arch-BSC-021 / ham_stone_photo",
+      2
+    ],
+    [
+      "arch-BSC-021 / alh_glass",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_frame",
+      2
+    ],
+    [
+      "arch-BSC-057 / dark_recess",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_roof",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_clock",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_stone_photo",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_trim_photo",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_fascia_photo",
+      2
+    ],
+    [
+      "arch-BSC-057 / alh_glass",
+      2
+    ],
+    [
+      "scene / environment-court",
+      2
+    ],
+    [
+      "scene / environment-asphalt",
+      2
+    ],
+    [
+      "scene / environment-stone",
+      2
+    ],
+    [
+      "scene / environment-grass",
+      2
+    ],
+    [
+      "guney-furniture / metal_white",
+      2
+    ],
+    [
+      "guney-furniture / metal_green",
+      2
+    ],
+    [
+      "guney-furniture / bench_wood",
+      2
+    ],
+    [
+      "guney-furniture / table_wood",
+      2
+    ],
+    [
+      "guney-furniture / dumpster_green",
+      2
+    ],
+    [
+      "guney-plants / bark_grey",
+      2
+    ],
+    [
+      "guney-plants / weeping_crown",
+      2
+    ],
+    [
+      "guney-plants / weeping_strands",
+      2
+    ],
+    [
+      "guney-plants / box_foliage",
+      2
+    ],
+    [
+      "guney-plants / privet_foliage",
+      2
+    ],
+    [
+      "guney-plants / juniper_foliage",
+      2
+    ]
+  ],
+  "modes": [
+    {
+      "mode": "architectural",
+      "fps": 26.045808811833986,
+      "frames": {
+        "mean": 38.39389312977092,
+        "p50": 43.10000000000582,
+        "p95": 49.89999999999418,
+        "p99": 50.60000000000582
+      },
+      "render": {
+        "calls": 1214,
+        "triangles": 1656641,
+        "textures": 191,
+        "geometries": 1076
+      }
+    },
+    {
+      "mode": "nextgen",
+      "fps": 12.909787966512734,
+      "frames": {
+        "mean": 77.46060606060641,
+        "p50": 84.89999999999418,
+        "p95": 115,
+        "p99": 123.30000000001746
+      },
+      "render": {
+        "calls": 1202,
+        "triangles": 3087544,
+        "textures": 225,
+        "geometries": 1092
+      }
+    },
+    {
+      "mode": "production-reference",
+      "fps": 1.7817523109751687,
+      "frames": {
+        "mean": 561.2452380952385,
+        "p50": 97.5,
+        "p95": 197.5,
+        "p99": 19249.100000000006
+      },
+      "render": {
+        "calls": 1247,
+        "triangles": 2513039,
+        "textures": 305,
+        "geometries": 1117
+      }
+    },
+    {
+      "mode": "production",
+      "fps": 1.7467248908296944,
+      "frames": {
+        "mean": 572.5,
+        "p50": 89.20000000001164,
+        "p95": 3986.2000000000116,
+        "p99": 3986.2000000000116
+      },
+      "render": {
+        "calls": 1258,
+        "triangles": 2590561,
+        "textures": 337,
+        "geometries": 1135
+      }
+    }
+  ],
+  "finished": "2026-12-15T13:24:52.145Z"
+}

@@ -1,0 +1,6520 @@
+{
+  "recording": false,
+  "captures": [],
+  "errors": [],
+  "failures": [],
+  "groundedMs": 7076,
+  "readyMs": 20406,
+  "state": {
+    "position": {
+      "x": 142.69000244140625,
+      "y": -13.13376522064209,
+      "z": 111.5999984741211
+    },
+    "grounded": true,
+    "isDemo": false,
+    "colliders": 1778,
+    "source": 1,
+    "origin": {
+      "lat": 41.08413696,
+      "lon": 29.05080132,
+      "elevation": 101.118
+    },
+    "spawn": {
+      "x": 142.69,
+      "y": -13.91,
+      "z": 111.6
+    },
+    "respawnBelow": -132.61841583251953,
+    "reconstruction": {
+      "available": true,
+      "mode": "architecture",
+      "previewMode": false,
+      "previewWeight": 0,
+      "hashVerified": false,
+      "previewGroundAllowed": true,
+      "exclusiveArchitectureComparison": true,
+      "representation": {
+        "architectureReady": true,
+        "hybridReady": false,
+        "splatRequested": false,
+        "architectureVisible": true,
+        "configuredAssetIds": [
+          "arch-BSC-021",
+          "arch-BSC-018"
+        ],
+        "fallbackReason": ""
+      },
+      "state": "idle",
+      "error": "",
+      "loadMs": 0,
+      "fetchMs": 0,
+      "decodeMs": 0,
+      "decodedPackedBytes": 0,
+      "lod": "off",
+      "splats": 0,
+      "bytes": 0,
+      "splatVisible": false,
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        200.052,
+        -19.031,
+        80.545,
+        1
+      ],
+      "rawToAsset": {
+        "position": [
+          2.8990511485918375,
+          5.682162006623347,
+          2.915615237488865
+        ],
+        "rotation": [
+          0,
+          2.6627281907601756,
+          0
+        ],
+        "scale": [
+          0.856524110862381,
+          0.856524110862381,
+          0.856524110862381
+        ]
+      },
+      "region": {
+        "id": "hamlin-washburn",
+        "opacity": 0,
+        "target": 0,
+        "viewDistance": 48.54540878883783,
+        "worldBounds": {
+          "min": [
+            164,
+            -25,
+            35
+          ],
+          "max": [
+            235,
+            4,
+            133
+          ]
+        }
+      },
+      "resourceDistance": 48.5518360818875,
+      "filtersEnabled": true,
+      "filterStats": {
+        "total": 0,
+        "clipped": 0,
+        "outliers": 0,
+        "retained": 0
+      },
+      "filterStatsEstimated": false,
+      "filterStatsSamples": 0,
+      "groundMaskEnabled": false,
+      "groundCells": 0,
+      "cleanFallbackVisible": true,
+      "damagedMeshVisible": false,
+      "viewMode": "architectural",
+      "zones": [
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-original",
+          "label": "Original Atlas · alignment limited",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": true,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Useful passage capture. Approximately 0.82 footprint scale; comparison only. Surveyed control points not published.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            200.052,
+            -19.031,
+            80.545,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              2.8990511485918375,
+              5.682162006623347,
+              2.915615237488865
+            ],
+            "rotation": [
+              0,
+              2.6627281907601756,
+              0
+            ],
+            "scale": [
+              0.856524110862381,
+              0.856524110862381,
+              0.856524110862381
+            ]
+          },
+          "region": {
+            "id": "hamlin-washburn",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 48.54540878883783,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 48.5518360818875,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-pilot-draft32",
+          "label": "Atlas pilot draft32 · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Experimental 32-frame SPZ v2 draft, not the pending refined144 result. Published job_draft32 transform is translation [168,-13,75], with corrected metric Y-up coordinates baked into the SPZ. Initial exposure conservatively restricted to the established passage bounds. Three-dimensional alignment points and coverage validation remain pending. Source SHA256 923b70b488972b77958f19020078553cc2c196c6b0f1962ba4d8b8b09ee3e940",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-pilot-draft32",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 50.93402726203129,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 50.93713570834159,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-pilot-refined144-clean",
+          "label": "Atlas refined144 C1 clean · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Refined 144-frame export: Claude-owned C1_clean SPZ v2, 1,852,490 Gaussians. Exact published job_C1_clean transform [168,-13,75], identity additional rotation/scale. Independent 3D alignment and complete coverage validation pending; initially restricted to established passage bounds. SHA256 a46e7b2fbde9ee55b9203e6ffccc51cdfa2c9d01b895e9b9aeb90386101eefde",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-pilot-refined144-clean",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 38.94555027322111,
+            "worldBounds": {
+              "min": [
+                164,
+                -25,
+                35
+              ],
+              "max": [
+                235,
+                4,
+                133
+              ]
+            }
+          },
+          "resourceDistance": 38.97307065181132,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-final-hybrid_conformed",
+          "label": "FINAL C2 + original · terrain-conformed",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-final-hybrid_conformed",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445246122700425,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-final-hybrid",
+          "label": "FINAL C2 + original · true photographic geometry",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-final-hybrid",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "brush-local-compact",
+          "label": "Local Brush compact · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "brush-local-compact",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "brush-local-multiview",
+          "label": "Local Brush multi-view · experimental",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "brush-local-multiview",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "surface-pilot",
+          "label": "Internal surface partition · pilot",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "surface-pilot",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": null,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "surface-multiview",
+          "label": "Internal surface partition · multiview",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Brush trained directly in W; anchor translation applied once and rawToAsset identity. Published GIS fit is not unrestricted geographic/coverage validation.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "surface-multiview",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": null,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        },
+        {
+          "zoneId": "hamlin-washburn",
+          "id": "atlas-refined-c2",
+          "label": "Atlas C2 · quad diagnostic",
+          "validated": false,
+          "comparisonEnabled": true,
+          "selected": false,
+          "alignment": {
+            "blendValidated": false,
+            "notes": "Final hybrid of C2 in Güney Meydan and cleaned/re-aligned original in passage; NOT C1. Experimental gameplay preview only; GIS/OSM collider offsets remain. Author transform copied exactly; no physical geometry changes.",
+            "controlPoints": []
+          },
+          "groundCoverageValidated": false,
+          "available": true,
+          "mode": "architecture",
+          "previewMode": false,
+          "previewWeight": 0,
+          "hashVerified": false,
+          "previewGroundAllowed": true,
+          "exclusiveArchitectureComparison": true,
+          "representation": {
+            "architectureReady": true,
+            "hybridReady": false,
+            "splatRequested": false,
+            "architectureVisible": true,
+            "configuredAssetIds": [
+              "arch-BSC-021",
+              "arch-BSC-018"
+            ],
+            "fallbackReason": ""
+          },
+          "state": "idle",
+          "error": "",
+          "loadMs": 0,
+          "fetchMs": 0,
+          "decodeMs": 0,
+          "decodedPackedBytes": 0,
+          "lod": "off",
+          "splats": 0,
+          "bytes": 0,
+          "splatVisible": false,
+          "transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            168,
+            -13,
+            75,
+            1
+          ],
+          "rawToAsset": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "region": {
+            "id": "atlas-refined-c2",
+            "opacity": 0,
+            "target": 0,
+            "viewDistance": 47.44472900808522,
+            "worldBounds": {
+              "min": [
+                79.02831519320381,
+                -29.928725966931488,
+                28.644219336804838
+              ],
+              "max": [
+                238.4198491714623,
+                12.910725966931487,
+                125.34778066319515
+              ]
+            }
+          },
+          "resourceDistance": 47.445256680985636,
+          "filtersEnabled": true,
+          "filterStats": {
+            "total": 0,
+            "clipped": 0,
+            "outliers": 0,
+            "retained": 0
+          },
+          "filterStatsEstimated": false,
+          "filterStatsSamples": 0,
+          "groundMaskEnabled": false,
+          "groundCells": 0,
+          "cleanFallbackVisible": true,
+          "damagedMeshVisible": false
+        }
+      ],
+      "residentBytes": 0,
+      "surfaceRendering": {
+        "enabled": true,
+        "loadingIds": [],
+        "activeIds": [],
+        "palette": {
+          "ready": true,
+          "enabled": false,
+          "patches": 30,
+          "photoTexturedMeshes": 87,
+          "colourSupport": [
+            {
+              "id": "ground-0",
+              "kind": "ground",
+              "fraction": 0.21294403076171875,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-1",
+              "kind": "ground",
+              "fraction": 0.11957550048828125,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-2",
+              "kind": "ground",
+              "fraction": 0.27433013916015625,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-3",
+              "kind": "ground",
+              "fraction": 0.17119979858398438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-4",
+              "kind": "ground",
+              "fraction": 0.13976669311523438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-5",
+              "kind": "ground",
+              "fraction": 0.23296737670898438,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-6",
+              "kind": "ground",
+              "fraction": 0.11810684204101562,
+              "source": "pilot"
+            },
+            {
+              "id": "ground-7",
+              "kind": "ground",
+              "fraction": 0.20964813232421875,
+              "source": "pilot"
+            },
+            {
+              "id": "BSC-018-0",
+              "kind": "facade",
+              "fraction": 0.23909378051757812,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-1",
+              "kind": "facade",
+              "fraction": 0.5808467864990234,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-2",
+              "kind": "facade",
+              "fraction": 0.5851802825927734,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-3",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-4",
+              "kind": "facade",
+              "fraction": 0.1487712860107422,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-5",
+              "kind": "facade",
+              "fraction": 0.6108512878417969,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-6",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-018-7",
+              "kind": "facade",
+              "fraction": 0.05379676818847656,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-0",
+              "kind": "facade",
+              "fraction": 0.6519870758056641,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-1",
+              "kind": "facade",
+              "fraction": 0.6410636901855469,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-2",
+              "kind": "facade",
+              "fraction": 0.8415260314941406,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-3",
+              "kind": "facade",
+              "fraction": 0.31325340270996094,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-4",
+              "kind": "facade",
+              "fraction": 0.5149593353271484,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-5",
+              "kind": "facade",
+              "fraction": 0.5447311401367188,
+              "source": "multiview"
+            },
+            {
+              "id": "BSC-021-6",
+              "kind": "facade",
+              "fraction": 0,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-8",
+              "kind": "ground",
+              "fraction": 0.3180389404296875,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-9",
+              "kind": "ground",
+              "fraction": 0.22592926025390625,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-10",
+              "kind": "ground",
+              "fraction": 0.5306663513183594,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-11",
+              "kind": "ground",
+              "fraction": 0.5249137878417969,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-12",
+              "kind": "ground",
+              "fraction": 0.6106719970703125,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-13",
+              "kind": "ground",
+              "fraction": 0.1970977783203125,
+              "source": "multiview"
+            },
+            {
+              "id": "ground-14",
+              "kind": "ground",
+              "fraction": 0.21921157836914062,
+              "source": "multiview"
+            }
+          ]
+        }
+      },
+      "rendererCount": 0,
+      "preview": {
+        "experimental": true,
+        "active": false,
+        "candidateId": "brush-local-multiview",
+        "terrainHash": "f04abf230f15a89f336535c060c299401a41e895b8124a9293ca8b6264973f5e",
+        "terrainMatchesPublished": true
+      },
+      "meshVisible": false,
+      "meshLoadMs": 5913.79999999702
+    },
+    "infrastructure": {
+      "active": true,
+      "binding": "matched",
+      "visualHoleTriangles": 168,
+      "areas": 15,
+      "connections": 38,
+      "structures": 2,
+      "walkableColliders": 53,
+      "boundaryColliders": 375,
+      "waterIsNonWalkable": true,
+      "deferred": [
+        {
+          "id": "osm-way-498371227",
+          "reason": "a pitch is level, but the 30 m DEM varies 7.9 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-498371228",
+          "reason": "a pitch is level, but the 30 m DEM varies 9.2 m across it, so its terrace level and the height of its edge are unknown; left as DEM"
+        },
+        {
+          "id": "osm-way-746783188",
+          "reason": "Mapped footway drops about 12 m in 11 m; refined DEM is unresolved. Need verified stair/landing or ramp elevations before enabling a new walk surface."
+        },
+        {
+          "id": "lc-001",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "lc-002",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-003",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "inferred"
+        },
+        {
+          "id": "lc-004",
+          "kind": "level_change",
+          "reason": "level of a constructed surface (walkway, stair or court) meets the DEM slope more steeply than 40.0 deg; a retaining wall or steep bank is likely. No wall is mapped in OSM or the university GIS; the height is uncertain by the DEM error (several metres)",
+          "status": "unresolved"
+        },
+        {
+          "id": "node/7881101137",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101144",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101146",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/7881101163",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103072",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103074",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103075",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "node/10136103076",
+          "kind": "elevator",
+          "reason": "OSM highway=elevator: a vertical connection between levels; level heights unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783201",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746783203",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/746942597",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709452",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "way/1095709453",
+          "kind": "wall",
+          "reason": "OSM barrier=wall; free-standing or retaining is not recorded; height unknown",
+          "status": "reported (OSM)"
+        },
+        {
+          "id": "rail-video-451.0",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        },
+        {
+          "id": "rail-video-465.3",
+          "reason": "Railing existence observed, but no aligned line, height or openings supplied."
+        }
+      ]
+    },
+    "collisionDebug": {
+      "enabled": false,
+      "missingGround": 0,
+      "groundSamples": 0,
+      "contacts": [
+        {
+          "point": {
+            "x": 142.6946563720703,
+            "y": -14.008767127990723,
+            "z": 111.5973129272461
+          },
+          "normal": {
+            "x": -0.014271384105086327,
+            "y": 0.999864935874939,
+            "z": 0.008145131170749664
+          },
+          "collider": 5.30498954475e-313
+        }
+      ]
+    },
+    "navigation": {
+      "inside": true
+    },
+    "minimap": {
+      "draws": 125,
+      "lastDrawMs": 32368.29999999702,
+      "width": 218,
+      "height": 151,
+      "paths": 231,
+      "buildings": 233,
+      "ageMs": 38.400000005960464
+    },
+    "developer": {
+      "enabled": false,
+      "fly": false,
+      "wireframe": false,
+      "buildingDestinations": 233
+    },
+    "environment": {
+      "production": {
+        "enabled": true,
+        "error": "",
+        "manifestReady": true,
+        "source": "/campus/production/manifest.json",
+        "batching": {
+          "copiedRoots": 1,
+          "batches": [
+            {
+              "id": "production-batched-pedestrian-infrastructure",
+              "sourceMeshes": 848,
+              "mergedMeshes": 848,
+              "batches": 11,
+              "chunks": 4,
+              "sourceFilesUnchanged": true
+            }
+          ],
+          "originalGeometryRetained": true
+        },
+        "masking": {
+          "residentMaterials": 78,
+          "plantUniforms": 40,
+          "furnitureUniforms": 17,
+          "policy": "stable shader programs; ownership and support heights update uniforms"
+        },
+        "readyMs": 11232.20000000298,
+        "buildings": [
+          {
+            "id": "arch-BSC-021",
+            "level": "lod0",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "arch-BSC-018",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "arch-BSC-057",
+            "level": "lod0",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "arch-BSC-050",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "bldg-osm-way-162852672",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "bldg-osm-way-162852671",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          },
+          {
+            "id": "bldg-osm-way-162852660",
+            "level": "lod1",
+            "loaded": true,
+            "visible": true,
+            "loading": false,
+            "error": ""
+          }
+        ],
+        "base": {
+          "enabled": true,
+          "experimental": true,
+          "representation": "conventional delit textured meshes",
+          "directionDependent": false,
+          "gaussianEnhancements": false,
+          "meshes": [
+            {
+              "id": "nextgen-delit-BSC-018",
+              "level": -1,
+              "loaded": false,
+              "visible": false,
+              "loading": false,
+              "error": "",
+              "validated": false,
+              "experimental": true
+            },
+            {
+              "id": "nextgen-delit-BSC-021",
+              "level": -1,
+              "loaded": false,
+              "visible": false,
+              "loading": false,
+              "error": "",
+              "validated": false,
+              "experimental": true
+            }
+          ],
+          "vegetation": {
+            "enabled": true,
+            "ready": true,
+            "error": "",
+            "loadMs": 3,
+            "trees": 0,
+            "treeInstances": [],
+            "grassReady": true,
+            "grassClumps": 58926,
+            "visibleGrass": 2309,
+            "grassDistance": 28,
+            "hedgeSources": 0,
+            "collisionGeometryUnchanged": true
+          },
+          "detail": {
+            "ready": true,
+            "error": "",
+            "woodMaterials": 0,
+            "soilPatches": 18,
+            "groundMicrodetailBuilt": true,
+            "collisionGeometryUnchanged": true
+          },
+          "context": {
+            "loaded": true,
+            "loading": false,
+            "error": "",
+            "source": "existing Copernicus DSM, visual only, 60 m distant grid; sea datum and lower sky complete the panorama"
+          },
+          "materialPolicy": "confidence-masked partially delit albedo + calibrated stone normal/ARM + physical daylight; no unlit baked-photo promotion"
+        },
+        "atmosphere": {
+          "ready": true,
+          "error": "",
+          "mappedBuildings": 4287,
+          "forestParkCanopies": 2526,
+          "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+          "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+          "quality": "medium"
+        },
+        "ground": {
+          "ready": true,
+          "level": "lod0",
+          "error": "",
+          "conform": {
+            "vertices": 18978,
+            "adjusted": 18803,
+            "maxDelta": 1.0664892578124991,
+            "unresolved": 0,
+            "reversedFaces": 66,
+            "degenerateFaces": 0,
+            "ms": 702.7000000029802
+          }
+        },
+        "library": {
+          "registered": 30,
+          "placed": 315,
+          "revision": 29,
+          "assets": [
+            {
+              "id": "modular_street_seating",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "painted_wooden_bench",
+              "placements": 6,
+              "nativeBounds": [
+                1.1649435758590698,
+                0.8892914652824402,
+                0.4965430945158005
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 6
+            },
+            {
+              "id": "bar_chair_round_01",
+              "placements": 2,
+              "nativeBounds": [
+                0.4831501990556717,
+                0.7505484819412231,
+                0.48599570989608765
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "gallinera_chair",
+              "placements": 4,
+              "nativeBounds": [
+                0.5807991623878479,
+                1.033689022064209,
+                0.6038820445537567
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "gallinera_table",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "outdoor_table_chair_set_01",
+              "placements": 5,
+              "nativeBounds": [
+                0.7416651546955109,
+                0.8585816025733948,
+                1.7173197269439697
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "round_wooden_table_01",
+              "placements": 2,
+              "nativeBounds": [
+                1.3993489742279053,
+                1.005021333694458,
+                1.3993489146232605
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "grass_medium_01",
+              "placements": 96,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "grass_medium_02",
+              "placements": 97,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "hedge_procedural",
+              "placements": 11,
+              "nativeBounds": [
+                4.647016763687134,
+                1.9836693108081818,
+                1.769587516784668
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 7
+            },
+            {
+              "id": "planter_box_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "potted_plant_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "rock_moss_set_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_01",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_02",
+              "placements": 9,
+              "nativeBounds": [
+                1.7667787075042725,
+                1.3147666102740914,
+                2.285062551498413
+              ],
+              "variantBand": [
+                -0.39828881547035777,
+                1.384778970856489
+              ],
+              "loaded": [
+                "lod0",
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 6
+            },
+            {
+              "id": "shrub_03",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "shrub_04",
+              "placements": 11,
+              "nativeBounds": [
+                0.5752676576375961,
+                0.3636852726340294,
+                0.15602026879787445
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 11
+            },
+            {
+              "id": "metal_trash_can",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "street_lamp_01",
+              "placements": 4,
+              "nativeBounds": [
+                0.7043362259864807,
+                3.8705554008483887,
+                0.5713303983211517
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "street_lamp_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "island_tree_02",
+              "placements": 0,
+              "loaded": [],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "island_tree_02_mature",
+              "placements": 15,
+              "nativeBounds": [
+                10.73673152923584,
+                8.783265312202275,
+                10.390961170196533
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 3
+            },
+            {
+              "id": "tree_small_02_mature",
+              "placements": 13,
+              "nativeBounds": [
+                5.165388107299805,
+                9.121866542845964,
+                8.361717224121094
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "tree_small_02",
+              "placements": 2,
+              "nativeBounds": [
+                2.5826940536499023,
+                4.560933271422982,
+                4.180858612060547
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "cypress_procedural",
+              "placements": 19,
+              "nativeBounds": [
+                3.254209518432617,
+                12.249550633132458,
+                3.2734040021896362
+              ],
+              "loaded": [
+                "lod1",
+                "lod0"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 6
+            },
+            {
+              "id": "plane_a",
+              "placements": 4,
+              "nativeBounds": [
+                13.915699481964111,
+                18.775083981454372,
+                15.0563383102417
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 1
+            },
+            {
+              "id": "plane_b",
+              "placements": 6,
+              "nativeBounds": [
+                13.38493537902832,
+                16.1909009385854,
+                14.144487857818604
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 0
+            },
+            {
+              "id": "stonepine_a",
+              "placements": 4,
+              "nativeBounds": [
+                14.594481945037842,
+                15.414836436510086,
+                13.143518447875977
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "stonepine_b",
+              "placements": 4,
+              "nativeBounds": [
+                15.537914276123047,
+                13.417989358305931,
+                15.868076801300049
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 2
+            },
+            {
+              "id": "stonepine_c",
+              "placements": 1,
+              "nativeBounds": [
+                14.123131275177002,
+                15.33440501242876,
+                13.648780345916748
+              ],
+              "loaded": [
+                "lod1"
+              ],
+              "loading": [],
+              "error": "",
+              "instances": 1
+            }
+          ]
+        },
+        "loading": {
+          "bytes": 91937444,
+          "inFlight": 0,
+          "queued": 0,
+          "requests": [
+            {
+              "url": "production/buildings/v17/BSC-018_lod1.glb",
+              "bytes": 10740652,
+              "fetchMs": 3857.199999988079,
+              "decodeMs": 2126.1000000089407,
+              "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f"
+            },
+            {
+              "url": "production/buildings/v17/BSC-021_lod0.glb",
+              "bytes": 21022760,
+              "fetchMs": 5912.9000000059605,
+              "decodeMs": 1217.5999999940395,
+              "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc"
+            },
+            {
+              "url": "production/buildings/v17/BSC-057_lod0.glb",
+              "bytes": 12025912,
+              "fetchMs": 1311.7000000029802,
+              "decodeMs": 179.20000000298023,
+              "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1"
+            },
+            {
+              "url": "production/buildings/v17/BSC-050_lod1.glb",
+              "bytes": 13461896,
+              "fetchMs": 272.5,
+              "decodeMs": 238.5,
+              "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352"
+            },
+            {
+              "url": "production/buildings/v17/BSC-053_lod1.glb",
+              "bytes": 2090828,
+              "fetchMs": 121.5,
+              "decodeMs": 152.20000000298023,
+              "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e"
+            },
+            {
+              "url": "production/buildings/v17/BSC-041_lod1.glb",
+              "bytes": 3912124,
+              "fetchMs": 112.79999999701977,
+              "decodeMs": 150.79999999701977,
+              "sha256": "99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7"
+            },
+            {
+              "url": "production/buildings/v17/BSC-048_lod1.glb",
+              "bytes": 1035896,
+              "fetchMs": 59.79999999701977,
+              "decodeMs": 214.79999999701977,
+              "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea"
+            },
+            {
+              "url": "production/library/bench/painted_wooden_bench_lod1.glb",
+              "bytes": 164304,
+              "fetchMs": 82.59999999403954,
+              "decodeMs": 80.20000000298023,
+              "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf"
+            },
+            {
+              "url": "production/ground/v17/guney_ground_lod0.glb",
+              "bytes": 5604332,
+              "fetchMs": 226.6000000089407,
+              "decodeMs": 202.5,
+              "sha256": "eb2830fca7fafee2bbb188bddd3d7205b6ed8597a4ca54f11042c24af5a4eeac"
+            },
+            {
+              "url": "production/library/bench/painted_wooden_bench_lod0.glb",
+              "bytes": 576648,
+              "fetchMs": 153.20000000298023,
+              "decodeMs": 97.5,
+              "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd"
+            },
+            {
+              "url": "production/library/cafe/bar_chair_round_01_lod1.glb",
+              "bytes": 959680,
+              "fetchMs": 49.79999999701977,
+              "decodeMs": 62.099999994039536,
+              "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd"
+            },
+            {
+              "url": "production/library/cafe/gallinera_chair_lod1.glb",
+              "bytes": 465532,
+              "fetchMs": 30.200000002980232,
+              "decodeMs": 55.29999999701977,
+              "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278"
+            },
+            {
+              "url": "production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+              "bytes": 615176,
+              "fetchMs": 30.600000008940697,
+              "decodeMs": 70.8999999910593,
+              "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0"
+            },
+            {
+              "url": "production/library/hedge/hedge_procedural_lod1.glb",
+              "bytes": 109680,
+              "fetchMs": 36.20000000298023,
+              "decodeMs": 56.099999994039536,
+              "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059"
+            },
+            {
+              "url": "production/library/cafe/round_wooden_table_01_lod1.glb",
+              "bytes": 301236,
+              "fetchMs": 44.79999999701977,
+              "decodeMs": 74.70000000298023,
+              "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc"
+            },
+            {
+              "url": "production/library/shrub/shrub_02_lod0.glb",
+              "bytes": 982308,
+              "fetchMs": 21.200000002980232,
+              "decodeMs": 54.099999994039536,
+              "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759"
+            },
+            {
+              "url": "production/library/shrub/shrub_02_lod1.glb",
+              "bytes": 287416,
+              "fetchMs": 38.1000000089407,
+              "decodeMs": 72.8999999910593,
+              "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39"
+            },
+            {
+              "url": "production/library/shrub/shrub_04_lod1.glb",
+              "bytes": 302316,
+              "fetchMs": 47.900000005960464,
+              "decodeMs": 296.8999999910593,
+              "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08"
+            },
+            {
+              "url": "production/library/street/street_lamp_01_lod1.glb",
+              "bytes": 949484,
+              "fetchMs": 261.80000001192093,
+              "decodeMs": 69.59999999403954,
+              "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e"
+            },
+            {
+              "url": "production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+              "bytes": 2815788,
+              "fetchMs": 55.80000001192093,
+              "decodeMs": 2116.2999999970198,
+              "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5"
+            },
+            {
+              "url": "production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+              "bytes": 7890788,
+              "fetchMs": 90.59999999403954,
+              "decodeMs": 2151,
+              "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c"
+            },
+            {
+              "url": "production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+              "bytes": 1749532,
+              "fetchMs": 57.20000000298023,
+              "decodeMs": 437.79999999701977,
+              "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421"
+            },
+            {
+              "url": "production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+              "bytes": 1749464,
+              "fetchMs": 85.80000001192093,
+              "decodeMs": 372.5,
+              "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47"
+            },
+            {
+              "url": "production/library/tree_cypress/cypress_procedural_lod1.glb",
+              "bytes": 194660,
+              "fetchMs": 35.79999999701977,
+              "decodeMs": 294.70000000298023,
+              "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11"
+            },
+            {
+              "url": "production/library/tree_cypress/cypress_procedural_lod0.glb",
+              "bytes": 541624,
+              "fetchMs": 262.29999999701977,
+              "decodeMs": 33.70000000298023,
+              "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3"
+            },
+            {
+              "url": "production/library/tree_plane/plane_a_lod1.glb",
+              "bytes": 263664,
+              "fetchMs": 13.099999994039536,
+              "decodeMs": 41.70000000298023,
+              "sha256": "73f58a793e358d39ecba3e3145f2ba05f965740484c9b804c51227240c4a4ef2"
+            },
+            {
+              "url": "production/library/tree_plane/plane_b_lod1.glb",
+              "bytes": 268736,
+              "fetchMs": 17.19999998807907,
+              "decodeMs": 547.9000000059605,
+              "sha256": "90d53b160f800754ec164f69d536fe5c519d4663ee0284aa1972ac30fc437243"
+            },
+            {
+              "url": "production/library/tree_stonepine/stonepine_a_lod1.glb",
+              "bytes": 280876,
+              "fetchMs": 524.5,
+              "decodeMs": 32.70000000298023,
+              "sha256": "9872d7b997c5cb9f5e9f4c573bf32d5f2016ec1711adbe22e3d7a215d96c3a34"
+            },
+            {
+              "url": "production/library/tree_stonepine/stonepine_b_lod1.glb",
+              "bytes": 280880,
+              "fetchMs": 15.200000002980232,
+              "decodeMs": 32,
+              "sha256": "351b2811df171f59103ce3cd2c4c09cb41ef09f3bcc6e39f77a38d93349cdab1"
+            },
+            {
+              "url": "production/library/tree_stonepine/stonepine_c_lod1.glb",
+              "bytes": 293252,
+              "fetchMs": 13.599999994039536,
+              "decodeMs": 230.20000000298023,
+              "sha256": "1048bc6e08305b192805dacbae854e8e4abaaa12f435a2a85e97e84619bc5fde"
+            }
+          ]
+        },
+        "lightmaps": {
+          "state": "ready",
+          "error": "",
+          "pending": 0,
+          "excluded": [
+            "guney-ground: runtime floor height correction changes the baked geometry"
+          ],
+          "entries": 68,
+          "enabled": false,
+          "applied": 0,
+          "policy": "indirect-only linear irradiance replaces hemisphere/ambient/IBL diffuse; direct sun and IBL specular retained; baked AO not multiplied twice"
+        },
+        "physics": "existing independent colliders; no production visual creates physics"
+      },
+      "nextgen": {
+        "enabled": false,
+        "experimental": true,
+        "representation": "conventional delit textured meshes",
+        "directionDependent": false,
+        "gaussianEnhancements": false,
+        "meshes": [
+          {
+            "id": "nextgen-delit-BSC-018",
+            "level": -1,
+            "loaded": false,
+            "visible": false,
+            "loading": false,
+            "error": "",
+            "validated": false,
+            "experimental": true
+          },
+          {
+            "id": "nextgen-delit-BSC-021",
+            "level": -1,
+            "loaded": false,
+            "visible": false,
+            "loading": false,
+            "error": "",
+            "validated": false,
+            "experimental": true
+          }
+        ],
+        "vegetation": {
+          "enabled": false,
+          "ready": false,
+          "error": "",
+          "loadMs": 0,
+          "trees": 0,
+          "treeInstances": [],
+          "grassReady": false,
+          "grassClumps": 0,
+          "visibleGrass": 0,
+          "grassDistance": 28,
+          "hedgeSources": 0,
+          "collisionGeometryUnchanged": true
+        },
+        "detail": {
+          "ready": false,
+          "error": "",
+          "woodMaterials": 2,
+          "soilPatches": 0,
+          "groundMicrodetailBuilt": false,
+          "collisionGeometryUnchanged": true
+        },
+        "context": {
+          "loaded": false,
+          "loading": false,
+          "error": "",
+          "source": "existing Copernicus DSM, visual only, 60 m distant grid; sea datum and lower sky complete the panorama"
+        },
+        "materialPolicy": "confidence-masked partially delit albedo + calibrated stone normal/ARM + physical daylight; no unlit baked-photo promotion"
+      },
+      "hedgeDetail": {
+        "batches": 3,
+        "leaves": 15000,
+        "density": 0.7,
+        "collisionGeometryUnchanged": true
+      },
+      "photogrammetry": [],
+      "terrainVisuals": [
+        {
+          "loaded": true,
+          "visible": true
+        }
+      ],
+      "materials": {
+        "textures": 20,
+        "materials": 9,
+        "pending": 0,
+        "failed": [],
+        "contactOcclusion": true
+      },
+      "architecture": {
+        "materials": 108,
+        "textures": 92,
+        "glass": 5,
+        "stone": 10,
+        "recess": 2,
+        "anisotropy": 8,
+        "authoredMapsPreserved": true
+      },
+      "vegetation": {
+        "ready": true,
+        "error": "",
+        "loadMs": 2459.6000000089407,
+        "plants": 1264,
+        "appearances": [
+          "broadleaf",
+          "umbrella",
+          "conifer"
+        ],
+        "windAmplitude": 0.12,
+        "windClock": 19.7634000000003,
+        "nearDistance": 42,
+        "farDistance": 130,
+        "batches": 15,
+        "instancesByTier": [
+          0,
+          37,
+          1202
+        ]
+      },
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 855,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "post": {
+        "requested": true,
+        "active": false,
+        "method": "half-resolution GTAO, 0.65 m radius",
+        "gaussianBypass": true,
+        "bloom": false,
+        "blur": false
+      },
+      "render": {
+        "calls": 206,
+        "triangles": 2959314,
+        "textures": 366,
+        "geometries": 282
+      }
+    },
+    "camera": {
+      "position": [
+        142.69000244140625,
+        -12.41373755645752,
+        111.5999984741211
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "fov": 62
+    },
+    "performance": {
+      "fps": 207.6986984214897,
+      "samples": 300,
+      "frameMs": {
+        "mean": 4.814666666666671,
+        "p50": 5.5,
+        "p95": 8.30000000000291,
+        "p99": 11.19999999999709
+      },
+      "memory": {
+        "textures": 366,
+        "geometries": 282,
+        "jsHeapBytes": 455707948,
+        "compressedSplatBytes": 0
+      }
+    }
+  },
+  "memory": {
+    "used": 455707948,
+    "total": 498462368,
+    "limit": 4395630592
+  },
+  "requests": [
+    {
+      "url": "http://127.0.0.1:5173/?production=1",
+      "status": 200,
+      "bytes": 436,
+      "ms": 20
+    },
+    {
+      "url": "http://127.0.0.1:5173/@vite/client",
+      "status": 200,
+      "bytes": 179008,
+      "ms": 32
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/main.ts?t=1797363182524",
+      "status": 200,
+      "bytes": 145410,
+      "ms": 34
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+      "status": 200,
+      "bytes": 3478,
+      "ms": 35
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/style.css",
+      "status": 200,
+      "bytes": 12184,
+      "ms": 49
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/environment-lighting.ts",
+      "status": 200,
+      "bytes": 34768,
+      "ms": 55
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 65892,
+      "ms": 56
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/fixtures/demo.ts",
+      "status": 200,
+      "bytes": 8907,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/data.ts",
+      "status": 200,
+      "bytes": 12294,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/developer-inspection.ts",
+      "status": 200,
+      "bytes": 7270,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/world.ts?t=1797363182524",
+      "status": 200,
+      "bytes": 78298,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/collision-debug.ts",
+      "status": 200,
+      "bytes": 21712,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/environment-post.ts",
+      "status": 200,
+      "bytes": 9939,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/native-splats.ts",
+      "status": 200,
+      "bytes": 58884,
+      "ms": 57
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/@dimforge_rapier3d-compat.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 2280861,
+      "ms": 65
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_objects_Sky__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 6706,
+      "ms": 87
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_loaders_HDRLoader__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 10668,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/daylight-analysis.ts",
+      "status": 200,
+      "bytes": 5740,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-Q4AC2O6Z.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 1767,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/pedestrian-geometry.ts",
+      "status": 200,
+      "bytes": 18781,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/hedge-detail.ts",
+      "status": 200,
+      "bytes": 15096,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/@fs/C:/Users/serha/Documents/ChatGPT/bogazici%20openworld/contracts/campus.schema.json?import",
+      "status": 200,
+      "bytes": 7056,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/nextgen-world.ts",
+      "status": 200,
+      "bytes": 24153,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_postprocessing_RenderPass__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 3192,
+      "ms": 92
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/photographic-world.ts",
+      "status": 200,
+      "bytes": 57863,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_postprocessing_EffectComposer__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 12717,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/environment-materials.ts",
+      "status": 200,
+      "bytes": 40390,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/aligned-meshes.ts",
+      "status": 200,
+      "bytes": 32223,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_postprocessing_OutputPass__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 5283,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/architecture-batching.ts",
+      "status": 200,
+      "bytes": 8708,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/architectural-materials.ts",
+      "status": 200,
+      "bytes": 16458,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/infrastructure.ts",
+      "status": 200,
+      "bytes": 83824,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/environment-vegetation.ts",
+      "status": 200,
+      "bytes": 44183,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/reconstructions/hamlin-washburn.json?import",
+      "status": 200,
+      "bytes": 1059,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/reconstructions/hamlin-washburn-region.json?import",
+      "status": 200,
+      "bytes": 2858,
+      "ms": 96
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-world.ts?t=1797363182524",
+      "status": 200,
+      "bytes": 64479,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/representation-policy.ts",
+      "status": 200,
+      "bytes": 1756,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/photo-surfaces.ts",
+      "status": 200,
+      "bytes": 34006,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_postprocessing_GTAOPass__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 47414,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/reconstruction-region.ts",
+      "status": 200,
+      "bytes": 27394,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/reconstruction-effects.ts",
+      "status": 200,
+      "bytes": 35717,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 100824,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/ajv.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 263576,
+      "ms": 98
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-PA4NCWBZ.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 572281,
+      "ms": 100
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-LHVUQBBK.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 1076623,
+      "ms": 104
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/nextgen-vegetation.ts",
+      "status": 200,
+      "bytes": 77087,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/nextgen-masonry.ts",
+      "status": 200,
+      "bytes": 8901,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-NY4Z4LNU.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 656,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/nextgen-detail.ts",
+      "status": 200,
+      "bytes": 27292,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-CD5ZRTEN.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 2751,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-assets.ts",
+      "status": 200,
+      "bytes": 15156,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/photographic-preview.ts",
+      "status": 200,
+      "bytes": 26988,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_utils_BufferGeometryUtils__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 3666,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_libs_meshopt_decoder__module__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 25388,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-ground.ts",
+      "status": 200,
+      "bytes": 3596,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-lightmaps.ts",
+      "status": 200,
+      "bytes": 22730,
+      "ms": 107
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-atmosphere.ts",
+      "status": 200,
+      "bytes": 19737,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-batching.ts",
+      "status": 200,
+      "bytes": 16955,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-library.ts?t=1797363182524",
+      "status": 200,
+      "bytes": 51869,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three_addons_loaders_KTX2Loader__js.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 77829,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-masks.ts?t=1797363182505",
+      "status": 200,
+      "bytes": 6201,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-OQYESQ65.js?v=4b8ba08f",
+      "status": 200,
+      "bytes": 28467,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/hedge-regions.ts",
+      "status": 200,
+      "bytes": 5643,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/ground-cover.ts",
+      "status": 200,
+      "bytes": 5421,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/grass-exclusions.ts",
+      "status": 200,
+      "bytes": 8629,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/production-variants.ts",
+      "status": 200,
+      "bytes": 8839,
+      "ms": 108
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/sky/daylight.hdr",
+      "status": 200,
+      "bytes": 1435119,
+      "ms": 574
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/campus.json",
+      "status": 200,
+      "bytes": 444999,
+      "ms": 574
+    },
+    {
+      "url": "http://127.0.0.1:5173/reconstruction-zones.json",
+      "status": 200,
+      "bytes": 588934,
+      "ms": 1426
+    },
+    {
+      "url": "http://127.0.0.1:5173/src/photographic-contract.ts",
+      "status": 200,
+      "bytes": 23524,
+      "ms": 1426
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/asphalt/color.jpg",
+      "status": 200,
+      "bytes": 731707,
+      "ms": 2711
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/asphalt/arm.jpg",
+      "status": 200,
+      "bytes": 296770,
+      "ms": 2711
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/asphalt/normal.jpg",
+      "status": 200,
+      "bytes": 1240122,
+      "ms": 2712
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/stone/arm.jpg",
+      "status": 200,
+      "bytes": 623281,
+      "ms": 2713
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/stone/color.jpg",
+      "status": 200,
+      "bytes": 817710,
+      "ms": 2714
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/stone/normal.jpg",
+      "status": 200,
+      "bytes": 873564,
+      "ms": 2716
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/cobblestone/arm.jpg",
+      "status": 200,
+      "bytes": 169480,
+      "ms": 2716
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/cobblestone/color.jpg",
+      "status": 200,
+      "bytes": 459525,
+      "ms": 2717
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/cobblestone/normal.jpg",
+      "status": 200,
+      "bytes": 785399,
+      "ms": 2718
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/oak.png",
+      "status": 200,
+      "bytes": 238115,
+      "ms": 2719
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/wood_table_001/color.jpg",
+      "status": 200,
+      "bytes": 215573,
+      "ms": 2721
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/wood_table_001/normal.jpg",
+      "status": 200,
+      "bytes": 51927,
+      "ms": 2722
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/wood_table_001/arm.jpg",
+      "status": 200,
+      "bytes": 214520,
+      "ms": 2722
+    },
+    {
+      "url": "http://127.0.0.1:5173/reconstruction-assets/surfaces/colour-atlas.png",
+      "status": 200,
+      "bytes": 5869652,
+      "ms": 2723
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/brown_mud_03/color.jpg",
+      "status": 200,
+      "bytes": 526262,
+      "ms": 2723
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/brown_mud_03/normal.jpg",
+      "status": 200,
+      "bytes": 1229474,
+      "ms": 2724
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/materials/brown_mud_03/arm.jpg",
+      "status": 200,
+      "bytes": 277655,
+      "ms": 2725
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/production/ground-coverage.png",
+      "status": 200,
+      "bytes": 108633,
+      "ms": 2726
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/models.json",
+      "status": 200,
+      "bytes": 2488,
+      "ms": 2727
+    },
+    {
+      "url": "http://127.0.0.1:5173/reconstruction-assets/mesh-zones.json",
+      "status": 200,
+      "bytes": 133,
+      "ms": 2730
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/mesh-zones.json",
+      "status": 200,
+      "bytes": 2406,
+      "ms": 2730
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/mesh-zones.json",
+      "status": 200,
+      "bytes": 2406,
+      "ms": 2731
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/bosphorus-context.glb",
+      "status": 200,
+      "bytes": 860772,
+      "ms": 2732
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/production/opposite-shore.glb",
+      "status": 200,
+      "bytes": 4005340,
+      "ms": 2732
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/production/placements.json",
+      "status": 200,
+      "bytes": 23020,
+      "ms": 2732
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/manifest.json",
+      "status": 200,
+      "bytes": 72160,
+      "ms": 2732
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/ATTRIBUTION.txt",
+      "status": 200,
+      "bytes": 318,
+      "ms": 2750
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/terrain/terrain.glb",
+      "status": 200,
+      "bytes": 5112520,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162767860.glb",
+      "status": 200,
+      "bytes": 2600,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852672.glb",
+      "status": 200,
+      "bytes": 2148,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852658.glb",
+      "status": 200,
+      "bytes": 2604,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852688.glb",
+      "status": 200,
+      "bytes": 3504,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852683.glb",
+      "status": 200,
+      "bytes": 2152,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449851.glb",
+      "status": 200,
+      "bytes": 2412,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449877.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-583786069.glb",
+      "status": 200,
+      "bytes": 2376,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746783197.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746788640.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746788644.glb",
+      "status": 200,
+      "bytes": 2152,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-783829841.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-1318604580.glb",
+      "status": 200,
+      "bytes": 2152,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-1322132545.glb",
+      "status": 200,
+      "bytes": 2600,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852660.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852671.glb",
+      "status": 200,
+      "bytes": 3056,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449861.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449862.glb",
+      "status": 200,
+      "bytes": 4624,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449883.glb",
+      "status": 200,
+      "bytes": 2148,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-277630503.glb",
+      "status": 200,
+      "bytes": 2148,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-350966143.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-738177370.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-501596224.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-738177372.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2761
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-738177373.glb",
+      "status": 200,
+      "bytes": 2136,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-738177377.glb",
+      "status": 200,
+      "bytes": 3608,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746788646.glb",
+      "status": 200,
+      "bytes": 2140,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746907534.glb",
+      "status": 200,
+      "bytes": 3832,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746789615.glb",
+      "status": 200,
+      "bytes": 2148,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-746912646.glb",
+      "status": 200,
+      "bytes": 2148,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-1318604578.glb",
+      "status": 200,
+      "bytes": 2156,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-1318604579.glb",
+      "status": 200,
+      "bytes": 2152,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-162852666.glb",
+      "status": 200,
+      "bytes": 3724,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-167449866.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2770
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/gis-yapi-108.glb",
+      "status": 200,
+      "bytes": 3028,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/osm-way-583786068.glb",
+      "status": 200,
+      "bytes": 2144,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/buildings/gis-yapi-69.glb",
+      "status": 200,
+      "bytes": 2116,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162767834.glb",
+      "status": 200,
+      "bytes": 1804,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162767842.glb",
+      "status": 200,
+      "bytes": 2412,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162767847.glb",
+      "status": 200,
+      "bytes": 14284,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162852665.glb",
+      "status": 200,
+      "bytes": 7292,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162852674.glb",
+      "status": 200,
+      "bytes": 6072,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162852687.glb",
+      "status": 200,
+      "bytes": 7592,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167447113.glb",
+      "status": 200,
+      "bytes": 6680,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167447114.glb",
+      "status": 200,
+      "bytes": 13052,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167449855.glb",
+      "status": 200,
+      "bytes": 6072,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167449852.glb",
+      "status": 200,
+      "bytes": 10632,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167449848.glb",
+      "status": 200,
+      "bytes": 2408,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746788632.glb",
+      "status": 200,
+      "bytes": 11240,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-708770143.glb",
+      "status": 200,
+      "bytes": 8200,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746788634.glb",
+      "status": 200,
+      "bytes": 7892,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746788635.glb",
+      "status": 200,
+      "bytes": 6072,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746788636.glb",
+      "status": 200,
+      "bytes": 7288,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746788641.glb",
+      "status": 200,
+      "bytes": 5768,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162852654.glb",
+      "status": 200,
+      "bytes": 4240,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-162852684.glb",
+      "status": 200,
+      "bytes": 5464,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167447110.glb",
+      "status": 200,
+      "bytes": 12460,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-167449858.glb",
+      "status": 200,
+      "bytes": 2112,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-710082946.glb",
+      "status": 200,
+      "bytes": 2416,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-746783196.glb",
+      "status": 200,
+      "bytes": 3024,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-748974020.glb",
+      "status": 200,
+      "bytes": 7288,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/stairs/osm-way-783830284.glb",
+      "status": 200,
+      "bytes": 6376,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s.glb",
+      "status": 200,
+      "bytes": 5607024,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-057.glb",
+      "status": 200,
+      "bytes": 6715220,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-050.glb",
+      "status": 200,
+      "bytes": 11180180,
+      "ms": 2771
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-023.glb",
+      "status": 200,
+      "bytes": 6332176,
+      "ms": 2772
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-021.glb",
+      "status": 200,
+      "bytes": 10846228,
+      "ms": 2837
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-018.glb",
+      "status": 200,
+      "bytes": 8502968,
+      "ms": 2851
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/plants.glb",
+      "status": 200,
+      "bytes": 3532480,
+      "ms": 2863
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/bark-color.jpg",
+      "status": 200,
+      "bytes": 659592,
+      "ms": 3630
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/bark-normal.jpg",
+      "status": 200,
+      "bytes": 1015623,
+      "ms": 3632
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/bark-arm.jpg",
+      "status": 200,
+      "bytes": 232742,
+      "ms": 3632
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/broadleaf-0-atlas.png",
+      "status": 200,
+      "bytes": 1096990,
+      "ms": 3632
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/furniture.glb",
+      "status": 200,
+      "bytes": 634192,
+      "ms": 3651
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/hardscape.glb",
+      "status": 200,
+      "bytes": 185048,
+      "ms": 3651
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8403a65e-5172-4b37-bd9f-429c7a5a5551",
+      "status": 200,
+      "bytes": 109724,
+      "ms": 3652
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/nextgen/distant-urban-context.json",
+      "status": 200,
+      "bytes": 170750,
+      "ms": 3652
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/production/distant-woodland.json",
+      "status": 200,
+      "bytes": 69033,
+      "ms": 3652
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/lightmaps/v17/lightmaps.json",
+      "status": 200,
+      "bytes": 33835,
+      "ms": 3664
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-018_lod1.glb",
+      "status": 200,
+      "bytes": 10740652,
+      "ms": 3676
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0f226628-ba3d-4d2d-8435-e07c2a451fec",
+      "status": 200,
+      "bytes": 4779120,
+      "ms": 3677
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-021_lod0.glb",
+      "status": 200,
+      "bytes": 21022760,
+      "ms": 3696
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/ash.png",
+      "status": 200,
+      "bytes": 181423,
+      "ms": 3697
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/broadleaf-1-atlas.png",
+      "status": 200,
+      "bytes": 971245,
+      "ms": 3704
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/pine.png",
+      "status": 200,
+      "bytes": 303684,
+      "ms": 3705
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/umbrella-0-atlas.png",
+      "status": 200,
+      "bytes": 1032981,
+      "ms": 3705
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/umbrella-1-atlas.png",
+      "status": 200,
+      "bytes": 1030557,
+      "ms": 3708
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/conifer-0-atlas.png",
+      "status": 200,
+      "bytes": 541012,
+      "ms": 3723
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/conifer-1-atlas.png",
+      "status": 200,
+      "bytes": 527730,
+      "ms": 3723
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/broadleaf-0.glb",
+      "status": 200,
+      "bytes": 948196,
+      "ms": 3732
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/broadleaf-1.glb",
+      "status": 200,
+      "bytes": 948200,
+      "ms": 3732
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/umbrella-0.glb",
+      "status": 200,
+      "bytes": 948224,
+      "ms": 3733
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/umbrella-1.glb",
+      "status": 200,
+      "bytes": 948224,
+      "ms": 3733
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/conifer-0.glb",
+      "status": 200,
+      "bytes": 437120,
+      "ms": 3733
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/vegetation/conifer-1.glb",
+      "status": 200,
+      "bytes": 437124,
+      "ms": 3733
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8f2acfc0-78a7-46bc-a562-0dde4608d246",
+      "status": 200,
+      "bytes": 27260,
+      "ms": 3734
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3a78d022-c9f6-44d0-86d6-ce8855f97482",
+      "status": 200,
+      "bytes": 4728,
+      "ms": 3735
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/92ac6001-f824-41c6-813d-55464c89ee8d",
+      "status": 200,
+      "bytes": 4724,
+      "ms": 3735
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1b99819e-9937-4ff9-a357-3fb42927e5ae",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3735
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/314975fc-d2c6-4f77-9a4d-1ece5cbcc3e9",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3735
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/778afc05-5b21-4e57-974f-723c7a0918b7",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b1696d1d-329f-42d2-a098-8c77519b1d74",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/08668ab9-6a46-4e04-a990-6dd3466ed6a0",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d4c2f6c-6d91-432e-99d0-172180c0383d",
+      "status": 200,
+      "bytes": 80,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6b899638-b581-43ea-b34b-e369420f6fd4",
+      "status": 200,
+      "bytes": 10836,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8631ce13-12a7-4c59-aa13-f59eb84ff189",
+      "status": 200,
+      "bytes": 33992,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2c369c21-9233-48f2-9e48-f995d1c72b61",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1d480d1d-a1ee-4590-b1b0-65bdf9ed70db",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3738
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c519b4b6-d53b-4d22-9bdc-bd2a3971f368",
+      "status": 200,
+      "bytes": 57192,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ea52e4bb-c2a4-4136-853e-2b2dcfc09aab",
+      "status": 200,
+      "bytes": 57188,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d6cd0e4-1c99-4a9f-bc1b-b8210ea3db83",
+      "status": 200,
+      "bytes": 74092,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5d74b8c0-aa3f-4414-b242-20cec959e1e0",
+      "status": 200,
+      "bytes": 38744,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a4b5bbc0-3326-4b06-ad2b-ad136214cf34",
+      "status": 200,
+      "bytes": 18112,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/198c0049-6352-4034-a2b7-6fcc9c4d53c1",
+      "status": 200,
+      "bytes": 10672,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/788cf8cf-1db6-4f6b-b28d-4df6593a18c1",
+      "status": 200,
+      "bytes": 940712,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5f36d6f1-a142-4efb-a39b-90d170ec52ff",
+      "status": 200,
+      "bytes": 326936,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/81f044aa-3029-4377-8f88-fe9b14239b63",
+      "status": 200,
+      "bytes": 609484,
+      "ms": 3741
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/45478057-84cb-424b-978d-4f0b587044a7",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3812
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/69c927b4-2910-4b80-8dae-b589b5b3842a",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3812
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d0db5029-855b-4427-8654-e6ee57a361f9",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3812
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0abaa9ba-0c52-4a40-8c5b-1f2ae89dfa87",
+      "status": 200,
+      "bytes": 80,
+      "ms": 3812
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c38c893c-d8ac-47c6-9991-eea3bb663b29",
+      "status": 200,
+      "bytes": 10836,
+      "ms": 3813
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2527da62-1676-4ee0-b1b6-0abcf4c486a8",
+      "status": 200,
+      "bytes": 33992,
+      "ms": 3813
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1e47664f-4df5-4641-a9dd-314992734706",
+      "status": 200,
+      "bytes": 692,
+      "ms": 3813
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1cb4b48d-a565-4443-b741-52d5e18f0025",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3813
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e2af8bdf-dfc6-4c56-aea9-cd378ddfb407",
+      "status": 200,
+      "bytes": 56148,
+      "ms": 3814
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d2de0a96-f83e-4542-a535-f246b1ecb41e",
+      "status": 200,
+      "bytes": 57188,
+      "ms": 3814
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8fe1cff1-a859-42d5-9215-c779e0599476",
+      "status": 200,
+      "bytes": 74092,
+      "ms": 3814
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/21482473-8bf3-4853-974c-3930263b58ad",
+      "status": 200,
+      "bytes": 32976,
+      "ms": 3814
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ba3d91ba-f0aa-4348-8fea-68675c734666",
+      "status": 200,
+      "bytes": 18096,
+      "ms": 3814
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a1138531-4bac-474d-b149-3c800ba78eb8",
+      "status": 200,
+      "bytes": 10492,
+      "ms": 3815
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5d33e23d-d64e-4629-b3fc-953c56dfcc16",
+      "status": 200,
+      "bytes": 956400,
+      "ms": 3815
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6202b71c-e982-4000-8869-b7700f2d3360",
+      "status": 200,
+      "bytes": 334864,
+      "ms": 3815
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/04f1f66b-6d1d-4acc-88e9-c42bd433f3d9",
+      "status": 200,
+      "bytes": 621132,
+      "ms": 3815
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0f374c15-dde2-4c4a-81d0-e995e52b89e8",
+      "status": 200,
+      "bytes": 2104,
+      "ms": 3967
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/989a3328-9713-45eb-bcdc-7fbbd4722712",
+      "status": 200,
+      "bytes": 1820,
+      "ms": 3967
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f14fa944-126d-4cd5-ac1e-8aa451a7513b",
+      "status": 200,
+      "bytes": 2800,
+      "ms": 3967
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/13d07238-a86c-4f6a-a2ce-0f2e7132298d",
+      "status": 200,
+      "bytes": 7508,
+      "ms": 3968
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/62881060-3d34-4fab-9df9-e4216a97e97a",
+      "status": 200,
+      "bytes": 3020,
+      "ms": 3968
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cf9808fa-8752-4756-8f1b-369cfad174c0",
+      "status": 200,
+      "bytes": 13904,
+      "ms": 3968
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/82a60c5e-5ce0-4f5f-8c55-0999c5826046",
+      "status": 200,
+      "bytes": 79940,
+      "ms": 3968
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bca6bb35-c710-4530-ae2c-20c7f5926977",
+      "status": 200,
+      "bytes": 4728,
+      "ms": 3968
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0050d4ac-876f-4095-98e7-314c869fdc76",
+      "status": 200,
+      "bytes": 47712,
+      "ms": 3970
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/46ac0d4d-4a14-45c3-81a3-83f5459fb5bd",
+      "status": 200,
+      "bytes": 5992,
+      "ms": 3970
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/058d8c5e-29fe-4717-993c-8fe0111ec258",
+      "status": 200,
+      "bytes": 3132,
+      "ms": 3970
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/178447d8-0a24-4726-aa77-2778adcbb1ce",
+      "status": 200,
+      "bytes": 16788,
+      "ms": 3970
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3f1a00f2-692b-4262-953b-cce870db2b29",
+      "status": 200,
+      "bytes": 7064,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ab94c040-2d1d-4bab-97a2-389571544a82",
+      "status": 200,
+      "bytes": 2996,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0d51c220-827b-4845-8197-a99a72711abb",
+      "status": 200,
+      "bytes": 13652,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dea0445f-c2cf-4781-b929-e412d7ca9982",
+      "status": 200,
+      "bytes": 8252,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c325bc51-6654-4ffe-9804-f3e923e690f7",
+      "status": 200,
+      "bytes": 3064,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f8d252d6-76ec-427e-b507-aef046fc66a0",
+      "status": 200,
+      "bytes": 13856,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a2b8826b-7fe8-433e-97d9-648826209e3f",
+      "status": 200,
+      "bytes": 6672,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e42c4442-da56-43e3-9a53-7d1d59a9466c",
+      "status": 200,
+      "bytes": 2964,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5bfd7a5c-4ba1-4499-b3bb-2ebd9627fde5",
+      "status": 200,
+      "bytes": 13764,
+      "ms": 3975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d815bde9-bf2b-4611-9a39-778bfd4dbe97",
+      "status": 200,
+      "bytes": 2344,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/814bfe7c-3517-4dc6-8303-0f89926bd9ab",
+      "status": 200,
+      "bytes": 888,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/111c2249-ae03-4c90-8a55-746e23a9eb80",
+      "status": 200,
+      "bytes": 2160,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/eb0c45d5-3139-4ab8-a71e-a54d90d6386e",
+      "status": 200,
+      "bytes": 932,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8b3f5076-c0c4-4c54-bbb5-9ad05069c0bb",
+      "status": 200,
+      "bytes": 696,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7c2b6c33-debf-4035-97bc-b8bac7c425e5",
+      "status": 200,
+      "bytes": 708,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/baf8526c-d7ff-45d9-8ed7-bb65d40b5e8b",
+      "status": 200,
+      "bytes": 10460,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0a3e620b-a6f9-418a-b329-d43dee356215",
+      "status": 200,
+      "bytes": 4728,
+      "ms": 3979
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/45f92233-d79a-4eec-9305-b12d04798bd3",
+      "status": 200,
+      "bytes": 4724,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/970e0d23-a683-4fcd-8b46-d6b6964d1d8c",
+      "status": 200,
+      "bytes": 1072,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e3c2e296-5691-4dde-93ed-239f4e561bf4",
+      "status": 200,
+      "bytes": 1308,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/17efaa66-f480-494b-b2b2-9113e896db83",
+      "status": 200,
+      "bytes": 940,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f93906f1-d1d0-4c3b-9efa-3f6f713934da",
+      "status": 200,
+      "bytes": 2996,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2e76287a-ac01-4af2-b2e6-1cedbd7caa05",
+      "status": 200,
+      "bytes": 1656,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b1dedf51-9176-496b-9287-f9e6d5be61f6",
+      "status": 200,
+      "bytes": 1652,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3df6ff14-8123-4bf9-bdcc-2f33920a8c90",
+      "status": 200,
+      "bytes": 1132,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b789f7d7-71b1-4986-97bd-6f9b0ff80eee",
+      "status": 200,
+      "bytes": 1120,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ecd4d80c-d4b0-4e3f-95e4-3503f788104a",
+      "status": 200,
+      "bytes": 944,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f5da8e1f-3aee-4637-afc5-8c3f49fa3eb1",
+      "status": 200,
+      "bytes": 7504,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0cfcb047-b039-442c-8ec0-13fdfdc4d65d",
+      "status": 200,
+      "bytes": 1656,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d1a043e8-ccfe-40e4-86b2-80c0f54a9f48",
+      "status": 200,
+      "bytes": 9000,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4b9f16a0-48ae-4969-9a91-f869feedefd2",
+      "status": 200,
+      "bytes": 8208,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c4476917-c298-4b69-96d3-51931c481929",
+      "status": 200,
+      "bytes": 8872,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9eda4e62-f31c-468c-ae1b-f347c90e6456",
+      "status": 200,
+      "bytes": 2492,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/18a2ab95-cccf-4c2d-a718-53ca321d689a",
+      "status": 200,
+      "bytes": 4020,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a5b4c054-8982-495c-938a-316db690075f",
+      "status": 200,
+      "bytes": 1868,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/96f74bf4-1602-494e-8feb-dbcb760b24d7",
+      "status": 200,
+      "bytes": 748,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f6a31747-373b-44e2-9600-de0f1a4b5468",
+      "status": 200,
+      "bytes": 848,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0260f30a-3b5a-4da1-87d8-5fe1abab8597",
+      "status": 200,
+      "bytes": 704,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6100e54a-54cc-4adc-904b-1b7aa687382a",
+      "status": 200,
+      "bytes": 32420,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bf19b202-7c24-4eca-8e9e-d662082fe137",
+      "status": 200,
+      "bytes": 21060,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2d6b7f46-1b06-4dd2-8567-764de63ff530",
+      "status": 200,
+      "bytes": 29596,
+      "ms": 3981
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e5d9ea89-b0bb-4797-8596-967c12b77612",
+      "status": 200,
+      "bytes": 5840,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/31e9c21a-2951-475a-90e4-b3540f66e33c",
+      "status": 200,
+      "bytes": 1656,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f663939f-6c6c-4977-9d44-b20508480852",
+      "status": 200,
+      "bytes": 6964,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b1aa8e8a-bc2f-4fc1-92c0-6d195605cac8",
+      "status": 200,
+      "bytes": 1472,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c633bfc2-4d5a-45e7-8a60-c19610cfd0eb",
+      "status": 200,
+      "bytes": 904,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8eefd60b-46ac-45b3-8873-63c99a89fff9",
+      "status": 200,
+      "bytes": 944,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/83876e9b-8642-4e54-b43f-c33e2cb6c633",
+      "status": 200,
+      "bytes": 7024,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4a03628b-f65d-489b-9e3f-03a7a71e5b83",
+      "status": 200,
+      "bytes": 1656,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e7e2ce90-6ae4-4aed-b0b4-73fb4cc770c3",
+      "status": 200,
+      "bytes": 10900,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/60154561-cb58-4235-8819-fa555d562a17",
+      "status": 200,
+      "bytes": 10836,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4d68af11-a9db-4b1a-ab1e-b11f3f8f2719",
+      "status": 200,
+      "bytes": 4800,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cfbe666f-fcb9-4d11-a11e-774555fe8e73",
+      "status": 200,
+      "bytes": 7704,
+      "ms": 3982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5714411a-c4b2-45fa-9d28-4fa041b8edb6",
+      "status": 200,
+      "bytes": 692,
+      "ms": 4057
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1b0e72a2-e2e0-417d-a8b7-72b7ccf06f28",
+      "status": 200,
+      "bytes": 696,
+      "ms": 4057
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d5428063-d961-4f1e-a974-44411dd47d44",
+      "status": 200,
+      "bytes": 692,
+      "ms": 4057
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1d4187f0-d8a7-4ae2-88f4-f8adb4c815dc",
+      "status": 200,
+      "bytes": 80,
+      "ms": 4058
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4326d4ae-ab92-408c-85f7-844060afc29d",
+      "status": 200,
+      "bytes": 10836,
+      "ms": 4058
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1dac9a3f-abd9-4b9e-9b69-47f465c80f7d",
+      "status": 200,
+      "bytes": 33992,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b821636d-f112-4622-9c0b-2aba38a29645",
+      "status": 200,
+      "bytes": 692,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/879ee9b5-1908-4e3b-bd61-3dc44486ee0d",
+      "status": 200,
+      "bytes": 696,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/483db1c7-5e3c-48d2-a383-63fbab4adf69",
+      "status": 200,
+      "bytes": 58944,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/59f843fb-5e79-4f20-8f89-70b38f2900d6",
+      "status": 200,
+      "bytes": 57188,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9b8258ce-d15c-42b5-a874-e50717020250",
+      "status": 200,
+      "bytes": 74092,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5cbfdc93-171d-48cc-9927-a848a28d4618",
+      "status": 200,
+      "bytes": 40600,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/69bc7c89-1f17-44ac-a138-4c8f21083a2a",
+      "status": 200,
+      "bytes": 17896,
+      "ms": 4059
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e3a2a584-ad33-4ab3-a1ca-8302208595b1",
+      "status": 200,
+      "bytes": 10368,
+      "ms": 4075
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/99503d87-2822-49f4-a67f-27693090078b",
+      "status": 200,
+      "bytes": 1102416,
+      "ms": 4076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/570e5b54-bf1a-44df-b725-6753a0852803",
+      "status": 200,
+      "bytes": 334008,
+      "ms": 4076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/edce6f44-68f2-44a6-85bc-4eada868604d",
+      "status": 200,
+      "bytes": 619512,
+      "ms": 4076
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/concrete/arm.jpg",
+      "status": 200,
+      "bytes": 146483,
+      "ms": 7034
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/concrete/color.jpg",
+      "status": 200,
+      "bytes": 776097,
+      "ms": 7034
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/concrete/normal.jpg",
+      "status": 200,
+      "bytes": 192757,
+      "ms": 7034
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/lawn/Grass004_1K-JPG_Color.jpg",
+      "status": 200,
+      "bytes": 1985561,
+      "ms": 7034
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/lawn/Grass004_1K-JPG_NormalGL.jpg",
+      "status": 200,
+      "bytes": 2339612,
+      "ms": 7036
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/lawn/Grass004_1K-JPG_Roughness.jpg",
+      "status": 200,
+      "bytes": 851664,
+      "ms": 7037
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/lawn/Grass004_1K-JPG_AmbientOcclusion.jpg",
+      "status": 200,
+      "bytes": 904824,
+      "ms": 7037
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/grass-macro/arm.jpg",
+      "status": 200,
+      "bytes": 216829,
+      "ms": 7038
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/grass-macro/color.jpg",
+      "status": 200,
+      "bytes": 666655,
+      "ms": 7038
+    },
+    {
+      "url": "http://127.0.0.1:5173/environment/materials/grass-macro/normal.jpg",
+      "status": 200,
+      "bytes": 904956,
+      "ms": 7039
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/textures/landcover.png",
+      "status": 200,
+      "bytes": 102881,
+      "ms": 7039
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/98a2f6b4-fa4f-4d46-9d0a-a6cc7e720cc0",
+      "status": 200,
+      "bytes": 1093596,
+      "ms": 7073
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/51c1172a-ca5f-4043-93c7-f664a993609a",
+      "status": 200,
+      "bytes": 334712,
+      "ms": 7073
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/64416bea-3cc6-4d4d-a147-e78e1ee156a0",
+      "status": 200,
+      "bytes": 620280,
+      "ms": 7073
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0c71a796-01e9-4f2e-99b8-5056f9545de9",
+      "status": 200,
+      "bytes": 42224,
+      "ms": 7073
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b1ada271-f6ba-481f-989d-0bcb13041a72",
+      "status": 200,
+      "bytes": 17816,
+      "ms": 7074
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/74439497-104c-4b10-98af-7f5256f4d405",
+      "status": 200,
+      "bytes": 10368,
+      "ms": 7074
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/29f2496d-afaf-4057-85d2-54d360084860",
+      "status": 200,
+      "bytes": 95832,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8912bfc0-dc7b-4f8a-9231-b669d2d784e3",
+      "status": 200,
+      "bytes": 74184,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d39c3764-e15d-4077-92fb-8bc7f8e729b3",
+      "status": 200,
+      "bytes": 102824,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/175b5e9d-6242-4ecd-a568-0a3e2c508b6a",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2158f55b-bc4c-4ffb-964f-931116a4a4f8",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d69e7dd-53b3-4f31-a7d3-93e90a279ccf",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d2ad9ae-d468-48ce-b056-919add02eba5",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/72a2d44d-36a2-4e00-8b06-ba00e8cbdc18",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9208ac08-351b-4a34-84d2-5dc7d2adacf8",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/715dd784-62bd-4ede-8917-7e2070880597",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7076
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bc021580-4586-4f68-9437-0cccf1a7e93d",
+      "status": 200,
+      "bytes": 994892,
+      "ms": 7174
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d838d4da-5579-4983-b788-e51fd71c2602",
+      "status": 200,
+      "bytes": 314312,
+      "ms": 7174
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a51dc860-703c-448c-a178-c69668bf04a6",
+      "status": 200,
+      "bytes": 670780,
+      "ms": 7175
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f89ac188-1b5e-4c82-a8cb-2b4a029d203e",
+      "status": 200,
+      "bytes": 38620,
+      "ms": 7177
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bbd2a3dd-994e-4243-a7cf-571858c05d9f",
+      "status": 200,
+      "bytes": 18312,
+      "ms": 7184
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/188b70c8-bfd6-4faf-8feb-57a99574d4c2",
+      "status": 200,
+      "bytes": 10584,
+      "ms": 7184
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8c2b923e-a657-492d-a855-5e9e52827421",
+      "status": 200,
+      "bytes": 95832,
+      "ms": 7184
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/87d129f3-c323-409b-af35-609f8e0faef4",
+      "status": 200,
+      "bytes": 74184,
+      "ms": 7186
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7bd192cc-d161-48f0-8437-96109219a5e2",
+      "status": 200,
+      "bytes": 102824,
+      "ms": 7187
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8a76e21e-7e9f-4cd5-8d50-edddcea34808",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7187
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/069dfb89-d344-4fea-bfca-d3bf75328eda",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0ea119a6-d330-415b-922f-513ecbb61a10",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c91255fb-0ee6-44ea-a7f7-dac96c0853e4",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cd93062b-53e6-4831-a4b9-6c0f07b06e91",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dfcd28ef-9e6b-46b7-8e97-6a11d41fb85f",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/fc5ff731-86b9-4228-8bf7-54cfe40536ee",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e6460f6c-3d72-40eb-a3a0-5c44b1245237",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b2942dbb-db2c-46c7-86d7-fed1e8402d1c",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ce5ec360-6678-4af6-a535-bbb1e119656b",
+      "status": 200,
+      "bytes": 692,
+      "ms": 7190
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/17f7b517-b04a-4633-928c-8021c5098d66",
+      "status": 200,
+      "bytes": 696,
+      "ms": 7190
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/plants_collider.glb",
+      "status": 200,
+      "bytes": 6064,
+      "ms": 7499
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-057_collider.glb",
+      "status": 200,
+      "bytes": 5660,
+      "ms": 7508
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-023_collider.glb",
+      "status": 200,
+      "bytes": 1748,
+      "ms": 7508
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/82a1f00a-89d3-4d59-9085-7db4a273327c",
+      "status": 200,
+      "bytes": 1820,
+      "ms": 7534
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a1a100be-d2dd-4f9d-97bb-622cc4357e71",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 7535
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dfa1dd34-a952-4429-901c-bf7da78fa9da",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 7536
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8122d256-2027-4320-8dee-ce5bb04c7eea",
+      "status": 200,
+      "bytes": 325085,
+      "ms": 7536
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/12d5b37c-f59c-49f9-a3e5-537e37d06feb",
+      "status": 200,
+      "bytes": 48080,
+      "ms": 7537
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7a1ff254-df24-43c4-baa7-1612e9b39644",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 7537
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f84b279d-b9cd-424c-9210-7fd6feb5b00c",
+      "status": 200,
+      "bytes": 11096,
+      "ms": 7537
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/368ebcad-6a38-452c-aaab-dbd41a6d8342",
+      "status": 200,
+      "bytes": 84100,
+      "ms": 7537
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/01c35ac6-f639-473e-9dca-0e0f1d79056b",
+      "status": 200,
+      "bytes": 45790,
+      "ms": 7538
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1241d196-4745-4e21-95b4-ea7538299c9b",
+      "status": 200,
+      "bytes": 92990,
+      "ms": 7540
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/32084c3b-4d5f-4ed1-a6af-0f47ef410769",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 7540
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8ca943fd-1991-4155-b954-d6a1dba343f8",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 7540
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c4051569-31da-4ede-9c08-f438d752e5f8",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 7540
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9fe2a2ae-cb6c-46d2-b830-c8fe1fa4f066",
+      "status": 200,
+      "bytes": 310,
+      "ms": 7540
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a91f16c7-8667-46b5-9f6c-9dbbff93a017",
+      "status": 200,
+      "bytes": 311,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/37664d04-e128-47b2-885f-cb55696ea7ea",
+      "status": 200,
+      "bytes": 311,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/abba68ba-069c-410e-8c7b-d0c3608f87cb",
+      "status": 200,
+      "bytes": 311,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/34934dd5-f6d5-4386-b4fd-ab02257802e3",
+      "status": 200,
+      "bytes": 50392,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/97947d00-2b19-4392-91b7-4c48c40f4aaa",
+      "status": 200,
+      "bytes": 40751,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e4d8ccdf-6e11-4cf9-8a54-baffe1147610",
+      "status": 200,
+      "bytes": 70501,
+      "ms": 7541
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c21eea4d-12b0-46b9-acb8-da3ab444e6e6",
+      "status": 200,
+      "bytes": 40751,
+      "ms": 7542
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/furniture_collider.glb",
+      "status": 200,
+      "bytes": 10552,
+      "ms": 7547
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/guney/hardscape_collider.glb",
+      "status": 200,
+      "bytes": 2704,
+      "ms": 7549
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb",
+      "status": 200,
+      "bytes": 4992,
+      "ms": 7595
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-050_collider.glb",
+      "status": 200,
+      "bytes": 4412,
+      "ms": 7705
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-018_collider.glb",
+      "status": 200,
+      "bytes": 2496,
+      "ms": 8817
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/models/architecture/BSC-021_collider.glb",
+      "status": 200,
+      "bytes": 2712,
+      "ms": 9575
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/378d086c-fdaf-4ad6-9bd1-ef4fc25bd6b6",
+      "status": 200,
+      "bytes": 6429,
+      "ms": 9575
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f4cc1013-22a7-4844-8248-7461ba3c0cd8",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 9576
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9b53d1a2-f00d-4e70-a6c5-acba5d389802",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 9576
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8357c330-3bcd-4be3-ba5e-06d013efa946",
+      "status": 200,
+      "bytes": 737291,
+      "ms": 9578
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1bb17a9e-597f-4748-a914-59427198f6c6",
+      "status": 200,
+      "bytes": 179269,
+      "ms": 9578
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/405a3876-4645-449b-8103-5870f109696c",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 9578
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c967bdc9-1d64-4a2b-8988-ec3690b9cd76",
+      "status": 200,
+      "bytes": 39391,
+      "ms": 9578
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d0d56f34-1e38-4b23-a7cc-890ec3f15099",
+      "status": 200,
+      "bytes": 239523,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f45ea22c-c89b-40c8-811a-37938c026558",
+      "status": 200,
+      "bytes": 133105,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c4e84daa-d688-411e-81ba-165c530ddce5",
+      "status": 200,
+      "bytes": 340722,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f28cf067-fe06-4894-94bd-cec1b09a5229",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/36663d56-89d0-4d4a-87d7-2937cfcc89f1",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5effa3b6-4921-422b-8f5d-fdd32b942ee6",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0f21ba73-f3ee-4767-95fb-d18c35c622bb",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5237f3d8-e37f-4bd6-8a50-34d598cd68f2",
+      "status": 200,
+      "bytes": 309,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3844ac92-2d23-4396-8b9d-db87751e8d9c",
+      "status": 200,
+      "bytes": 312,
+      "ms": 9580
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/071f497f-ecc2-4e27-80c7-7aba546ed072",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/28f709e1-500f-46d5-980e-d56cde3b899d",
+      "status": 200,
+      "bytes": 312,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1b75b62e-5ba5-4b49-a11c-fb8270a6a53b",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b35e5e01-588c-4a76-85e5-f1558403a0b7",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8a53347e-a55b-41f0-8340-d5e27ff8d767",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dc10f88e-0e67-4d61-a5e9-a2d14231566c",
+      "status": 200,
+      "bytes": 310,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/84b9b30e-a1d5-42ff-a048-e9afea2f52b7",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ec1ae8fd-8429-4923-ba91-4deba10f6159",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3f5a1978-e41b-480d-9fe1-ea083343420a",
+      "status": 200,
+      "bytes": 311,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/94db1281-33ed-4135-b82a-d86e8f1b19d2",
+      "status": 200,
+      "bytes": 93631,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7f450137-1e83-4e52-87f9-5d6398726f8c",
+      "status": 200,
+      "bytes": 80609,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8df6a659-2a5f-4988-b0db-ff61dd1f30b1",
+      "status": 200,
+      "bytes": 123582,
+      "ms": 9585
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dc9030d9-71be-4386-a2c3-bda02fdcb86b",
+      "status": 200,
+      "bytes": 80609,
+      "ms": 9585
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-057_lod0.glb",
+      "status": 200,
+      "bytes": 12025912,
+      "ms": 10436
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-050_lod1.glb",
+      "status": 200,
+      "bytes": 13461896,
+      "ms": 10873
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3c66dc07-dd43-40fe-8a41-14f626fe6cdb",
+      "status": 200,
+      "bytes": 239523,
+      "ms": 10945
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/475aa4fd-1086-43ae-b4b2-71691722fbcd",
+      "status": 200,
+      "bytes": 133105,
+      "ms": 10946
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/97635f6c-f89b-4496-b800-50591d8fd793",
+      "status": 200,
+      "bytes": 340722,
+      "ms": 10946
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/14d85776-4526-40cc-bf64-9a12fc3f7865",
+      "status": 200,
+      "bytes": 690374,
+      "ms": 10946
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5fb6f70c-e6f3-4d4f-868b-cbc789c760ef",
+      "status": 200,
+      "bytes": 177894,
+      "ms": 10946
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/12a11f78-3e55-4833-bcfa-df0608617134",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3688f069-371a-456f-b497-35fb7f1e491d",
+      "status": 200,
+      "bytes": 40120,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f5a4a618-57aa-4ac1-803e-9650fd87039b",
+      "status": 200,
+      "bytes": 6428,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5c8b4a0a-ff69-4fb0-8b03-8cdde95420c5",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3e37de44-b28f-4d8d-b943-4a1863e0fbb7",
+      "status": 200,
+      "bytes": 6432,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a99da5d7-46a7-47f1-82c5-bc0290473719",
+      "status": 200,
+      "bytes": 57727,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9c97e93c-83b0-48bc-968d-b8949e1a7b01",
+      "status": 200,
+      "bytes": 64508,
+      "ms": 10948
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/916ecd8f-c6ac-481d-a40b-07fa761f3dc2",
+      "status": 200,
+      "bytes": 98132,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7f699648-d0a6-4275-80f5-f67c4e67b55d",
+      "status": 200,
+      "bytes": 64508,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0d85ca1f-53c2-4bc5-9f17-4f92a9ba5d8d",
+      "status": 200,
+      "bytes": 310,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f29a3e21-c02f-4d29-be37-bb57269b7455",
+      "status": 200,
+      "bytes": 311,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4920720c-b271-466a-81cb-89f3740ff951",
+      "status": 200,
+      "bytes": 311,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1245ccb7-7021-4fe5-80f7-014e8ff6b3bd",
+      "status": 200,
+      "bytes": 311,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5af8c50a-f87c-4bd9-b99c-6f409f106eea",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/65b605df-02c6-4af9-87cf-4a096f911b82",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/deac76ea-7cfa-4c2f-8595-8173a5415880",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d69d50a7-52a7-42d5-bd0e-6232f0ef40ba",
+      "status": 200,
+      "bytes": 309,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5fcc75d0-2701-443b-bea2-4e0e095a618d",
+      "status": 200,
+      "bytes": 312,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f0ac752b-0268-4f67-a96a-8dc3596d275d",
+      "status": 200,
+      "bytes": 311,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/52fa0ca8-9a01-4eef-817a-4171648ba067",
+      "status": 200,
+      "bytes": 312,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/803b6fab-dd67-4a30-ada2-683d34f94f85",
+      "status": 200,
+      "bytes": 30208,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/64518842-6b60-4ee3-a6eb-4fd64e090cc7",
+      "status": 200,
+      "bytes": 1822,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c392809a-08de-495c-a28a-a88e4bcbe6b8",
+      "status": 200,
+      "bytes": 1823,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3c9c4c00-4d28-4f28-80be-371538757635",
+      "status": 200,
+      "bytes": 1822,
+      "ms": 10950
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dcffa08b-45e5-4b56-b69b-a058e6d22792",
+      "status": 200,
+      "bytes": 84100,
+      "ms": 11099
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9dd529eb-a3ee-4bb1-b521-b7cb4670071c",
+      "status": 200,
+      "bytes": 45790,
+      "ms": 11099
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8f5b6007-7693-44b4-be05-05d318405181",
+      "status": 200,
+      "bytes": 92990,
+      "ms": 11101
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/78cbde2e-6416-41ab-ab78-d8434bef4434",
+      "status": 200,
+      "bytes": 311235,
+      "ms": 11102
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/97864d77-f854-4784-a7b0-ba5c413bad02",
+      "status": 200,
+      "bytes": 46642,
+      "ms": 11102
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c6e9537e-ee49-43c8-9b10-dd7cb3cf9d30",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 11102
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b652ed45-b0ef-44c1-b72c-38cfa93e8408",
+      "status": 200,
+      "bytes": 11180,
+      "ms": 11103
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/08dc751b-d636-4919-aa5e-2b7a5390439a",
+      "status": 200,
+      "bytes": 1820,
+      "ms": 11103
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/26fff9a4-cd3c-4ed3-8947-30f9b25f6906",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 11103
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d48d0fed-984b-47cf-b636-6801a407691d",
+      "status": 200,
+      "bytes": 1824,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9ed27480-ee42-4eb1-8c68-84a8ea52c714",
+      "status": 200,
+      "bytes": 30242,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ce8bd955-0685-469c-9c58-58d88dcbe955",
+      "status": 200,
+      "bytes": 34097,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/da190cc6-d6a0-4a00-aebb-1eec51862c8b",
+      "status": 200,
+      "bytes": 54472,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/79c3fc2a-0ade-4aa7-9cb6-75411e6914b9",
+      "status": 200,
+      "bytes": 34097,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8503f6bf-2694-4e01-901d-299d5a21bef8",
+      "status": 200,
+      "bytes": 310,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d6d0f82a-5b06-4153-a8b6-0f2727b28768",
+      "status": 200,
+      "bytes": 311,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/772bf6b4-7cf9-429e-94c9-fa510fbaf2b2",
+      "status": 200,
+      "bytes": 311,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7583d777-0224-4fba-aa3a-d14b2f3a3dfa",
+      "status": 200,
+      "bytes": 311,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9a6aaa87-c511-4e7b-95a0-ea93d1feb313",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0ce5f104-8d50-4a64-871e-d05eb32992db",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 11107
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3f43a3d0-3fa8-438c-ab02-5eebed93668c",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 11107
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-053_lod1.glb",
+      "status": 200,
+      "bytes": 2090828,
+      "ms": 11200
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/743cfd6a-45ba-4e0d-a8e4-3d2fe151e91d",
+      "status": 200,
+      "bytes": 191628,
+      "ms": 11231
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/afdc18bb-8d0a-4650-af8b-5e0ba906a5c0",
+      "status": 200,
+      "bytes": 94616,
+      "ms": 11232
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f025f994-405c-478c-95aa-e6d1c894bb80",
+      "status": 200,
+      "bytes": 97060,
+      "ms": 11232
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/01d99c04-f5b9-433e-81f8-58644cd0e9de",
+      "status": 200,
+      "bytes": 94616,
+      "ms": 11232
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d6d05663-671e-487c-b1f1-3178cd5effdd",
+      "status": 200,
+      "bytes": 692,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5abf81b1-58c6-4970-a010-eb996c697f4d",
+      "status": 200,
+      "bytes": 696,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f0d40b37-c826-47b8-a811-6119cb8a75f3",
+      "status": 200,
+      "bytes": 692,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b9e302ac-5bd3-4bf9-9bb7-333934c3c3e1",
+      "status": 200,
+      "bytes": 696,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2093f2ef-ef81-4725-84ee-602b99826d78",
+      "status": 200,
+      "bytes": 58932,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/eb2b6488-28a4-4850-ba74-3721c7eb8060",
+      "status": 200,
+      "bytes": 57196,
+      "ms": 11233
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/34844eeb-d573-495a-bf9a-02406c78d682",
+      "status": 200,
+      "bytes": 74192,
+      "ms": 11234
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/fc5c3e89-7ecd-4437-9793-200b801425ba",
+      "status": 200,
+      "bytes": 57196,
+      "ms": 11234
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b4bc1fcc-4179-40ca-9e87-b6570d083859",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 11234
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9a38d1f7-ca5e-457f-8e0e-4f03f207eae0",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 11234
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2098e5c5-a70d-49f1-8120-cccd122499e6",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 11234
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-041_lod1.glb",
+      "status": 200,
+      "bytes": 3912124,
+      "ms": 11321
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/buildings/v17/BSC-048_lod1.glb",
+      "status": 200,
+      "bytes": 1035896,
+      "ms": 11405
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/99a1b37a-e441-4450-8134-7909bf2ae62c",
+      "status": 200,
+      "bytes": 1093596,
+      "ms": 11409
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0086bcce-b603-483f-bde2-5613f71d2507",
+      "status": 200,
+      "bytes": 334712,
+      "ms": 11409
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/09b88d36-0a47-4dc7-8a3d-980d35a99e9c",
+      "status": 200,
+      "bytes": 620280,
+      "ms": 11409
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dec2bcf1-a3ca-4a62-bffb-9b4a59c5573a",
+      "status": 200,
+      "bytes": 334712,
+      "ms": 11412
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6119c9ef-3226-492a-8f32-37efb3e07e71",
+      "status": 200,
+      "bytes": 42224,
+      "ms": 11412
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/84bae93c-a395-41fb-89aa-7285912dfcd3",
+      "status": 200,
+      "bytes": 17816,
+      "ms": 11412
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6f3809ce-9d23-49b9-a384-f2eb4e63a4d7",
+      "status": 200,
+      "bytes": 10368,
+      "ms": 11412
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/591d193e-ba67-4996-8e10-0b614d012331",
+      "status": 200,
+      "bytes": 17816,
+      "ms": 11414
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/fe36877e-0b9e-43d5-b0a2-1fecfad1d7f3",
+      "status": 200,
+      "bytes": 58932,
+      "ms": 11414
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2a143b81-0242-4f4d-a810-bbc3f17ede15",
+      "status": 200,
+      "bytes": 57196,
+      "ms": 11414
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3d552a8a-d795-4395-a7d6-f916cce431fe",
+      "status": 200,
+      "bytes": 74192,
+      "ms": 11415
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/33c10873-dc05-42e0-baa7-0b5b927d6f8e",
+      "status": 200,
+      "bytes": 57196,
+      "ms": 11415
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e5337b89-b975-456e-a2b8-32761e418d6e",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 11415
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ccfc12cf-164c-422b-8551-02fa7fb29f08",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 11415
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6f074738-8945-406c-b8f1-1d0ada3f8b7b",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 11415
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/03d54288-b7c2-44df-89c5-25be040ed55f",
+      "status": 200,
+      "bytes": 180724,
+      "ms": 11449
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d5b084f5-4335-49ba-8304-098e3efa8eac",
+      "status": 200,
+      "bytes": 94616,
+      "ms": 11451
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/04357a4c-fd65-4c7c-93fd-d367c18917e4",
+      "status": 200,
+      "bytes": 97060,
+      "ms": 11452
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a85a60df-84d6-41ce-9832-1f8ea2198f79",
+      "status": 200,
+      "bytes": 94616,
+      "ms": 11452
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cd0a6b19-2010-4a91-8157-a758ee57db2b",
+      "status": 200,
+      "bytes": 32976,
+      "ms": 11453
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f6fe4f10-ce7c-4323-b374-3cce28b92918",
+      "status": 200,
+      "bytes": 18128,
+      "ms": 11453
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/50827c10-4cf9-427c-a2c4-88029f52bccf",
+      "status": 200,
+      "bytes": 10492,
+      "ms": 11453
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8c1bb9a6-fc5c-46d3-a6fe-84e62d3f2f23",
+      "status": 200,
+      "bytes": 18128,
+      "ms": 11453
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/14b1c755-210f-4fb7-ac8d-947258a03259",
+      "status": 200,
+      "bytes": 184621,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/76f0973d-40bf-4cc7-831c-18ee0e67cbf9",
+      "status": 200,
+      "bytes": 105655,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ec3e98ef-7f4f-4fec-920f-71120b147a01",
+      "status": 200,
+      "bytes": 113880,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e466b2c2-9dd7-4b42-8475-8c2b65424c96",
+      "status": 200,
+      "bytes": 692,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/984abef9-203f-468d-bcea-fbec4266533a",
+      "status": 200,
+      "bytes": 696,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0c02b9fa-905d-45f5-a527-bbb29f45aaf5",
+      "status": 200,
+      "bytes": 692,
+      "ms": 11454
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9b184eef-e44e-4b47-a9a1-276b98256a60",
+      "status": 200,
+      "bytes": 696,
+      "ms": 11454
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/ground/v17/guney_ground_lod0.glb",
+      "status": 200,
+      "bytes": 5604332,
+      "ms": 11646
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/bench/painted_wooden_bench_lod1.glb",
+      "status": 200,
+      "bytes": 164304,
+      "ms": 11709
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f72aed56-c8d7-4e85-8c0e-6ae56821d76b",
+      "status": 200,
+      "bytes": 43401,
+      "ms": 11748
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e1f329d4-0970-4286-b920-2169b8079d50",
+      "status": 200,
+      "bytes": 46280,
+      "ms": 11748
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/59dc7b02-108c-4e13-a675-3bc3c3c6e0e2",
+      "status": 200,
+      "bytes": 52153,
+      "ms": 11748
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/52fc6065-eb9e-4d30-a560-78e5baa42b1b",
+      "status": 200,
+      "bytes": 558089,
+      "ms": 11788
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c6aaa2fa-40ad-46d1-a9ee-abcc9a4fa67d",
+      "status": 200,
+      "bytes": 210906,
+      "ms": 11789
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/36d70051-7141-49dc-bfa5-e7bd1a87415e",
+      "status": 200,
+      "bytes": 371418,
+      "ms": 11789
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7f31b21e-9d79-4f51-9e30-9f329d902b89",
+      "status": 200,
+      "bytes": 324840,
+      "ms": 11789
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/73b0c243-dcc2-41af-8609-9039b326097e",
+      "status": 200,
+      "bytes": 278080,
+      "ms": 11789
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cd502aff-a692-4b12-9a4b-da0f7204bb78",
+      "status": 200,
+      "bytes": 533900,
+      "ms": 11792
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b14f1a1c-24a2-4bdb-a1f6-163930522564",
+      "status": 200,
+      "bytes": 397573,
+      "ms": 11792
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/48d80006-79be-4126-9be6-340fbdc8e410",
+      "status": 200,
+      "bytes": 222183,
+      "ms": 11792
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b6fee876-2abe-4c55-bdca-5990cccd950d",
+      "status": 200,
+      "bytes": 605029,
+      "ms": 11792
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/042c9252-0ea7-4f8b-87c6-eaa9f4283c99",
+      "status": 200,
+      "bytes": 447866,
+      "ms": 11793
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e2479724-06f1-4d21-8e5e-a3e6cc12772a",
+      "status": 200,
+      "bytes": 295593,
+      "ms": 11793
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/0307dc66-6d72-4a76-86ce-418b15efb0ae",
+      "status": 200,
+      "bytes": 253694,
+      "ms": 11793
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/bench/painted_wooden_bench_lod0.glb",
+      "status": 200,
+      "bytes": 576648,
+      "ms": 11934
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/cafe/bar_chair_round_01_lod1.glb",
+      "status": 200,
+      "bytes": 959680,
+      "ms": 11975
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4efd91d5-1a77-408d-bc3f-fc5b5cda4ffc",
+      "status": 200,
+      "bytes": 153950,
+      "ms": 11982
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4c648fd3-d0fb-43bc-a017-4225a1bdf88f",
+      "status": 200,
+      "bytes": 153345,
+      "ms": 11983
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c2afc10c-6f90-4c50-8fd7-fb9b6bd27395",
+      "status": 200,
+      "bytes": 246875,
+      "ms": 11983
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9ba0eef8-0410-4fb9-93a0-6d449a07b106",
+      "status": 200,
+      "bytes": 57642,
+      "ms": 12021
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1afe9c85-50ad-4749-a652-0bf5f677365f",
+      "status": 200,
+      "bytes": 79448,
+      "ms": 12021
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c4644da2-5696-4856-b104-7fdc8ed53e46",
+      "status": 200,
+      "bytes": 35775,
+      "ms": 12021
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/cafe/gallinera_chair_lod1.glb",
+      "status": 200,
+      "bytes": 465532,
+      "ms": 12074
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+      "status": 200,
+      "bytes": 615176,
+      "ms": 12081
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5ca6ae67-18ac-4903-b1d8-53ae1aa530f6",
+      "status": 200,
+      "bytes": 45830,
+      "ms": 12108
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/aa9ece3b-c969-4f29-a558-8c687fbcb0bf",
+      "status": 200,
+      "bytes": 67700,
+      "ms": 12108
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/311246ce-f683-46c0-b3ff-a33da6603eff",
+      "status": 200,
+      "bytes": 66942,
+      "ms": 12108
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/cf6f9ebf-04ea-423c-b3c6-9f7abfdb85fb",
+      "status": 200,
+      "bytes": 53211,
+      "ms": 12109
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/60aae7f1-a916-40f7-ad17-3dfb71e5b326",
+      "status": 200,
+      "bytes": 61488,
+      "ms": 12110
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/45787263-0f97-4244-93a1-4540aa6d396f",
+      "status": 200,
+      "bytes": 10985,
+      "ms": 12111
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b13b2b30-48df-4e0f-a28f-bf9cfb2498bd",
+      "status": 200,
+      "bytes": 51074,
+      "ms": 12111
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bdd918a0-3aa7-424b-9dab-71d98a063c83",
+      "status": 200,
+      "bytes": 64592,
+      "ms": 12111
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2ae025dc-bef6-49d8-8dfe-9b7c482c08f1",
+      "status": 200,
+      "bytes": 10892,
+      "ms": 12111
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/cafe/round_wooden_table_01_lod1.glb",
+      "status": 200,
+      "bytes": 301236,
+      "ms": 12161
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/hedge/hedge_procedural_lod1.glb",
+      "status": 200,
+      "bytes": 109680,
+      "ms": 12188
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5e51ad8a-a16a-4c2d-8c90-5eaa1d0d0b05",
+      "status": 200,
+      "bytes": 38351,
+      "ms": 12197
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/35e11b9a-399d-471c-b63b-c41f0c7c936f",
+      "status": 200,
+      "bytes": 48410,
+      "ms": 12197
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/31eaa9cf-2bf7-4878-bdcd-5bd11b34f8fd",
+      "status": 200,
+      "bytes": 15889,
+      "ms": 12198
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e83a9464-9ef4-4edc-9f06-de76d5014b6b",
+      "status": 200,
+      "bytes": 73285,
+      "ms": 12241
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/shrub/shrub_02_lod1.glb",
+      "status": 200,
+      "bytes": 287416,
+      "ms": 12274
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/shrub/shrub_02_lod0.glb",
+      "status": 200,
+      "bytes": 982308,
+      "ms": 12274
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3b53f60c-3de3-45e5-9eca-94d4d402f7e0",
+      "status": 200,
+      "bytes": 127736,
+      "ms": 12300
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1cf98aba-84df-412a-90f7-af864d0af74a",
+      "status": 200,
+      "bytes": 83902,
+      "ms": 12300
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/59367c16-5884-4ce6-98d2-8a6404494eb2",
+      "status": 200,
+      "bytes": 154961,
+      "ms": 12302
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b5af81ce-7a23-4286-8bc9-3221721003f8",
+      "status": 200,
+      "bytes": 40713,
+      "ms": 12310
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e42b5959-a327-4575-b45b-9acdfb0ba102",
+      "status": 200,
+      "bytes": 27603,
+      "ms": 12311
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/990ecb8f-3ed3-472e-841c-79ea0bbc7343",
+      "status": 200,
+      "bytes": 49586,
+      "ms": 12312
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/shrub/shrub_04_lod1.glb",
+      "status": 200,
+      "bytes": 302316,
+      "ms": 12366
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/street/street_lamp_01_lod1.glb",
+      "status": 200,
+      "bytes": 949484,
+      "ms": 12392
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/95577a4a-d2cc-462c-b34d-e663cce9aaf1",
+      "status": 200,
+      "bytes": 39703,
+      "ms": 12626
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/98bf4246-83ef-43b8-8b3a-720408aa5fa7",
+      "status": 200,
+      "bytes": 36982,
+      "ms": 12626
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4c2b30b7-4033-41c6-87e5-b75ca4801b7d",
+      "status": 200,
+      "bytes": 47439,
+      "ms": 12626
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/ef750c9b-0f8f-400c-9b6f-ca19f36ff7ba",
+      "status": 200,
+      "bytes": 30686,
+      "ms": 12641
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/41d2aa76-91e7-4738-bd11-8e3434cd4a0d",
+      "status": 200,
+      "bytes": 61731,
+      "ms": 12662
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4d2045a7-d703-4fc3-88b6-f3689f9d2e39",
+      "status": 200,
+      "bytes": 21137,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f1d603a1-4cbb-429f-befa-76534143c1b5",
+      "status": 200,
+      "bytes": 30686,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d43a99c-83d1-4888-9c08-1640b3413387",
+      "status": 200,
+      "bytes": 61731,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f5598755-3b75-45f2-a316-979f2d3d50a1",
+      "status": 200,
+      "bytes": 21137,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/06889d46-cc00-464e-9002-5166922efd54",
+      "status": 200,
+      "bytes": 30686,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b1b84da6-6735-4af0-a073-55712124d9a4",
+      "status": 200,
+      "bytes": 61731,
+      "ms": 12664
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6cf0dcd0-cdd1-4dd8-93eb-5b222e8e90c8",
+      "status": 200,
+      "bytes": 21137,
+      "ms": 12664
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+      "status": 200,
+      "bytes": 2815788,
+      "ms": 12694
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+      "status": 200,
+      "bytes": 7890788,
+      "ms": 12724
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/da63215c-3235-480a-89a4-4a18d487b88e",
+      "status": 200,
+      "bytes": 69013,
+      "ms": 12757
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c5273b87-682b-4cda-aff5-7119a8967555",
+      "status": 200,
+      "bytes": 60921,
+      "ms": 12757
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e6d8e974-f3ac-41aa-89aa-517ddc327bb6",
+      "status": 200,
+      "bytes": 110317,
+      "ms": 12760
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/71e35383-8a3a-43b5-b8b1-de01503409f7",
+      "status": 200,
+      "bytes": 23737,
+      "ms": 12760
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3ad147ee-4691-4267-b231-81f72839e25a",
+      "status": 200,
+      "bytes": 52787,
+      "ms": 12761
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/eb89db5d-434c-49e9-897e-4f6bfc74ca63",
+      "status": 200,
+      "bytes": 37040,
+      "ms": 12761
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/50c799be-64b4-4307-8604-3a8d81fe6f11",
+      "status": 200,
+      "bytes": 70232,
+      "ms": 12761
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f6e8ef95-9980-436f-acf3-ebf289197feb",
+      "status": 200,
+      "bytes": 40063,
+      "ms": 12761
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/537a84b7-a933-4d10-b18a-6707044c7365",
+      "status": 200,
+      "bytes": 90661,
+      "ms": 12761
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a1d854e8-7302-4667-b53f-2e40471ecfcc",
+      "status": 200,
+      "bytes": 265574,
+      "ms": 12818
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/3e15f151-fe12-4a33-b801-de401ddce5f1",
+      "status": 200,
+      "bytes": 192575,
+      "ms": 12819
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8da813bd-334c-4df0-8360-600521f8d6b3",
+      "status": 200,
+      "bytes": 416561,
+      "ms": 12819
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d55b5c41-662a-4b3e-96a8-45b7aaf74229",
+      "status": 200,
+      "bytes": 63239,
+      "ms": 12819
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/402c303b-2779-4676-b70d-11e276111e4a",
+      "status": 200,
+      "bytes": 152373,
+      "ms": 12820
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/07f88950-a4ab-465b-9ce7-6b5fba5349f6",
+      "status": 200,
+      "bytes": 107054,
+      "ms": 12820
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f3b08344-5b5a-4e99-b89b-0ac4bca7e3a5",
+      "status": 200,
+      "bytes": 194165,
+      "ms": 12820
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/91806e2f-ed43-419a-9160-d8bcb81b570b",
+      "status": 200,
+      "bytes": 123889,
+      "ms": 12820
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e9832991-b296-4b35-9912-b43f045c0b82",
+      "status": 200,
+      "bytes": 261684,
+      "ms": 12820
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+      "status": 200,
+      "bytes": 1749532,
+      "ms": 14888
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/fe1800ca-0879-4a3a-968a-96251484135d",
+      "status": 200,
+      "bytes": 55063,
+      "ms": 14935
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/26a20944-a0f6-46db-ab4e-990fbea28505",
+      "status": 200,
+      "bytes": 33739,
+      "ms": 14936
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/065e0c8a-8e73-4c93-9069-ee9f05ad569d",
+      "status": 200,
+      "bytes": 66735,
+      "ms": 14936
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6563f251-730d-43b0-8bc2-5553e59b68d4",
+      "status": 200,
+      "bytes": 47187,
+      "ms": 14936
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9d63a136-a730-4350-98b2-43f73fdbcb55",
+      "status": 200,
+      "bytes": 46014,
+      "ms": 14937
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6f0447ce-5a8b-48c2-b76c-77f5b33ecc80",
+      "status": 200,
+      "bytes": 54861,
+      "ms": 14938
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/7abfeadb-341b-4463-9098-3b4ec9db1aab",
+      "status": 200,
+      "bytes": 82145,
+      "ms": 14938
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a44784b6-ee2d-4782-abc1-08fc9d19bae3",
+      "status": 200,
+      "bytes": 50345,
+      "ms": 14938
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c5cc5057-e853-43bc-93b5-22a457d1214e",
+      "status": 200,
+      "bytes": 111076,
+      "ms": 14938
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+      "status": 200,
+      "bytes": 1749464,
+      "ms": 15011
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c4ea6aa7-d8b7-4c7d-8194-919f4ce7517d",
+      "status": 200,
+      "bytes": 55063,
+      "ms": 15334
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/5c4814d7-b567-4d77-aeae-ccab8383448f",
+      "status": 200,
+      "bytes": 33739,
+      "ms": 15335
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/fc25ce34-73a2-438b-91bf-d3f30768a8e9",
+      "status": 200,
+      "bytes": 66735,
+      "ms": 15335
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dcc68d41-3f17-431a-b221-c21329ce4f84",
+      "status": 200,
+      "bytes": 47187,
+      "ms": 15336
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/107251a9-9de2-4c17-92f3-a31727afbc34",
+      "status": 200,
+      "bytes": 46014,
+      "ms": 15336
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e1d9d6a8-f47f-4370-ab85-bc65064a5af4",
+      "status": 200,
+      "bytes": 54861,
+      "ms": 15336
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/edd8822b-30d0-4b00-a4b4-56dcd7931528",
+      "status": 200,
+      "bytes": 82145,
+      "ms": 15336
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1288857e-1d2b-4ad7-8d7c-56368cba0583",
+      "status": 200,
+      "bytes": 50345,
+      "ms": 15336
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/84692ac7-9ed2-42b4-847a-9bc71825a9bb",
+      "status": 200,
+      "bytes": 111076,
+      "ms": 15336
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_cypress/cypress_procedural_lod1.glb",
+      "status": 200,
+      "bytes": 194660,
+      "ms": 15373
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/4699de92-050f-4eb0-8100-a666c64e2c98",
+      "status": 200,
+      "bytes": 120468,
+      "ms": 15399
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/78db775a-84dd-4074-abb4-e8f2ebd44004",
+      "status": 200,
+      "bytes": 14261,
+      "ms": 15399
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_cypress/cypress_procedural_lod0.glb",
+      "status": 200,
+      "bytes": 541624,
+      "ms": 15427
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/9e4b3632-e9e3-4f11-b7bb-61803c5af143",
+      "status": 200,
+      "bytes": 361590,
+      "ms": 15673
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/6e7032fb-c8d3-4be5-b5e4-28bf5fd206d0",
+      "status": 200,
+      "bytes": 14261,
+      "ms": 15673
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_plane/plane_a_lod1.glb",
+      "status": 200,
+      "bytes": 263664,
+      "ms": 15687
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b0c2a03e-3332-4a36-806a-538b767900fb",
+      "status": 200,
+      "bytes": 20902,
+      "ms": 15701
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/d837597e-99f3-4c02-8155-0064498f8f75",
+      "status": 200,
+      "bytes": 7885,
+      "ms": 15702
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2ac42e44-af4d-4df4-9f35-669360725f1e",
+      "status": 200,
+      "bytes": 29545,
+      "ms": 15702
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/1b0d6cf6-bc96-4365-a7c9-1bc9be381d98",
+      "status": 200,
+      "bytes": 73285,
+      "ms": 15702
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_plane/plane_b_lod1.glb",
+      "status": 200,
+      "bytes": 268736,
+      "ms": 15707
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/bbc81a9b-8aae-421c-978a-5e4d036d5ce2",
+      "status": 200,
+      "bytes": 20902,
+      "ms": 15724
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/e55ac505-54ea-4908-9151-7913b51d54b9",
+      "status": 200,
+      "bytes": 7885,
+      "ms": 15725
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/2ccfec02-258e-4c31-978c-a7462096ab08",
+      "status": 200,
+      "bytes": 29545,
+      "ms": 15725
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/be5c8ff9-ee7f-42e9-930e-b40b7c2bdc32",
+      "status": 200,
+      "bytes": 73285,
+      "ms": 15725
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_stonepine/stonepine_a_lod1.glb",
+      "status": 200,
+      "bytes": 280876,
+      "ms": 15749
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f3ee3385-96e8-4e5d-b083-821e5b1f1f8d",
+      "status": 200,
+      "bytes": 17964,
+      "ms": 16268
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/a4204173-06b0-434b-984b-568cb281e302",
+      "status": 200,
+      "bytes": 15709,
+      "ms": 16269
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dcf5b2f6-f83b-4b64-b14c-a3f9939bee9f",
+      "status": 200,
+      "bytes": 26635,
+      "ms": 16269
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/c853d11a-3f2b-4488-964b-71562cd1c30b",
+      "status": 200,
+      "bytes": 93459,
+      "ms": 16269
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_stonepine/stonepine_b_lod1.glb",
+      "status": 200,
+      "bytes": 280880,
+      "ms": 16273
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/13211ab8-c3e4-4bcf-b1b1-e81096c892a4",
+      "status": 200,
+      "bytes": 17964,
+      "ms": 16286
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/f2f5f710-d398-4822-a459-29e50a3f9c39",
+      "status": 200,
+      "bytes": 15709,
+      "ms": 16286
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/dbb3fea0-e810-4845-8db8-927c2d85c8dc",
+      "status": 200,
+      "bytes": 26635,
+      "ms": 16286
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/8d2ec976-7da6-429c-9db4-33228f87b955",
+      "status": 200,
+      "bytes": 93459,
+      "ms": 16286
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/production/library/tree_stonepine/stonepine_c_lod1.glb",
+      "status": 200,
+      "bytes": 293252,
+      "ms": 16299
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/02ce0deb-afe5-45e1-ad8d-03d7597886c4",
+      "status": 200,
+      "bytes": 17964,
+      "ms": 16314
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/b02751e4-4605-49c2-b319-10eb7a0b2809",
+      "status": 200,
+      "bytes": 15709,
+      "ms": 16315
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/92505fad-8212-4471-b835-d38a878b0c6e",
+      "status": 200,
+      "bytes": 26635,
+      "ms": 16315
+    },
+    {
+      "url": "blob:http://127.0.0.1:5173/aca0ee00-d503-4c9e-94e0-c85234781750",
+      "status": 200,
+      "bytes": 93459,
+      "ms": 16315
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/campus.json",
+      "status": 200,
+      "bytes": 444999,
+      "ms": 16614
+    },
+    {
+      "url": "http://127.0.0.1:5173/reconstruction-zones.json",
+      "status": 200,
+      "bytes": 588934,
+      "ms": 16783
+    },
+    {
+      "url": "http://127.0.0.1:5173/campus/campus.json",
+      "status": 200,
+      "bytes": 444999,
+      "ms": 31616
+    },
+    {
+      "url": "http://127.0.0.1:5173/reconstruction-zones.json",
+      "status": 200,
+      "bytes": 588934,
+      "ms": 31646
+    }
+  ]
+}
