@@ -94,9 +94,17 @@ class GLB:
             if p.get("uv1") is not None:
                 u16 = np.round(np.clip(p["uv1"], 0, 1) * 65535).astype(np.uint16)
                 at["TEXCOORD_1"] = self._acc(u16, "VEC2", 34962, normalized=True); self.quantized = True
+            if p.get("uv2") is not None:                                            # lightmap layout (Step 17A)
+                u16 = np.round(np.clip(p["uv2"], 0, 1) * 65535).astype(np.uint16)
+                at["TEXCOORD_2"] = self._acc(u16, "VEC2", 34962, normalized=True); self.quantized = True
             if p.get("color") is not None:
                 c8 = (np.clip(p["color"], 0, 1) * 255 + 0.5).astype(np.uint8)        # 4 bytes / vertex, normalized
                 at["COLOR_0"] = self._acc(c8, "VEC4", 34962, normalized=True)
+            if p.get("wind") is not None:                                          # custom attribute (Step 17A trees)
+                w8 = (np.clip(p["wind"], 0, 1) * 255 + 0.5).astype(np.uint8)
+                at["_WIND"] = self._acc(np.ascontiguousarray(np.c_[w8, np.zeros((len(w8), 4 - w8.shape[1]), np.uint8)]), "VEC4", 34962, normalized=True)
+            if p.get("branch") is not None:                                        # bounverse.wind.v1 branch pivot + stiffness
+                at["_BRANCH"] = self._acc(np.ascontiguousarray(p["branch"], np.float32), "VEC4", 34962)
             idx = p["idx"].ravel()
             idx = idx.astype(np.uint16) if idx.max() < 65535 else idx.astype(np.uint32)
             P.append({"attributes": at, "indices": self._acc(idx, "SCALAR", 34963),
@@ -129,7 +137,8 @@ class GLB:
         if scene_extras:
             self.j["scenes"][0]["extras"] = scene_extras
         if getattr(self, "quantized", False):
-            self.j["extensionsUsed"] = ["KHR_mesh_quantization"]; self.j["extensionsRequired"] = ["KHR_mesh_quantization"]
+            self.j["extensionsUsed"] = sorted(set(self.j.get("extensionsUsed", [])) | {"KHR_mesh_quantization"})
+            self.j["extensionsRequired"] = sorted(set(self.j.get("extensionsRequired", [])) | {"KHR_mesh_quantization"})
         for k in ("images", "textures", "materials", "accessors", "bufferViews", "meshes"):
             if not self.j[k]:
                 del self.j[k]

@@ -10,6 +10,8 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { KTX2Loader } from "three/addons/loaders/KTX2Loader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 const W = 1280, H = 720;
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H); document.body.appendChild(renderer.domElement);
@@ -18,12 +20,91 @@ const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(60, W / H, 0.05, 2000);
 scene.add(camera);
 let spark = null, splats = [], meshRoot = new THREE.Group(); scene.add(meshRoot);
-const loader = new GLTFLoader();
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder); loader.setKTX2Loader(new KTX2Loader().setTranscoderPath("/node_modules/three/examples/jsm/libs/basis/").detectSupport(renderer));
 const loadGltf = (u) => new Promise((res, rej) => loader.load(u, (g) => res(g.scene), undefined, rej));
 
 // Lighting presets for QA. "bounverse" mirrors frontend/src/environment-lighting.ts (AgX, daylight.hdr PMREM env 0.95,
 // rotation .35, hemisphere .12, sun 3 from the panorama's brightest upper-hemisphere region, PCF shadows).
 // "neutral" = neutral tone mapping + RoomEnvironment, no sun (material appearance without directional light).
+// Reference integration of the Step 17A bake (for Codex): on lightmapped materials the lightmap replaces the
+// environment's DIFFUSE irradiance (the environment stays for specular reflections), and the normal map modulates
+// the baked irradiance with a sky-dome ratio so masonry relief still reads in shade.
+
+// Step 19A reference implementation of bounverse.lawn.v1 (multilayer photographic lawn on the terrain, world-xz mapped)
+async function lawnArray(L, kind, srgb) {                 // the five layers of one map kind as one sampler2DArray
+  const names = ["base", "lush", "dry", "thin", "soil"]; let w = 0, h = 0, data = null;
+  for (let i = 0; i < names.length; i++) {
+    const img = await new Promise((r, j) => { const im = new Image(); im.onload = () => r(im); im.onerror = j; im.src = L.root + `layers/${names[i]}_${kind}.jpg`; });
+    if (!data) { w = img.width; h = img.height; data = new Uint8Array(w * h * 4 * names.length); }
+    const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d"); g.drawImage(img, 0, 0, w, h);
+    data.set(g.getImageData(0, 0, w, h).data, i * w * h * 4);
+  }
+  const t = new THREE.DataArrayTexture(data, w, h, names.length); t.format = THREE.RGBAFormat; t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 16;
+  t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.needsUpdate = true; return t;
+}
+async function lawnPatch(root, L) {
+  const tl = new THREE.TextureLoader(), U = {};
+  U.lalb = { value: await lawnArray(L, "albedo", true) }; U.lnrm = { value: await lawnArray(L, "normal", false) }; U.lorhT = { value: await lawnArray(L, "orh", false) };
+  for (const c of ["control_a", "control_b"]) { const t = await tl.loadAsync(L.root + c + ".png"); t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.minFilter = THREE.LinearFilter; t.generateMipmaps = false; U[c] = { value: t }; }
+  U.lzone = { value: new THREE.Vector4(L.x0, L.z0, L.x1 - L.x0, L.z1 - L.z0) }; U.ltile = { value: L.tiles };
+  const decl = `precision highp sampler2DArray; uniform sampler2DArray lalb,lnrm,lorhT; uniform sampler2D control_a,control_b; uniform vec4 lzone; uniform float ltile[5]; varying vec3 lW;
+  vec2 lh2(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
+  vec4 lnt(sampler2DArray t, vec2 uv, float l){ vec2 c=floor(uv), f=fract(uv); f=f*f*(3.-2.*f); vec2 dx=dFdx(uv), dy=dFdy(uv);   // stochastic no-tile (per-cell random offset)
+    vec4 a=vec4(0.); for(int j=0;j<2;j++)for(int i=0;i<2;i++){ vec2 cc=c+vec2(i,j), h=lh2(cc); float w=(i==0?1.-f.x:f.x)*(j==0?1.-f.y:f.y); a+=w*textureGrad(t,vec3(uv+h*7.3,l),dx,dy);} return a; }
+  vec4 lsamp(sampler2DArray t, int k){ float tile=ltile[k]; float l=float(k); return mix(lnt(t, lW.xz/tile, l), lnt(t, lW.zx*vec2(-1.,1.)/(tile*3.7)+.31, l), .28); }
+  `;
+  root.traverse((n) => { if (!n.isMesh) return; const m = n.material.clone(); n.material = m;
+    m.onBeforeCompile = (sh) => { Object.assign(sh.uniforms, U);
+      sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 lW;").replace("#include <worldpos_vertex>", "#include <worldpos_vertex>\nlW=(modelMatrix*vec4(transformed,1.)).xyz;");
+      sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\n" + decl)
+        .replace("#include <map_fragment>", `#include <map_fragment>
+          vec2 lc=(lW.xz-lzone.xy)/lzone.zw; vec4 ca=texture2D(control_a,lc), cb=texture2D(control_b,lc); float lcov=(lc.x>0.&&lc.y>0.&&lc.x<1.&&lc.y<1.)?cb.r:0.;
+          float lw[5]; lw[0]=max(0.,1.-ca.r-ca.g-ca.b-ca.a); lw[1]=ca.g; lw[2]=ca.r; lw[3]=ca.b; lw[4]=ca.a;   // base, lush, dry, thin, soil
+          vec4 lo[5]; float lh[5]; float hm=-9.;
+          for(int k=0;k<5;k++){ lo[k]=lsamp(lorhT,k); lh[k]=lw[k]>0.001?lo[k].b+lw[k]*1.6:-9.; hm=max(hm,lh[k]); }
+          hm-=.35; float sw=1e-4; float lb[5]; for(int k=0;k<5;k++){ lb[k]=max(lh[k]-hm,0.); sw+=lb[k]; }
+          vec3 lc3=vec3(0.); vec4 lorh=vec4(0.); vec3 lnm=vec3(0.);
+          for(int k=0;k<5;k++){ float b=lb[k]/sw; if(b>0.){ lc3+=b*lsamp(lalb,k).rgb; lnm+=b*lsamp(lnrm,k).xyz; lorh+=b*lo[k]; } }
+          lnm=lnm*2.-1.;
+          lc3*=(1.+(cb.g-.5)); lc3=mix(lc3, lc3*vec3(1.06,1.0,.86), clamp((cb.b-.5)*4.,0.,1.)); lc3=mix(lc3, lc3*vec3(.94,1.0,1.08), clamp((.5-cb.b)*4.,0.,1.));
+          diffuseColor.rgb=mix(diffuseColor.rgb, lc3, lcov);`)
+        .replace("#include <roughnessmap_fragment>", "#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor, lorh.g, lcov);")
+        .replace("#include <normal_fragment_maps>", "#include <normal_fragment_maps>\n{ vec3 nw=normalize(inverseTransformDirection(normal, viewMatrix)); vec3 t=normalize(cross(vec3(0.,0.,1.),nw)); vec3 b=cross(nw,t); vec3 pn=normalize(t*lnm.x*2.4 - b*lnm.y*2.4 + nw*max(lnm.z,.2)); normal=normalize(mix(normal, normalize((viewMatrix*vec4(pn,0.)).xyz), lcov)); }")
+        .replace("#include <aomap_fragment>", "#include <aomap_fragment>\nreflectedLight.indirectDiffuse*=mix(1.,mix(1.,lorh.r,.8),lcov);")
+        .replace("#include <dithering_fragment>", L.debug ? "#include <dithering_fragment>\ngl_FragColor=vec4(L_DBG,1.);".replace("L_DBG", L.debug) : "#include <dithering_fragment>");
+    };
+    m.needsUpdate = true; });
+}
+
+function bakedLightPatch(m, k, zero) {
+  m.onBeforeCompile = (sh) => {
+    sh.fragmentShader = sh.fragmentShader.replace("#include <lights_fragment_maps>", `
+#if defined( RE_IndirectDiffuse )
+  #ifdef USE_LIGHTMAP
+    vec4 lightMapTexel = texture2D( lightMap, vLightMapUv );
+    vec3 lightMapIrradiance = lightMapTexel.rgb * lightMapIntensity;
+    ${zero ? "irradiance = vec3( 0.0 );" : ""}
+    float skyN = 1.0 + ${k.toFixed(3)} * inverseTransformDirection( normal, viewMatrix ).y;
+    float skyG = 1.0 + ${k.toFixed(3)} * inverseTransformDirection( nonPerturbedNormal, viewMatrix ).y;
+    irradiance += lightMapIrradiance * clamp( skyN / max( skyG, 0.05 ), 0.5, 1.6 );
+  #elif defined( USE_ENVMAP ) && defined( STANDARD ) && defined( ENVMAP_TYPE_CUBE_UV )
+    iblIrradiance += getIBLIrradiance( geometryNormal );
+  #endif
+#endif
+#if defined( USE_ENVMAP ) && defined( RE_IndirectSpecular )
+  #ifdef USE_ANISOTROPY
+    radiance += getIBLAnisotropyRadiance( geometryViewDir, geometryNormal, material.roughness, material.anisotropyB, material.anisotropy );
+  #else
+    radiance += getIBLRadiance( geometryViewDir, geometryNormal, material.roughness );
+  #endif
+  #ifdef USE_CLEARCOAT
+    clearcoatRadiance += getIBLRadiance( geometryViewDir, geometryClearcoatNormal, material.clearcoatRoughness );
+  #endif
+#endif`);
+  };
+  m.customProgramCacheKey = () => "baked17_" + k;
+}
 function daylightDir(tex, rotation = .35) {
   const d = tex.image.data, w = tex.image.width, h = tex.image.height, ch = d.length / (w * h);
   const rd = (i) => d instanceof Uint16Array ? THREE.DataUtils.fromHalfFloat(d[i]) : d[i];
@@ -50,6 +131,27 @@ async function lighting(cfg) {
     sun.shadow.normalBias = .012; sun.shadow.bias = -.00004; sun.shadow.radius = 2.5;
     scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunDir = daylightDir(tex);
     scene.userData.lit = true;
+  } else if (cfg.lighting === "production") {        // Codex production-daylight-v1 (environment-lighting.ts), reproduced for QA
+    renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1;
+    renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+    const tex = await new HDRLoader().loadAsync("/environment/sky/daylight.hdr"); tex.mapping = THREE.EquirectangularReflectionMapping;
+    const dir = daylightDir(tex), img = tex.image, data = img.data, ch = data.length / (img.width * img.height), copy = data.slice();
+    const rd = (i) => data instanceof Uint16Array ? THREE.DataUtils.fromHalfFloat(data[i]) : data[i];
+    let peak = 0; for (let y = 0; y < img.height * .48; y += 2) for (let x = 0; x < img.width; x += 2) { const i = (y * img.width + x) * ch; peak = Math.max(peak, .2126 * rd(i) + .7152 * rd(i + 1) + .0722 * rd(i + 2)); }
+    const cap = Math.max(1, peak * .08), v = new THREE.Vector3();
+    for (let y = 0; y < img.height * .48; y++) for (let x = 0; x < img.width; x++) { const lat = Math.PI * (.5 - (y + .5) / img.height), lon = 2 * Math.PI * ((x + .5) / img.width - .5);
+      v.set(Math.cos(lat) * Math.cos(lon), Math.sin(lat), Math.cos(lat) * Math.sin(lon)).applyAxisAngle(THREE.Object3D.DEFAULT_UP, .35); if (v.dot(dir) < Math.cos(Math.PI / 15)) continue;
+      const i = (y * img.width + x) * ch, r = rd(i), g = rd(i + 1), b = rd(i + 2), l = .2126 * r + .7152 * g + .0722 * b;
+      if (l > cap) { const f = cap / l, w = data instanceof Uint16Array ? THREE.DataUtils.toHalfFloat : (q) => q; copy[i] = w(r * f); copy[i + 1] = w(g * f); copy[i + 2] = w(b * f); } }
+    const dt = new THREE.DataTexture(copy, img.width, img.height, tex.format, tex.type); dt.mapping = tex.mapping; dt.colorSpace = tex.colorSpace; dt.flipY = tex.flipY; dt.minFilter = tex.minFilter; dt.magFilter = tex.magFilter; dt.needsUpdate = true;
+    scene.environment = new THREE.PMREMGenerator(renderer).fromEquirectangular(dt).texture; scene.environmentIntensity = 1.15; scene.background = tex;
+    scene.backgroundRotation.y = .35; scene.environmentRotation.y = .35;
+    const hemi = new THREE.HemisphereLight(0xe6ebed, 0xa49b84, cfg.hemisphere ?? .8); scene.add(hemi); scene.userData.hemi = hemi;
+    const sun = new THREE.DirectionalLight(0xfff3df, 2.8); sun.castShadow = true;
+    sun.shadow.mapSize.setScalar(4096); Object.assign(sun.shadow.camera, { left: -64, right: 64, top: 64, bottom: -64, near: .5, far: 360 });
+    sun.shadow.normalBias = .012; sun.shadow.bias = -.00004; sun.shadow.radius = 2.5;
+    scene.add(sun, sun.target); scene.userData.sun = sun; scene.userData.sunDir = dir;
+    scene.userData.lit = true;
   } else if (cfg.lighting === "neutral") {
     renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1;
     scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
@@ -66,7 +168,7 @@ window.setup = async (cfg) => {
       const sun = new THREE.DirectionalLight(0xfff4e0, 2.4); sun.position.set(-200, 300, 250); scene.add(sun);
     }
     const data = await (await fetch("/campus/campus.json", { cache: "no-store" })).json();
-    if (data.terrain.modelUrl) meshRoot.add(await loadGltf("/campus/" + data.terrain.modelUrl));
+    if (data.terrain.modelUrl) { const terr = await loadGltf("/campus/" + data.terrain.modelUrl); if (cfg.lawn) await lawnPatch(terr, cfg.lawn); meshRoot.add(terr); }
     const skip = new Set(cfg.skipAssets || []);
     const near = (a) => !cfg.meshRadius || Math.hypot(a.position[0] - cfg.meshCentre[0], a.position[2] - cfg.meshCentre[2]) < cfg.meshRadius;
     await Promise.all(data.assets.filter((a) => !skip.has(a.id) && near(a)).map(async (a) => {
@@ -82,6 +184,27 @@ window.setup = async (cfg) => {
     if (e.position) o.position.fromArray(e.position);
     if (e.unlit) o.traverse((n) => { if (n.isMesh) { const m = n.material; n.material = new THREE.MeshBasicMaterial({ map: m.map, color: m.map ? 0xffffff : m.color, side: THREE.DoubleSide }); } });
     if (e.offset) o.traverse((n) => { if (n.isMesh) { n.material.polygonOffset = true; n.material.polygonOffsetFactor = -e.offset; n.material.polygonOffsetUnits = -e.offset * 4; } });
+    if (e.lightmap) {                                  // Step 17A baked indirect light on TEXCOORD_2 (sun stays real-time)
+      const isHdr = e.lightmap.url.endsWith(".hdr");
+      const lm = await (isHdr ? new HDRLoader() : new THREE.TextureLoader()).loadAsync(e.lightmap.url);
+      lm.flipY = false; lm.colorSpace = isHdr ? THREE.LinearSRGBColorSpace : THREE.SRGBColorSpace; lm.channel = 2; lm.anisotropy = 8;
+      let ao = null;
+      if (e.lightmap.aoUrl) { ao = await new THREE.TextureLoader().loadAsync(e.lightmap.aoUrl); ao.flipY = false; ao.channel = 2; ao.colorSpace = THREE.NoColorSpace; }
+      o.traverse((n) => { if (n.isMesh && n.geometry.attributes.uv2 && !/glass|_rt$/.test(n.material.name)) {
+        const m = n.material.clone(); m.lightMap = lm; m.lightMapIntensity = e.lightmap.intensity;
+        if (e.lightmap.env !== undefined) m.envMapIntensity = e.lightmap.env;
+        if (ao) { m.aoMap = ao; m.aoMapIntensity = e.lightmap.aoIntensity ?? 1; } else if (e.lightmap.ao !== undefined) m.aoMapIntensity = e.lightmap.ao;
+        if (e.lightmap.includesAO) m.aoMapIntensity = 0;
+        if (e.lightmap.patch) bakedLightPatch(m, e.lightmap.skyRatio ?? .6, !!e.lightmap.zeroIrradiance);
+        m.needsUpdate = true; n.material = m; } });
+    }
+    if (e.instances) {                                 // GPU instancing test: [x, y, z, yawRad, scale] per instance
+      o.updateMatrixWorld(true); const grp = new THREE.Group(), T = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
+      o.traverse((n) => { if (!n.isMesh) return; const im = new THREE.InstancedMesh(n.geometry, n.material, e.instances.length);
+        e.instances.forEach((t, i) => { T.compose(new THREE.Vector3(t[0], t[1], t[2]), Q.setFromAxisAngle(Y, t[3] || 0), new THREE.Vector3().setScalar(t[4] || 1)); im.setMatrixAt(i, T.clone().multiply(n.matrixWorld)); });
+        im.instanceMatrix.needsUpdate = true; im.computeBoundingSphere(); grp.add(im); });
+      meshRoot.add(grp); continue;
+    }
     meshRoot.add(o);
   }
   if (scene.userData.sun) meshRoot.traverse((n) => { if (n.isMesh) { n.castShadow = true; n.receiveShadow = true; } });
