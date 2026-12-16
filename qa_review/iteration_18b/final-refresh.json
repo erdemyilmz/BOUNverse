@@ -1,0 +1,45 @@
+[
+  {
+    "exit": 0,
+    "reason": "Final static street/furniture category guard",
+    "task": "capture",
+    "seconds": 128.0746412
+  },
+  {
+    "exit": 0,
+    "reason": "Final static street/furniture category guard",
+    "task": "walking-interactive",
+    "seconds": 242.3277577
+  },
+  {
+    "task": "walking-recorded",
+    "exit": 0,
+    "seconds": 270.95,
+    "method": "CDP JPEG screencast, immediate ACK, offline timestamp-preserving encoding",
+    "source": "walking-recorded-offline.log"
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 231.9916417,
+    "task": "performance",
+    "exit": 0
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 66.1329081,
+    "task": "wind-shadow",
+    "exit": 0
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 72.0631881,
+    "task": "geometry-proof",
+    "exit": 0
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 60.0576205,
+    "task": "browser",
+    "exit": 0
+  }
+]

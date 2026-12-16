@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('frontend/src/production-library.ts');s=p.read_text();s=s.replace("restoreWindAttributes(geometry,o.userData.windPivots);", "let ancestor:T.Object3D|null=o;while(ancestor&&!ancestor.userData.windPivots)ancestor=ancestor.parent;restoreWindAttributes(geometry,ancestor?.userData.windPivots);");p.write_text(s)
+p=Path('frontend/src/production-ground-v18.ts');s=p.read_text();start=s.index(' for(const mesh of meshes)');end=s.index(' deviations.sort',start)
+s=s[:start]+''' const perMesh:Record<string,{samples:number;max:number;over2cm:number}>={};
+ for(const mesh of meshes){if(mesh.name.endsWith('_detail'))continue;const position=mesh.geometry.attributes.position,index=mesh.geometry.index,a=new T.Vector3(),b=new T.Vector3(),c=new T.Vector3(),ab=new T.Vector3(),ac=new T.Vector3(),centre=new T.Vector3();const stats={samples:0,max:0,over2cm:0};perMesh[mesh.name]=stats;
+  for(let i=0;i<(index?.count??position.count);i+=3){const ids=[0,1,2].map(k=>index?index.getX(i+k):i+k);a.fromBufferAttribute(position,ids[0]).applyMatrix4(mesh.matrixWorld);b.fromBufferAttribute(position,ids[1]).applyMatrix4(mesh.matrixWorld);c.fromBufferAttribute(position,ids[2]).applyMatrix4(mesh.matrixWorld);const normal=ab.subVectors(b,a).cross(ac.subVectors(c,a));if(normal.y/Math.max(.000001,normal.length())<=.35)continue;
+   centre.copy(a).add(b).add(c).multiplyScalar(1/3);const y=support(centre.x,centre.z);if(y===undefined)missing++;else{const d=Math.abs(centre.y-y-.015);deviations.push(d);stats.samples++;stats.max=Math.max(stats.max,d);if(d>.02)stats.over2cm++;if(d>.02&&outliers.length<40)outliers.push([centre.x,centre.y,centre.z,d]);}if(++probes%600===0)await new Promise<void>(r=>setTimeout(r,0));
+  }
+ }
+''' +s[end:];s=s.replace('outliers,geometryChanged','outliers,perMesh,geometryChanged').replace('upward paving faces checked against support +0.015 m','upward paving triangle interiors checked against support +0.015 m (float32 boundary vertices may belong to the neighbouring floor)');s=s.replace(",cache=new Map<string,number|undefined>()",'');p.write_text(s)

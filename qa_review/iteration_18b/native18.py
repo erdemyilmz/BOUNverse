@@ -1,0 +1,36 @@
+from pathlib import Path
+p=Path('frontend/src/living-meadow.ts');s=p.read_text();s="import {ProductionStore,disposeProductionObject,type ProductionAsset} from './production-assets';\nimport {restoreWindAttributes,transformNativeBranch} from './production-compression';\n"+s
+s=s.replace("private buildMs=0;", "private buildMs=0;private nativeState='unpublished';private nativeError='';private nativeCount=0;private nativeRoots:T.Object3D[]=[];private accents:Chunk[]=[];")
+s=s.replace("private material(near:boolean){", "private material(near:boolean,source?:T.MeshStandardMaterial,asset?:ProductionAsset,geometry?:T.BufferGeometry){")
+s=s.replace("const m=new T.MeshStandardMaterial({name:near?", "const m=source??new T.MeshStandardMaterial({name:near?")
+s=s.replace("grass:true});\n  const before", "grass:true,authored:geometry?.hasAttribute('_wind'),branchRig:geometry?.hasAttribute('_branch'),profile:asset?.wind?{...asset.wind,flutterAmplitudeM:.035}:undefined});\n  const before",1)
+s=s.replace("s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',", "if(!source)s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',",1)
+# New API loads only when meadow built and no head-of-line startup block.
+insert='''
+ async attachNative(store:ProductionStore,assets:ProductionAsset[]){
+  if(this.nativeState!=='unpublished'||!assets.some(a=>a.id==='veg_lawn_short'))return;
+  this.nativeState='waiting';while(this.active&&!this.ready)await new Promise(r=>setTimeout(r,100));if(!this.active)return;this.nativeState='loading';
+  try{
+   const short=assets.find(a=>a.id==='veg_lawn_short')!,root=await store.load(short.lods.lod0);if(!this.active){disposeProductionObject(root);return;}root.updateMatrixWorld(true);this.nativeRoots.push(root);
+   const source:T.Mesh[]=[];root.traverse(o=>{if(o instanceof T.Mesh)source.push(o);});
+   const old=this.chunks.filter(c=>c.near),next:Chunk[]=[];
+   for(const part of source){const g=part.geometry.clone();g.applyMatrix4(part.matrixWorld);transformNativeBranch(g,part.matrixWorld);restoreWindAttributes(g,part.userData.windPivots);const normalize=new T.Matrix4().makeScale(1/short.height_m!,1/short.height_m!,1/short.height_m!);g.applyMatrix4(normalize);transformNativeBranch(g,normalize);this.geometries.push(g);const material=this.material(true,part.material as T.MeshStandardMaterial,short,g);
+    for(const c of old){const mesh=new T.InstancedMesh(g,material,c.mesh.count),matrix=new T.Matrix4(),position=new T.Vector3(),rotation=new T.Quaternion(),scale=new T.Vector3();for(let i=0;i<c.mesh.count;i++){c.mesh.getMatrixAt(i,matrix);matrix.decompose(position,rotation,scale);const h=.075+(scale.y-.1)*.35;scale.set(h,h,h);mesh.setMatrixAt(i,matrix.compose(position,rotation,scale));}mesh.name='living-native-lawn-short';mesh.receiveShadow=true;mesh.computeBoundingSphere();this.group.add(mesh);next.push({...c,mesh});}
+   }
+   for(const c of old){c.mesh.removeFromParent();c.mesh.dispose();}this.chunks=this.chunks.filter(c=>!c.near).concat(next);this.nativeCount=next.reduce((n,c)=>n+c.mesh.count,0);
+   for(const o of [...this.group.children])if(o.name==='living-clover'||o.name==='living-sparse-weeds'||o.name==='living-ground-needle-litter')o.visible=false;
+   const populations=new Map<string,T.Matrix4[]>();const add=(id:string,x:number,z:number,scale=1)=>{if(!this.lawn(x,z))return;const y=this.ground(x,z);if(y===undefined)return;const a=populations.get(id)??[];a.push(new T.Matrix4().compose(new T.Vector3(x,y+.006,z),new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),meadowRandom(Math.round(x*17),Math.round(z*23))*6.283),new T.Vector3(scale,scale,scale)));populations.set(id,a);};
+   for(let z=0;z<180;z+=1.8)for(let x=20;x<260;x+=1.8){const r=meadowRandom(Math.round(x*10),Math.round(z*10)),px=x+r*1.6,pz=z+meadowRandom(Math.round(z*21),Math.round(x*7))*1.6;if(!this.lawn(px,pz))continue;const edge=!this.lawn(px+1,pz)||!this.lawn(px-1,pz)||!this.lawn(px,pz+1)||!this.lawn(px,pz-1);if(edge&&r>.65)add(r>.86?'veg_grass_dry':'veg_grass_long',px,pz,.65+r*.3);else if(r>.96)add(r>.986?'veg_weed_lanceolate':'veg_weed_dandelion',px,pz);else if(r<.12&&meadowPatch(px,pz)>.65)add('veg_clover',px,pz);}
+   for(const tree of this.data.vegetation.filter(t=>t.type!=='shrub')){const [x,,z]=tree.position;for(let i=0;i<5;i++){const angle=i*2.4+meadowRandom(i,Math.round(x)),r=.7+Math.sqrt(meadowRandom(i,Math.round(z)))*1.9,px=x+Math.cos(angle)*r,pz=z+Math.sin(angle)*r;add(i===0?'veg_ground_cover':/pine|conifer|cypress/.test(tree.type)?'veg_litter_needles':i%2?'veg_litter_plane':'veg_litter_mixed',px,pz,.75);}}
+   for(const [id,matrices]of populations){const asset=assets.find(a=>a.id===id);if(!asset||!matrices.length)continue;const model=await store.load(asset.lods.lod0);if(!this.active){disposeProductionObject(model);return;}model.updateMatrixWorld(true);this.nativeRoots.push(model);model.traverse(o=>{if(!(o instanceof T.Mesh))return;const geometry=o.geometry.clone();geometry.applyMatrix4(o.matrixWorld);transformNativeBranch(geometry,o.matrixWorld);restoreWindAttributes(geometry,o.userData.windPivots);this.geometries.push(geometry);const m=o.material as T.MeshStandardMaterial;if(asset.wind){foliageLighting(m);patchWind(m,this.wind,{height:asset.height_m!,grass:true,foliage:true,authored:geometry.hasAttribute('_wind'),branchRig:geometry.hasAttribute('_branch'),profile:{...asset.wind,flutterAmplitudeM:.004}});}this.materials.push(m);const buckets=new Map<string,T.Matrix4[]>();for(const matrix of matrices){const p=new T.Vector3().setFromMatrixPosition(matrix),key=Math.floor(p.x/10)+','+Math.floor(p.z/10),list=buckets.get(key)??[];list.push(matrix);buckets.set(key,list);}for(const [key,list]of buckets){const mesh=new T.InstancedMesh(geometry,m,list.length);list.forEach((v,i)=>mesh.setMatrixAt(i,v));mesh.name='living-native-'+id;mesh.receiveShadow=true;mesh.computeBoundingSphere();this.group.add(mesh);const [x,z]=key.split(',').map(Number);this.accents.push({mesh,centre:new T.Vector3(x*10+5,0,z*10+5),near:true});this.nativeCount+=list.length;}});}
+   this.nativeState='ready';
+  }catch(e){this.nativeState='error';this.nativeError=String(e);}
+ }
+'''
+s=s.replace(" private buildNeedles(){",insert+" private buildNeedles(){")
+s=s.replace("for(const b of this.chunks){", "for(const b of [...this.chunks,...this.accents]){")
+s=s.replace("return {ready:this.ready,clumps", "return {native:{state:this.nativeState,error:this.nativeError,instances:this.nativeCount,assets:this.nativeRoots.length},ready:this.ready,clumps")
+s=s.replace("this.geometries.forEach(g=>g.dispose());", "this.nativeRoots.forEach(disposeProductionObject);this.geometries.forEach(g=>g.dispose());")
+p.write_text(s)
+p=Path('frontend/src/nextgen-vegetation.ts');s=p.read_text();s="import type {ProductionStore,ProductionAsset} from './production-assets';\n"+s;s=s.replace(" setEnabled(enabled:boolean)"," attachNative(store:ProductionStore,assets:ProductionAsset[]){void this.meadow?.attachNative(store,assets);}\n setEnabled(enabled:boolean)");p.write_text(s)
+p=Path('frontend/src/production-world.ts');s=p.read_text().replace("const old=entry.root;entry.root=root;", "if(!this.active||request!==entry.request){currentCoverage?.texture.dispose();this.lightmaps.release(root);disposeProductionObject(root);return;}const old=entry.root;entry.root=root;");p.write_text(s)

@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('frontend/src/environment-wind.ts');s=p.read_text();start=s.index('function rigSource(');ret=s.index('return /* glsl */`',start);s=s[:start]+'function rigSource(){'+s[ret:]
+s=s.replace(' attribute vec4 _wind;attribute vec4 _branch;',' uniform float livingModelHeight,livingTrunkBend,livingBranchBend,livingFlutter,livingTrunkHz,livingBranchHz,livingFlutterHz;\n attribute vec4 _wind;attribute vec4 _branch;')
+for old,new in [('${height.toFixed(7)}','livingModelHeight'),('${trunk.toFixed(7)}','livingTrunkBend'),('${branch.toFixed(7)}','livingBranchBend'),('${flutter.toFixed(7)}','livingFlutter'),('${(number(p.trunkFrequencyHz,.18)*Math.PI*2).toFixed(7)}','livingTrunkHz'),('${(number(p.branchFrequencyHz,.6)*Math.PI*2).toFixed(7)}','livingBranchHz'),('${(number(p.flutterFrequencyHz,3)*Math.PI*2).toFixed(7)}','livingFlutterHz')]:s=s.replace(old,new)
+s=s.replace('before(shader,renderer);Object.assign(shader.uniforms,','before(shader,renderer);const p=options.profile??{};Object.assign(shader.uniforms,')
+s=s.replace('livingEnabled:wind.enabled});','livingEnabled:wind.enabled,livingModelHeight:{value:Math.max(.01,options.height)},livingTrunkBend:{value:options.grass?0:number(p.maxTrunkBendRad,.025)},livingBranchBend:{value:number(p.maxBranchBendRad,p.maxBendRad??.12)},livingFlutter:{value:number(p.flutterAmplitudeM,options.grass?.04:.035)},livingTrunkHz:{value:number(p.trunkFrequencyHz,.18)*Math.PI*2},livingBranchHz:{value:number(p.branchFrequencyHz,.6)*Math.PI*2},livingFlutterHz:{value:number(p.flutterFrequencyHz,3)*Math.PI*2}});')
+s=s.replace('rigSource(options)','rigSource()').replace("windFieldGLSL+(options.authored?", "windFieldGLSL+'uniform float livingModelHeight;\\n'+(options.authored?")
+s=s.replace('${Math.max(.01,options.height).toFixed(6)}','livingModelHeight').replace('${options.height.toFixed(6)}','livingModelHeight')
+s=s.replace("key+':living-wind-v1:'+JSON.stringify(options)","key+':living-wind-v2:'+(options.branchRig?'native-rig':JSON.stringify({authored:!!options.authored,foliage:!!options.foliage,grass:!!options.grass}))")
+p.write_text(s)

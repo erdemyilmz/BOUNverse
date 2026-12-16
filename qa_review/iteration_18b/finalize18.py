@@ -1,0 +1,98 @@
+from pathlib import Path
+import json,hashlib,html
+import numpy as np
+from PIL import Image,ImageDraw
+r=Path(__file__).resolve().parent
+def read(name):return json.loads((r/name).read_text(encoding='utf-8-sig'))
+def save(name,v):(r/name).write_text(json.dumps(v,indent=2),encoding='utf-8')
+def summary(frames):
+ a=sorted(frames)
+ return dict(seconds=sum(a)/1000,frames=len(a),fps=len(a)*1000/sum(a),p95=a[int(len(a)*.95)],p99=a[int(len(a)*.99)],worst=max(a),over50=sum(v>50 for v in a),over500=sum(v>500 for v in a))
+before,after=read('before.json'),read('after.json')
+assert before['pass'] and after['pass']
+checks=read('checks18.json');assert len(checks)==12 and all(v['exit']==0 for v in checks);assert read('preset-check.json')['pass']
+shadow=read('shadow-check.json');assert shadow['pass'] and read('wind-controls.json')['pass'];assert all(v['wind'] and v['branchRig'] and v['animated'] for v in shadow['nativePlants'] if 'litter' not in v['name']);assert all(not v['animated'] for v in shadow['nativePlants'] if 'litter' in v['name'])
+assert read('after/walking-recorded/encoding.json')['pass']
+poses=[]
+for a,b in zip(before['captures'],after['captures']):
+ assert a['name']==b['name'];delta=max(abs(x-y)for k in ['position','rotation']for x,y in zip(a['state']['camera'][k],b['state']['camera'][k]));assert delta<.001
+ assert a['state']['camera']['fov']==b['state']['camera']['fov']==68
+ assert a['state']['environment']['lighting']['quality']==b['state']['environment']['lighting']['quality']
+ poses.append(dict(name=a['name'],maxCameraDelta=delta,fov=68,quality=b['state']['environment']['lighting']['quality']))
+assert len(poses)==16;save('camera-parity.json',poses)
+p=after['final']['environment']['production'];assert p['publication']['step']=='18A' and p['ground']['ready'] and p['decals']['loaded'];assert p['base']['vegetation']['meadow']['native']['state']=='ready'
+assert not any(a['error'] for a in p['library']['assets']) and not p['loading']['compressionFallbacks']
+assert not any('street_lamp' in m['name'] for m in after['shaderAudit']['materials'])
+assert all(m['wind'] and m['depth'] and m['distance'] for m in after['shaderAudit']['materials'])
+wind={}
+for label in ['off','on','gust']:
+ a,b=[np.array(Image.open(r/'after'/f'wind-{label}-{i}.png').convert('RGB').crop((350,120,2200,1020)),dtype=np.int16)for i in [0,1]];diff=np.abs(a-b);wind[label]=dict(meanAbsoluteChannelDifference=float(diff.mean()),pixelsChangedOver3=int((diff.max(axis=2)>3).sum()),pixels=int(diff.shape[0]*diff.shape[1]))
+save('wind-image-difference.json',wind);assert wind['off']['pixelsChangedOver3']==0 and wind['on']['pixelsChangedOver3']>1000
+proof=read('geometry-proof.json');assert not proof.get('fatal') and len({v['sha256']for v in proof['geometry']})==1
+source=read('source-before.json');audit=[]
+for name,v in source.items():
+ sha=hashlib.sha256(Path(name).read_bytes()).hexdigest();republished=name.endswith(('production/manifest.json','production/LICENSES.md'));assert sha==v['sha256'] or republished;audit.append(dict(path=name,unchanged=sha==v['sha256'],publisherMetadataReplaced=republished and sha!=v['sha256'],sha256=sha))
+newsource=read('publication18/source-before.json');newaudit=[]
+for name,v in newsource.items():
+ sha=hashlib.sha256(Path(name).read_bytes()).hexdigest();assert sha==v['sha256'],name;newaudit.append(dict(path=name,unchanged=True,sha256=sha))
+assert hashlib.sha256(Path('frontend/public/campus/production/manifest.v17.json').read_bytes()).hexdigest()==source['frontend/public/campus/production/manifest.json']['sha256']
+save('source-preservation.json',dict(historical=audit,publication18=newaudit,policy='Two metadata files republished by Claude during QA; old asset bytes, geography and all 334 current publication files remain unchanged.'))
+for name,sha in read('implementation-final.json').items():assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==sha,name
+walks={};walkrows=[]
+for phase,kind in [('before','walking-interactive'),('after','walking-interactive'),('after','walking-recorded')]:
+ w=read(f'{phase}/{kind}.json');assert w['pass'] and w['courtVisit']['pass'] and all(v['pass'] for v in w['walks']);label=f'{phase} {kind}';walks[label]=[]
+ for v in w['walks']:
+  t=dict(reverse=v['reverse'],**summary(v['frames']));walks[label].append(t);walkrows.append('| {} | {} | {:.1f} | {:.1f} | {:.1f} | {:.1f} | {:.1f} | {} / {} |'.format(label,'return'if t['reverse']else'forward',t['seconds'],t['fps'],t['p95'],t['p99'],t['worst'],t['over50'],t['over500']))
+save('walking-performance.json',walks)
+perf=read('performance.json');assert not perf.get('fatal') and not perf['errors'] and not perf['failures'];perfrows=[];transition={}
+for c in perf['captures']:
+ s=c['sustained'];perfrows.append('| {} | {} | {:.1f} | {:.2f} | {:.2f} | {} |'.format(c['name'],c['quality'],s['fps'],s['p95'],s['p99'],s['over50']));transition[c['name']+' '+c['quality']]=dict(activationMs=c['activationMs'],frames=summary(c['transitionFrames'])if c.get('transitionFrames')else None)
+save('quality-transition-performance.json',transition)
+for name in ['grass','tree-trunk','tree-backlit','quad-5','bosphorus','stairs']:
+ out=Image.new('RGB',(1600,470),'#142022');d=ImageDraw.Draw(out)
+ for col,phase in enumerate(['before','after']):
+  im=Image.open(r/phase/(name+'.png'));im.thumbnail((800,450));out.paste(im,(col*800,20));d.text((col*800+8,3),phase+' '+name,fill='white')
+ out.save(r/(name+'-comparison.jpg'),quality=91)
+options=''.join('<option>'+html.escape(v['name'])+'</option>'for v in after['captures'])
+gallery='''<!doctype html><meta charset="utf-8"><title>BOUNverse 18B</title><style>body{margin:24px;background:#142022;color:#eef2ee;font:16px system-ui}a{color:#a8d7c3}select,input{margin:12px}#view{position:relative;width:min(95vw,1600px);aspect-ratio:16/9}#view img{position:absolute;width:100%;height:100%;object-fit:contain}#new{clip-path:inset(0 0 0 50%)}label{display:block}</style><h1>Step 18B matched gameplay comparison</h1><p>QHD, identical camera and quality. Left: original Step 17B with v17 assets. Right: final 18B with the actual 18A publication. The intermediate renderer-only phase is also available.</p><a href="QA_REPORT.md">Report</a> · <a href="after/walking-recorded/continuous-two-way-walk.webm">Continuous walking video</a><br><select id="base"><option value="before">Original 17B / v17 assets</option><option value="phases/initial-v17">Initial 18B / v17 assets</option></select><select id="pose">'''+options+'''</select><label>Split<input id="split" type="range" value="50"></label><div id="view"><img id="old"><img id="new"></div><p><a id="oldLink">Before PNG</a> · <a id="newLink">After PNG</a></p><h2>Held-camera wind comparison</h2><select id="wind"><option>off</option><option>on</option><option>gust</option></select><button id="play">Play pair</button><br><img id="motion" style="width:min(95vw,1600px)"><p><a href="publication18/baked-review.jpg">Daylight / optional baked lighting review</a></p><script>const $=s=>document.getElementById(s);function update(){let n=$('pose').value;$('old').src=$('base').value+'/'+n+'.png';$('new').src='after/'+n+'.png';$('oldLink').href=$('old').src;$('newLink').href=$('new').src}update();$('pose').onchange=$('base').onchange=update;$('split').oninput=()=>{$('new').style.clipPath='inset(0 0 0 '+$('split').value+'%)'};let frame=0,timer;function motion(){$('motion').src='after/wind-'+$('wind').value+'-'+frame+'.png'}motion();$('wind').onchange=motion;$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null}else timer=setInterval(()=>{frame=1-frame;motion()},500)}</script>'''
+(r/'comparison.html').write_text(gallery,encoding='utf-8')
+# Initial-v17 image paths remain flat in its phase directory.
+enc=read('after/walking-recorded/encoding.json');ground=p['ground']['supportValidation'];native=p['base']['vegetation']['meadow']['native'];resources=perf.get('startupResources',[]);startupBytes=sum(v['bytes']for v in resources);ktxBytes=sum(v['bytes']for v in resources if v['url'].endswith('.ktx2'))
+report=['# Step 18B — living environment and natural realism','',
+'Implemented in the existing WebGL2 application and tested against the actual campus. The final version consumes Claude’s **18A** production publication, including native branch rigs, photographic ground vegetation, contextual decals, corrected paving and optional genuine indirect maps. Reliable daylight remains the default. Existing visual modes, geography and physical geometry are preserved.','',
+'[Live campus](http://127.0.0.1:5173/?production=1&v=18b) · [Developer wind settings](http://127.0.0.1:5173/?production=1&dev=1&v=18b) · [Matched gallery](comparison.html) · [Continuous gameplay](after/walking-recorded/continuous-two-way-walk.webm)','',
+'## What changed','',
+'- One campus-space travelling wind field drives trunk/branch rotation, leaf/needle flutter, grass and shrubs. Source root weights and branch pivots anchor the plants. The same deformation reaches colour, depth and distance passes; no per-leaf CPU simulation is added.',
+'- Final four-component wind attributes and parent-owned compressed pivots are decoded correctly. Native trunk origins are preserved. Integer geometry is expanded before transforms, avoiding quantization wrap. Profile uniforms share programs across tree appearances and LODs.',
+'- Thin diffuse transmission uses the authored linear alpha/colour contract, shadowed sunlight and reduced frontal diffuse energy. The source canopy normals/vertex colour, roughness and alpha masks remain active. A reversible 0.35 preview gain limits the excessively strong published transmission texture; source factor and runtime gain are recorded separately. Ground plants with only a human-readable translucency hint use the conservative wrap fallback; an indexed binding is requested in the handoff. Bark is explicitly excluded from foliage shading. This is a custom adapter: the installed Three loader does not natively support KHR_materials_diffuse_transmission.',
+'- Fourteen new tree appearances are registered at existing locations. Near lawn uses the actual photographic short-grass mesh; curved sparse geometry remains the distant approximation. Clover, sparse weeds, edge grass, dry patches, ground cover and three litter types follow lawn/tree/path logic. Registered shrubs use the new low shrub.',
+'- The 823 source decals replace the older overlapping microdetail layer after loading. Paving/embedded step triangles generate localized visual terrain coverage; physical ground remains active.',
+'- Sun-suppressed HDR IBL and direct sunlight stay aligned. Production removes duplicated hemisphere sky fill after HDR readiness. Distant-only height haze and wind-related water micro-normals improve context without a cinematic filter or fog concealing nearby assets.',
+'- Compact SHA-bound LODs, shared KTX2 decoded Sources, worker pools, serialized texture preparation, shadow precompilation, LOD hysteresis and bounded predictive buffer prefetching improve streaming. Native masters remain available as fallback.','',
+'## Actual visual evidence','',
+'16 matched QHD camera pairs cover grass, trunk/canopy, front-lit/backlit leaves, Güney Meydan, passage, stairs, Rectorate, café, court, Anderson and Bosphorus. [Camera parity](camera-parity.json) verifies position, rotation, 68° vertical FOV and matching quality. Most views use Balanced; the two Rectorate preset views are explicitly labelled. Original before images use preserved Step 17B code and v17 assets; intermediate 18B/v17 evidence is preserved under phases/initial-v17. Final images use the complete 18A integration, not the partial automatic drop-in phase.','',
+'Four additional matched daylight/baked pairs are in after/*-production*.png and [the lighting review sheet](publication18/baked-review.jpg). [Visual assessment](VISUAL_REVIEW.md) separates improvements from unresolved source/rendering defects. Passing technical tests is not proof of photorealism.','',
+'Wind-off/on/strong-gust pairs use a held backlit camera. The fixed canopy crop has {} changed pixels above 3 channel levels with wind off, {:,} with breeze and {:,} with stronger gusts. {} resident library parts expose matching animated colour/depth/distance materials; static lamps are excluded. [Differences](wind-image-difference.json), [states/shader audit](after.json), [moving-shadow inspection](shadow-check.json).'.format(wind['off']['pixelsChangedOver3'],wind['on']['pixelsChangedOver3'],wind['gust']['pixelsChangedOver3'],len(after['shaderAudit']['materials'])),'',
+'## Continuous exploration and performance','',
+'The route uses continuous keyboard/mouse movement through lawn, passage, stairs, wall approach, café/court, coverage exit and complete return. It includes repeated full rotations, lateral movement and held wind-off/on observation. There is no teleport between route waypoints or between forward and return. Setup relocations precede the route. All final route and court checks pass.','',
+'Ultra, 2560×1440, FOV 68. These are actual RAF samples; genuine long frames are retained. Screenshot pauses are excluded. The recorded run is separately labelled because browser JPEG capture adds overhead. Single-run cache/scheduling variance applies.','',
+'| Run | Direction | Seconds | Mean FPS | p95 ms | p99 ms | Worst ms | >50 / >500 ms |','|---|---|---:|---:|---:|---:|---:|---|',*walkrows,'',
+'The video lasts {:.1f} seconds and is encoded offline at {} FPS from {} actual browser frames (~{:.1f} distinct frames/s). Timestamp-preserving prior-frame holds are used without interpolation. These capture/encoding rates are distinct from game FPS. Encoding ran after GPU timing tests. A prior built-in live-encoder run stalled; its cause is unproven and the preserved failed attempt is not counted as a pass. The final bounded CDP/offline capture completed. [Encoding metadata](after/walking-recorded/encoding.json), [walk metrics](walking-performance.json).'.format(enc['durationSeconds'],enc['fps'],enc['sourceFrames'],enc['sourceFrames']/enc['durationSeconds']),'',
+'## Sustained warm views','',
+'Each view/preset is sampled for 15 seconds after relevant loading/preparation settles. These results do not describe cold loading. Actual renderer: `{}`. [Full measurements](performance.json), [quality-transition loading frames](quality-transition-performance.json).'.format(perf['environment']['renderer']),'',
+'| View | Preset | FPS | p95 ms | p99 ms | >50 ms |','|---|---|---:|---:|---:|---:|',*perfrows,'',
+'## Loading and presets','',
+'Native wind profiles now share programs. The retained initial 18A capture used 290 resident programs at its shader-audit point; the final shared-profile capture used 133. Recorded preparation time also fell, but driver/cache differences prevent treating those elapsed values as a controlled benchmark. All final walking stalls remain in the measurements.','',
+'Final fresh-browser selected visual gate: {:.2f} s, physical walking available after {:.2f} s. Original before gate: {:.2f} s. These are local-server browser runs, potentially warm in OS/driver caches; they are not Internet estimates. Readiness now waits for native ground vegetation and relevant shader preparation. The earliest pre-optimization 18A capture is retained in publication18/first-capture.json; a severe Ultra compilation burst motivated shared profile uniforms. Final transition and walking metrics still report all observed stalls rather than claiming locked 60 FPS.'.format(after['readyMs']/1000,after['groundedMs']/1000,before['readyMs']/1000),'',
+'At the initial performance gate, production resources total {:.2f} MB decoded response bodies, including {:.2f} MB KTX2. This is observed selected coverage, not collection size; later movement requests more LODs. After the full matched-view/bake sequence, shared texture Sources: {}; native ground dressing: {:,} instances across {} loaded source assets. Renderer memory counters are in every state; JavaScript heap/texture counts and device-wide nvidia-smi samples are not an exact per-app VRAM measurement.'.format(startupBytes/1e6,ktxBytes/1e6,p['loading']['compression']['sharedSources'],native['instances'],native['assets']),'',
+'| Preset | Near/far grass m | Density fraction | Library detail/shadows |','|---|---|---|---|','| Low | 8 / 20 | 0.30 | Short draw ranges; no tree shadow maps |','| Balanced | 14 / 35 | 0.62 | Moderate ranges and shadows |','| High | 19 / 48 | 0.83 | Longer ranges; detailed nearby trees |','| Ultra | 24 / 62 | 1.00 | Highest nearby tree LOD range, 8K sun map and optional 4K sky |','',
+'Fine lawn blades receive shadows but do not cast individual shadow maps. Low/Balanced remain available; Ultra is optional. A 48 MB compressed-buffer prefetch budget is independent of GPU/decoded texture memory.','',
+'## Ground and corrected lighting review','',
+'Published paving/curbs/steps are not flattened or modified. {:,} upward paving vertex samples have p99 {:.6f} m residual against support +0.015 m; the worst is {:.4f} m. {} samples exceed 0.02 m. The court is within one micrometre. This is **mostly aligned visual coverage, not complete alignment validation**. Triangle-interior sampling avoids float32 boundary ownership ambiguity, but remaining export/support disagreements are retained in [runtime validation](after.json) and the [shared handoff](../../NEXTGEN_RENDERING_HANDOFF.md).'.format(ground['checked'],ground['p99'],ground['max'],sum(v['over2cm']for v in ground['perMesh'].values())),'',
+'Optional v18 HDR KTX2 irradiance binds by exact master/geometry hashes and UV2. Linear dynamic range is preserved; diffuse sky/fill is replaced, AO is applied once, and real-time sun/specular remain. Source geometry is unchanged, so ground bake binding is possible. Baked stone gains warmer indirect light, but dark ground/contact patches and remaining floor seams prevent promotion to the default. No claim of fully validated ground alignment or a finished photorealistic bake is made.','',
+'## Verification and preservation','',
+'70 unit tests and production build pass. Final smoke/streaming, native campus, Gaussian Splat, wind UI, shader/shadow, continuous traversal and collider parity checks pass. [All four preset checks](preset-check.json) also verify ground LOD1/bake binding on Low and ground LOD0 on Balanced/High/Ultra. [Check ledger](checks18.json). Complete serialized collider shapes, vertices/indices/heights, transforms and flags have one SHA across {} visual/wind states ({} colliders). [Physics proof](geometry-proof.json). This checks the entire physical snapshot, not merely collider counts.'.format(len(proof['geometry']),proof['geometry'][0]['colliders']),'',
+'Historical asset bytes and geography are unchanged. Claude independently republished manifest.json/LICENSES.md; manifest.v17.json matches the original manifest hash. All 334 files in the new publication snapshot remain unchanged. [Source preservation](source-preservation.json), [frozen frontend hashes](implementation-final.json), [implementation notes](IMPLEMENTATION.md), [test history](TEST_HISTORY.md).','',
+'Asset URLs/licenses are in [production licenses](../../frontend/public/campus/production/LICENSES.md) and the [18A source ledger](../../frontend/public/campus/production/licenses18.json). [Renderer credits](../../frontend/public/environment/production/SOURCES.md) include the copied decoder licenses and existing sky/context sources. No paid API, asset or cloud GPU service was used.']
+(r/'QA_REPORT.md').write_text('\n'.join(report)+'\n',encoding='utf-8')
+print('Final report, matched gallery, source audit, performance summaries and image differences generated.')

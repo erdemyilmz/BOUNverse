@@ -1,0 +1,1 @@
+import {defineConfig} from 'vite';import path from 'node:path';export default defineConfig({root:path.resolve('qa_review/iteration_18b/baseline-app'),publicDir:path.resolve('frontend/public'),server:{host:'127.0.0.1',port:5174,strictPort:true,fs:{allow:[path.resolve('.')]}}});

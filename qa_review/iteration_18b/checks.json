@@ -1,0 +1,55 @@
+[
+  {
+    "seconds": 2.5081319,
+    "task": "unit",
+    "exit": 0,
+    "focusedRecheck": "final-focus.json"
+  },
+  {
+    "seconds": 6.7462767,
+    "task": "build",
+    "exit": 0,
+    "focusedRecheck": "final-focus.json"
+  },
+  {
+    "seconds": 24.2466903,
+    "task": "campus",
+    "exit": 0
+  },
+  {
+    "seconds": 51.6898163,
+    "task": "splats",
+    "exit": 0
+  },
+  {
+    "exit": 0,
+    "reason": "Final static street/furniture category guard",
+    "task": "walking-interactive",
+    "seconds": 242.3277577
+  },
+  {
+    "task": "walking-recorded",
+    "exit": 0,
+    "seconds": 270.95,
+    "method": "CDP JPEG screencast, immediate ACK, offline timestamp-preserving encoding",
+    "source": "walking-recorded-offline.log"
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 231.9916417,
+    "task": "performance",
+    "exit": 0
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 72.0631881,
+    "task": "geometry-proof",
+    "exit": 0
+  },
+  {
+    "reason": "Final static prop guard and offline recording retry",
+    "seconds": 60.0576205,
+    "task": "browser",
+    "exit": 0
+  }
+]

@@ -1,0 +1,25 @@
+try{
+ await page.goto('http://127.0.0.1:5173/?production=1&dev=1');
+ await page.waitForFunction(()=>window.bounverse?.getState().grounded,null,{timeout:120000});await page.click('#explore');
+ await page.waitForFunction(()=>{const p=window.bounverse.getState().environment.production;return p.ground.ready&&p.base.vegetation.meadow.native.state==='ready'&&!p.loading.preparation.pending},null,{timeout:180000});
+ const old=JSON.parse(await fs.readFile('qa_review/iteration_18b/after.json'));
+ for(const [name,p,look,heading] of [['stair-entry',{x:190,z:71},-.46,-2.31],['stair-return',{x:201,z:81},-.22,.86],...old.poses.filter(x=>['grass','tree-backlit','tree-sun-front','quad-5','stairs','cafe','passage-0'].includes(x[0]))]){
+ await pose(p,heading);await inspect('pitch='+look+';return true;');
+ if(name==='stair-entry'){
+ report.stair=await inspect(`const P=world.production,root=P.groundEntry.root,mask=P.coverage.image,base=[],stair=[];
+ world.group.traverse(o=>{if(o.isMesh&&o.material.name==='environment-grass')base.push(o)});
+ root.traverse(o=>{if(o.isMesh&&o.name.includes('162852684'))stair.push(o)});
+ const ray=new T.Raycaster(),samples=[];
+ for(let i=0;i<=60;i++)for(const offset of [-.8,0,.8]){
+ const x=186.727+13.638*i/60-.65*offset,z=68.592+11.671*i/60+.76*offset;
+ ray.set(new T.Vector3(x,100,z),new T.Vector3(0,-1,0));
+ const hit=list=>ray.intersectObjects(list,false)[0]?.point.y;
+ samples.push({x,z,terrain:hit(base),stair:hit(stair),ground:hit([ ...root.children.flatMap(o=>o.isMesh?[o]:o.children) ]),support:world.sampleWalkableHeight(x,z),mask:mask.data[Math.floor(z/180*mask.height)*mask.width+Math.floor((x-20)/240*mask.width)]});
+ }
+ return {samples,stairs:stair.map(o=>o.name),terrain:base.map(o=>[o.name,P.masks.has(o)]),validation:P.supportValidation};`);
+ console.log('stair',report.stair.stairs,report.stair.terrain);
+ }
+ await capture(name);
+ }
+ report.pass=!report.errors.length&&!report.consoleErrors.length&&!report.failures.length;await save();
+}finally{await browser.close()}

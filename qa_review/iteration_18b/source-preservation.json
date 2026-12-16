@@ -1,0 +1,2325 @@
+{
+  "historical": [
+    {
+      "path": "frontend/public/campus/campus.json",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "030f3d84fea9d07b707b3fb685a8d86d22f14c5f4be76f645801a64c469fd766"
+    },
+    {
+      "path": "frontend/public/infrastructure/topography.json",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "2e3f1d945b237cdd1a50718b1a491ac69d3cc2af066b742116c1e87cc2d04839"
+    },
+    {
+      "path": "frontend/public/campus/production/LICENSES.md",
+      "unchanged": false,
+      "publisherMetadataReplaced": true,
+      "sha256": "64c62c450b8202000129d006c84f051461e4a150a1cfa47bd873ede2dec34736"
+    },
+    {
+      "path": "frontend/public/campus/production/manifest.json",
+      "unchanged": false,
+      "publisherMetadataReplaced": true,
+      "sha256": "4d3d84b730c9189933efdd39df39b54d2023aaaaa9575c68e5eb355f1ade710a"
+    },
+    {
+      "path": "frontend/public/campus/production/manifest.v16.json",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "c312a06ec3c9337e34fe2132b123c2b6de5954d9f022d670b646f9d8f6cb6bce"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-018_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-018_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-021_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-021_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "5a1c40a0be8aa7c3f0238a677a921f6efa9c7652f7a1a84f8fc03df246fc377a"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-050_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d1d3787899a7cb4c47aef53989b4716796178a6351a3bf1216de5b2fdeaaf7fa"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-050_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-057_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-057_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "fb3372cc583a8b8305e39e4625c17a703402e1ae5d0928fae99bc0136558fb16"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/guney_ground_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/guney_ground_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "49198effce651c2bcb0378651f99295a0da4482c6cdb1c96cec0695f8eab818b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-018_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "efb1d6de4a1200421f4da4b2f7cf86953a83fae149978021d8d6ad11a7e2a27e"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-018_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "7ac412f3723848705d56cec3223f835e41d2060a78eaaafe8f6271f07887c267"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-021_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "ca32d747f7b52ca7c444eda0d2432c041aa004d6d40c9540cb02b48d04edc493"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-021_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "9b5aca4f77d1a62eae058bec2b2338c2aa2d6d2d9260b327691c3f8b3358cac1"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-041_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "8248af6e0d323d4b19626fbd4e64c958be24533034da42fd47fee8dc04ac131d"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-041_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "abadf45695d14fe462cb8cc40993bb9a36757447f28d13661a8d3cc7ddf1cdb5"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-048_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "fd7d8128d51bc36d8830b81f06c140d5da6a3069e9a1accc2628e329ff0899a4"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-048_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "99e0d272bfdbb5b87891d007162b7a1b49caef92f6d8ff7262b1bf2d5fcc1757"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-050_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "04d043c6d6de34b9435a0697e3ab4405c69afe27998ab6486630b9eac91d5b61"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-050_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "254b506159a733f3261c2b60cc709dd8354659ba7fbf236290c5ff6a9235a683"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-053_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "6209a71bec94f80fbd59b5c060d88c45b6847cb0c3e9322873cdab17ec4a27f5"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-053_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "984203cd3973a73fecbea952598ce6778b49316f9d65c29240bf9e9288b98a8f"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-057_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "e1561a7291f04f022420a627f61a1830d7e7cb97f94e376344a6d7443968b99b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-057_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "dfda97eed77e04a3d724824929ca981e4cafa4bf03dd41b1b5a4cdabc9f4e573"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/guney_ground_lod0.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "43a7f7879b6bf96d5802fe987c027999401c15c53acd11ee15615f1567975a76"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/guney_ground_lod1.hdr",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "201430366a3942f196d478817c8c8a2e96c7c11cb8926dfed1f07bb8256d39a3"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/lightmaps.json",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "bda01e8df763cb486b04081545f75e216d89fd74822d6fb151de9a98205ecaa5"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/modular_street_seating_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "6e478d8610b29e29220fbed568177785aece20c0793c09a6712db99e278f83aa"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/modular_street_seating_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "0d88d535fcf736b1e721fe48f621bb1c8fc73b2cf906dcfe556a06bad8be4b22"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/painted_wooden_bench_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/painted_wooden_bench_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/bar_chair_round_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "355ad5a24ebebbe2b38d59c7cb04b1666e976303057656a39424591041b1fc2a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/bar_chair_round_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_chair_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "a06a8659477fe6eebc0d79ec01db45da8b05f899f2f5f21c66d34d43b85a7117"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_chair_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_table_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "5a52c39d75ec36a43ab9ee83405b1bb81d62cea7039e8811a62551dc8b4aae7c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_table_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "06d7d12a4a94e3b90c66cadccc7bf3a152e6a98d0998c73b5198729bafe22c83"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/outdoor_table_chair_set_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "c278c553b74e73a436e940c04eb4094ba4c657823cfc83606a42466947ae55e4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/round_wooden_table_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3783f21b348276bf1d084ee44c311e5f05440c749a562b1b5341105ba2822c5e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/round_wooden_table_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "cc893bf4b5dd43fec94b45e10289a1e1675ef0850aa9bbf7a9b52bf8fab6b76d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "89ebc25c6b31f2a92e35d44bd219079c0374ca5b7e94e4fb810d2467dea19bf6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "8b5babb8898376f30cd650534a433a89ebe7c5be2b49af7b25c160aad2b6a76e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d878cf1d33161f00d59fe9e76cbdd5a979ca9278df31f27c87cde617bfc8fbc7"
+    },
+    {
+      "path": "frontend/public/campus/production/library/hedge/hedge_procedural_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "32a2d0fc48b66417d0ca965badcf8ec3f7aabfd98d3d2a2a62550b8a852300b1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/hedge/hedge_procedural_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/planter_box_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "888680c0db0d1597d48cf10661b57facd630eddb019c7badd17f7459d67cd98c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/planter_box_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "7d5b45de3862dadf5c837dcca0f98ba44df428c212aedc043a7e02c45f077191"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/potted_plant_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "5e51e92b4e68cb25181be5a839d5e7604d39388620cb92264b1dd97b84b0f58e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/potted_plant_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "e708644ebf0758acb6c84cc51f11aa75127b7d6aa8b90e60e13b1d15491f257f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/rock/rock_moss_set_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "dedf487d7b45419ca1fe472f0c7624fbcf7885263be3abf72a3d4837772e1447"
+    },
+    {
+      "path": "frontend/public/campus/production/library/rock/rock_moss_set_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "cda0d72b7f66838681d061574f2e934b47d80847e8920b9563774940e69d04bd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "21081cde0560f0c92c27d032f1774444d5144fbb840d9d445ee57f21a2591c87"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d75762de54207447ce869e25050d933663fa7764fc5ce78bcced55f180583a73"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_03_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "79547d75dab6346a93420286cea75b2ec453f9ec2133c5d4ed6879468479ba3c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_03_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "5d22ab9352d2545c97e83e23c52728aa4cd7f9a7ed63e77efafe9cb9bec8fbcc"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_04_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "ce8bbcbf9e85e0ca81cca6e26d730bb4e29adda6fe253bee886581bddf645a9a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_04_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/metal_trash_can_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "c9d7af68144301652549064e37b09a558d0716e22f46715a6dcc0c1a2344b450"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/metal_trash_can_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "f2d94aef2d77f211813eeeb87b348d1e608ec5a39925ceaa53acdd933ee7956f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_01_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3a492518a1e1a347e4f0c2b1c9089287f5733eb784a06af3814880c56a16791d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_01_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "186427c20fa64a988a289176e51ff9f47ecea3306a1a9910ccf0960e91fbf86f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "7fad5df54f68a15468bf6945347b23a1142494b33b1732734ed1c6216743eedf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "4ac6dd70ed200582309fe1229ace5c109a179da1386e8826f4dde606f8d8a85b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "c3ce3bccda2861d25745153cf198b8de457b08ca1d6a30ca61ba767d19c0266b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/tree_small_02_mature_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "86b37bdf8f1167c0ae70153934997ed784d93c5006c4cc1123cd9606d82d2eb4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf_small/tree_small_02_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "9cfa261f2f2077447a1a7b018e2b51b26d0b48dce18ba37e05531d2994a92b91"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/cypress_procedural_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/cypress_procedural_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_a_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3116a82a093bbe769f32f0d453f4475521b445f634a74ea7d4e236627f1fa9ef"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_a_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "73f58a793e358d39ecba3e3145f2ba05f965740484c9b804c51227240c4a4ef2"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_b_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "6c109d25617d28b0e8585159620255abacf267e53c84133f88268a0a52e0d41f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_b_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "90d53b160f800754ec164f69d536fe5c519d4663ee0284aa1972ac30fc437243"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_a_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "d47532a75e8488d7c3d4c60bd613504ffcf101774d1528378167d3f73325bc01"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_a_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "9872d7b997c5cb9f5e9f4c573bf32d5f2016ec1711adbe22e3d7a215d96c3a34"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_b_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "b2980c87b344f14d16559f3f8a08c3ed7ca9c127470e97a22156b369f4ae9a3e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_b_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "351b2811df171f59103ce3cd2c4c09cb41ef09f3bcc6e39f77a38d93349cdab1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_c_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3e8c9986a9af4615ac85ec3baeff9e791a54bed50456b521c21488d4d62aa875"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_c_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "1048bc6e08305b192805dacbae854e8e4abaaa12f435a2a85e97e84619bc5fde"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v17/guney_ground_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "eb2830fca7fafee2bbb188bddd3d7205b6ed8597a4ca54f11042c24af5a4eeac"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v17/guney_ground_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "306afe414ffdcbc2eea8c973fabe875d275d0e4eba6f8ab3018739a1368b2bc5"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-018_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-018_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-021_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-021_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "63ae1759a19d86ce72fa4b32ee5b70f3bac5e9ccc30b0f01bb1ee5865676930e"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-041_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "069c5ea562d151731a5839ca25e9a7dfc6f67cfb6ee79cbce8aa998093525f84"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-041_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-048_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "6e2f6509672e404e7ef4c41fb06aa162466c1ef5719017f4171d3140f3d75c5d"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-048_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-050_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "5663bfe5b165f46dd4590ccc27eba2342c9b0e1bf28479fbd0a1d1e5478d5432"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-050_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-053_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "40199b70932c76e2f7829f710a20ee8fb7ae044c65835f1f946255f582849b87"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-053_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-057_lod0.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-057_lod1.glb",
+      "unchanged": true,
+      "publisherMetadataReplaced": false,
+      "sha256": "91bd19fd3e98968200005705639ab771442160730bb5e683bbbc56726f5af1fb"
+    }
+  ],
+  "publication18": [
+    {
+      "path": "frontend/public/campus/production/LICENSES.md",
+      "unchanged": true,
+      "sha256": "64c62c450b8202000129d006c84f051461e4a150a1cfa47bd873ede2dec34736"
+    },
+    {
+      "path": "frontend/public/campus/production/licenses18.json",
+      "unchanged": true,
+      "sha256": "53991b0246303bf685834f4eb469e281dcbd542e3e4c93eab7b3a5e34ac13b84"
+    },
+    {
+      "path": "frontend/public/campus/production/manifest.json",
+      "unchanged": true,
+      "sha256": "4d3d84b730c9189933efdd39df39b54d2023aaaaa9575c68e5eb355f1ade710a"
+    },
+    {
+      "path": "frontend/public/campus/production/manifest.v16.json",
+      "unchanged": true,
+      "sha256": "c312a06ec3c9337e34fe2132b123c2b6de5954d9f022d670b646f9d8f6cb6bce"
+    },
+    {
+      "path": "frontend/public/campus/production/manifest.v17.json",
+      "unchanged": true,
+      "sha256": "4a2a116300a57f0fd33e5d7ffb9ed76aad40fe0e1958ca3163dd01f9005e4d77"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-018_lod0.glb",
+      "unchanged": true,
+      "sha256": "b8be2c39c634d63ae393a7a624f801c698c4cb4cd723f9f2484dd5a2ce0f0c82"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-018_lod1.glb",
+      "unchanged": true,
+      "sha256": "116696129fbfb20c175e37c0e7c6a7e46e7428b8846e0a4dfa1662ece9a84564"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-021_lod0.glb",
+      "unchanged": true,
+      "sha256": "eaa335951049dc9aff6a4b0b2c4c2252d460fb0238970e51503e334ad5b74b81"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-021_lod1.glb",
+      "unchanged": true,
+      "sha256": "5a1c40a0be8aa7c3f0238a677a921f6efa9c7652f7a1a84f8fc03df246fc377a"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-050_lod0.glb",
+      "unchanged": true,
+      "sha256": "d1d3787899a7cb4c47aef53989b4716796178a6351a3bf1216de5b2fdeaaf7fa"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-050_lod1.glb",
+      "unchanged": true,
+      "sha256": "a647ca74ce09d0b9df96689197eb2fc0bc69b1789cac80a7ee6e7fac754f0b84"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-057_lod0.glb",
+      "unchanged": true,
+      "sha256": "e1114f1b42b1a1bfc10392d75987a5c425e61db222d33fa439683a6cc7e958ec"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/BSC-057_lod1.glb",
+      "unchanged": true,
+      "sha256": "fb3372cc583a8b8305e39e4625c17a703402e1ae5d0928fae99bc0136558fb16"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/guney_ground_lod0.glb",
+      "unchanged": true,
+      "sha256": "8fc980d6243e028d4b5340223261589031659c769ffbfeb4688b7e89b87ec440"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/guney_ground_lod1.glb",
+      "unchanged": true,
+      "sha256": "49198effce651c2bcb0378651f99295a0da4482c6cdb1c96cec0695f8eab818b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-018_lod0.hdr",
+      "unchanged": true,
+      "sha256": "efb1d6de4a1200421f4da4b2f7cf86953a83fae149978021d8d6ad11a7e2a27e"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-018_lod1.hdr",
+      "unchanged": true,
+      "sha256": "7ac412f3723848705d56cec3223f835e41d2060a78eaaafe8f6271f07887c267"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-021_lod0.hdr",
+      "unchanged": true,
+      "sha256": "ca32d747f7b52ca7c444eda0d2432c041aa004d6d40c9540cb02b48d04edc493"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-021_lod1.hdr",
+      "unchanged": true,
+      "sha256": "9b5aca4f77d1a62eae058bec2b2338c2aa2d6d2d9260b327691c3f8b3358cac1"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-041_lod0.hdr",
+      "unchanged": true,
+      "sha256": "8248af6e0d323d4b19626fbd4e64c958be24533034da42fd47fee8dc04ac131d"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-041_lod1.hdr",
+      "unchanged": true,
+      "sha256": "abadf45695d14fe462cb8cc40993bb9a36757447f28d13661a8d3cc7ddf1cdb5"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-048_lod0.hdr",
+      "unchanged": true,
+      "sha256": "fd7d8128d51bc36d8830b81f06c140d5da6a3069e9a1accc2628e329ff0899a4"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-048_lod1.hdr",
+      "unchanged": true,
+      "sha256": "99e0d272bfdbb5b87891d007162b7a1b49caef92f6d8ff7262b1bf2d5fcc1757"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-050_lod0.hdr",
+      "unchanged": true,
+      "sha256": "04d043c6d6de34b9435a0697e3ab4405c69afe27998ab6486630b9eac91d5b61"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-050_lod1.hdr",
+      "unchanged": true,
+      "sha256": "254b506159a733f3261c2b60cc709dd8354659ba7fbf236290c5ff6a9235a683"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-053_lod0.hdr",
+      "unchanged": true,
+      "sha256": "6209a71bec94f80fbd59b5c060d88c45b6847cb0c3e9322873cdab17ec4a27f5"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-053_lod1.hdr",
+      "unchanged": true,
+      "sha256": "984203cd3973a73fecbea952598ce6778b49316f9d65c29240bf9e9288b98a8f"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-057_lod0.hdr",
+      "unchanged": true,
+      "sha256": "e1561a7291f04f022420a627f61a1830d7e7cb97f94e376344a6d7443968b99b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/BSC-057_lod1.hdr",
+      "unchanged": true,
+      "sha256": "dfda97eed77e04a3d724824929ca981e4cafa4bf03dd41b1b5a4cdabc9f4e573"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/guney_ground_lod0.hdr",
+      "unchanged": true,
+      "sha256": "43a7f7879b6bf96d5802fe987c027999401c15c53acd11ee15615f1567975a76"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/guney_ground_lod1.hdr",
+      "unchanged": true,
+      "sha256": "201430366a3942f196d478817c8c8a2e96c7c11cb8926dfed1f07bb8256d39a3"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v17/lightmaps.json",
+      "unchanged": true,
+      "sha256": "bda01e8df763cb486b04081545f75e216d89fd74822d6fb151de9a98205ecaa5"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-018_lod0.hdr",
+      "unchanged": true,
+      "sha256": "f02b1521a37f636cfa81a03a53289c37180a8a8d34cbbbaef08cc414c5e48c13"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-018_lod1.hdr",
+      "unchanged": true,
+      "sha256": "4f496bdf2bfa4053b1ed3632c0cf85e0215f7ed22f60f7bcce0194b91ca1c217"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-021_lod0.hdr",
+      "unchanged": true,
+      "sha256": "2b9e2d77d6069fe9cc6f72577d6ff87ceb9a5e973078ffa7f94af6cbb68c38f6"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-021_lod1.hdr",
+      "unchanged": true,
+      "sha256": "0535c0666665f7cd874fde5258e96e4fd3755c90f620f40b026faba5d882e6b7"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-041_lod0.hdr",
+      "unchanged": true,
+      "sha256": "59565c968b32fa6eb3fe8784f4a0fb701d542758d14b9b168e21e406c3e018bb"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-041_lod1.hdr",
+      "unchanged": true,
+      "sha256": "b88085413774db10b4938067727110b4381ada93b6ba57491d34fec429168e2e"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-048_lod0.hdr",
+      "unchanged": true,
+      "sha256": "01a47c144a4028888ff8dd8c430ef5c60fe0dd42898b35b148eb741c56653864"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-048_lod1.hdr",
+      "unchanged": true,
+      "sha256": "000d9ec626c9ce75f494a2b393af6a2c43be223b34a6538e67f2d2d3aecfb63b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-050_lod0.hdr",
+      "unchanged": true,
+      "sha256": "7530fd03b886635149de11a8ca5f1230200d7b8c9cb4b348a9cef550d4ebb590"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-050_lod1.hdr",
+      "unchanged": true,
+      "sha256": "6635010e035264112a51f648f788dccccdfa085344c680c6b8fd425bb44e68fd"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-053_lod0.hdr",
+      "unchanged": true,
+      "sha256": "59bb69ddd6a02e36af960eab5330c4081a368d55b3b476e5951352a6fa8a141d"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-053_lod1.hdr",
+      "unchanged": true,
+      "sha256": "354e62e9188adcd3d2300eacbfab6eb4b31982e6dd0d6e3e5832694a61a34178"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-057_lod0.hdr",
+      "unchanged": true,
+      "sha256": "21f680cbaa06c9c2827c46ee2374eb1b6bf6c852e27e94d6329e17b361a72c6b"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/BSC-057_lod1.hdr",
+      "unchanged": true,
+      "sha256": "3c4ba332c622b16522c2fc3e55118228ad6035dc053b9cd785eaac3ae0430479"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/guney_ground_lod0.hdr",
+      "unchanged": true,
+      "sha256": "a273e6a4607a7d1272a8f97f0437bffeaa5dc0def1ac8d5e67a054c041b49218"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/guney_ground_lod1.hdr",
+      "unchanged": true,
+      "sha256": "b432907e39be940c083f53628f15e045f2714fd071c8c8bd62079334e0f85d3e"
+    },
+    {
+      "path": "frontend/public/campus/production/lightmaps/v18/lightmaps.json",
+      "unchanged": true,
+      "sha256": "2249807b642569a9c7756b8836a8f82e3a0f10661e6757c54c304b578a740888"
+    },
+    {
+      "path": "frontend/public/campus/production/lighting/v18/lighting.json",
+      "unchanged": true,
+      "sha256": "a779c3de04fb3576b92fbbb972c5004572c94b4663185c655190d8def15a2d1f"
+    },
+    {
+      "path": "frontend/public/campus/production/lighting/v18/sky_sunfree.hdr",
+      "unchanged": true,
+      "sha256": "4de5a378f8af5f3001f34eb066c811fa3fff835b616cd81c565054a383c1f871"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/modular_street_seating_lod0.glb",
+      "unchanged": true,
+      "sha256": "6e478d8610b29e29220fbed568177785aece20c0793c09a6712db99e278f83aa"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/modular_street_seating_lod1.glb",
+      "unchanged": true,
+      "sha256": "0d88d535fcf736b1e721fe48f621bb1c8fc73b2cf906dcfe556a06bad8be4b22"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/painted_wooden_bench_lod0.glb",
+      "unchanged": true,
+      "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/bench/painted_wooden_bench_lod1.glb",
+      "unchanged": true,
+      "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/bar_chair_round_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "355ad5a24ebebbe2b38d59c7cb04b1666e976303057656a39424591041b1fc2a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/bar_chair_round_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_chair_lod0.glb",
+      "unchanged": true,
+      "sha256": "a06a8659477fe6eebc0d79ec01db45da8b05f899f2f5f21c66d34d43b85a7117"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_chair_lod1.glb",
+      "unchanged": true,
+      "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_table_lod0.glb",
+      "unchanged": true,
+      "sha256": "5a52c39d75ec36a43ab9ee83405b1bb81d62cea7039e8811a62551dc8b4aae7c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/gallinera_table_lod1.glb",
+      "unchanged": true,
+      "sha256": "06d7d12a4a94e3b90c66cadccc7bf3a152e6a98d0998c73b5198729bafe22c83"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/outdoor_table_chair_set_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "c278c553b74e73a436e940c04eb4094ba4c657823cfc83606a42466947ae55e4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/outdoor_table_chair_set_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/round_wooden_table_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "3783f21b348276bf1d084ee44c311e5f05440c749a562b1b5341105ba2822c5e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/cafe/round_wooden_table_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "cc893bf4b5dd43fec94b45e10289a1e1675ef0850aa9bbf7a9b52bf8fab6b76d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "89ebc25c6b31f2a92e35d44bd219079c0374ca5b7e94e4fb810d2467dea19bf6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "8b5babb8898376f30cd650534a433a89ebe7c5be2b49af7b25c160aad2b6a76e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/grass/grass_medium_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "d878cf1d33161f00d59fe9e76cbdd5a979ca9278df31f27c87cde617bfc8fbc7"
+    },
+    {
+      "path": "frontend/public/campus/production/library/hedge/hedge_procedural_lod0.glb",
+      "unchanged": true,
+      "sha256": "32a2d0fc48b66417d0ca965badcf8ec3f7aabfd98d3d2a2a62550b8a852300b1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/hedge/hedge_procedural_lod1.glb",
+      "unchanged": true,
+      "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/planter_box_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "888680c0db0d1597d48cf10661b57facd630eddb019c7badd17f7459d67cd98c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/planter_box_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "7d5b45de3862dadf5c837dcca0f98ba44df428c212aedc043a7e02c45f077191"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/potted_plant_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "5e51e92b4e68cb25181be5a839d5e7604d39388620cb92264b1dd97b84b0f58e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/planter/potted_plant_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "e708644ebf0758acb6c84cc51f11aa75127b7d6aa8b90e60e13b1d15491f257f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/rock/rock_moss_set_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "dedf487d7b45419ca1fe472f0c7624fbcf7885263be3abf72a3d4837772e1447"
+    },
+    {
+      "path": "frontend/public/campus/production/library/rock/rock_moss_set_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "cda0d72b7f66838681d061574f2e934b47d80847e8920b9563774940e69d04bd"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "21081cde0560f0c92c27d032f1774444d5144fbb840d9d445ee57f21a2591c87"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "d75762de54207447ce869e25050d933663fa7764fc5ce78bcced55f180583a73"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_03_lod0.glb",
+      "unchanged": true,
+      "sha256": "79547d75dab6346a93420286cea75b2ec453f9ec2133c5d4ed6879468479ba3c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_03_lod1.glb",
+      "unchanged": true,
+      "sha256": "5d22ab9352d2545c97e83e23c52728aa4cd7f9a7ed63e77efafe9cb9bec8fbcc"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_04_lod0.glb",
+      "unchanged": true,
+      "sha256": "ce8bbcbf9e85e0ca81cca6e26d730bb4e29adda6fe253bee886581bddf645a9a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/shrub/shrub_04_lod1.glb",
+      "unchanged": true,
+      "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/metal_trash_can_lod0.glb",
+      "unchanged": true,
+      "sha256": "c9d7af68144301652549064e37b09a558d0716e22f46715a6dcc0c1a2344b450"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/metal_trash_can_lod1.glb",
+      "unchanged": true,
+      "sha256": "f2d94aef2d77f211813eeeb87b348d1e608ec5a39925ceaa53acdd933ee7956f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_01_lod0.glb",
+      "unchanged": true,
+      "sha256": "3a492518a1e1a347e4f0c2b1c9089287f5733eb784a06af3814880c56a16791d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_01_lod1.glb",
+      "unchanged": true,
+      "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "186427c20fa64a988a289176e51ff9f47ecea3306a1a9910ccf0960e91fbf86f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/street/street_lamp_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "7fad5df54f68a15468bf6945347b23a1142494b33b1732734ed1c6216743eedf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "4ac6dd70ed200582309fe1229ace5c109a179da1386e8826f4dde606f8d8a85b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "c3ce3bccda2861d25745153cf198b8de457b08ca1d6a30ca61ba767d19c0266b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_mature_lod0.glb",
+      "unchanged": true,
+      "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/island_tree_02_mature_lod1.glb",
+      "unchanged": true,
+      "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/tree_small_02_mature_lod0.glb",
+      "unchanged": true,
+      "sha256": "86b37bdf8f1167c0ae70153934997ed784d93c5006c4cc1123cd9606d82d2eb4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/tree_small_02_mature_lod1.glb",
+      "unchanged": true,
+      "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf_small/tree_small_02_lod0.glb",
+      "unchanged": true,
+      "sha256": "9cfa261f2f2077447a1a7b018e2b51b26d0b48dce18ba37e05531d2994a92b91"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf_small/tree_small_02_lod1.glb",
+      "unchanged": true,
+      "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/cypress_procedural_lod0.glb",
+      "unchanged": true,
+      "sha256": "7ec400045d29a198a36ec1afc525876b6734f3bb26242f2a5105281c474b5fb3"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/cypress_procedural_lod1.glb",
+      "unchanged": true,
+      "sha256": "3b81facdfe7a724b4296d5527e7d2c18dc7ab52760d18b0f4ff066efc3eb7d11"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "3116a82a093bbe769f32f0d453f4475521b445f634a74ea7d4e236627f1fa9ef"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "73f58a793e358d39ecba3e3145f2ba05f965740484c9b804c51227240c4a4ef2"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "6c109d25617d28b0e8585159620255abacf267e53c84133f88268a0a52e0d41f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/plane_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "90d53b160f800754ec164f69d536fe5c519d4663ee0284aa1972ac30fc437243"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "d47532a75e8488d7c3d4c60bd613504ffcf101774d1528378167d3f73325bc01"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "9872d7b997c5cb9f5e9f4c573bf32d5f2016ec1711adbe22e3d7a215d96c3a34"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "b2980c87b344f14d16559f3f8a08c3ed7ca9c127470e97a22156b369f4ae9a3e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "351b2811df171f59103ce3cd2c4c09cb41ef09f3bcc6e39f77a38d93349cdab1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_c_lod0.glb",
+      "unchanged": true,
+      "sha256": "3e8c9986a9af4615ac85ec3baeff9e791a54bed50456b521c21488d4d62aa875"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/stonepine_c_lod1.glb",
+      "unchanged": true,
+      "sha256": "1048bc6e08305b192805dacbae854e8e4abaaa12f435a2a85e97e84619bc5fde"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "2626568e144a7e274944b92937a8942c0c93ed373c3776657b79445549f3ab19"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "b509c0e2a2547cbd5594fc3b204122ed5ca952a9a0959e6ae3a22fac5a4c98a2"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "2991a81228b78997c7c56eed8d1e2f3e81892e9b92027b56e0c3003fd5b1c3fa"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "eb25012e31afedb1d2a3d2ba519f372e29ce46b8f215b0735fd73550b2299d82"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_c_lod0.glb",
+      "unchanged": true,
+      "sha256": "4590da233c0c0ce827f816690373454f14cbf5467eff81c285a40f9b6ba77d20"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_c_lod1.glb",
+      "unchanged": true,
+      "sha256": "09e67f2e8c144b71044f5cfb1f0d5de7204a36aaa3e98ae96a6ae8e787f0e0a7"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "2a92d645badae79cae339aa0d6bb46fa72b7184841a4b8f9c96fa35043f8b6f6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_stonepine/v18/stonepine_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "3f3f94a67cd395c392683e101e9f7913d5398f32c89223eaca7e4b925aef360a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "f3fcc3604cb2ab07beb0f1fb18e4492284a70238167fd6a0a513cec54cbf034f"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "d4b2c1affef2c02761c7c7e8f7263fc16c09661d812b8930cfbd952a3420d179"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "535937bf7c5c320b791139da0ba37ca80501b1e40f0c410fd52d5e7a65575487"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "7dd9dc8d449642ebf30f03bdb49b666c9fa7f874baba9d8a86cb633498d6dbaf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_old_lod0.glb",
+      "unchanged": true,
+      "sha256": "60bf53ec3911d714d3e2062ad885941d150a06ebbedf02b8927a27d9393126ce"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_old_lod1.glb",
+      "unchanged": true,
+      "sha256": "239163ece02a5f11eee17768948e79a4459ea878ff3285eee6c574515749814d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "dccc04eba5281130918e37d38ab8ea5761565720093c739ed06fff3d92ae5a1b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_plane/v18/plane_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "a416ba6c0ee6f01325b725b04de12eaa4fabc3fe6faaeb616eccefc5566abbec"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "7e71f5948cc0883cd776b595ca051c2108454c73d13238a0d8470eeff58fecf1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "1c8a33eb2beeb27f616fb1efe404ff3e219ae3017a5787d11b746d1593cad24e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_c_lod0.glb",
+      "unchanged": true,
+      "sha256": "df3882d6a774cdaf94e759fc4214223ca3dde987fcf2a366a1f90fc763bc5e13"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_c_lod1.glb",
+      "unchanged": true,
+      "sha256": "05110026491731bbe71b4a338ecddaa6ff78a968ad986108a6a4ffa2d857aca1"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_procedural_lod0.glb",
+      "unchanged": true,
+      "sha256": "393e66ecc7496a74685b703f8b3fd4be65b3d5a8d36e04d2f80633c7248b1b91"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_cypress/v18/cypress_procedural_lod1.glb",
+      "unchanged": true,
+      "sha256": "ce5b06851ac9391390fa6e499ad16c0dffcc51cecb59f2eddf6f5b1235b81ac6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "eddccd4c193b38953c61ce132faa22bd4bd46d0b5c6b4daa6bbce6a99e4e7aaf"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "c8200a0d5ffcfda9662afd42fb16a60ea571625d82d470c9d7aa998ae222ccaa"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "2b7bae836b9e85ed3ce07b522e1e785219a5ec6a94004e36dae42345f0eb7b8b"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "1aab451e77a5cfb383b199a97b33c4c8fcc09be50b974bc9a04f66878b0492e6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "4733e6157beba5e6f9cc763a6cfdaa833db52666fa0e45127a17dd286405975e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/tree_broadleaf/v18/broadleaf_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "e1d59903ce57ecd9b2cc8aa0fd7d43281efff6741afd2a7ab26b93d499b577a8"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/clover_lod0.glb",
+      "unchanged": true,
+      "sha256": "91f7c09e3e2ec93051d00e3afa26891d38ed0c75f928c3ac08f1e72e372e22b4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/clover_lod1.glb",
+      "unchanged": true,
+      "sha256": "2b53e698fda78bdb6e8ad4e12a903480d772474129a7ea8f18e49febc166621e"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/grass_dry_lod0.glb",
+      "unchanged": true,
+      "sha256": "838ecc3c9f805e27bf5e724a9f1cfa375f8f558b831b85fd496e9cc05d2b40a4"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/grass_dry_lod1.glb",
+      "unchanged": true,
+      "sha256": "7e80c9cfb2bee6a2759d8625d0681a3d88a1e0d178f0772af76dcfcd4a7333fe"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/grass_long_lod0.glb",
+      "unchanged": true,
+      "sha256": "90e4d11cc7585185e2c890f82b5e2debdd4f9fb55201fd041092476414451e52"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/grass_long_lod1.glb",
+      "unchanged": true,
+      "sha256": "1427666ab34e5971db02167d83e5c0b460510b82bf2f9b68464ec3129fc61463"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/ground_cover_lod0.glb",
+      "unchanged": true,
+      "sha256": "3c08956643971bec8e46f00bdca5a1abe12705ca7bb201abb2954bb69024e087"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/ground_cover_lod1.glb",
+      "unchanged": true,
+      "sha256": "94c49ce3a3a4180eec2e7f756357a1598f4a726f702b435bb9264201a3d43511"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/lawn_short_lod0.glb",
+      "unchanged": true,
+      "sha256": "754f046aaac7d4a52640a5e7f754fc2262f14a00d3662859e54dbfd33fda9a76"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/lawn_short_lod1.glb",
+      "unchanged": true,
+      "sha256": "bb2a6ff4ac19abf1787e08d2b5cf958c75d60299e66a72058c71890b9385a857"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_mixed_lod0.glb",
+      "unchanged": true,
+      "sha256": "64e59e79343c5bbb814cf4c59dd124a386f23a7271121fcaeb65eb80b2897683"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_mixed_lod1.glb",
+      "unchanged": true,
+      "sha256": "232e3f211be8c2b6d4b5dd4a6b7befba3e6a77fde6a2f4a6ef26d60b7b923182"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_needles_lod0.glb",
+      "unchanged": true,
+      "sha256": "90bb46c8f6ba47b96176e3a95a3754d3fba1be0a82d10d5ffcdb9e075fd23407"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_needles_lod1.glb",
+      "unchanged": true,
+      "sha256": "8300d269298bdf01f17cc8ab6a3fc2053a862b5fd0a8dd18f8bb331a89352796"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_plane_lod0.glb",
+      "unchanged": true,
+      "sha256": "0bb5f53aa3c1a20ebee0973bd56ce78b2c9992d5b441e1d815e63d96c54ba3a5"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/litter_plane_lod1.glb",
+      "unchanged": true,
+      "sha256": "7b1ce0bc85a7a1e3b95c5de8be6eebfc912afc4f7e13c3baa0bac63c10883f9d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/shrub_low_lod0.glb",
+      "unchanged": true,
+      "sha256": "6787a8f1ae71c1e833e172f9ce4ae4ca5ca0abcfb56b6432e6cc766a5bfce4ef"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/shrub_low_lod1.glb",
+      "unchanged": true,
+      "sha256": "37848392f8e5e2d73bc82103792d5d3ce4fcb65a9439c0eadaf11dbec9dd1f82"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/weed_dandelion_lod0.glb",
+      "unchanged": true,
+      "sha256": "a0878df6113b98643b0ce3756b714077320127a273384de7eedef9099c9cc254"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/weed_dandelion_lod1.glb",
+      "unchanged": true,
+      "sha256": "d3af7fbaeffeadc84430b48af763319d4173dd2e9154b93ef784ca6c0108d0ee"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/weed_lanceolate_lod0.glb",
+      "unchanged": true,
+      "sha256": "dcdc03d5d377ce5f93b4c12bc868c559d855110bcff9d3078e5bc434a8aa6d2d"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/weed_lanceolate_lod1.glb",
+      "unchanged": true,
+      "sha256": "bcc6c6b266a82be3847d5d6a0bdb435e99166f81f677647dac91dfa0a6b45f45"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/textures/atlas.json",
+      "unchanged": true,
+      "sha256": "58d4cbfeed067e0881a8c3b505aef23842456ca9cc3e904e5e7fd1ba819afec2"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/textures/veg_color.png",
+      "unchanged": true,
+      "sha256": "1712df0ecfeb55b5938adb99c83a11b03245560817f65be1ebd868e0d1ebc5e6"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/textures/veg_normal.png",
+      "unchanged": true,
+      "sha256": "38dd70698a521f3c0ecf183d2bead2023f438c0e66645a9044888213b12e9636"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/textures/veg_orm.png",
+      "unchanged": true,
+      "sha256": "c45105b8529391f2c789d5da7ad1faaec1e476506942d8849a593737a0aabe9a"
+    },
+    {
+      "path": "frontend/public/campus/production/library/ground_veg/v18/textures/veg_trans.png",
+      "unchanged": true,
+      "sha256": "ce470b203f7fe71421ce7914aec116ef9da19f17e6c5d8f044c32d7fa9c61183"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v17/guney_ground_lod0.glb",
+      "unchanged": true,
+      "sha256": "eb2830fca7fafee2bbb188bddd3d7205b6ed8597a4ca54f11042c24af5a4eeac"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v17/guney_ground_lod1.glb",
+      "unchanged": true,
+      "sha256": "306afe414ffdcbc2eea8c973fabe875d275d0e4eba6f8ab3018739a1368b2bc5"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v18/guney_ground_lod0.glb",
+      "unchanged": true,
+      "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0"
+    },
+    {
+      "path": "frontend/public/campus/production/ground/v18/guney_ground_lod1.glb",
+      "unchanged": true,
+      "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/guney_decals_lod0.glb",
+      "unchanged": true,
+      "sha256": "c26faac80828c449546f8e98463dcca7d4f48fb8140bd6e0c2bb28b91d3316e6"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/guney_decals_lod1.glb",
+      "unchanged": true,
+      "sha256": "dbe4aa8f973b97b92f380c9d6913266e84b61096831d37d05735e6742afb1b57"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/decal_atlas_color.png",
+      "unchanged": true,
+      "sha256": "be7c6294bb5b677a7fa59077d042f170456008745a28001b3775346c97c3ea78"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/decal_atlas_normal.png",
+      "unchanged": true,
+      "sha256": "648134c3b44d4aab2de69b4967e6d8a4d6af19098f4f97026578ab149c025af6"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/decal_atlas_orm.png",
+      "unchanged": true,
+      "sha256": "b12e28fd723f55635e9b857719cb445e48cfa71d976b5512fc48a92897c393f2"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_grass_edge_color.png",
+      "unchanged": true,
+      "sha256": "1d4a682da532e71aaba1a0d2b49a30b8705068e9f4ca844698005efe3dec19c8"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_grass_edge_normal.png",
+      "unchanged": true,
+      "sha256": "023b758537dc35aaa1c37f4bb2b78ae5802d17b55da3277d042bcd0ade1cfd08"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_wall_dirt_color.png",
+      "unchanged": true,
+      "sha256": "c272c463553a372b53b59bc8c438032edbb298b1962b95bd51b52ca37efdfab6"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_wall_dirt_normal.png",
+      "unchanged": true,
+      "sha256": "fe122affc1e8b94e978088c1bca99d5a7f7f3427926b702b676f33c3602e436d"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_wall_moss_color.png",
+      "unchanged": true,
+      "sha256": "e40d4bce5274459079203cbdb7600420272f17a43a4159940c19a3ac894f0492"
+    },
+    {
+      "path": "frontend/public/campus/production/decals/v18/textures/strip_wall_moss_normal.png",
+      "unchanged": true,
+      "sha256": "a6c578fd024d742fe97355234bd9a0f74e6db6cf5cd0bd16d770960339fa5ecf"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/compressed.json",
+      "unchanged": true,
+      "sha256": "5b3510d015c2501b8b7150517e784fd43e1357a938ed888ff157c93bbb6ce1ec"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/compression18.json",
+      "unchanged": true,
+      "sha256": "4ac2f3d244e8e743cbcd01ab5632ac10293ad2707ff274ece6662a6686484154"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/guney_decals_lod0.glb",
+      "unchanged": true,
+      "sha256": "cb9a4fcad1ce7170a70564d5d2f627d7c37f9443e23cbc4c3e1d26ef91668337"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/guney_decals_lod1.glb",
+      "unchanged": true,
+      "sha256": "c38ca4e40b540b638df13f1893d4229be5bec419b190099f06a92f0553f429e8"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-018_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "a2fd36732f6018faece88d2b5c454e5fca20966b0b14198c8cf1b531e7f52cc1"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-018_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "b335e3c13ed3c6e3cbb332a96c80f4ff63898296e029d527b051fbd81890eaf8"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-021_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "616bbfbeef5155c291cd9897e56580db6ecda08d5dbd3b5eb96b6e08e6314e58"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-021_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "e1b3c76251c606e7393611682834feadd5276d3cf76481ca53e56b744d8760bc"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-041_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "eda357842f498e7769cd9a3416298e8bd687e83957fefe153ff8d6a7ed9d1eb0"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-041_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "4332d78519fa801c4619d025825ab0bfb20c5d34db34a964b416462da5adb18b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-048_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "4882b1b8ddbe7d47bdbbe2e66ba4fd00aa6d24c320a6b5982b91b2b23d822247"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-048_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "a324229abfee15e5cea2e01a20f2fbb7ebfbeb0ff911d7e8cc33c46248bebc06"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-050_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "641d97b70a638c48d04f98672af27a5f81535335df1c891c991118a20809bb0c"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-050_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "0eb20a8295b0f6ad5487dbfddcdb7579b13b869b44b70f6cfbb88dcd01b2cac1"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-053_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "b59e78aab9e267b7077ba3fc7316350840489f8c92f3735048241045d44ad7cb"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-053_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "d11a6546235fe9ddf1084e4630fcbf1fe148b2523497ba95b900609cb7eb4178"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-057_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "d0bce1b344ffaffda11eaecd05a07151fabf6ba8fc45d0b8b0b98f94d4d7d418"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/BSC-057_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "87fcd557fd8ccdd7b80926caba092b237e08d3f5e0a66da65972631f582c31bf"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/guney_ground_lod0.ktx2",
+      "unchanged": true,
+      "sha256": "de685f6edd8c16cb08ca92ea9a5893858127fa9c81dee522b2167b798ac8515a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/lightmaps/guney_ground_lod1.ktx2",
+      "unchanged": true,
+      "sha256": "987f028bbf0de7d2c456bed93bbdc1cf64c66e88ac4d7423a6a9d640bcfe7718"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/clover_lod0.glb",
+      "unchanged": true,
+      "sha256": "ed813d9217aa4390dc383deffe85fe60fcf07bea50a7523680b3bf43d276a229"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/clover_lod1.glb",
+      "unchanged": true,
+      "sha256": "b7cb806b2b42cb51250bfee76c516016c08dea7a63e66cef601684464d9b7723"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/grass_dry_lod0.glb",
+      "unchanged": true,
+      "sha256": "f305442b4e016f59d843da1e148ab2a193c34cbeb4921b18dc9ab21c6350c622"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/grass_dry_lod1.glb",
+      "unchanged": true,
+      "sha256": "b3d70b532808b380769a1b31e0c116a21b68c9cdd6e201225f5b918dfbcbe926"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/grass_long_lod0.glb",
+      "unchanged": true,
+      "sha256": "d8d15fa60ff6653dd9f500a741a8b285d9e0ddb8fad87feb6ea44539974f56bf"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/grass_long_lod1.glb",
+      "unchanged": true,
+      "sha256": "3646781348cda8fac132f026f1d8e1bf7d214799b7b9ad853f1dd438d2f9383d"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/ground_cover_lod0.glb",
+      "unchanged": true,
+      "sha256": "dae94f4cb406e9cd1eaaf83208112c41f0857f75e759ae49c156e17e2dafda72"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/ground_cover_lod1.glb",
+      "unchanged": true,
+      "sha256": "5f57f4051bd46cb38acb7d83ad58d29cd57fc1adc85ebfaa54b73f0e5ec13724"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/lawn_short_lod0.glb",
+      "unchanged": true,
+      "sha256": "c0df3d1e971cd23974d55b88da5e4f54fc529aab2d5c8d3b472f7b7460af6013"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/lawn_short_lod1.glb",
+      "unchanged": true,
+      "sha256": "90cc4aaa08c22443519f13884c95264c0e7d20e2e624c36b3afdfa3036358368"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_mixed_lod0.glb",
+      "unchanged": true,
+      "sha256": "ba9f96248044371aca5936ce7939d7e87e0998c86fd27d8ee3a051d0598c8bb7"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_mixed_lod1.glb",
+      "unchanged": true,
+      "sha256": "43e718194ddf23499a664799a791b28f4d60ce526e0beb5538ed6087dfc2843c"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_needles_lod0.glb",
+      "unchanged": true,
+      "sha256": "27befc5b825de23a2f02decccc337988ae33582910cf87bf8b7759783de42cc6"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_needles_lod1.glb",
+      "unchanged": true,
+      "sha256": "e3a50bd3beb966a1e8807636eb9e8d4af14bf1b8efd1ebaf948f6c22f030fe55"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_plane_lod0.glb",
+      "unchanged": true,
+      "sha256": "6ba65d1a2796c69cb14fe83cf873a2a6dc450a5f3bb609f245add2d5e4a93134"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/litter_plane_lod1.glb",
+      "unchanged": true,
+      "sha256": "c59c93effe6d3cb0afa9107669e1b67f518b929b8cdb9703e1aa55b9e150bc2a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/shrub_low_lod0.glb",
+      "unchanged": true,
+      "sha256": "b3b3fd7d1e7f373b66746a599703055a5d3c85411db9c17a5750afc8d908107f"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/shrub_low_lod1.glb",
+      "unchanged": true,
+      "sha256": "07bd2818310c06b0e34ccc3ca40745902ece1d5570af8e58729c6dc72e4aee16"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/weed_dandelion_lod0.glb",
+      "unchanged": true,
+      "sha256": "bb46b91e39c9df9a180dc030d8b7e47c38715c8472d7ed07efe0902d45dcc241"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/weed_dandelion_lod1.glb",
+      "unchanged": true,
+      "sha256": "b4ebb2f78b4a14490678fd16dae7e8ff4541acd0934ca71d0a2e1921c6b028a6"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/weed_lanceolate_lod0.glb",
+      "unchanged": true,
+      "sha256": "b894559aef8abf17cd974f942a5fb3e484dd2b78e9d24e66bf34c872f5922768"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/weed_lanceolate_lod1.glb",
+      "unchanged": true,
+      "sha256": "84b1905e7d7e7ddbfb74238619b9c3369ec413382c4dc8a5a49fd039df597690"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "361ffd861f13c962848cece1c7de58c3423910b95f31928d6494129015ede9a1"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "efc9859868a46b4ed1491260ebff6a219e1339bfa04fca0ac92e5b2e4085817b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "8e462f66f13cd575f478fb8995fa0f0cb6b260f6edc8648064a0e12774ef44a7"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "ec35eb403d984e093c175717d5846bf4f835667dbccaee061f10d5b16ba4bc54"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "bdcb543979d91e0353f0c92a053ab387977c2b549dacacb5564fc0d38c27beab"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/broadleaf_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "9ac06c8acea2b72e9f6d052a0dbb5b1da5cfd4596c2c8cc4c8b6652d670523cf"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "396bc9d07f1534a315a37c90b219be379771ba24c96bf96fef5a0320ba067073"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "9493c61743f6e4ccfe459a82bcb0e12394cb3e87b8ef67de6fbd933876e1d48e"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_c_lod0.glb",
+      "unchanged": true,
+      "sha256": "4837c5bb8d595cd190b42dd98485203e09fed15cae2d43ee1f692f3043888d64"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_c_lod1.glb",
+      "unchanged": true,
+      "sha256": "03ca112491386317b01c8d7e26130f10f50f445ddfb863c44a535b9d1fab0e36"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_procedural_lod0.glb",
+      "unchanged": true,
+      "sha256": "d6a556061e7a8100336ba285a42748667c0ab75c968404ac5548a496dfdb93a8"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/cypress_procedural_lod1.glb",
+      "unchanged": true,
+      "sha256": "2c51e9e481a1b56f76cdbdb1c6b5d1a3fce825b51ab2aec63c7ac55748a74124"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "cc743fe027f3a98ea68609124eadf282554c822b88396c8a201a6748af9a9843"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "ce6108a4bb0b37ea59f998caa77bde565009ac4fc6c967d2c801e5702a155c0a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "e2f26442774181e9c6b02ad4d159f04bc37ec26525c1ca78e6aa6dbf6248b305"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "acbc357fc30c5dc378fcb0f10407fa95677bae80c141c9511cbe9e5c81caf24b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_old_lod0.glb",
+      "unchanged": true,
+      "sha256": "000c45bd5d18ccc37ff808bc56d3a6926ba8252d9e3f951bbdbc2f50b9ee600d"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_old_lod1.glb",
+      "unchanged": true,
+      "sha256": "d773fadb6395809a6ad4aac3abd256a72ae3935a3db1b21a2d2a71bde04dafbb"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "4d1f2e463532c1972ff5f168bc36e30647bbd21355f3b26cd26a26e0257cc2ac"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/plane_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "3780884f2b75ba4d85178e170c5c4de9c4f415f8b0821fbce726fe07aa2f2750"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_a_lod0.glb",
+      "unchanged": true,
+      "sha256": "5f52e9e91b7da9cdf0b32336f9c87c3c1cae923cea34b0036a6d726b5a6fb063"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_a_lod1.glb",
+      "unchanged": true,
+      "sha256": "b74c3882213fdd40926e0d730fae6dd762bb7fdc669e1a462c25e176d14ad440"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_b_lod0.glb",
+      "unchanged": true,
+      "sha256": "04a067e9640e1634a042d37221bb011ce20c653590d41a123a426b26943ab7d3"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_b_lod1.glb",
+      "unchanged": true,
+      "sha256": "cb0c655b3e6bf6476041eb99d56720cb6028f5ed07a349ddc9cd4624408fdfe8"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_c_lod0.glb",
+      "unchanged": true,
+      "sha256": "2dafd3e6bde84c3eb3b9c636af8c64c434afb7ff6d3b63fe22470922ed75507c"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_c_lod1.glb",
+      "unchanged": true,
+      "sha256": "af2528165ae735a45a28946ba3a5732334084ed6e4ec3366b74cfa2d8ef5e0ad"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_young_lod0.glb",
+      "unchanged": true,
+      "sha256": "e87179af50ff1bcfb790fc7d02243713aae1189799ddaad3444181d7a6391dc2"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/stonepine_young_lod1.glb",
+      "unchanged": true,
+      "sha256": "748878a646f813eee8d077447a59c36637dc57768ebd5049e8f1b57ec3478821"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_arm_1b674097.ktx2",
+      "unchanged": true,
+      "sha256": "1b674097ac85f1b57bfd6164c815847fae9ca0626ecc166217af87c9d6e8233a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_arm_2bc3ed95.ktx2",
+      "unchanged": true,
+      "sha256": "2bc3ed95c5447a8b0246620673e139e8da4c12b47329789f17d6d34a8d9d8082"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_d_8e751a40.ktx2",
+      "unchanged": true,
+      "sha256": "8e751a4033029202470a48770115c2238add23ffe741f20d00459f11c26d10e6"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_d_c1a425bf.ktx2",
+      "unchanged": true,
+      "sha256": "c1a425bfd410aca4df0a90ce1694ac1ffad3fba3eebc97b5ff738f0408c14dc8"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_n_189ed1f0.ktx2",
+      "unchanged": true,
+      "sha256": "189ed1f02e5571baceeeb70975d3616028064d13b08b134ae60dc25fc57e4808"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/bark_n_3cd6012d.ktx2",
+      "unchanged": true,
+      "sha256": "3cd6012d00a20a958f0926ccf82712b55670a1b53b65cbbb0c68135e0dd95126"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_c_a3da6a06.ktx2",
+      "unchanged": true,
+      "sha256": "a3da6a06cf3200c7b0fc1a2b747a71880a780c3059e81ca61ef3bdab25e3a8fe"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_c_e4543da7.ktx2",
+      "unchanged": true,
+      "sha256": "e4543da7263f9757b644bc075afeb7f5fc149c3f5d24661979a9a9d2b78e8417"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_mr_42e44bef.ktx2",
+      "unchanged": true,
+      "sha256": "42e44bef6c56bb6b6f90812a406398cce20092f637a887c95bb3d9e34d5e6740"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_mr_cbc3201b.ktx2",
+      "unchanged": true,
+      "sha256": "cbc3201b3d3dbaa54c98ad8881c9698192b7eb6865ce0f2b2c433c12f444bc2e"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_n_17e1e643.ktx2",
+      "unchanged": true,
+      "sha256": "17e1e64369b0b752f90659f2bff23a9eb8dd4e89b98ce5c32c96b5c1d9d4f693"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_n_e7317b10.ktx2",
+      "unchanged": true,
+      "sha256": "e7317b10809a33e803466f4c07682569645834f05686ec484b6c17685c9052ae"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_trans_9fd888d9.ktx2",
+      "unchanged": true,
+      "sha256": "9fd888d98941c6d22fc2d6b46dbba9e3dd5dd83a14f2b9fa572668a2f89b7e92"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_stonepine/textures/fol_trans_e2e8e031.ktx2",
+      "unchanged": true,
+      "sha256": "e2e8e031acba17a328b1754a41f7825296d9b1b6bd5abfe3a7a0c08ddc23b9ae"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_arm_7ff40a3a.ktx2",
+      "unchanged": true,
+      "sha256": "7ff40a3ae15a3cf21b1ef3728704eef2b7b110417b3cba4b2db068225c7869fa"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_arm_9a030e34.ktx2",
+      "unchanged": true,
+      "sha256": "9a030e3489b9c091eec424ecfcc479a8221dee6feeb9ae1905be33c4437e555a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_d_6d865986.ktx2",
+      "unchanged": true,
+      "sha256": "6d865986ffe1f0c4b7913464052ecd047eae70a5cdfb181a236c37d030c750cd"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_d_f69c81a8.ktx2",
+      "unchanged": true,
+      "sha256": "f69c81a813d99187441876d76f7414e3bb3d0ffdb24225a3c0ae3fb38620f5d7"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_n_0f157911.ktx2",
+      "unchanged": true,
+      "sha256": "0f157911b6ab6275bef0a0acb0e8f58e05198c2f7a8cc6bc7f8233132739c692"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/bark_n_3022919f.ktx2",
+      "unchanged": true,
+      "sha256": "3022919ff451fa36d890a9b5d62476a99be844bc591111f46e2ebae1acec08fc"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_c_ede3367e.ktx2",
+      "unchanged": true,
+      "sha256": "ede3367e9f03577401946ca3d67869310046177f9afbcc3caeec8f96c6c4e6d2"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_c_f7921311.ktx2",
+      "unchanged": true,
+      "sha256": "f792131103df8a441ae1071e9c61c307565f45897347ceb76d33bf13cc4610dd"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_mr_0469365f.ktx2",
+      "unchanged": true,
+      "sha256": "0469365f6109ae160c4ff5fc2dd26f3b88566e6ec94ac6bafe1fbd73f0cc0540"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_mr_76ff90a0.ktx2",
+      "unchanged": true,
+      "sha256": "76ff90a0ce94cd8c6aa0d48510673077c03a9a75d6a69747c46535d44e5b446a"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_n_7cb2d247.ktx2",
+      "unchanged": true,
+      "sha256": "7cb2d2479046f50dd0e66be222f0020712292c901beffe4f073fe6fd1b648eda"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_n_dad1957e.ktx2",
+      "unchanged": true,
+      "sha256": "dad1957e262197e1a5e245b6ac519d4516181e2dffa8c95050f60cf9c0885a5c"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_trans_515c66b5.ktx2",
+      "unchanged": true,
+      "sha256": "515c66b5de12fca5ae137dac4268baac930f8688cb3e90de166f485ab356bec6"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_plane/textures/fol_trans_8a5176b8.ktx2",
+      "unchanged": true,
+      "sha256": "8a5176b8eedaafcea2cfec650975f1cf730f864cafb59abd659191b5fe8be845"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_arm_493dd482.ktx2",
+      "unchanged": true,
+      "sha256": "493dd482565c4b1ca568a29e73f6f01370efb917f7a5d863d57ffa619117b6ac"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_arm_850c1517.ktx2",
+      "unchanged": true,
+      "sha256": "850c1517f024f618cd5ee87e6db8374be901dbd817509ca926ece38c6b06df28"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_d_93c54df4.ktx2",
+      "unchanged": true,
+      "sha256": "93c54df41efc1e4e0a487266ef9ec7943c50156166de89c7a20a2c96d528211d"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_d_ce0971a6.ktx2",
+      "unchanged": true,
+      "sha256": "ce0971a6a54bb46b930550058df9834e38c1fa41ed7bcec366e46d2ee1c5b0d0"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_n_3200f315.ktx2",
+      "unchanged": true,
+      "sha256": "3200f3159753f9d79aa82f6cf58f5c0ddc08bfdf3357a26263620dd4124af220"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/bark_n_34a546eb.ktx2",
+      "unchanged": true,
+      "sha256": "34a546ebe59a0e649e399be3b6c95308f6c9d7573e87d7eab875da134bf8261b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_c_9420033f.ktx2",
+      "unchanged": true,
+      "sha256": "9420033fed7adfc1023c798247e4bab0a4afb2e0d1b371e2ebb480455f419b4f"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_c_e4e7b060.ktx2",
+      "unchanged": true,
+      "sha256": "e4e7b060202b305142bcecd85b8156b6af6b34f5e72a78dd5108cb619cb402cc"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_mr_90a36f0b.ktx2",
+      "unchanged": true,
+      "sha256": "90a36f0b1a5110a70dc0d0e40e60586e657d8bf7d20a19ff7e6158c62d111d89"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_mr_c1ec1a04.ktx2",
+      "unchanged": true,
+      "sha256": "c1ec1a049389fa14142e0525f3fbb3c7bc5d77fe8eaf85a8b958bf6d427b657b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_n_642c3261.ktx2",
+      "unchanged": true,
+      "sha256": "642c3261826dbca9d7dc88d406862babd390b23e515bc7e8f981f8256ba06525"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_n_d745f150.ktx2",
+      "unchanged": true,
+      "sha256": "d745f150ee4cedbd8c65de10cd83be52796e23f7fc1ea55b5ee1521c4f893d05"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_trans_002eb999.ktx2",
+      "unchanged": true,
+      "sha256": "002eb9999d0744ff2bb510e308d480f37ce45c844648929077ad4bce14b98ea3"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_cypress/textures/fol_trans_2fd87fb6.ktx2",
+      "unchanged": true,
+      "sha256": "2fd87fb6079b1d79ba1dd2fa084d31e789fa90cb69522c1edeee7fad97740812"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_arm_1c65a18a.ktx2",
+      "unchanged": true,
+      "sha256": "1c65a18a78f655a610d02dfc1d699f061405a65bb4b2c3effc67f543ce1e2aa3"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_arm_d03f40cd.ktx2",
+      "unchanged": true,
+      "sha256": "d03f40cd76cbf2c70b8e90b35d0fe131ba057b3a99a007f00ca06e209e22b778"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_d_85a5b37b.ktx2",
+      "unchanged": true,
+      "sha256": "85a5b37b0c699e5f8fc6ec9e88e5ea1597357275535af8467a45b5b9482e65d7"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_d_9815ce80.ktx2",
+      "unchanged": true,
+      "sha256": "9815ce8030858d6bc714f071dabb99d4ade190449764fe5d00cba523794b74b1"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_n_12f46640.ktx2",
+      "unchanged": true,
+      "sha256": "12f4664088b0fd8afe538d3fb1bc4a469c01945df30077693b0fd4a58533bb3d"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/bark_n_5f3fc835.ktx2",
+      "unchanged": true,
+      "sha256": "5f3fc8350ad1738e1f7fd9e90cee67aca72d2d2edfa7eae4f68c480e9fc2e793"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_c_5abb08ab.ktx2",
+      "unchanged": true,
+      "sha256": "5abb08ab6f005104b7cb375a3c21e6d8e51f5e7cd21a7eb366f333a69a1eab19"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_c_73c68ede.ktx2",
+      "unchanged": true,
+      "sha256": "73c68ede911439d8bd0a9a3e02b39ccf24ebf6c244eeb921639c14bf0a45ace9"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_mr_2303ed37.ktx2",
+      "unchanged": true,
+      "sha256": "2303ed37241014dc73f1a712531bfa2ad11c3f5281b511fdf7c3286ab03aac3b"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_mr_d0e3db0d.ktx2",
+      "unchanged": true,
+      "sha256": "d0e3db0d9dfc39cda989dbe8c409e5cded14321ca14a0c084de88e2f43e22032"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_n_bb91dff7.ktx2",
+      "unchanged": true,
+      "sha256": "bb91dff783900bcbbcc852e9a60a1c74d76449175e90f9321f9bd220bb6caf93"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_n_d2788210.ktx2",
+      "unchanged": true,
+      "sha256": "d27882109359ac80ab19e18efb32c0ad51421f840847fd40cb1c17a8d828b4e2"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_trans_a1796c8f.ktx2",
+      "unchanged": true,
+      "sha256": "a1796c8f2f63eae4a3b3221e3dade02fae7e10f22dc5b376d6214a35f7d01e4d"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/tree_broadleaf/textures/fol_trans_dc3222e2.ktx2",
+      "unchanged": true,
+      "sha256": "dc3222e259c3cb00a8e164b1ae868e07fb0a81e02def33cba5bb809f67cec435"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/textures/veg_color.ktx2",
+      "unchanged": true,
+      "sha256": "b2bc7d2cb7577ff7b5a00876da96070f2ac30daee517fa8e8c0c306d024d7b03"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/textures/veg_normal.ktx2",
+      "unchanged": true,
+      "sha256": "898c2892abbb42a04f5db97b951506f7014248902370ec6a8b3ad41ce36d9956"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/textures/veg_orm.ktx2",
+      "unchanged": true,
+      "sha256": "7ea6ba3e2ff87214d635938921dd02fda13b1d444834f0d29c216514f9220627"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/library/ground_veg/textures/veg_trans.ktx2",
+      "unchanged": true,
+      "sha256": "1fd873e48460cd21ccda187e33fd5ced2124614587268fb1e40b9c4ddb5b7b36"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/decal_atlas_color.ktx2",
+      "unchanged": true,
+      "sha256": "a207d9e1c62ec02bde777f0102faf07335ab81c721d7a5d5f9aefea3c4439eb5"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/decal_atlas_normal.ktx2",
+      "unchanged": true,
+      "sha256": "7b370bb4add6e5595e9a6d4a6f8c0e6c962790f196fcb98ce2d7d2ddbff3d8b2"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/decal_atlas_orm.ktx2",
+      "unchanged": true,
+      "sha256": "b7792fdbce1e0fe867808e5834a246f52469a58e03bdecd0fcffec75564d1329"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_grass_edge_color.ktx2",
+      "unchanged": true,
+      "sha256": "acd63ffc7e81f0d5fb63ad2bbf0000a306f9961c919a4f7647e20f5bb1997327"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_grass_edge_normal.ktx2",
+      "unchanged": true,
+      "sha256": "fce78e1ae9bbe04355acebe78ac2873c5e5c87bc95740a2d637fc63f0e2af276"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_wall_dirt_color.ktx2",
+      "unchanged": true,
+      "sha256": "9dc04929653ee2cd14201857e2c9e6b5b1cc094c5c3a1b819765e6a79ca23841"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_wall_dirt_normal.ktx2",
+      "unchanged": true,
+      "sha256": "0e43c7b4a4ac6ab9f900838a5d717c0d54f800702c74d9afe6a944da8fa719b6"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_wall_moss_color.ktx2",
+      "unchanged": true,
+      "sha256": "de4faf833d948ca9acd871ea71e2228c30adb01ec2c57998a13b6fc46cb1cb29"
+    },
+    {
+      "path": "frontend/public/campus/production/compressed/v18/decals/textures/strip_wall_moss_normal.ktx2",
+      "unchanged": true,
+      "sha256": "f787852ef3bfc492e2c3b161c04e20de2d1d3bb28064a51483c0bec39019566b"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-018_lod0.glb",
+      "unchanged": true,
+      "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-018_lod1.glb",
+      "unchanged": true,
+      "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-021_lod0.glb",
+      "unchanged": true,
+      "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-021_lod1.glb",
+      "unchanged": true,
+      "sha256": "63ae1759a19d86ce72fa4b32ee5b70f3bac5e9ccc30b0f01bb1ee5865676930e"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-041_lod0.glb",
+      "unchanged": true,
+      "sha256": "069c5ea562d151731a5839ca25e9a7dfc6f67cfb6ee79cbce8aa998093525f84"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-041_lod1.glb",
+      "unchanged": true,
+      "sha256": "99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-048_lod0.glb",
+      "unchanged": true,
+      "sha256": "6e2f6509672e404e7ef4c41fb06aa162466c1ef5719017f4171d3140f3d75c5d"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-048_lod1.glb",
+      "unchanged": true,
+      "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-050_lod0.glb",
+      "unchanged": true,
+      "sha256": "5663bfe5b165f46dd4590ccc27eba2342c9b0e1bf28479fbd0a1d1e5478d5432"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-050_lod1.glb",
+      "unchanged": true,
+      "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-053_lod0.glb",
+      "unchanged": true,
+      "sha256": "40199b70932c76e2f7829f710a20ee8fb7ae044c65835f1f946255f582849b87"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-053_lod1.glb",
+      "unchanged": true,
+      "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-057_lod0.glb",
+      "unchanged": true,
+      "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1"
+    },
+    {
+      "path": "frontend/public/campus/production/buildings/v17/BSC-057_lod1.glb",
+      "unchanged": true,
+      "sha256": "91bd19fd3e98968200005705639ab771442160730bb5e683bbbc56726f5af1fb"
+    }
+  ],
+  "policy": "Two metadata files republished by Claude during QA; old asset bytes, geography and all 334 current publication files remain unchanged."
+}

@@ -1,0 +1,106 @@
+{
+  "guney-meydan medium": {
+    "activationMs": 2440,
+    "frames": {
+      "seconds": 2.4469000000000016,
+      "frames": 113,
+      "fps": 46.180881932240766,
+      "p95": 30.5,
+      "p99": 655.3999999999978,
+      "worst": 697,
+      "over50": 3,
+      "over500": 2
+    }
+  },
+  "guney-meydan ultra": {
+    "activationMs": 11945,
+    "frames": {
+      "seconds": 11.943900000000001,
+      "frames": 194,
+      "fps": 16.242600825525997,
+      "p95": 55.5,
+      "p99": 828,
+      "worst": 7191.5,
+      "over50": 11,
+      "over500": 3
+    }
+  },
+  "passage medium": {
+    "activationMs": 2741,
+    "frames": {
+      "seconds": 2.7441000000000058,
+      "frames": 200,
+      "fps": 72.88364126671753,
+      "p95": 36.09999999999127,
+      "p99": 91.70000000001164,
+      "worst": 675,
+      "over50": 4,
+      "over500": 1
+    }
+  },
+  "passage ultra": {
+    "activationMs": 2270,
+    "frames": {
+      "seconds": 2.272,
+      "frames": 131,
+      "fps": 57.65845070422535,
+      "p95": 30.60000000000582,
+      "p99": 552.8000000000029,
+      "worst": 555.6000000000058,
+      "over50": 3,
+      "over500": 2
+    }
+  },
+  "tree-backlit medium": {
+    "activationMs": 1822,
+    "frames": {
+      "seconds": 1.897,
+      "frames": 71,
+      "fps": 37.42751713231418,
+      "p95": 44.40000000002328,
+      "p99": 872,
+      "worst": 872,
+      "over50": 3,
+      "over500": 1
+    }
+  },
+  "tree-backlit ultra": {
+    "activationMs": 2756,
+    "frames": {
+      "seconds": 2.7555,
+      "frames": 121,
+      "fps": 43.91217564870259,
+      "p95": 44.5,
+      "p99": 672.2999999999884,
+      "worst": 755.7000000000116,
+      "over50": 6,
+      "over500": 2
+    }
+  },
+  "grass-close medium": {
+    "activationMs": 3284,
+    "frames": {
+      "seconds": 3.288600000000006,
+      "frames": 220,
+      "fps": 66.89776804719321,
+      "p95": 36.09999999997672,
+      "p99": 44.5,
+      "worst": 805.7999999999884,
+      "over50": 2,
+      "over500": 1
+    }
+  },
+  "grass-close ultra": {
+    "activationMs": 3838,
+    "frames": {
+      "seconds": 3.8385,
+      "frames": 173,
+      "fps": 45.069688680474144,
+      "p95": 44.5,
+      "p99": 574.8000000000175,
+      "worst": 752.7000000000116,
+      "over50": 6,
+      "over500": 2
+    }
+  }
+}
