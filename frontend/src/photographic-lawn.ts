@@ -69,6 +69,9 @@ export const lawnBlend=`
    vec4 w=lawnSample(localLawn,15.);
    vec4 control=lawnSample(localLawn,16.);
    lawnMix*=smoothstep(.1,.9,control.r);
+   // Edge distance is stored in metres * 25/255. Keep wear inside the lawn.
+   float worn=(1.-smoothstep(.03,.43,control.a*10.2))*control.r;
+   w=mix(w,vec4(.16,.0,.42,.30),worn*.62);
    w/=max(1.,dot(w,vec4(1.)));
    vec3 base=vec3(0.);
    vec2 p=envWorld.xz;

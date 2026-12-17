@@ -5,6 +5,10 @@ import type {Campus} from './types';
 import type {Quality} from './environment-lighting';
 import {EnvironmentWind,patchWind,foliageLighting,animatedShadows} from './environment-wind';
 
+function yieldMeadow(){
+ const scheduler=(globalThis as {scheduler?:{yield():Promise<void>}}).scheduler;
+ return scheduler?scheduler.yield():new Promise<void>(r=>setTimeout(r,0));
+}
 export function meadowRandom(x:number,z:number){let h=Math.imul(x|0,374761393)^Math.imul(z|0,668265263);h=Math.imul(h^(h>>>13),1274126177);return ((h^(h>>>16))>>>0)/4294967296;}
 export function meadowPatch(x:number,z:number){return .5+.25*Math.sin(x*.31+Math.sin(z*.19))+.25*Math.sin(z*.43+x*.09);}
 export function meadowConfig(q:Quality){return q==='ultra'?{near:24,far:62,density:1,shadows:true}:q==='high'?{near:19,far:48,density:.83,shadows:true}:q==='low'?{near:8,far:20,density:.30,shadows:false}:{near:14,far:35,density:.62,shadows:false};}
@@ -47,7 +51,21 @@ export class LivingMeadow {
     if(fract(meadowHash*17.31)>meadowKeep)discard;
     float meadowFade=1.0-smoothstep(meadowFar-8.0,meadowFar,meadowD);
     if(meadowHash>meadowFade)discard;
-   `);if(!source)s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+   `);const lawn=this.wind.lawn;
+   if(lawn){
+     s.uniforms.meadowTiles=lawn.tiles;s.uniforms.meadowControl=lawn.strength;
+     s.vertexShader='uniform highp sampler2DArray meadowTiles;uniform float meadowControl;varying vec3 meadowTint;\n'+s.vertexShader;
+     s.vertexShader=s.vertexShader.replace('meadowHeight=uv.y;',`meadowHeight=uv.y;
+       vec2 zone=(meadowRoot.xz-vec2(20.,0.))/vec2(240.,180.);
+       vec4 weights=textureLod(meadowTiles,vec3(zone,15.),0.);
+       vec4 ctrl=textureLod(meadowTiles,vec3(zone,16.),0.);
+       float within=step(0.,min(zone.x,zone.y))*step(max(zone.x,zone.y),1.);
+       vec3 tint=vec3(1.,.9,.67)+weights.r*vec3(.46,.09,.14)-weights.g*vec3(.21,.11,.07)-weights.b*vec3(.12,.2,.08);
+       meadowTint=mix(vec3(1.),tint*(.5+ctrl.g),within*ctrl.r*meadowControl);
+     `);
+     s.fragmentShader='varying vec3 meadowTint;\n'+s.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb*=meadowTint;');
+   }
+   if(!source)s.fragmentShader=s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     float meadowDry=smoothstep(.75,.94,.5+.25*sin(meadowRoot.x*.31+sin(meadowRoot.z*.19))+.25*sin(meadowRoot.z*.43+meadowRoot.x*.09));
     diffuseColor.rgb*=mix(vec3(.64,.76,.52),vec3(1.07,1.01,.83),smoothstep(.02,.85,meadowHeight));
     diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(1.16,1.02,.76),meadowDry*.48);
@@ -55,7 +73,7 @@ export class LivingMeadow {
  }
  async build(){if(this.ready||this.building)return;this.building=true;const start=performance.now(),buckets=new Map<string,T.Matrix4[]>(),clover:T.Matrix4[]=[],weeds:T.Matrix4[]=[];let probes=0,slice=performance.now();
   for(let iz=0;iz<475;iz++)for(let ix=0;ix<538;ix++){
-   if(!this.active)return;if(++probes%128===0&&performance.now()-slice>3){await new Promise<void>(r=>setTimeout(r,0));slice=performance.now();}
+   if(!this.active)return;if(++probes%128===0&&performance.now()-slice>3){await yieldMeadow();slice=performance.now();}
    const x=45+ix*.4+(meadowRandom(ix,iz)-.5)*.37,z=-25+iz*.4+(meadowRandom(iz,ix+1)-.5)*.37;
    if(!this.lawn(x,z))continue;const y=this.ground(x,z);if(y===undefined)continue;const seed=meadowRandom(ix+39,iz+71),patch=meadowPatch(x,z);
    if(seed<.06+Math.max(0,patch-.7)*.35)continue;
@@ -77,18 +95,18 @@ export class LivingMeadow {
 
  async attachNative(store:ProductionStore,assets:ProductionAsset[],prepare?:(mesh:T.InstancedMesh)=>Promise<void>){
   if(this.nativeState!=='unpublished'||!assets.some(a=>a.id==='veg_lawn_short'))return;
-  this.nativeState='waiting';while(this.active&&!this.ready)await new Promise(r=>setTimeout(r,100));if(!this.active)return;this.nativeState='loading';
+  this.nativeState='loading';
   try{
-   const short=assets.find(a=>a.id==='veg_lawn_short')!,root=await store.load(short.lods.lod0);if(!this.active){disposeProductionObject(root);return;}root.updateMatrixWorld(true);this.nativeRoots.push(root);
+   const short=assets.find(a=>a.id==='veg_lawn_short')!,root=await store.load(short.lods.lod0);if(!this.active){disposeProductionObject(root);return;}root.updateMatrixWorld(true);this.nativeRoots.push(root);while(this.active&&!this.ready)await new Promise(r=>setTimeout(r,50));if(!this.active)return;
    const source:T.Mesh[]=[];root.traverse(o=>{if(o instanceof T.Mesh)source.push(o);});
    const old=this.chunks.filter(c=>c.near),next:Chunk[]=[];
    for(const part of source){const g=expandTransformAttributes(part.geometry.clone());g.applyMatrix4(part.matrixWorld);transformNativeBranch(g,part.matrixWorld);restoreWindAttributes(g,part.userData.windPivots);const normalize=new T.Matrix4().makeScale(1/short.height_m!,1/short.height_m!,1/short.height_m!);g.applyMatrix4(normalize);transformNativeBranch(g,normalize);this.geometries.push(g);const material=this.material(true,part.material as T.MeshStandardMaterial,short,g);if(prepare){const proxy=new T.InstancedMesh(g,material,1);try{await prepare(proxy);}finally{proxy.dispose();}}if(!this.active)return;
-    for(const c of old){const mesh=new T.InstancedMesh(g,material,c.mesh.count),matrix=new T.Matrix4(),position=new T.Vector3(),rotation=new T.Quaternion(),scale=new T.Vector3();for(let i=0;i<c.mesh.count;i++){c.mesh.getMatrixAt(i,matrix);matrix.decompose(position,rotation,scale);const h=.075+(scale.y-.1)*.35;scale.set(h*1.24,h,h*1.24);mesh.setMatrixAt(i,matrix.compose(position,rotation,scale));}mesh.name='living-native-lawn-short';mesh.receiveShadow=true;mesh.computeBoundingSphere();this.group.add(mesh);next.push({...c,mesh});}
+    for(const c of old){if(next.length%12===0){await yieldMeadow();if(!this.active)return;}const mesh=new T.InstancedMesh(g,material,c.mesh.count),matrix=new T.Matrix4(),position=new T.Vector3(),rotation=new T.Quaternion(),scale=new T.Vector3();for(let i=0;i<c.mesh.count;i++){c.mesh.getMatrixAt(i,matrix);matrix.decompose(position,rotation,scale);const h=.075+(scale.y-.1)*.35;scale.set(h*1.24,h,h*1.24);mesh.setMatrixAt(i,matrix.compose(position,rotation,scale));}mesh.name='living-native-lawn-short';mesh.receiveShadow=true;mesh.computeBoundingSphere();this.group.add(mesh);next.push({...c,mesh});}
    }
    for(const c of old){c.mesh.removeFromParent();c.mesh.dispose();}this.chunks=this.chunks.filter(c=>!c.near).concat(next);this.nativeCount=next.reduce((n,c)=>n+c.mesh.count,0);
    for(const o of [...this.group.children])if(o.name==='living-clover'||o.name==='living-sparse-weeds'||o.name==='living-ground-needle-litter')o.visible=false;
-   const populations=new Map<string,T.Matrix4[]>();const add=(id:string,x:number,z:number,scale=1)=>{if(!this.lawn(x,z))return;const y=this.ground(x,z);if(y===undefined)return;const a=populations.get(id)??[];a.push(new T.Matrix4().compose(new T.Vector3(x,y+.006,z),new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),meadowRandom(Math.round(x*17),Math.round(z*23))*6.283),new T.Vector3(scale,scale,scale)));populations.set(id,a);};
-   for(let z=0;z<180;z+=1.8)for(let x=20;x<260;x+=1.8){const r=meadowRandom(Math.round(x*10),Math.round(z*10)),px=x+r*1.6,pz=z+meadowRandom(Math.round(z*21),Math.round(x*7))*1.6;if(!this.lawn(px,pz))continue;const edge=!this.lawn(px+1,pz)||!this.lawn(px-1,pz)||!this.lawn(px,pz+1)||!this.lawn(px,pz-1);if(edge&&r>.65)add(r>.86?'veg_grass_dry':'veg_grass_long',px,pz,.65+r*.3);else if(r>.96)add(r>.986?'veg_weed_lanceolate':'veg_weed_dandelion',px,pz);else if(r<.12&&meadowPatch(px,pz)>.65)add('veg_clover',px,pz);}
+   let sliceStart=performance.now();const populations=new Map<string,T.Matrix4[]>();const add=(id:string,x:number,z:number,scale=1)=>{if(!this.lawn(x,z))return;const y=this.ground(x,z);if(y===undefined)return;const a=populations.get(id)??[];a.push(new T.Matrix4().compose(new T.Vector3(x,y+.006,z),new T.Quaternion().setFromAxisAngle(new T.Vector3(0,1,0),meadowRandom(Math.round(x*17),Math.round(z*23))*6.283),new T.Vector3(scale,scale,scale)));populations.set(id,a);};
+   for(let z=0;z<180;z+=1.8){if(performance.now()-sliceStart>4){await yieldMeadow();if(!this.active)return;sliceStart=performance.now();}for(let x=20;x<260;x+=1.8){const r=meadowRandom(Math.round(x*10),Math.round(z*10)),px=x+r*1.6,pz=z+meadowRandom(Math.round(z*21),Math.round(x*7))*1.6;if(!this.lawn(px,pz))continue;const edge=!this.lawn(px+1,pz)||!this.lawn(px-1,pz)||!this.lawn(px,pz+1)||!this.lawn(px,pz-1);if(edge&&r>.65)add(r>.86?'veg_grass_dry':'veg_grass_long',px,pz,.65+r*.3);else if(r>.96)add(r>.986?'veg_weed_lanceolate':'veg_weed_dandelion',px,pz);else if(r<.12&&meadowPatch(px,pz)>.65)add('veg_clover',px,pz);}}
    for(const tree of this.data.vegetation.filter(t=>t.type!=='shrub')){const [x,,z]=tree.position;for(let i=0;i<5;i++){const angle=i*2.4+meadowRandom(i,Math.round(x)),r=.7+Math.sqrt(meadowRandom(i,Math.round(z)))*1.9,px=x+Math.cos(angle)*r,pz=z+Math.sin(angle)*r;add(i===0?'veg_ground_cover':/pine|conifer|cypress/.test(tree.type)?'veg_litter_needles':i%2?'veg_litter_plane':'veg_litter_mixed',px,pz,.75);}}
    for(const [id,matrices]of populations){const asset=assets.find(a=>a.id===id);if(!asset||!matrices.length)continue;const model=await store.load(asset.lods.lod0);if(!this.active){disposeProductionObject(model);return;}model.updateMatrixWorld(true);this.nativeRoots.push(model);model.traverse(o=>{if(!(o instanceof T.Mesh))return;const geometry=expandTransformAttributes(o.geometry.clone());geometry.applyMatrix4(o.matrixWorld);transformNativeBranch(geometry,o.matrixWorld);restoreWindAttributes(geometry,o.userData.windPivots);this.geometries.push(geometry);const m=o.material as T.MeshStandardMaterial;if(asset.wind){foliageLighting(m);patchWind(m,this.wind,{height:asset.height_m!,grass:true,foliage:true,authored:geometry.hasAttribute('_wind'),branchRig:geometry.hasAttribute('_branch'),profile:{...asset.wind,flutterAmplitudeM:.004}});}this.materials.push(m);const buckets=new Map<string,T.Matrix4[]>();for(const matrix of matrices){const p=new T.Vector3().setFromMatrixPosition(matrix),key=Math.floor(p.x/10)+','+Math.floor(p.z/10),list=buckets.get(key)??[];list.push(matrix);buckets.set(key,list);}for(const [key,list]of buckets){const mesh=new T.InstancedMesh(geometry,m,list.length);list.forEach((v,i)=>mesh.setMatrixAt(i,v));mesh.name='living-native-'+id;mesh.receiveShadow=true;mesh.computeBoundingSphere();this.group.add(mesh);const [x,z]=key.split(',').map(Number);this.accents.push({mesh,centre:new T.Vector3(x*10+5,0,z*10+5),near:true});this.nativeCount+=list.length;}});}
    this.nativeState='ready';
