@@ -1,0 +1,447 @@
+{
+ "grass": {
+  "region": [
+   0.26,
+   0.36,
+   0.72,
+   0.8
+  ],
+  "views": {
+   "../iteration_18b/after/grass.png": {
+    "meanRGB": [
+     62.400001525878906,
+     86.30000305175781,
+     27.200000762939453
+    ],
+    "meanLuma": 77.0,
+    "p10_p90": [
+     59.6,
+     98.4
+    ]
+   },
+   "after/grass.png": {
+    "meanRGB": [
+     90.4000015258789,
+     106.9000015258789,
+     37.29999923706055
+    ],
+    "meanLuma": 98.4,
+    "p10_p90": [
+     78.5,
+     126.6
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   26.558
+  ]
+ },
+ "tree-backlit": {
+  "region": [
+   0.34,
+   0.24,
+   0.66,
+   0.72
+  ],
+  "views": {
+   "../iteration_18b/after/tree-backlit.png": {
+    "meanRGB": [
+     110.5999984741211,
+     128.60000610351562,
+     117.0
+    ],
+    "meanLuma": 123.9,
+    "p10_p90": [
+     60.4,
+     194.3
+    ]
+   },
+   "after/tree-backlit.png": {
+    "meanRGB": [
+     77.4000015258789,
+     93.0999984741211,
+     75.0999984741211
+    ],
+    "meanLuma": 88.4,
+    "p10_p90": [
+     37.0,
+     153.5
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   45.508
+  ]
+ },
+ "tree-sun-front": {
+  "region": [
+   0.33,
+   0.27,
+   0.67,
+   0.7
+  ],
+  "views": {
+   "../iteration_18b/after/tree-sun-front.png": {
+    "meanRGB": [
+     95.69999694824219,
+     111.80000305175781,
+     100.0
+    ],
+    "meanLuma": 107.5,
+    "p10_p90": [
+     40.7,
+     160.8
+    ]
+   },
+   "after/tree-sun-front.png": {
+    "meanRGB": [
+     59.099998474121094,
+     74.19999694824219,
+     51.900001525878906
+    ],
+    "meanLuma": 69.4,
+    "p10_p90": [
+     33.7,
+     103.5
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   47.169
+  ]
+ },
+ "quad-5": {
+  "region": [
+   0.22,
+   0.68,
+   0.52,
+   0.89
+  ],
+  "views": {
+   "../iteration_18b/after/quad-5.png": {
+    "meanRGB": [
+     64.0,
+     88.4000015258789,
+     33.599998474121094
+    ],
+    "meanLuma": 79.2,
+    "p10_p90": [
+     63.1,
+     114.5
+    ]
+   },
+   "after/quad-5.png": {
+    "meanRGB": [
+     77.5,
+     101.80000305175781,
+     38.0
+    ],
+    "meanLuma": 92.0,
+    "p10_p90": [
+     70.1,
+     127.9
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   23.339
+  ]
+ },
+ "heldLeaves": {
+  "region": [
+   0.34,
+   0.24,
+   0.66,
+   0.72
+  ],
+  "views": {
+   "ab/tree-backlit.png": {
+    "meanRGB": [
+     77.4000015258789,
+     93.0999984741211,
+     74.9000015258789
+    ],
+    "meanLuma": 88.4,
+    "p10_p90": [
+     37.5,
+     151.6
+    ]
+   },
+   "ab/no-normal-map.png": {
+    "meanRGB": [
+     77.5,
+     93.0999984741211,
+     74.9000015258789
+    ],
+    "meanLuma": 88.5,
+    "p10_p90": [
+     37.5,
+     151.9
+    ]
+   },
+   "ab/no-transmission.png": {
+    "meanRGB": [
+     75.5999984741211,
+     91.80000305175781,
+     74.30000305175781
+    ],
+    "meanLuma": 87.1,
+    "p10_p90": [
+     33.1,
+     151.7
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   1.017,
+   1.476
+  ]
+ },
+ "heldPassage": {
+  "region": [
+   0.1,
+   0.14,
+   0.92,
+   0.83
+  ],
+  "views": {
+   "ab/passage-0.png": {
+    "meanRGB": [
+     88.19999694824219,
+     91.69999694824219,
+     104.19999694824219
+    ],
+    "meanLuma": 92.0,
+    "p10_p90": [
+     29.6,
+     169.7
+    ]
+   },
+   "ab/narrow-pcf.png": {
+    "meanRGB": [
+     88.19999694824219,
+     91.69999694824219,
+     104.30000305175781
+    ],
+    "meanLuma": 92.0,
+    "p10_p90": [
+     29.6,
+     169.8
+    ]
+   },
+   "ab/glass-06.png": {
+    "meanRGB": [
+     88.19999694824219,
+     91.69999694824219,
+     104.19999694824219
+    ],
+    "meanLuma": 92.0,
+    "p10_p90": [
+     29.6,
+     169.7
+    ]
+   },
+   "ab/local-probe.png": {
+    "meanRGB": [
+     88.0,
+     91.5,
+     103.69999694824219
+    ],
+    "meanLuma": 91.7,
+    "p10_p90": [
+     28.7,
+     169.7
+    ]
+   }
+  },
+  "meanAbsoluteDeltaFromFirst": [
+   0.191,
+   0.004,
+   0.37
+  ]
+ },
+ "r01_lawn_pedestrian": {
+  "region": [
+   0.29,
+   0.86,
+   0.58,
+   0.96
+  ],
+  "views": {
+   "../../experiments/nextgen/work/mv_dense/images/TMsyf4WBJ9Q_t00399000.jpg": {
+    "meanRGB": [
+     92.69999694824219,
+     99.30000305175781,
+     16.5
+    ],
+    "meanLuma": 91.9,
+    "p10_p90": [
+     77.3,
+     106.7
+    ]
+   },
+   "benchmark/r01_lawn_pedestrian-production.png": {
+    "meanRGB": [
+     82.4000015258789,
+     105.19999694824219,
+     43.900001525878906
+    ],
+    "meanLuma": 95.9,
+    "p10_p90": [
+     84.8,
+     114.3
+    ]
+   },
+   "benchmark/r01_lawn_pedestrian-production-baked.png": {
+    "meanRGB": [
+     82.4000015258789,
+     105.19999694824219,
+     43.79999923706055
+    ],
+    "meanLuma": 95.9,
+    "p10_p90": [
+     84.8,
+     114.0
+    ]
+   }
+  }
+ },
+ "r04_path_hedges_hamlin": {
+  "region": [
+   0.7,
+   0.82,
+   0.87,
+   0.89
+  ],
+  "views": {
+   "../../experiments/nextgen/work/mv_dense/images/TMsyf4WBJ9Q_t00410666.jpg": {
+    "meanRGB": [
+     105.19999694824219,
+     104.19999694824219,
+     62.70000076293945
+    ],
+    "meanLuma": 101.4,
+    "p10_p90": [
+     78.5,
+     135.3
+    ]
+   },
+   "benchmark/r04_path_hedges_hamlin-production.png": {
+    "meanRGB": [
+     101.19999694824219,
+     116.4000015258789,
+     68.9000015258789
+    ],
+    "meanLuma": 109.7,
+    "p10_p90": [
+     89.3,
+     167.4
+    ]
+   },
+   "benchmark/r04_path_hedges_hamlin-production-baked.png": {
+    "meanRGB": [
+     102.0,
+     117.4000015258789,
+     70.30000305175781
+    ],
+    "meanLuma": 110.7,
+    "p10_p90": [
+     89.3,
+     175.4
+    ]
+   }
+  }
+ },
+ "r06_cedars_square": {
+  "region": [
+   0.35,
+   0.8,
+   0.61,
+   0.94
+  ],
+  "views": {
+   "../../experiments/nextgen/work/mv_dense/images/TMsyf4WBJ9Q_t00447000.jpg": {
+    "meanRGB": [
+     156.8000030517578,
+     136.5,
+     115.80000305175781
+    ],
+    "meanLuma": 139.3,
+    "p10_p90": [
+     116.0,
+     158.9
+    ]
+   },
+   "benchmark/r06_cedars_square-production.png": {
+    "meanRGB": [
+     146.6999969482422,
+     145.3000030517578,
+     148.0
+    ],
+    "meanLuma": 145.8,
+    "p10_p90": [
+     111.2,
+     176.5
+    ]
+   },
+   "benchmark/r06_cedars_square-production-baked.png": {
+    "meanRGB": [
+     154.39999389648438,
+     154.0,
+     159.6999969482422
+    ],
+    "meanLuma": 154.5,
+    "p10_p90": [
+     121.7,
+     182.8
+    ]
+   }
+  }
+ },
+ "r08_passage": {
+  "region": [
+   0.63,
+   0.29,
+   0.85,
+   0.62
+  ],
+  "views": {
+   "../../experiments/nextgen/work/mv_dense/images/TMsyf4WBJ9Q_t00467000.jpg": {
+    "meanRGB": [
+     96.5999984741211,
+     88.9000015258789,
+     89.9000015258789
+    ],
+    "meanLuma": 90.6,
+    "p10_p90": [
+     51.9,
+     167.1
+    ]
+   },
+   "benchmark/r08_passage-production.png": {
+    "meanRGB": [
+     61.599998474121094,
+     66.5999984741211,
+     81.69999694824219
+    ],
+    "meanLuma": 66.7,
+    "p10_p90": [
+     24.0,
+     127.5
+    ]
+   },
+   "benchmark/r08_passage-production-baked.png": {
+    "meanRGB": [
+     61.70000076293945,
+     63.79999923706055,
+     71.30000305175781
+    ],
+    "meanLuma": 63.9,
+    "p10_p90": [
+     24.0,
+     114.4
+    ]
+   }
+  }
+ }
+}

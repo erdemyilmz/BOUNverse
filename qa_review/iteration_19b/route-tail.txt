@@ -1,0 +1,41 @@
+ await page.waitForFunction(()=>window.bounverse.getState().environment.lighting.ultraSky.loaded,null,{timeout:120000});
+ if(video){
+  await pose(headings[0],Math.atan2(headings[0].x-headings[1].x,headings[0].z-headings[1].z),false);
+  await page.waitForTimeout(1300);
+  await inspect(`const dst=campusAudio.ctx.createMediaStreamDestination();campusAudio.master.connect(dst);
+   window.routeAudio=new MediaRecorder(dst.stream,{mimeType:'audio/webm;codecs=opus'});
+   window.blobs=[];window.routeAudio.ondataavailable=e=>window.blobs.push(e.data);return true;`);
+  await cdp.send('Page.startScreencast',{format:'jpeg',quality:87,maxWidth:2560,maxHeight:1440,everyNthFrame:2});
+  report.audioStart=await page.evaluate(()=>{window.routeAudio.start(1000);return Date.now()/1000});
+  recording=true;
+ }
+ await page.evaluate(()=>window.qaCollect=true);
+ await walk(false,!video);
+ await page.evaluate(()=>window.qaCollect=false);
+ await courtVisit();
+ await rotate(Math.PI/2);await rotate(Math.PI/2);
+ await page.evaluate(()=>{window.qaFrames=[];window.qaCollect=true;});
+ await walk(true,false);
+ await page.evaluate(()=>window.qaCollect=false);
+ report.audio=(await state()).audio;
+ if(video){
+   recording=false;
+   const audio=await page.evaluate(()=>new Promise(resolve=>{
+     window.routeAudio.onstop=()=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.readAsDataURL(new Blob(window.blobs))};
+     window.routeAudio.stop();
+   }));
+   await fs.writeFile(path.join(output,'mix.webm'),Buffer.from(audio,'base64'));
+ }
+ report.finished=new Date().toISOString();report.recording=video;
+ report.pass=report.walks.length===2&&report.walks.every(w=>w.pass&&w.samples.every(s=>s.inside))&&report.courtVisit?.pass&&!report.errors.length&&!report.consoleErrors.length&&!report.failures.length;
+ await save();if(!report.pass)throw Error('See route ledger');
+}catch(e){report.fatal=e.stack;throw e;}
+finally{
+ recording=false;
+ if(video){
+  await cdp.send('Page.stopScreencast').catch(e=>captureErrors.push(String(e)));
+  await Promise.allSettled([...writes]);report.media={frames:media.length,errors:captureErrors};
+  await fs.writeFile(path.join(output,'media-frames.json'),JSON.stringify(media));
+ }
+ await save();await browser.close();clearTimeout(watchdog);
+}

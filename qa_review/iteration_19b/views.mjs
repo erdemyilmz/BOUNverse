@@ -8,7 +8,7 @@ const browser=await chromium.launch({executablePath:path.resolve('qa_review/.bro
 const context=await browser.newContext({viewport:{width:1280,height:720}});
 const page=await context.newPage(),errors=[],report={errors,runs:[],shots:[]};
 const save=()=>fs.writeFile(root+'/report.json',JSON.stringify(report,null,1));
-page.on('response',r=>{if(r.status()>=400&&!r.url().endsWith('favicon.ico'))console.log(r.status(),r.url())});
+page.on('response',r=>{if(r.status()>=400&&!r.url().endsWith('favicon.ico'))errors.push(r.status()+' '+r.url())});
 page.on('pageerror',e=>{errors.push(e.message);console.log(e.message.slice(0,400))});
 page.on('console',m=>{if((m.type()==='error'&&!m.text().includes('404'))||/INVALID|too many|Shader Error/i.test(m.text())){if(errors.length<10)console.log(m.text().slice(0,650));errors.push(m.text().slice(0,3000))}});
 await page.addInitScript(c=>localStorage.setItem('bounverse.cameras.v1',JSON.stringify(c)),refs.map(r=>r.app));
@@ -19,7 +19,7 @@ async function settle(){
 try{
  for(const name of ['fresh','reload']){
  const start=Date.now();
- await page.goto('http://127.0.0.1:5173/?production=1&dev=1');
+ await page.setViewportSize({width:2560,height:1440});await page.goto('http://127.0.0.1:5173/?production=1&dev=1');
  await page.waitForFunction(()=>window.bounverse?.getState().grounded,null,{timeout:100000});
  const walk=Date.now()-start;await page.click('#explore');
  await settle();const ready=Date.now()-start;
@@ -28,7 +28,8 @@ try{
  report.runs.push({name,walk,ready,timing,s});await save();
  if(process.argv[3]==='probe'||errors.length)break;
  }
- await page.addStyleTag({content:'#welcome,#hud,.hud,#minimap,#map,#notice,#fps,#toast,.toast{visibility:hidden!important}'});
+ await page.setViewportSize({width:1280,height:720});
+ await page.addStyleTag({content:'body>*:not(canvas):not(:has(canvas)),#welcome,#hud,.hud,#minimap,#map,#notice,#fps,#toast,.toast{visibility:hidden!important}'});
  for(const mode of ['production','production-baked']){
  await page.evaluate(m=>window.bounverse.setVisualMode(m),mode);
  for(const r of refs){

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "north-bay",
+    "eye": [
+      54.32168685150147,
+      -7.167296733856201,
+      37.87921250915527
+    ],
+    "probes": [
+      {
+        "offset": -1.1,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.256329159346266
+      },
+      {
+        "offset": -0.6,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.256329159346266
+      },
+      {
+        "offset": 0,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.2563292050645374
+      }
+    ]
+  },
+  {
+    "name": "south-bay",
+    "eye": [
+      50.85356618499756,
+      -7.649873672485351,
+      57.59121174621582
+    ],
+    "probes": [
+      {
+        "offset": -1.1,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.25602016501125613
+      },
+      {
+        "offset": -0.6,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.25602016501125613
+      },
+      {
+        "offset": 0,
+        "front": "BSC-050_glass",
+        "distanceFromEyePlane": 0.25602016501125613
+      }
+    ]
+  },
+  {
+    "name": "washburn",
+    "eye": [
+      194.65963055419923,
+      -13.589718830108643,
+      61.40791673278809
+    ],
+    "probes": [
+      {
+        "offset": -1.1,
+        "front": "BSC-018_stone",
+        "distanceFromEyePlane": 0.502190053768576
+      },
+      {
+        "offset": -0.6,
+        "front": "BSC-018_trim",
+        "distanceFromEyePlane": 0.35706724969578874
+      },
+      {
+        "offset": 0,
+        "front": "BSC-018_trim",
+        "distanceFromEyePlane": 0.44815522923969775
+      }
+    ]
+  }
+]

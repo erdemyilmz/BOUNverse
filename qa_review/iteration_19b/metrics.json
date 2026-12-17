@@ -1,0 +1,277 @@
+{
+  "interactive": {
+    "pass": true,
+    "audio": {
+      "state": "running",
+      "clips": 19,
+      "failed": [],
+      "steps": {
+        "stone": 433,
+        "stairs": 48,
+        "grass": 35,
+        "concrete": 22
+      },
+      "wind": 0.5575490593910217,
+      "master": 1
+    },
+    "rotations": [
+      {
+        "i": 28,
+        "initial": -2.0101656984988066,
+        "final": 4.269834301501193,
+        "start": 1797405251288,
+        "end": 1797405261638
+      },
+      {
+        "i": 95,
+        "initial": 3.879834301501193,
+        "final": 10.163834301501177,
+        "start": 1797405281777,
+        "end": 1797405291352
+      }
+    ],
+    "walks": [
+      {
+        "pass": true,
+        "reverse": false,
+        "ms": 69213.70000001788,
+        "frames": 6414,
+        "meanFps": 108.9,
+        "p95": 16.6,
+        "p99": 24.7,
+        "max": 366.4,
+        "over50": 6,
+        "over500": 0
+      },
+      {
+        "pass": true,
+        "reverse": true,
+        "ms": 33010.90000000596,
+        "frames": 3511,
+        "meanFps": 106.4,
+        "p95": 16.7,
+        "p99": 25.1,
+        "max": 100,
+        "over50": 4,
+        "over500": 0
+      }
+    ]
+  },
+  "recorded": {
+    "pass": true,
+    "audio": {
+      "state": "running",
+      "clips": 19,
+      "failed": [],
+      "steps": {
+        "stone": 392,
+        "stairs": 47,
+        "grass": 30,
+        "concrete": 18
+      },
+      "wind": 0.6750365495681763,
+      "master": 1
+    },
+    "rotations": [
+      {
+        "i": 28,
+        "initial": -1.9881656984988063,
+        "final": 4.293834301501193,
+        "start": 1797405429955,
+        "end": 1797405442942
+      },
+      {
+        "i": 95,
+        "initial": 3.8518343015011913,
+        "final": 10.135834301501175,
+        "start": 1797405463590,
+        "end": 1797405473694
+      }
+    ],
+    "walks": [
+      {
+        "pass": true,
+        "reverse": false,
+        "ms": 73864.69999998808,
+        "frames": 4449,
+        "meanFps": 71.6,
+        "p95": 25.1,
+        "p99": 33.4,
+        "max": 472.2,
+        "over50": 12,
+        "over500": 0
+      },
+      {
+        "pass": true,
+        "reverse": true,
+        "ms": 33328.09999999404,
+        "frames": 2211,
+        "meanFps": 66.3,
+        "p95": 22.4,
+        "p99": 41.6,
+        "max": 88.8,
+        "over50": 9,
+        "over500": 0
+      }
+    ]
+  },
+  "showcase": {
+    "pass": true,
+    "audio": {
+      "birdCalls": 8,
+      "cafeSounds": 10,
+      "state": "running",
+      "clips": 19,
+      "failed": [],
+      "steps": {
+        "stone": 198,
+        "stairs": 22,
+        "grass": 16,
+        "concrete": 10
+      },
+      "wind": 0.5821301341056824,
+      "master": 1
+    },
+    "rotations": [
+      {
+        "i": 28,
+        "initial": -2.0261656984988066,
+        "final": 4.255834301501194,
+        "start": 1797406064230,
+        "end": 1797406075646
+      },
+      {
+        "i": 95,
+        "initial": 3.8138343015011937,
+        "final": 10.097834301501178,
+        "start": 1797406096029,
+        "end": 1797406106553
+      }
+    ],
+    "walks": [
+      {
+        "pass": true,
+        "reverse": false,
+        "ms": 72410.60000002384,
+        "frames": 3535,
+        "meanFps": 57.6,
+        "p95": 27.8,
+        "p99": 38.8,
+        "max": 258.2,
+        "over50": 19,
+        "over500": 0
+      },
+      {
+        "pass": true,
+        "reverse": true,
+        "ms": 33503.80000001192,
+        "frames": 1665,
+        "meanFps": 49.7,
+        "p95": 30.7,
+        "p99": 50.1,
+        "max": 141.5,
+        "over50": 18,
+        "over500": 0
+      }
+    ]
+  },
+  "parity": [
+    [
+      "grass",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "quad-5",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "passage-0",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "stairs",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "cafe",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "tree-sun-front",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "tree-backlit",
+      true,
+      "medium",
+      "medium"
+    ]
+  ],
+  "stair": {
+    "probes": 183,
+    "terrainHits": 170,
+    "above": 136,
+    "aboveUnmasked": 0,
+    "max": 0.9817496413305093
+  },
+  "startup": [
+    {
+      "walk": 8751,
+      "ready": 23805,
+      "resources": 352,
+      "transfer": [
+        [
+          "/campus/production/",
+          108974560
+        ],
+        [
+          "/environment/lawn19/",
+          2166626
+        ],
+        [
+          "/environment/audio/",
+          652489
+        ],
+        [
+          "",
+          222366724
+        ]
+      ]
+    },
+    {
+      "walk": 3318,
+      "ready": 10533,
+      "resources": 348,
+      "transfer": [
+        [
+          "/campus/production/",
+          108739768
+        ],
+        [
+          "/environment/lawn19/",
+          4800
+        ],
+        [
+          "/environment/audio/",
+          5700
+        ],
+        [
+          "",
+          174770481
+        ]
+      ]
+    }
+  ]
+}

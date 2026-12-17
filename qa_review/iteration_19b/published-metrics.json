@@ -1,0 +1,229 @@
+{
+  "interactive": {
+    "pass": true,
+    "audio": {
+      "birdCalls": 7,
+      "cafeSounds": 8,
+      "state": "running",
+      "clips": 19,
+      "failed": [],
+      "steps": {
+        "stone": 198,
+        "stairs": 21,
+        "grass": 16,
+        "concrete": 10
+      },
+      "wind": 0.5537488460540771,
+      "master": 1
+    },
+    "rotations": [
+      {
+        "i": 28,
+        "initial": -2.018165698498806,
+        "final": 4.261834301501194,
+        "start": 1797446364841,
+        "end": 1797446375140
+      },
+      {
+        "i": 95,
+        "initial": 3.8878343015011962,
+        "final": 10.17183430150118,
+        "start": 1797446395075,
+        "end": 1797446404420
+      }
+    ],
+    "walks": [
+      {
+        "pass": true,
+        "reverse": false,
+        "ms": 69068.30000001192,
+        "frames": 6807,
+        "meanFps": 115.9,
+        "p95": 16.7,
+        "p99": 22.3,
+        "max": 233.2,
+        "over50": 12,
+        "over500": 0
+      },
+      {
+        "pass": true,
+        "reverse": true,
+        "ms": 33358.30000001192,
+        "frames": 3020,
+        "meanFps": 90.6,
+        "p95": 19.4,
+        "p99": 33.4,
+        "max": 69.5,
+        "over50": 7,
+        "over500": 0
+      }
+    ]
+  },
+  "recorded": {
+    "pass": true,
+    "audio": {
+      "birdCalls": 9,
+      "cafeSounds": 9,
+      "state": "running",
+      "clips": 19,
+      "failed": [],
+      "steps": {
+        "stone": 201,
+        "stairs": 22,
+        "grass": 16,
+        "concrete": 11
+      },
+      "wind": 0.6901999711990356,
+      "master": 1
+    },
+    "rotations": [
+      {
+        "i": 28,
+        "initial": -2.0221656984988066,
+        "final": 4.257834301501194,
+        "start": 1797446541240,
+        "end": 1797446552831
+      },
+      {
+        "i": 95,
+        "initial": 3.849834301501193,
+        "final": 10.133834301501176,
+        "start": 1797446574608,
+        "end": 1797446585185
+      }
+    ],
+    "walks": [
+      {
+        "pass": true,
+        "reverse": false,
+        "ms": 73579.09999999404,
+        "frames": 4547,
+        "meanFps": 72.2,
+        "p95": 22.2,
+        "p99": 33.2,
+        "max": 361.1,
+        "over50": 13,
+        "over500": 0
+      },
+      {
+        "pass": true,
+        "reverse": true,
+        "ms": 36038.09999999404,
+        "frames": 2156,
+        "meanFps": 59.8,
+        "p95": 27.6,
+        "p99": 44.6,
+        "max": 91.5,
+        "over50": 15,
+        "over500": 0
+      }
+    ]
+  },
+  "parity": [
+    [
+      "grass",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "quad-5",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "passage-0",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "stairs",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "cafe",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "tree-sun-front",
+      true,
+      "medium",
+      "medium"
+    ],
+    [
+      "tree-backlit",
+      true,
+      "medium",
+      "medium"
+    ]
+  ],
+  "stair": {
+    "probes": 183,
+    "terrainHits": 170,
+    "above": 136,
+    "aboveUnmasked": 0,
+    "max": 0.9817496413305093
+  },
+  "startup": [
+    {
+      "walk": 7634,
+      "ready": 22746,
+      "resources": 388,
+      "transfer": [
+        [
+          "/campus/production/",
+          107983650
+        ],
+        [
+          "/environment/lawn19/",
+          2166626
+        ],
+        [
+          "/environment/audio/",
+          727785
+        ],
+        [
+          "/environment/production/trees19/",
+          13396964
+        ],
+        [
+          "",
+          234890221
+        ]
+      ]
+    },
+    {
+      "walk": 3763,
+      "ready": 10453,
+      "resources": 376,
+      "transfer": [
+        [
+          "/campus/production/",
+          107983650
+        ],
+        [
+          "/environment/lawn19/",
+          972379
+        ],
+        [
+          "/environment/audio/",
+          5700
+        ],
+        [
+          "/environment/production/trees19/",
+          19800
+        ],
+        [
+          "",
+          183278947
+        ]
+      ]
+    }
+  ]
+}
