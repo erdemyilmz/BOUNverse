@@ -19,6 +19,14 @@ export function footSurface(world:CampusWorld,x:number,z:number):Surface {
   return world.production?.base.vegetation.isLawn(x,z)?'grass':'stone';
 }
 
+// Integrate fractional steps over interpolated displacement. A 60 Hz physics
+// tick can span several render frames, so never emit on a stationary sample.
+export function strideProgress(distance:number,dt:number){
+  if(distance<=0||!Number.isFinite(distance)||dt<=0||distance>1.6)return 0;
+  const speed=distance/dt;
+  return Math.min(dt*3.55,distance/(.55+.22*speed));
+}
+
 export class CampusAudio {
   private ctx?:AudioContext;
   private buffers=new Map<string,AudioBuffer>();
@@ -26,11 +34,11 @@ export class CampusAudio {
   private wind!:GainNode;
   private ambience!:GainNode;
   private feet!:GainNode;
-  private x=NaN;private z=NaN;private distance=0;
+  private x=NaN;private z=NaN;private progress=0;
   private nextBird=0;private nextCafe=0;
   private beds={wind:0,city:0};
   private counts={stone:0,stairs:0,grass:0,concrete:0};
-  private steps=0;
+  private steps=0;private calls=0;private cafeSounds=0;
   private failed:string[]=[];
   constructor(dialog:HTMLDialogElement){
     dialog.insertAdjacentHTML('beforeend',`<section><h3>Sound</h3>
@@ -44,10 +52,8 @@ export class CampusAudio {
       input.oninput=()=>{localStorage.setItem('bounverse.sound.'+id,id==='mute'?String(+input.checked):input.value);this.mix();};
     }
     document.addEventListener('visibilitychange',()=>this.mix());
-    const activate=()=>{if(document.pointerLockElement||!dialog.open)this.start();};
-    document.addEventListener('pointerlockchange',()=>this.mix());
-    window.addEventListener('keydown',activate);
-    window.addEventListener('click',activate);
+    document.addEventListener('pointerlockchange',()=>{this.start();this.mix();});
+
   }
   private mix(){
     if(!this.ctx)return;
@@ -56,15 +62,17 @@ export class CampusAudio {
     this.ambience.gain.setTargetAtTime(+input('ambience').value/100,t,.04);
     this.feet.gain.setTargetAtTime(+input('footsteps').value/100,t,.04);
   }
-  private start(){
+  start(){
     if(this.ctx){if(this.ctx.state==='suspended')void this.ctx.resume();return;}
     if(!window.AudioContext)return;
     const c=this.ctx=new AudioContext();
     this.master=c.createGain();this.master.gain.value=0;this.master.connect(c.destination);
     this.ambience=c.createGain();this.ambience.connect(this.master);
     this.wind=c.createGain();this.wind.gain.value=0;this.wind.connect(this.ambience);
-    this.feet=c.createGain();this.feet.connect(this.master);this.mix();
-    const names=['wind','birds','city','cafe1','cafe2','cafe3'];
+    this.feet=c.createGain();
+    const shoe=c.createBiquadFilter();shoe.type='lowpass';shoe.frequency.value=4100;shoe.Q.value=-2;
+    this.feet.connect(shoe).connect(this.master);this.mix();
+    const names=['wind','birds','city','grass','cafe1','cafe2','cafe3'];
     for(const type of ['Sand','Stone'])for(const side of ['L','R'])for(let i=1;i<=3;i++)names.push('Fantozzi-'+type+side+i);
     void Promise.all(names.map(async name=>{
       try{
@@ -94,20 +102,20 @@ export class CampusAudio {
     for(const name of ['city','wind'] as const){
       if(time<this.beds[name])continue;
       const duration=11+Math.random()*6;
-      if(this.play(name,name==='wind'?this.wind:this.ambience,name==='wind'?.54:.14,.28*Math.sin(yaw+1),.94+Math.random()*.1,duration,3))this.beds[name]=time+duration-3;
+      if(this.play(name,name==='wind'?this.wind:this.ambience,name==='wind'?.42:.14,.28*Math.sin(yaw+1),.94+Math.random()*.1,duration,3))this.beds[name]=time+duration-3;
     }
-    if(time>this.nextBird&&this.play('birds',this.ambience,.24,Math.sin(yaw+time),.94+.1*Math.random(),3+Math.random()*3,.55))this.nextBird=time+12+Math.random()*22;
+    if(time>this.nextBird&&this.play('birds',this.ambience,.24,Math.sin(yaw+time),.94+.1*Math.random(),3+Math.random()*3,.55)){this.nextBird=time+12+Math.random()*22;this.calls++;}
     const dx=209.34-x,dz=91.86-z,r=Math.hypot(dx,dz);
-    if(world.production?.enabled && r<24&&time>this.nextCafe&&this.play('cafe'+(1+Math.floor(Math.random()*3)),this.ambience,.24*(1-r/24)**2,(dx*Math.cos(yaw)-dz*Math.sin(yaw))/Math.max(1,r),.88+.2*Math.random()))this.nextCafe=time+2+Math.random()*6;
-    if(!walking||!Number.isFinite(d)||d>1.6){this.distance=0;return;}
-    this.distance+=d;
-    const stride=Math.max(.68,Math.min(2.4,d/Math.max(.001,dt)*.31));
-    if(this.distance<stride)return;
-    this.distance%=stride;
+    if(world.production?.enabled && r<24&&time>this.nextCafe&&this.play('cafe'+(1+Math.floor(Math.random()*3)),this.ambience,.24*(1-r/24)**2,(dx*Math.cos(yaw)-dz*Math.sin(yaw))/Math.max(1,r),.88+.2*Math.random())){this.nextCafe=time+2+Math.random()*6;this.cafeSounds++;}
+    if(!walking||!Number.isFinite(d)||d>1.6){this.progress=0;return;}
+    this.progress+=strideProgress(d,dt);
+    if(this.progress<1)return;
+    this.progress%=1;
     const surface=footSurface(world,x,z),side=this.steps++%2?'L':'R';
     const rate={stone:1,stairs:1.14,concrete:.86,grass:1.05}[surface];
     const clip='Fantozzi-'+(surface==='grass'?'Sand':'Stone')+side+(1+Math.floor(Math.random()*3));
-    if(this.play(clip,this.feet,surface==='grass'?.36:.29,side==='L'?-.13:.13,rate*(.96+.08*Math.random())))this.counts[surface]++;
+    if(surface==='grass')this.play('grass',this.feet,.45,side==='L'?-.13:.13,.9+.2*Math.random());
+    if(this.play(clip,this.feet,surface==='grass'?.15:.18,side==='L'?-.13:.13,rate*(.96+.08*Math.random())))this.counts[surface]++;
   }
-  snapshot(){return {state:this.ctx?.state,clips:this.buffers.size,failed:this.failed,steps:this.counts,wind:this.wind?.gain.value,master:this.master?.gain.value};}
+  snapshot(){return {birdCalls:this.calls,cafeSounds:this.cafeSounds,state:this.ctx?.state,clips:this.buffers.size,failed:this.failed,steps:this.counts,wind:this.wind?.gain.value,master:this.master?.gain.value};}
 }
