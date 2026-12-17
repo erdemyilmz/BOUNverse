@@ -1,0 +1,481 @@
+{
+  "registryId": "BSC-014",
+  "runtimeId": "osm-way-162852683",
+  "name": "Theodorus Hall",
+  "generated_at": "2026-12-16T07:13:10+00:00",
+  "method": "inferred massing on the runtime footprint; wall material, window type, gables and entrance read from the university photo and a Commons photograph",
+  "position": [
+    83.759,
+    -18.117,
+    1.697
+  ],
+  "footprint": {
+    "source": "runtime",
+    "status": null,
+    "area_m2": 794.1,
+    "uncovered_by_blocks_m2": 0.36
+  },
+  "ground": {
+    "min_y": -18.12,
+    "max_y": -9.11,
+    "foundation_below_base_m": 9.6
+  },
+  "blocks": [
+    {
+      "id": "main",
+      "eave_m": 11.6,
+      "roof": {
+        "type": "gable",
+        "ridge_axis": "u",
+        "ridge_m": 16.4,
+        "overhang": 0.35
+      },
+      "status": "inferred",
+      "source": "three storeys of ashlar with gabled bays (photos); pitch, ridge height and roof material inferred",
+      "area_m2": 793.7
+    }
+  ],
+  "faces": [
+    {
+      "block": "main",
+      "length_m": 21.76,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 36.48,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 21.77,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "length_m": 36.45,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "gable": "-u",
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "main",
+      "gable": "+u",
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 0,
+  "inferred_face_count": 6,
+  "photo_textures": {},
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        196,
+        186,
+        160
+      ],
+      "status": "observed (photo)",
+      "source": "light buff ashlar, coursed (geopoi/54/49)"
+    },
+    "trim": {
+      "rgb": [
+        214,
+        206,
+        186
+      ],
+      "status": "observed (photo)",
+      "source": "dressed stone mullions and surrounds"
+    },
+    "window": {
+      "rgb": [
+        110,
+        70,
+        40
+      ],
+      "status": "observed (photo)",
+      "source": "timber frames, red-brown door"
+    },
+    "roof": {
+      "rgb": [
+        92,
+        92,
+        96
+      ],
+      "status": "inferred",
+      "source": "grey slate, as Hamlin/Washburn"
+    }
+  },
+  "sources": [
+    {
+      "kind": "photo",
+      "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/54/49 (Theodorus Hall Yurdu)",
+      "use": "materials, window and door type; not used as texture"
+    },
+    {
+      "kind": "photo",
+      "id": "Commons: Theodorus Hall (film photograph, CC BY-SA 4.0)",
+      "use": "storey count and gables"
+    },
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 162852683",
+      "use": "plan geometry"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-014.glb",
+    "collider": "models/architecture/BSC-014_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "main",
+        "side": "-u",
+        "length_m": 21.76,
+        "status": "inferred",
+        "face": null,
+        "openings": 18,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "-v",
+        "length_m": 36.48,
+        "status": "inferred",
+        "face": null,
+        "openings": 30,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+u",
+        "length_m": 21.77,
+        "status": "inferred",
+        "face": null,
+        "openings": 18,
+        "clocks": 0
+      },
+      {
+        "block": "main",
+        "side": "+v",
+        "length_m": 36.45,
+        "status": "inferred",
+        "face": null,
+        "openings": 30,
+        "clocks": 0
+      }
+    ],
+    "triangles": 15558,
+    "materials": {
+      "stone": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 2048,
+        "block_m": 0.75,
+        "seed": 7,
+        "delight_sigma_m": 0.8,
+        "relief_mm": 14,
+        "roughness": [
+          0.7,
+          0.95
+        ],
+        "brightness_ratio": [
+          1.2372881355932204,
+          1.2413793103448276,
+          1.2589285714285714
+        ],
+        "note": "Theodorus Hall: light buff coursed ashlar, tone from the university photo geopoi/54/49 (observed, sunlit, approximate); grain and relief from and_stone (Step 19A recolour)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 16.0,
+        "source_density_px_per_m": 129.4,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                955,
+                710
+              ],
+              [
+                1285,
+                775
+              ],
+              [
+                1275,
+                1260
+              ],
+              [
+                935,
+                1225
+              ]
+            ],
+            "w_m": 2.6,
+            "h_m": 3.1,
+            "crop_px": [
+              12,
+              6,
+              310,
+              392
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T18:16:19+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          2048,
+          2048
+        ],
+        "target_rgb": [
+          196,
+          186,
+          160
+        ]
+      },
+      "trim": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 7,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.55,
+          0.8
+        ],
+        "brightness_ratio": [
+          1.0714285714285714,
+          1.0989583333333333,
+          1.141304347826087
+        ],
+        "note": "Theodorus Hall: dressed stone surrounds and mullions (observed, approximate); grain and relief from and_trim (Step 19A recolour)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T18:16:23+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ],
+        "target_rgb": [
+          214,
+          206,
+          186
+        ]
+      },
+      "roof": {
+        "kind": "procedural (natural slate courses)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "mansard slate, blue-grey, video frames t=440-462 s (tone estimated, backlit)",
+        "generated_at": "2026-12-13T20:51:35+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          88,
+          56,
+          40
+        ],
+        "colour_source": "Rectorate sash frames, dark brown timber (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "licence": "CC BY-SA 3.0",
+        "author": "Jwslubbock",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg",
+        "source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg",
+        "ppm": 128,
+        "tile_px": 512,
+        "block_m": 0.28,
+        "seed": 7,
+        "delight_sigma_m": 0.5,
+        "relief_mm": 3,
+        "roughness": [
+          0.55,
+          0.8
+        ],
+        "brightness_ratio": [
+          1.0714285714285714,
+          1.0989583333333333,
+          1.141304347826087
+        ],
+        "note": "Theodorus Hall: dressed stone surrounds and mullions (observed, approximate); grain and relief from and_trim (Step 19A recolour)",
+        "kind": "photo (rectified, de-lit, quilted)",
+        "tile_m": 4.0,
+        "source_density_px_per_m": 127.6,
+        "texel_density_px_per_m": 128,
+        "patches": [
+          {
+            "quad": [
+              [
+                655,
+                660
+              ],
+              [
+                708,
+                668
+              ],
+              [
+                706,
+                1060
+              ],
+              [
+                652,
+                1052
+              ]
+            ],
+            "w_m": 0.42,
+            "h_m": 3.0,
+            "crop_px": [
+              8,
+              0,
+              54,
+              384
+            ]
+          }
+        ],
+        "generated_at": "2026-12-13T18:16:23+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ],
+        "target_rgb": [
+          214,
+          206,
+          186
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [],
+    "inferred_wall_count": 4,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}

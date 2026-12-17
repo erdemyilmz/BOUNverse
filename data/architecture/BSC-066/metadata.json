@@ -1,0 +1,308 @@
+{
+  "registryId": "BSC-066",
+  "runtimeId": "osm-way-746788644",
+  "name": "service building (unnamed)",
+  "generated_at": "2026-12-16T07:11:28+00:00",
+  "method": "conservative inferred exterior: one storey, flat roof, render; height chosen from the footprint use, not observed",
+  "position": [
+    105.736,
+    -18.873,
+    142.346
+  ],
+  "footprint": {
+    "source": "runtime",
+    "status": null,
+    "area_m2": 17.8,
+    "uncovered_by_blocks_m2": 0.0
+  },
+  "ground": {
+    "min_y": -18.87,
+    "max_y": -18.21,
+    "foundation_below_base_m": 1.26
+  },
+  "blocks": [
+    {
+      "id": "rest",
+      "eave_m": 3.0,
+      "roof": {
+        "type": "flat",
+        "overhang": 0.3
+      },
+      "status": "inferred",
+      "source": "whole footprint",
+      "area_m2": 17.8
+    }
+  ],
+  "faces": [
+    {
+      "block": "rest",
+      "length_m": 4.26,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 4.17,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 4.26,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 4.17,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 0,
+  "inferred_face_count": 4,
+  "photo_textures": {},
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        186,
+        182,
+        172
+      ],
+      "status": "inferred",
+      "source": "grey render, as the infirmary"
+    },
+    "trim": {
+      "rgb": [
+        210,
+        208,
+        200
+      ],
+      "status": "inferred",
+      "source": ""
+    },
+    "window": {
+      "rgb": [
+        80,
+        80,
+        80
+      ],
+      "status": "inferred",
+      "source": ""
+    },
+    "roof": {
+      "rgb": [
+        110,
+        110,
+        110
+      ],
+      "status": "inferred",
+      "source": ""
+    }
+  },
+  "sources": [
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 746788644",
+      "use": "plan geometry"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-066.glb",
+    "collider": "models/architecture/BSC-066_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 4.26,
+        "status": "inferred",
+        "face": null,
+        "openings": 1,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 4.17,
+        "status": "inferred",
+        "face": null,
+        "openings": 1,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 4.26,
+        "status": "inferred",
+        "face": null,
+        "openings": 1,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 4.17,
+        "status": "inferred",
+        "face": null,
+        "openings": 1,
+        "clocks": 0
+      }
+    ],
+    "triangles": 680,
+    "materials": {
+      "stone": {
+        "kind": "texture (CC0 plaster, tinted)",
+        "licence": "CC0 1.0",
+        "author": "Poly Haven",
+        "source_page": "https://polyhaven.com/a/white_plaster_rough_02",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256,
+        "colour_srgb": [
+          176,
+          180,
+          182
+        ],
+        "colour_source": "Infirmary (Revir) wall in the university GIS photo geopoi/73/126, light grey render",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "trim": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "roof": {
+        "kind": "procedural (clay tile pattern)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "Anderson roof colour measured in HWS0S5J4CrM (v1 spec)",
+        "generated_at": "2026-12-13T18:16:52+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          88,
+          56,
+          40
+        ],
+        "colour_source": "Rectorate sash frames, dark brown timber (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [],
+    "inferred_wall_count": 4,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}

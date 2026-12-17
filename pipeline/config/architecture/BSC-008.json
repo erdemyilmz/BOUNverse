@@ -1,0 +1,168 @@
+{
+ "_doc": "Security kiosk (university GIS building 108, 'Güney Meydan Güvenlik Kulübesi'), height 3.5 m in the GIS; single storey.",
+ "registryId": "BSC-008",
+ "runtimeId": "gis-yapi-108",
+ "name": "Güney Meydan security kiosk",
+ "method": "conservative inferred exterior: one storey, flat roof, render; height chosen from the footprint use, not observed",
+ "frame": {
+  "origin_xz": [
+   70.668,
+   88.972
+  ],
+  "u_dir_xz": [
+   0.6989999999999981,
+   -1.9169999999999874
+  ],
+  "source": "runtime footprint (OpenStreetMap) long side"
+ },
+ "texture_ppm": 32,
+ "foundation_extra_m": 0.6,
+ "blocks": [
+  {
+   "id": "rest",
+   "is_rest": true,
+   "rect_uv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "eave_m": 3.0,
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "status": "inferred",
+   "source": "whole footprint"
+  }
+ ],
+ "extras": [],
+ "materials": {
+  "stone": {
+   "rgb": [
+    186,
+    182,
+    172
+   ],
+   "status": "inferred",
+   "source": "grey render, as the infirmary"
+  },
+  "trim": {
+   "rgb": [
+    210,
+    208,
+    200
+   ],
+   "status": "inferred",
+   "source": ""
+  },
+  "window": {
+   "rgb": [
+    80,
+    80,
+    80
+   ],
+   "status": "inferred",
+   "source": ""
+  },
+  "roof": {
+   "rgb": [
+    110,
+    110,
+    110
+   ],
+   "status": "inferred",
+   "source": ""
+  }
+ },
+ "procedural_facade": {
+  "bay_m": 2.6,
+  "plinth_m": 0.4,
+  "string_courses_m": [],
+  "storeys": [
+   {
+    "sill_m": 1.0,
+    "head_m": 2.2,
+    "windows_per_bay": 1,
+    "window_w_m": 1.0,
+    "arched": false
+   }
+  ],
+  "status": "inferred"
+ },
+ "photo_facades": [],
+ "sources": [
+  {
+   "kind": "footprint",
+   "id": "university GIS building layer, yapi 108",
+   "use": "plan geometry"
+  }
+ ],
+ "step": "19A",
+ "detail": {
+  "_doc": "Security kiosk (university GIS building 108, 'Güney Meydan Güvenlik Kulübesi'), height 3.5 m in the GIS; single storey.",
+  "materials": {
+   "stone": "p17_plaster_grey",
+   "trim": "p17_trim_white",
+   "roof": "and_roof",
+   "frame": "p17_frame_brown",
+   "glass": "alh_glass",
+   "recess": "dark_recess",
+   "fascia": "p17_trim_white",
+   "clock": "alh_clock"
+  },
+  "tiles_m": {
+   "stone": 3.0,
+   "trim": 2.0,
+   "roof": 4.0,
+   "frame": 1.0,
+   "glass": 1.0,
+   "recess": 1.0,
+   "fascia": 1.0
+  },
+  "plinth": {
+   "top_m": 0.4,
+   "out_m": 0.06
+  },
+  "string_courses": [],
+  "cornice": {
+   "modillion_spacing_m": 0
+  },
+  "quoins": {},
+  "faces": [],
+  "inferred": {
+   "status": "inferred",
+   "bay_m": 2.6,
+   "edge_m": 1.4,
+   "min_wall_m": 3.5,
+   "storeys": [
+    {
+     "top_m": 2.2,
+     "lights": [
+      [
+       0.0,
+       1.0
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 1.0,
+       "y1": 2.2,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    }
+   ]
+  }
+ },
+ "notes": {
+  "replaces": [
+   "bldg-gis-yapi-108"
+  ]
+ }
+}

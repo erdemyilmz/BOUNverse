@@ -1,0 +1,265 @@
+{
+ "_doc": "Theodorus Hall (dormitory). The university POI photo (geopoi/54/49) shows the entrance front: light buff coursed ashlar, rectangular timber windows in dressed stone surrounds with mullions, a pointed-arch red timber double door in a stone surround, gabled bays rising above the eaves, an iron railing and gate. The Commons film photograph (CC BY-SA 4.0) shows three storeys and steep gables. Roof pitch and material, rear fronts and the window count are inferred.",
+ "registryId": "BSC-014",
+ "runtimeId": "osm-way-162852683",
+ "name": "Theodorus Hall",
+ "method": "inferred massing on the runtime footprint; wall material, window type, gables and entrance read from the university photo and a Commons photograph",
+ "frame": {
+  "origin_xz": [
+   67.229,
+   -11.622
+  ],
+  "u_dir_xz": [
+   36.123000000000005,
+   5.086
+  ],
+  "source": "runtime footprint (OpenStreetMap) long side"
+ },
+ "texture_ppm": 32,
+ "foundation_extra_m": 0.6,
+ "blocks": [
+  {
+   "id": "main",
+   "rect_uv": [
+    0,
+    0,
+    36.5,
+    21.8
+   ],
+   "eave_m": 11.6,
+   "roof": {
+    "type": "gable",
+    "ridge_axis": "u",
+    "ridge_m": 16.4,
+    "overhang": 0.35
+   },
+   "status": "inferred",
+   "source": "three storeys of ashlar with gabled bays (photos); pitch, ridge height and roof material inferred"
+  },
+  {
+   "id": "rest",
+   "is_rest": true,
+   "rect_uv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "eave_m": 11.6,
+   "roof": {
+    "type": "flat"
+   },
+   "status": "inferred",
+   "source": "remainder"
+  }
+ ],
+ "extras": [],
+ "materials": {
+  "stone": {
+   "rgb": [
+    196,
+    186,
+    160
+   ],
+   "status": "observed (photo)",
+   "source": "light buff ashlar, coursed (geopoi/54/49)"
+  },
+  "trim": {
+   "rgb": [
+    214,
+    206,
+    186
+   ],
+   "status": "observed (photo)",
+   "source": "dressed stone mullions and surrounds"
+  },
+  "window": {
+   "rgb": [
+    110,
+    70,
+    40
+   ],
+   "status": "observed (photo)",
+   "source": "timber frames, red-brown door"
+  },
+  "roof": {
+   "rgb": [
+    92,
+    92,
+    96
+   ],
+   "status": "inferred",
+   "source": "grey slate, as Hamlin/Washburn"
+  }
+ },
+ "procedural_facade": {
+  "bay_m": 3.4,
+  "plinth_m": 0.8,
+  "string_courses_m": [
+   4.3,
+   7.8
+  ],
+  "storeys": [
+   {
+    "sill_m": 1.4,
+    "head_m": 3.3,
+    "windows_per_bay": 1,
+    "window_w_m": 1.25,
+    "arched": false
+   },
+   {
+    "sill_m": 4.9,
+    "head_m": 6.8,
+    "windows_per_bay": 1,
+    "window_w_m": 1.25,
+    "arched": false
+   },
+   {
+    "sill_m": 8.4,
+    "head_m": 10.3,
+    "windows_per_bay": 1,
+    "window_w_m": 1.25,
+    "arched": false
+   }
+  ],
+  "status": "inferred"
+ },
+ "photo_facades": [],
+ "sources": [
+  {
+   "kind": "photo",
+   "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/54/49 (Theodorus Hall Yurdu)",
+   "use": "materials, window and door type; not used as texture"
+  },
+  {
+   "kind": "photo",
+   "id": "Commons: Theodorus Hall (film photograph, CC BY-SA 4.0)",
+   "use": "storey count and gables"
+  },
+  {
+   "kind": "footprint",
+   "id": "OpenStreetMap way 162852683",
+   "use": "plan geometry"
+  }
+ ],
+ "step": "19A",
+ "detail": {
+  "_doc": "Theodorus Hall (dormitory). The university POI photo (geopoi/54/49) shows the entrance front: light buff coursed ashlar, rectangular timber windows in dressed stone surrounds with mullions, a pointed-arch red timber double door in a stone surround, gabled bays rising above the eaves, an iron railing and gate. The Commons film photograph (CC BY-SA 4.0) shows three storeys and steep gables. Roof pitch and material, rear fronts and the window count are inferred.",
+  "materials": {
+   "stone": "thd_stone",
+   "trim": "thd_trim",
+   "roof": "hw_slate",
+   "frame": "p17_frame_brown",
+   "glass": "alh_glass",
+   "recess": "dark_recess",
+   "fascia": "thd_trim",
+   "clock": "alh_clock"
+  },
+  "tiles_m": {
+   "stone": 4.0,
+   "trim": 2.0,
+   "roof": 4.0,
+   "frame": 1.0,
+   "glass": 1.0,
+   "recess": 1.0,
+   "fascia": 1.0
+  },
+  "plinth": {
+   "top_m": 0.8,
+   "out_m": 0.06
+  },
+  "string_courses": [
+   {
+    "y": 4.3,
+    "h": 0.18,
+    "out": 0.07
+   },
+   {
+    "y": 7.8,
+    "h": 0.18,
+    "out": 0.07
+   }
+  ],
+  "cornice": {
+   "modillion_spacing_m": 0
+  },
+  "quoins": {},
+  "faces": [],
+  "inferred": {
+   "status": "inferred",
+   "bay_m": 3.4,
+   "edge_m": 1.4,
+   "min_wall_m": 3.5,
+   "storeys": [
+    {
+     "top_m": 3.3,
+     "lights": [
+      [
+       0.0,
+       1.25
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 1.4,
+       "y1": 3.3,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 6.8,
+     "lights": [
+      [
+       0.0,
+       1.25
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 4.9,
+       "y1": 6.8,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 10.3,
+     "lights": [
+      [
+       0.0,
+       1.25
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 8.4,
+       "y1": 10.3,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    }
+   ]
+  }
+ },
+ "notes": {
+  "replaces": [
+   "bldg-osm-way-162852683"
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "_doc": "Institute of Social Sciences (OSM name), 9 m in the runtime data. No photograph used: two rendered storeys with a hipped clay roof, the commonest form around the square. Fully inferred.",
+ "registryId": "BSC-022",
+ "runtimeId": "osm-way-167449861",
+ "name": "Institute of Social Sciences",
+ "method": "conservative inferred exterior: storeys, openings, render colour and roof form are inferred; only the footprint and GIS height are data",
+ "frame": {
+  "origin_xz": [
+   119.6,
+   148.0
+  ],
+  "u_dir_xz": [
+   3.4000000000000057,
+   -7.599999999999994
+  ],
+  "source": "runtime footprint (OpenStreetMap) long side"
+ },
+ "texture_ppm": 32,
+ "foundation_extra_m": 0.6,
+ "blocks": [
+  {
+   "id": "rest",
+   "is_rest": true,
+   "rect_uv": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "eave_m": 8.4,
+   "roof": {
+    "type": "hip",
+    "ridge_axis": "v",
+    "ridge_m": 11.2,
+    "overhang": 0.5
+   },
+   "status": "inferred",
+   "source": "whole footprint"
+  }
+ ],
+ "extras": [],
+ "materials": {
+  "stone": {
+   "rgb": [
+    206,
+    196,
+    172
+   ],
+   "status": "inferred",
+   "source": "render"
+  },
+  "trim": {
+   "rgb": [
+    222,
+    220,
+    212
+   ],
+   "status": "inferred",
+   "source": ""
+  },
+  "window": {
+   "rgb": [
+    88,
+    56,
+    40
+   ],
+   "status": "inferred",
+   "source": ""
+  },
+  "roof": {
+   "rgb": [
+    126,
+    65,
+    55
+   ],
+   "status": "inferred",
+   "source": ""
+  }
+ },
+ "procedural_facade": {
+  "bay_m": 3.4,
+  "plinth_m": 0.8,
+  "string_courses_m": [],
+  "storeys": [
+   {
+    "sill_m": 1.2,
+    "head_m": 3.2,
+    "windows_per_bay": 1,
+    "window_w_m": 1.3,
+    "arched": false
+   },
+   {
+    "sill_m": 4.8,
+    "head_m": 6.9,
+    "windows_per_bay": 1,
+    "window_w_m": 1.3,
+    "arched": false
+   }
+  ],
+  "status": "inferred"
+ },
+ "photo_facades": [],
+ "sources": [
+  {
+   "kind": "footprint",
+   "id": "OpenStreetMap way 167449861",
+   "use": "plan geometry and height"
+  }
+ ],
+ "step": "19A",
+ "detail": {
+  "_doc": "Institute of Social Sciences (OSM name), 9 m in the runtime data. No photograph used: two rendered storeys with a hipped clay roof, the commonest form around the square. Fully inferred.",
+  "materials": {
+   "stone": "p17_plaster_cream",
+   "trim": "p17_trim_white",
+   "roof": "and_roof",
+   "frame": "p17_frame_brown",
+   "glass": "alh_glass",
+   "recess": "dark_recess",
+   "fascia": "p17_trim_white",
+   "clock": "alh_clock"
+  },
+  "tiles_m": {
+   "stone": 4.0,
+   "trim": 2.0,
+   "roof": 4.0,
+   "frame": 1.0,
+   "glass": 1.0,
+   "recess": 1.0,
+   "fascia": 1.0
+  },
+  "plinth": {
+   "top_m": 0.8,
+   "out_m": 0.06
+  },
+  "string_courses": [],
+  "cornice": {
+   "modillion_spacing_m": 0
+  },
+  "quoins": {},
+  "faces": [],
+  "inferred": {
+   "status": "inferred",
+   "bay_m": 3.4,
+   "edge_m": 1.4,
+   "min_wall_m": 3.5,
+   "storeys": [
+    {
+     "top_m": 3.2,
+     "lights": [
+      [
+       0.0,
+       1.3
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 1.2,
+       "y1": 3.2,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    },
+    {
+     "top_m": 6.9,
+     "lights": [
+      [
+       0.0,
+       1.3
+      ]
+     ],
+     "parts": [
+      {
+       "y0": 4.8,
+       "y1": 6.9,
+       "bars": [
+        2,
+        2
+       ]
+      }
+     ],
+     "surround": 0.18,
+     "teeth": false
+    }
+   ]
+  }
+ },
+ "notes": {
+  "replaces": [
+   "bldg-osm-way-167449861"
+  ]
+ }
+}

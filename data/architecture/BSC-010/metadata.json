@@ -1,0 +1,488 @@
+{
+  "registryId": "BSC-010",
+  "runtimeId": "osm-way-162852688",
+  "name": "John Freely Hall",
+  "generated_at": "2026-12-16T07:14:08+00:00",
+  "method": "conservative inferred exterior: storeys, openings, render colour and roof form are inferred; only the footprint and GIS height are data",
+  "position": [
+    41.036,
+    -13.607,
+    -20.672
+  ],
+  "footprint": {
+    "source": "runtime",
+    "status": null,
+    "area_m2": 1045.8,
+    "uncovered_by_blocks_m2": 0.0
+  },
+  "ground": {
+    "min_y": -13.61,
+    "max_y": -3.68,
+    "foundation_below_base_m": 10.53
+  },
+  "blocks": [
+    {
+      "id": "rest",
+      "eave_m": 11.6,
+      "roof": {
+        "type": "flat",
+        "overhang": 0.3
+      },
+      "status": "inferred",
+      "source": "whole footprint",
+      "area_m2": 1045.8
+    }
+  ],
+  "faces": [
+    {
+      "block": "rest",
+      "length_m": 14.78,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 8.4,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 2.84,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 5.01,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 5.11,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 4.67,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 1.76,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 16.68,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 19.45,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 35.72,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 18.73,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 12.75,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 10.65,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 4.4,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 14.59,
+      "status": "inferred",
+      "photo": null
+    },
+    {
+      "block": "rest",
+      "length_m": 18.74,
+      "status": "inferred",
+      "photo": null
+    }
+  ],
+  "observed_face_count": 0,
+  "inferred_face_count": 16,
+  "photo_textures": {},
+  "extras": [],
+  "materials": {
+    "stone": {
+      "rgb": [
+        186,
+        182,
+        172
+      ],
+      "status": "inferred",
+      "source": "render"
+    },
+    "trim": {
+      "rgb": [
+        222,
+        220,
+        212
+      ],
+      "status": "inferred",
+      "source": ""
+    },
+    "window": {
+      "rgb": [
+        88,
+        56,
+        40
+      ],
+      "status": "inferred",
+      "source": ""
+    },
+    "roof": {
+      "rgb": [
+        126,
+        65,
+        55
+      ],
+      "status": "inferred",
+      "source": ""
+    }
+  },
+  "sources": [
+    {
+      "kind": "footprint",
+      "id": "OpenStreetMap way 162852688",
+      "use": "plan geometry and height"
+    }
+  ],
+  "files": {
+    "visual": "models/architecture/BSC-010.glb",
+    "collider": "models/architecture/BSC-010_collider.glb"
+  },
+  "version": 2,
+  "detail": {
+    "method": "geometric facade: openings cut from the wall with reveals, recessed glazing, frames and bars, proud stone surrounds, sills, quoins, profiled bands and cornice with modillions, roof caps; PBR materials (albedo, normal, roughness, AO) at a shared texel density",
+    "faces": [
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 14.78,
+        "status": "inferred",
+        "face": null,
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 8.4,
+        "status": "inferred",
+        "face": null,
+        "openings": 6,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 2.84,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 5.01,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 5.11,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 4.67,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 1.76,
+        "status": "plain",
+        "face": null,
+        "openings": 0,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 16.68,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-u",
+        "length_m": 19.45,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 35.72,
+        "status": "inferred",
+        "face": null,
+        "openings": 30,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 18.73,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 12.75,
+        "status": "inferred",
+        "face": null,
+        "openings": 9,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 10.65,
+        "status": "inferred",
+        "face": null,
+        "openings": 9,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "-v",
+        "length_m": 4.4,
+        "status": "inferred",
+        "face": null,
+        "openings": 3,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+u",
+        "length_m": 14.59,
+        "status": "inferred",
+        "face": null,
+        "openings": 12,
+        "clocks": 0
+      },
+      {
+        "block": "rest",
+        "side": "+v",
+        "length_m": 18.74,
+        "status": "inferred",
+        "face": null,
+        "openings": 15,
+        "clocks": 0
+      }
+    ],
+    "triangles": 21720,
+    "materials": {
+      "stone": {
+        "kind": "texture (CC0 plaster, tinted)",
+        "licence": "CC0 1.0",
+        "author": "Poly Haven",
+        "source_page": "https://polyhaven.com/a/white_plaster_rough_02",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256,
+        "colour_srgb": [
+          176,
+          180,
+          182
+        ],
+        "colour_source": "Infirmary (Revir) wall in the university GIS photo geopoi/73/126, light grey render",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "trim": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "roof": {
+        "kind": "procedural (clay tile pattern)",
+        "tile_m": 4.0,
+        "texel_density_px_per_m": 256.0,
+        "colour_source": "Anderson roof colour measured in HWS0S5J4CrM (v1 spec)",
+        "generated_at": "2026-12-13T18:16:52+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "frame": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          88,
+          56,
+          40
+        ],
+        "colour_source": "Rectorate sash frames, dark brown timber (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "glass": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg glass pixels (dark percentile)",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "recess": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_source": "entrance porch interior, unlit",
+        "generated_at": "2026-12-13T18:15:55+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "fascia": {
+        "kind": "flat colour",
+        "tile_m": 1.0,
+        "colour_srgb": [
+          222,
+          220,
+          212
+        ],
+        "colour_source": "Rectorate window and door surrounds, white (same photo)",
+        "generated_at": "2026-12-15T14:08:44+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          64,
+          64
+        ]
+      },
+      "clock": {
+        "kind": "procedural clock dial (design from photo)",
+        "tile_m": 1.0,
+        "colour_source": "data/raw/references/commons/hires/Albert_Long_Hall_Cultural_Center.jpg (white dial, black Arabic numerals)",
+        "generated_at": "2026-12-13T18:16:53+00:00",
+        "files": [
+          "albedo.jpg",
+          "normal.jpg",
+          "orm.jpg"
+        ],
+        "size_px": [
+          512,
+          512
+        ]
+      }
+    },
+    "observed_faces": [],
+    "inferred_wall_count": 14,
+    "note": "Observed faces: opening positions measured on rectified photographs. Inferred faces repeat the observed window pattern and are not evidence of real windows there."
+  }
+}
