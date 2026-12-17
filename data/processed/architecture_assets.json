@@ -167,6 +167,153 @@
         1
       ],
       "colliderUrl": "models/architecture/BSC-048_collider.glb"
+    },
+    {
+      "id": "arch-BSC-014",
+      "type": "building",
+      "url": "models/architecture/BSC-014.glb",
+      "position": [
+        83.759,
+        -18.117,
+        1.697
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-014_collider.glb"
+    },
+    {
+      "id": "arch-BSC-064",
+      "type": "building",
+      "url": "models/architecture/BSC-064.glb",
+      "position": [
+        79.777,
+        -12.752,
+        26.101
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-064_collider.glb"
+    },
+    {
+      "id": "arch-BSC-066",
+      "type": "building",
+      "url": "models/architecture/BSC-066.glb",
+      "position": [
+        105.736,
+        -18.873,
+        142.346
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-066_collider.glb"
+    },
+    {
+      "id": "arch-BSC-008",
+      "type": "building",
+      "url": "models/architecture/BSC-008.glb",
+      "position": [
+        72.993,
+        -15.252,
+        89.026
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-008_collider.glb"
+    },
+    {
+      "id": "arch-BSC-022",
+      "type": "building",
+      "url": "models/architecture/BSC-022.glb",
+      "position": [
+        133.516,
+        -18.754,
+        149.723
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-022_collider.glb"
+    },
+    {
+      "id": "arch-BSC-010",
+      "type": "building",
+      "url": "models/architecture/BSC-010.glb",
+      "position": [
+        41.036,
+        -13.607,
+        -20.672
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-010_collider.glb"
+    },
+    {
+      "id": "arch-BSC-037",
+      "type": "building",
+      "url": "models/architecture/BSC-037.glb",
+      "position": [
+        -49.235,
+        -8.712,
+        80.532
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "colliderUrl": "models/architecture/BSC-037_collider.glb"
     }
   ],
   "metadata": {
@@ -257,6 +404,83 @@
       "details": "data/architecture/BSC-048/metadata.json",
       "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
       "version": 2
+    },
+    "arch-BSC-014": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-014",
+      "buildingId": "osm-way-162852683",
+      "method": "inferred massing on the runtime footprint; wall material, window type, gables and entrance read from the university photo and a Commons photograph",
+      "observedFaces": 0,
+      "inferredFaces": 6,
+      "details": "data/architecture/BSC-014/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-064": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-064",
+      "buildingId": "osm-way-746783197",
+      "method": "conservative inferred exterior: one storey, flat roof, render; height chosen from the footprint use, not observed",
+      "observedFaces": 0,
+      "inferredFaces": 4,
+      "details": "data/architecture/BSC-064/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-066": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-066",
+      "buildingId": "osm-way-746788644",
+      "method": "conservative inferred exterior: one storey, flat roof, render; height chosen from the footprint use, not observed",
+      "observedFaces": 0,
+      "inferredFaces": 4,
+      "details": "data/architecture/BSC-066/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-008": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-008",
+      "buildingId": "gis-yapi-108",
+      "method": "conservative inferred exterior: one storey, flat roof, render; height chosen from the footprint use, not observed",
+      "observedFaces": 0,
+      "inferredFaces": 12,
+      "details": "data/architecture/BSC-008/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-022": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-022",
+      "buildingId": "osm-way-167449861",
+      "method": "conservative inferred exterior: storeys, openings, render colour and roof form are inferred; only the footprint and GIS height are data",
+      "observedFaces": 0,
+      "inferredFaces": 4,
+      "details": "data/architecture/BSC-022/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-010": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-010",
+      "buildingId": "osm-way-162852688",
+      "method": "conservative inferred exterior: storeys, openings, render colour and roof form are inferred; only the footprint and GIS height are data",
+      "observedFaces": 0,
+      "inferredFaces": 16,
+      "details": "data/architecture/BSC-010/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
+    },
+    "arch-BSC-037": {
+      "status": "reconstructed (detailed v2)",
+      "registryId": "BSC-037",
+      "buildingId": "osm-way-162852658",
+      "method": "conservative inferred exterior: storeys, openings, render colour and roof form are inferred; only the footprint and GIS height are data",
+      "observedFaces": 0,
+      "inferredFaces": 8,
+      "details": "data/architecture/BSC-037/metadata.json",
+      "note": "Geometric facades with PBR materials. Opening layouts on observed faces are measured from photographs; other faces are inferred.",
+      "version": 2
     }
   },
   "replacesAssets": [
@@ -265,7 +489,14 @@
     "bldg-osm-way-162852678",
     "bldg-osm-way-162852672",
     "bldg-osm-way-162852671",
-    "bldg-osm-way-162852660"
+    "bldg-osm-way-162852660",
+    "bldg-osm-way-162852683",
+    "bldg-osm-way-746783197",
+    "bldg-osm-way-746788644",
+    "bldg-gis-yapi-108",
+    "bldg-osm-way-167449861",
+    "bldg-osm-way-162852688",
+    "bldg-osm-way-162852658"
   ],
   "representations": [
     {

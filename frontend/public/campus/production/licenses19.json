@@ -1,0 +1,74 @@
+{
+ "step": "19A",
+ "items": [
+  {
+   "asset": "lawn/v19 layers",
+   "sources": [
+    {
+     "id": "ambientCG Grass005, Grass001, Grass003, Ground037",
+     "url": "https://ambientcg.com/",
+     "license": "CC0-1.0"
+    },
+    {
+     "id": "Poly Haven park_dirt",
+     "url": "https://polyhaven.com/a/park_dirt",
+     "license": "CC0-1.0"
+    }
+   ]
+  },
+  {
+   "asset": "library v19 trees",
+   "sources": [
+    {
+     "id": "Poly Haven pine_bark, chinese_hackberry_bark, bark_platanus, metasequoia_bark",
+     "license": "CC0-1.0"
+    },
+    {
+     "id": "ambientCG LeafSet019/024/027, Poly Haven pine_tree_01 twig maps",
+     "license": "CC0-1.0"
+    }
+   ]
+  },
+  {
+   "asset": "buildings/v19",
+   "sources": [
+    {
+     "id": "OpenStreetMap footprints",
+     "license": "ODbL-1.0 (attribution: OpenStreetMap contributors)"
+    },
+    {
+     "id": "university GIS POI photo geopoi/54/49",
+     "use": "reference only, not used as texture"
+    },
+    {
+     "id": "Wikimedia Commons Theodorus Hall photograph",
+     "license": "CC BY-SA 4.0",
+     "use": "reference only"
+    },
+    {
+     "id": "material grain: data/architecture/materials (and_stone -> thd_stone recolour, Poly Haven white_plaster_rough_02)",
+     "license": "see each material.json"
+    }
+   ]
+  },
+  {
+   "asset": "details/v19 setts",
+   "sources": [
+    {
+     "id": "v18 ground cobblestone texture set",
+     "license": "CC0-1.0"
+    }
+   ]
+  },
+  {
+   "asset": "details/v19 chainlink",
+   "sources": [
+    {
+     "id": "ambientCG Fence003",
+     "url": "https://ambientcg.com/view?id=Fence003",
+     "license": "CC0-1.0"
+    }
+   ]
+  }
+ ]
+}

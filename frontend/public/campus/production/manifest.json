@@ -1,6 +1,6 @@
 {
  "schema": "bounverse.production.v1",
- "generated": "2026-12-15T21:59:52+00:00",
+ "generated": "2026-12-16T23:46:26+00:00",
  "frame": {
   "units": "metres",
   "axes": "campus local: X east, Y up, Z south",
@@ -9,7 +9,7 @@
    "lon": 29.05080132,
    "elevation": 101.118
   },
-  "buildings": "GLB vertices are relative to `position`; for the three new buildings `assetId` is the campus placeholder they replace (hide it, and also `alsoReplaces`)",
+  "buildings": "GLB vertices are relative to `position`; for new buildings `assetId` is the campus placeholder they replace (hide it, and also `alsoReplaces`)",
   "ground": "GLB vertices are absolute campus-local coordinates (position [0,0,0])",
   "library": "GLB origin = ground contact point, Y up, metres; place with your own transform"
  },
@@ -18,12 +18,20 @@
   "textures": "JPEG (colour, normal, ORM), PNG only for alpha cards. KTX2/Basis not produced here (needs an external encoder binary); the textures are power-of-two and can be transcoded without changes",
   "lightmaps": "Radiance RGBE (.hdr), linear float; LOD0 2048 px, LOD1 1024 px; KTX2/BC6H would cut the size ~4x but needs an external encoder",
   "step18": {
-   "index": "production/compressed/v18/compressed.json",
+   "index": "production/compressed/v20/compressed.json",
    "trees": "meshopt + KTX2 (ETC1S colour, UASTC normal/ORM), shared textures per species; wind packed (see manifest.wind.packed)",
    "atlases": "UASTC + zstd KTX2 (PSNR >= 30 dB normals, >= 35 dB colour after transcoding)",
    "lightmaps": "R16G16B16A16_SFLOAT KTX2 + zstd, bit-exact to the RGBE masters, -24 % bytes",
    "rejected": "8-bit RGBM/PNG lightmaps (-42 % bytes, p99 relative luminance error 0.4 %) need a fixed range assumption (8) and would clip a brighter future bake; not published",
    "not_available": "UASTC-HDR / BC6H lightmaps need a Basis Universal HDR encoder that KTX-Software 4.4.2 does not ship"
+  },
+  "step19": {
+   "index": "production/compressed/v19/compressed.json",
+   "trees": "same method as step18 (meshopt + KTX2, packed wind) applied to the v19 corrected tree masters; report experiments/nextgen/work/v19/compressed/compression19.json"
+  },
+  "step20": {
+   "index": "production/compressed/v20/compressed.json",
+   "buildings": "meshopt + KTX2 variants of the two Step 20A buildings under compressed/v20/buildings (listed in compressed.json 'buildings20', keyed by master url + sha256; optional)"
   }
  },
  "lod": {
@@ -170,19 +178,19 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/v17/BSC-018_lod0.glb",
-     "bytes": 16268192,
-     "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071",
-     "triangles": 259239
+     "url": "production/buildings/v20/BSC-018_lod0.glb",
+     "bytes": 13933960,
+     "sha256": "5415a826ce1d33fa807bfeae81801398b6bf24ed6cbf956d737a7f09fee1fb8d",
+     "triangles": 98472
     },
     "lod1": {
-     "url": "production/buildings/v17/BSC-018_lod1.glb",
-     "bytes": 10740652,
-     "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f",
-     "triangles": 108963
+     "url": "production/buildings/v20/BSC-018_lod1.glb",
+     "bytes": 11387068,
+     "sha256": "72f7f57e45737afc3be148e99b28170981142acb43c82789a87ddb86533c47af",
+     "triangles": 65056
     }
    },
-   "evidence": "observed",
+   "evidence": "observed (tower presence, position, style) / estimated (height 22.0 m +-1.5) / inferred (storeys)",
    "observed_share_by_part": {
     "BSC-018_fascia": 0.1178,
     "BSC-018_trim": 0.2335,
@@ -249,6 +257,39 @@
      }
     },
     "geometry": "unchanged since 17A (same GLB, same sha256)"
+   },
+   "step20": {
+    "change": "corner tower added on the GIS footprint's east-corner projection (1922 and 2019 photographs); the rest of the 14 December model unchanged",
+    "evidence": "observed (tower presence, position, style) / estimated (height 22.0 m +-1.5) / inferred (storeys)",
+    "spec": "data/architecture/BSC-018/v20/spec20.json",
+    "builder": "pipeline/architecture/washburn20.py",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v20/BSC-018_lod0.hdr",
+      "bytes": 12690525,
+      "sha256": "8b75183d2a48d6987b81a9ed8306b1e6c637affb3d7d621e14c38295e7dafc3d"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v20/BSC-018_lod1.hdr",
+      "bytes": 3311805,
+      "sha256": "8328b106f0b59424f93caaf3758b0637f329abf3d68f3056781997ba2165d924"
+     }
+    },
+    "replaces_lods": {
+     "lod0": {
+      "url": "production/buildings/v17/BSC-018_lod0.glb",
+      "bytes": 16268192,
+      "sha256": "3ce3d311e58a0379be2b13f2fd2c060ad3fd073e5fcf24a597bc39ce26aba071",
+      "triangles": 259239
+     },
+     "lod1": {
+      "url": "production/buildings/v17/BSC-018_lod1.glb",
+      "bytes": 10740652,
+      "sha256": "6f71b2c71da7ab1193513164455bf6552446fce094fe311e2fae72bee01dc26f",
+      "triangles": 108963
+     }
+    },
+    "collider": "unchanged: footprint, base and height unchanged; facade relief (bays +0.45 m, tower +0.42 m) is visual only"
    }
   },
   {
@@ -378,19 +419,19 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/v17/BSC-050_lod0.glb",
-     "bytes": 22121724,
-     "sha256": "5663bfe5b165f46dd4590ccc27eba2342c9b0e1bf28479fbd0a1d1e5478d5432",
-     "triangles": 387401
+     "url": "production/buildings/v20/BSC-050_lod0.glb",
+     "bytes": 14306780,
+     "sha256": "394f45bafa479283918c39de2339fdf746ae5c815d8f59fe70bf6ee43b8620db",
+     "triangles": 61728
     },
     "lod1": {
-     "url": "production/buildings/v17/BSC-050_lod1.glb",
-     "bytes": 13461896,
-     "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352",
-     "triangles": 153779
+     "url": "production/buildings/v20/BSC-050_lod1.glb",
+     "bytes": 11309192,
+     "sha256": "7b8da43a1f51d35cae17a043fc0d9ca400f31fc9e2ce8d424d47e0ea0b549361",
+     "triangles": 47242
     }
    },
-   "evidence": "inferred (no footage reaches this building)",
+   "evidence": "observed (owner's night photograph; Commons December 2016 daytime photograph; 1922 Robert College photograph) / inferred where stated in spec20.json",
    "observed_share_by_part": {
     "BSC-050_stone": 0.0,
     "BSC-050_trim": 0.0,
@@ -441,6 +482,39 @@
      }
     },
     "geometry": "unchanged since 17A (same GLB, same sha256)"
+   },
+   "step20": {
+    "change": "rebuilt from photographs (two-storey arched loggias, shaped gables, rusticated window surrounds, hooded third-floor arches, tripartite bay windows, arched entrances); footprint, position, base and height unchanged (height confirmed by two photographs)",
+    "evidence": "observed (owner's night photograph; Commons December 2016 daytime photograph; 1922 Robert College photograph) / inferred where stated in spec20.json",
+    "spec": "data/architecture/BSC-050/v20/spec20.json",
+    "builder": "pipeline/architecture/anderson20.py",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v20/BSC-050_lod0.hdr",
+      "bytes": 12866814,
+      "sha256": "0c1425484e49675baa08ef453904597170ee7b9bd23e54f92371be63a0549b4e"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v20/BSC-050_lod1.hdr",
+      "bytes": 3256300,
+      "sha256": "672d8df44034fa9a6ab8a0cc3412c90de417e80ccac5f83a5aa4daebf694200a"
+     }
+    },
+    "replaces_lods": {
+     "lod0": {
+      "url": "production/buildings/v17/BSC-050_lod0.glb",
+      "bytes": 22121724,
+      "sha256": "5663bfe5b165f46dd4590ccc27eba2342c9b0e1bf28479fbd0a1d1e5478d5432",
+      "triangles": 387401
+     },
+     "lod1": {
+      "url": "production/buildings/v17/BSC-050_lod1.glb",
+      "bytes": 13461896,
+      "sha256": "bb4920efe32c26c327be5a3853408562537dc467d32c1e1ab160f41748463352",
+      "triangles": 153779
+     }
+    },
+    "collider": "unchanged: footprint, base and height unchanged; facade relief (bays +0.45 m, tower +0.42 m) is visual only"
    }
   },
   {
@@ -722,6 +796,812 @@
      }
     },
     "geometry": "unchanged since 17A (same GLB, same sha256)"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852683",
+   "name": "Theodorus Hall",
+   "registryId": "BSC-014",
+   "replaces": "bldg-osm-way-162852683",
+   "alsoReplaces": [],
+   "position": [
+    83.759,
+    -18.117,
+    1.697
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-014_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-014_lod0.glb",
+     "bytes": 4709656,
+     "sha256": "28e7cda5d05dcbc3cc27be8751f103a00b266dc0844d0713a1e64710686346aa",
+     "triangles": 15558
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-014_lod1.glb",
+     "bytes": 4128200,
+     "sha256": "d4a2b5515ae401076b5eb88e4c0698b69af048fa687d4b44ff628fa4a889bb8d",
+     "triangles": 7110
+    }
+   },
+   "evidence": "Theodorus Hall (dormitory). The university POI photo (geopoi/54/49) shows the entrance front: light buff coursed ashlar, rectangular timber windows in dressed stone surrounds with mullions, a pointed-arch red timber double door in a stone surround, gabled bays rising above the eaves, an iron railing and gate. The Commons film photograph (CC BY-SA 4.0) shows three storeys and steep gables. Roof pitch and material, rear fronts and the window count are inferred.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       196,
+       186,
+       160
+      ],
+      "status": "observed (photo)",
+      "source": "light buff ashlar, coursed (geopoi/54/49)"
+     },
+     "trim": {
+      "rgb": [
+       214,
+       206,
+       186
+      ],
+      "status": "observed (photo)",
+      "source": "dressed stone mullions and surrounds"
+     },
+     "window": {
+      "rgb": [
+       110,
+       70,
+       40
+      ],
+      "status": "observed (photo)",
+      "source": "timber frames, red-brown door"
+     },
+     "roof": {
+      "rgb": [
+       92,
+       92,
+       96
+      ],
+      "status": "inferred",
+      "source": "grey slate, as Hamlin/Washburn"
+     }
+    },
+    "blocks": [
+     {
+      "id": "main",
+      "status": "inferred",
+      "source": "three storeys of ashlar with gabled bays (photos); pitch, ridge height and roof material inferred"
+     },
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "remainder"
+     }
+    ]
+   },
+   "placeholder_position": [
+    83.759,
+    -18.117,
+    1.697
+   ],
+   "sources": [
+    {
+     "kind": "photo",
+     "id": "university GIS (cbs.bogazici.edu.tr) POI photo geopoi/54/49 (Theodorus Hall Yurdu)",
+     "use": "materials, window and door type; not used as texture"
+    },
+    {
+     "kind": "photo",
+     "id": "Commons: Theodorus Hall (film photograph, CC BY-SA 4.0)",
+     "use": "storey count and gables"
+    },
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 162852683",
+     "use": "plan geometry"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-014_lod0.hdr",
+      "bytes": 11068150,
+      "sha256": "909a7b7e61d11e1bf52daebe14003fb04e45d857752df3ac7c3620114d59bb05"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-014_lod1.hdr",
+      "bytes": 2849086,
+      "sha256": "410335118639bb5d44b6e68266fa768b373b5228013a86b6e8205dc0700cd1ff"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-014.json"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852688",
+   "name": "John Freely Hall",
+   "registryId": "BSC-010",
+   "replaces": "bldg-osm-way-162852688",
+   "alsoReplaces": [],
+   "position": [
+    41.037,
+    -13.588,
+    -20.672
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-010_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-010_lod0.glb",
+     "bytes": 2651576,
+     "sha256": "f7a508f48ab91144ea926f72f4afb34e7ed2017edfcecb70cb5b8caf763df837",
+     "triangles": 21720
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-010_lod1.glb",
+     "bytes": 1769316,
+     "sha256": "7d7f6f3349ef0cd97b121a24d1409181aef04cd27e05d2d1aa77174ee4fe253b",
+     "triangles": 8520
+    }
+   },
+   "evidence": "John Freely Hall (OSM name), 12 m in the runtime data, seen from the west end of the square. No photograph used: three rendered storeys, flat roof. Fully inferred.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       186,
+       182,
+       172
+      ],
+      "status": "inferred",
+      "source": "render"
+     },
+     "trim": {
+      "rgb": [
+       222,
+       220,
+       212
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       88,
+       56,
+       40
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       126,
+       65,
+       55
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    41.037,
+    -13.588,
+    -20.672
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 162852688",
+     "use": "plan geometry and height"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-010_lod0.hdr",
+      "bytes": 11552277,
+      "sha256": "a3bb9165b3bbe85c521804c29f9e4d83f6e0e5ee983fac94e718de2c666b6dcd"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-010_lod1.hdr",
+      "bytes": 3151733,
+      "sha256": "9a769497185518a2ce31074b6ef6b467b5a2eaec6e4c48c41bc9610dadb5b018"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-010.json"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-167449861",
+   "name": "Institute of Social Sciences",
+   "registryId": "BSC-022",
+   "replaces": "bldg-osm-way-167449861",
+   "alsoReplaces": [],
+   "position": [
+    133.515,
+    -18.754,
+    149.723
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-022_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-022_lod0.glb",
+     "bytes": 1584848,
+     "sha256": "bb9da859ad589d0d77e28ed94ce48ec5210c78fbbc37ce2d2f0873ef7fe2e461",
+     "triangles": 6040
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-022_lod1.glb",
+     "bytes": 1345400,
+     "sha256": "2ddcd74ec80128bcd51edc3d32894274995ad85b21db58eaf36ddd0e7f40d289",
+     "triangles": 2520
+    }
+   },
+   "evidence": "Institute of Social Sciences (OSM name), 9 m in the runtime data. No photograph used: two rendered storeys with a hipped clay roof, the commonest form around the square. Fully inferred.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       206,
+       196,
+       172
+      ],
+      "status": "inferred",
+      "source": "render"
+     },
+     "trim": {
+      "rgb": [
+       222,
+       220,
+       212
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       88,
+       56,
+       40
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       126,
+       65,
+       55
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    133.515,
+    -18.754,
+    149.723
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 167449861",
+     "use": "plan geometry and height"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-022_lod0.hdr",
+      "bytes": 11109563,
+      "sha256": "1437fd49a2d088dc22c35a2b2909b5f8fc1a91eaca81c32b6dd6ba362a127b78"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-022_lod1.hdr",
+      "bytes": 2879041,
+      "sha256": "26af511ae3697d871abc44e22038776692e176cd8e604700d6869e1dafb917bc"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-022.json"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-162852658",
+   "name": "Institute of Data Science and Artificial Intelligence",
+   "registryId": "BSC-037",
+   "replaces": "bldg-osm-way-162852658",
+   "alsoReplaces": [],
+   "position": [
+    -49.235,
+    -8.712,
+    80.532
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-037_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-037_lod0.glb",
+     "bytes": 2154184,
+     "sha256": "4f19bf01c0c25e445c4c8fc6658d37870df9dcfbd6f5a366e51d1d7e9e3a4144",
+     "triangles": 14274
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-037_lod1.glb",
+     "bytes": 1567568,
+     "sha256": "259c36b7c6c13b73b40d2a2a0538dd717807cd7bb3a179dfa7fc8d81f4ec74c6",
+     "triangles": 5562
+    }
+   },
+   "evidence": "Veri Bilimi ve Yapay Zeka Enstitüsü (OSM name), 12 m in the runtime data, at the west edge of the view from the Rectorate. No photograph used: three rendered storeys, flat roof. Fully inferred.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       206,
+       196,
+       172
+      ],
+      "status": "inferred",
+      "source": "render"
+     },
+     "trim": {
+      "rgb": [
+       222,
+       220,
+       212
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       88,
+       56,
+       40
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       126,
+       65,
+       55
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    -49.235,
+    -8.712,
+    80.532
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 162852658",
+     "use": "plan geometry and height"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-037_lod0.hdr",
+      "bytes": 10971177,
+      "sha256": "dae80bc6111b92cbed300fc883b9c5b916d2d5aaf334d92939bb1dd356e2137d"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-037_lod1.hdr",
+      "bytes": 3131423,
+      "sha256": "cc6174e0e9fadc1e5805a2ff35ff8e74dcb262d09de1d109613f2d952d1ab1fc"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-037.json"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-746783197",
+   "name": "service building (unnamed)",
+   "registryId": "BSC-064",
+   "replaces": "bldg-osm-way-746783197",
+   "alsoReplaces": [],
+   "position": [
+    79.777,
+    -12.749,
+    26.101
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-064_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-064_lod0.glb",
+     "bytes": 1186312,
+     "sha256": "6916b857a7dde3aa22338aaa6abea8084200c08c2cdf14423e4f996b445eea80",
+     "triangles": 676
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-064_lod1.glb",
+     "bytes": 1158284,
+     "sha256": "18d7278c53e17d0a31e54fde5d7593a15bfbbf9f12c6dcf78636ffeab74a7099",
+     "triangles": 324
+    }
+   },
+   "evidence": "Unnamed 25 m2 OSM building between Theodorus Hall and the square; previously drawn as a 9 m tower (default height). No photograph found; modelled as a single-storey rendered service building.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       186,
+       182,
+       172
+      ],
+      "status": "inferred",
+      "source": "grey render, as the infirmary"
+     },
+     "trim": {
+      "rgb": [
+       210,
+       208,
+       200
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       80,
+       80,
+       80
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       110,
+       110,
+       110
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    79.777,
+    -12.749,
+    26.101
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 746783197",
+     "use": "plan geometry"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-064_lod0.hdr",
+      "bytes": 10224583,
+      "sha256": "ec81a09235aeca53e6107a884a9de018886b0383679d2cfc8c85b393ac079af5"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-064_lod1.hdr",
+      "bytes": 2715328,
+      "sha256": "8f6084dc7164150ccc06caf63bc65e781837fa73576fabd9b17a82ea2d352d73"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-064.json"
+   }
+  },
+  {
+   "assetId": "bldg-osm-way-746788644",
+   "name": "service building (unnamed)",
+   "registryId": "BSC-066",
+   "replaces": "bldg-osm-way-746788644",
+   "alsoReplaces": [],
+   "position": [
+    105.737,
+    -18.876,
+    142.345
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-066_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-066_lod0.glb",
+     "bytes": 1186420,
+     "sha256": "b9355d380325846270ea818d9a81906a46904feefeb3b074bf15129cd7927fe2",
+     "triangles": 680
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-066_lod1.glb",
+     "bytes": 1158396,
+     "sha256": "0954e48e98f31dd0c4b260c489585307dedd31545f9208add471b5548760f6de",
+     "triangles": 328
+    }
+   },
+   "evidence": "Unnamed 18 m2 OSM building north of the square; previously a 12 m tower (default height). No photograph found; single storey assumed.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       186,
+       182,
+       172
+      ],
+      "status": "inferred",
+      "source": "grey render, as the infirmary"
+     },
+     "trim": {
+      "rgb": [
+       210,
+       208,
+       200
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       80,
+       80,
+       80
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       110,
+       110,
+       110
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    105.737,
+    -18.876,
+    142.345
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "OpenStreetMap way 746788644",
+     "use": "plan geometry"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-066_lod0.hdr",
+      "bytes": 10695598,
+      "sha256": "0144c94eb87a904665d92737dc54adcc6a8080a70a0d656836e098eb2bd2ae07"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-066_lod1.hdr",
+      "bytes": 2742302,
+      "sha256": "9a1b13d4e5302affdd950f96fe81f8c90f249f0075797f192fa26597f71442bb"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-066.json"
+   }
+  },
+  {
+   "assetId": "bldg-gis-yapi-108",
+   "name": "Guney Meydan security kiosk",
+   "registryId": "BSC-008",
+   "replaces": "bldg-gis-yapi-108",
+   "alsoReplaces": [],
+   "position": [
+    72.993,
+    -15.252,
+    89.026
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "colliderUrl": "models/architecture/BSC-008_collider.glb",
+   "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
+   "lods": {
+    "lod0": {
+     "url": "production/buildings/v19/BSC-008_lod0.glb",
+     "bytes": 747568,
+     "sha256": "fd2ff7da4edaaf38875e55f9b4d235d133bc02c9423681a63c461b377d1872bb",
+     "triangles": 246
+    },
+    "lod1": {
+     "url": "production/buildings/v19/BSC-008_lod1.glb",
+     "bytes": 747568,
+     "sha256": "b6d4a87fd92b322b5ccd84ce27098ed3eefdae618c2e9421deb4e84ae97cacca",
+     "triangles": 246
+    }
+   },
+   "evidence": "Security kiosk (university GIS building 108, 'Güney Meydan Güvenlik Kulübesi'), height 3.5 m in the GIS; single storey.",
+   "observed_vs_inferred": {
+    "materials": {
+     "stone": {
+      "rgb": [
+       186,
+       182,
+       172
+      ],
+      "status": "inferred",
+      "source": "grey render, as the infirmary"
+     },
+     "trim": {
+      "rgb": [
+       210,
+       208,
+       200
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "window": {
+      "rgb": [
+       80,
+       80,
+       80
+      ],
+      "status": "inferred",
+      "source": ""
+     },
+     "roof": {
+      "rgb": [
+       110,
+       110,
+       110
+      ],
+      "status": "inferred",
+      "source": ""
+     }
+    },
+    "blocks": [
+     {
+      "id": "rest",
+      "status": "inferred",
+      "source": "whole footprint"
+     }
+    ]
+   },
+   "placeholder_position": [
+    72.993,
+    -15.252,
+    89.026
+   ],
+   "sources": [
+    {
+     "kind": "footprint",
+     "id": "university GIS building layer, yapi 108",
+     "use": "plan geometry"
+    }
+   ],
+   "step19": {
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v19/BSC-008_lod0.hdr",
+      "bytes": 11253525,
+      "sha256": "f4e00d380f9b413ce00a9ce76d4706f22b6a93774ee32728558586e1b0888c2b"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v19/BSC-008_lod1.hdr",
+      "bytes": 2830995,
+      "sha256": "691704b9feb55a8a532a044ffc9436fc9c39eb99296314772dfa27e41681f5af"
+     }
+    },
+    "spec": "pipeline/config/architecture/BSC-008.json"
    }
   }
  ],
@@ -2115,15 +2995,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod0.glb",
-     "bytes": 5023624,
-     "sha256": "eddccd4c193b38953c61ce132faa22bd4bd46d0b5c6b4daa6bbce6a99e4e7aaf",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_a_lod0.glb",
+     "bytes": 4900344,
+     "sha256": "79444117e1c5d8179360374c29f9f38e472a83b4474463eaff3a7ea9423163bf",
      "triangles": 53438
     },
     "lod1": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod1.glb",
-     "bytes": 1080920,
-     "sha256": "c8200a0d5ffcfda9662afd42fb16a60ea571625d82d470c9d7aa998ae222ccaa",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_a_lod1.glb",
+     "bytes": 996892,
+     "sha256": "ad0fef91d9509c27a7452c706d1d7d56ebb5c3d1ebf4a39e59240edaaace1058",
      "triangles": 7978
     }
    },
@@ -2149,6 +3029,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod0.glb",
+      "bytes": 5023624,
+      "sha256": "eddccd4c193b38953c61ce132faa22bd4bd46d0b5c6b4daa6bbce6a99e4e7aaf",
+      "triangles": 53438
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_a_lod1.glb",
+      "bytes": 1080920,
+      "sha256": "c8200a0d5ffcfda9662afd42fb16a60ea571625d82d470c9d7aa998ae222ccaa",
+      "triangles": 7978
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2186,15 +3083,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod0.glb",
-     "bytes": 4461192,
-     "sha256": "2b7bae836b9e85ed3ce07b522e1e785219a5ec6a94004e36dae42345f0eb7b8b",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_b_lod0.glb",
+     "bytes": 4337916,
+     "sha256": "2d130d094f456dce8b9e52ebf7728fd9f75aae157e6558d55989ca9b3f7c9fc4",
      "triangles": 41460
     },
     "lod1": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod1.glb",
-     "bytes": 991716,
-     "sha256": "1aab451e77a5cfb383b199a97b33c4c8fcc09be50b974bc9a04f66878b0492e6",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_b_lod1.glb",
+     "bytes": 907692,
+     "sha256": "c6797c0929f5894b5f5307a1822ef17743ba4c825cf49b2b6c6abbf1abaaf86f",
      "triangles": 6336
     }
    },
@@ -2220,6 +3117,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod0.glb",
+      "bytes": 4461192,
+      "sha256": "2b7bae836b9e85ed3ce07b522e1e785219a5ec6a94004e36dae42345f0eb7b8b",
+      "triangles": 41460
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_b_lod1.glb",
+      "bytes": 991716,
+      "sha256": "1aab451e77a5cfb383b199a97b33c4c8fcc09be50b974bc9a04f66878b0492e6",
+      "triangles": 6336
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2257,15 +3171,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod0.glb",
-     "bytes": 3826864,
-     "sha256": "4733e6157beba5e6f9cc763a6cfdaa833db52666fa0e45127a17dd286405975e",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_young_lod0.glb",
+     "bytes": 3703588,
+     "sha256": "8009a4b7bc6b5ab114c2222206e890c6b93a889b277cd9aa0137534118399c97",
      "triangles": 27974
     },
     "lod1": {
-     "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod1.glb",
-     "bytes": 873092,
-     "sha256": "e1d59903ce57ecd9b2cc8aa0fd7d43281efff6741afd2a7ab26b93d499b577a8",
+     "url": "production/library/tree_broadleaf/v19/broadleaf_young_lod1.glb",
+     "bytes": 789068,
+     "sha256": "0ef03596c446451e71694b59ad4b11ba5198ecd791b1f16b3aec02cce0f07634",
      "triangles": 3570
     }
    },
@@ -2291,6 +3205,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod0.glb",
+      "bytes": 3826864,
+      "sha256": "4733e6157beba5e6f9cc763a6cfdaa833db52666fa0e45127a17dd286405975e",
+      "triangles": 27974
+     },
+     "lod1": {
+      "url": "production/library/tree_broadleaf/v18/broadleaf_young_lod1.glb",
+      "bytes": 873092,
+      "sha256": "e1d59903ce57ecd9b2cc8aa0fd7d43281efff6741afd2a7ab26b93d499b577a8",
+      "triangles": 3570
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2460,6 +3391,177 @@
    }
   },
   {
+   "id": "cedar_a",
+   "category": "tree_cedar",
+   "description": "cedar (Cedrus atlantica / libani; registered tree_conifer_cedar), 18.8 m, crown 10.2 m, variant 'a' (Step 19A)",
+   "height_m": 18.79,
+   "crown_diameter_m": 10.17,
+   "trunk_base_radius_m": 0.5,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps (needle clusters)"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 18.79,
+    "crownRadiusM": 5.09,
+    "trunkFrequencyHz": 0.14,
+    "branchFrequencyHz": 0.42,
+    "flutterFrequencyHz": 1.8,
+    "maxTrunkBendRad": 0.015,
+    "maxBranchBendRad": 0.07,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cedar/v19/cedar_a_lod0.glb",
+     "bytes": 6859604,
+     "sha256": "064bec69554de4642730ffbabeef372b4166527694ff9ebb2a001ac12dd7939e",
+     "triangles": 78746
+    },
+    "lod1": {
+     "url": "production/library/tree_cedar/v19/cedar_a_lod1.glb",
+     "bytes": 1768992,
+     "sha256": "be2c18fda29ee736276055ecf4d90a8182470acb5fe346cc0d1b99ffdbfb19e3",
+     "triangles": 18136
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "the five campus.json 'tree_conifer_cedar' trees by Hamlin Hall (drawn as cypresses until 18A); tiered, flat-topped crown read from frame r06 and Commons photos; Atlas vs Lebanon cedar not distinguished",
+   "step19": {
+    "new": true
+   }
+  },
+  {
+   "id": "cedar_b",
+   "category": "tree_cedar",
+   "description": "cedar (Cedrus atlantica / libani; registered tree_conifer_cedar), 19.8 m, crown 11.3 m, variant 'b' (Step 19A)",
+   "height_m": 19.79,
+   "crown_diameter_m": 11.27,
+   "trunk_base_radius_m": 0.451,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps (needle clusters)"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 19.79,
+    "crownRadiusM": 5.64,
+    "trunkFrequencyHz": 0.14,
+    "branchFrequencyHz": 0.42,
+    "flutterFrequencyHz": 1.8,
+    "maxTrunkBendRad": 0.015,
+    "maxBranchBendRad": 0.07,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cedar/v19/cedar_b_lod0.glb",
+     "bytes": 7422588,
+     "sha256": "e27cf91d87b1a2291ad2a70f4206c0e7b2dfd585de9b1eb4484b905441e1d718",
+     "triangles": 88816
+    },
+    "lod1": {
+     "url": "production/library/tree_cedar/v19/cedar_b_lod1.glb",
+     "bytes": 1892112,
+     "sha256": "ed9c76dd43f591a64ac2988b373781ce99d4d9169b4f9ed3a3a2fa033b2d197a",
+     "triangles": 20456
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "the five campus.json 'tree_conifer_cedar' trees by Hamlin Hall (drawn as cypresses until 18A); tiered, flat-topped crown read from frame r06 and Commons photos; Atlas vs Lebanon cedar not distinguished",
+   "step19": {
+    "new": true
+   }
+  },
+  {
+   "id": "cedar_c",
+   "category": "tree_cedar",
+   "description": "cedar (Cedrus atlantica / libani; registered tree_conifer_cedar), 19.0 m, crown 10.2 m, variant 'c' (Step 19A)",
+   "height_m": 19.01,
+   "crown_diameter_m": 10.22,
+   "trunk_base_radius_m": 0.532,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "-",
+    "Rob Tuytel / Poly Haven": "pine twig maps (needle clusters)"
+   },
+   "source_page": "https://polyhaven.com/a/pine_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 19.01,
+    "crownRadiusM": 5.11,
+    "trunkFrequencyHz": 0.14,
+    "branchFrequencyHz": 0.42,
+    "flutterFrequencyHz": 1.8,
+    "maxTrunkBendRad": 0.015,
+    "maxBranchBendRad": 0.07,
+    "flutterAmplitudeM": 0.02,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_cedar/v19/cedar_c_lod0.glb",
+     "bytes": 7448736,
+     "sha256": "f683010bbd1ca3157883ef7673e3a8642c14c76b8d683df91455c70762e96198",
+     "triangles": 92598
+    },
+    "lod1": {
+     "url": "production/library/tree_cedar/v19/cedar_c_lod1.glb",
+     "bytes": 1910020,
+     "sha256": "ee853037f4ac3dcacc313c852c2ca369bb4aa4f22c65e1b6e021ae93b0720038",
+     "triangles": 21328
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven pine_bark (CC0)",
+    "foliage: Poly Haven pine_tree_01 twig maps (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "the five campus.json 'tree_conifer_cedar' trees by Hamlin Hall (drawn as cypresses until 18A); tiered, flat-topped crown read from frame r06 and Commons photos; Atlas vs Lebanon cedar not distinguished",
+   "step19": {
+    "new": true
+   }
+  },
+  {
    "id": "cypress_b",
    "category": "tree_cypress",
    "description": "Italian cypress (Cupressus sempervirens), 9 m, crown 3 m, variant 'b' (Step 18A: space-colonisation branching, photographic foliage clusters)",
@@ -2494,15 +3596,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_cypress/v18/cypress_b_lod0.glb",
-     "bytes": 4552924,
-     "sha256": "7e71f5948cc0883cd776b595ca051c2108454c73d13238a0d8470eeff58fecf1",
+     "url": "production/library/tree_cypress/v19/cypress_b_lod0.glb",
+     "bytes": 3922052,
+     "sha256": "8eb825fcb575b5455eec13be981c30a3174581ed539d0259ddf37880aa7550d9",
      "triangles": 14706
     },
     "lod1": {
-     "url": "production/library/tree_cypress/v18/cypress_b_lod1.glb",
-     "bytes": 1328688,
-     "sha256": "1c8a33eb2beeb27f616fb1efe404ff3e219ae3017a5787d11b746d1593cad24e",
+     "url": "production/library/tree_cypress/v19/cypress_b_lod1.glb",
+     "bytes": 1077596,
+     "sha256": "158ad6ba40ad063d4a5158ef244fe894cd8dd22ebcf7c1b59f854f4e3bf1a69f",
      "triangles": 3244
     }
    },
@@ -2528,6 +3630,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_b_lod0.glb",
+      "bytes": 4552924,
+      "sha256": "7e71f5948cc0883cd776b595ca051c2108454c73d13238a0d8470eeff58fecf1",
+      "triangles": 14706
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_b_lod1.glb",
+      "bytes": 1328688,
+      "sha256": "1c8a33eb2beeb27f616fb1efe404ff3e219ae3017a5787d11b746d1593cad24e",
+      "triangles": 3244
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2565,15 +3684,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_cypress/v18/cypress_c_lod0.glb",
-     "bytes": 5368388,
-     "sha256": "df3882d6a774cdaf94e759fc4214223ca3dde987fcf2a366a1f90fc763bc5e13",
+     "url": "production/library/tree_cypress/v19/cypress_c_lod0.glb",
+     "bytes": 4737516,
+     "sha256": "6ba299a936194e87c93259a9ba21d64699498f0b22623b6d0c3a9731302f783d",
      "triangles": 34296
     },
     "lod1": {
-     "url": "production/library/tree_cypress/v18/cypress_c_lod1.glb",
-     "bytes": 1532884,
-     "sha256": "05110026491731bbe71b4a338ecddaa6ff78a968ad986108a6a4ffa2d857aca1",
+     "url": "production/library/tree_cypress/v19/cypress_c_lod1.glb",
+     "bytes": 1281796,
+     "sha256": "d94fa92a0c7e8be86017e8c5a83b2331b8b21abd4be2294c037a89612b6cd82d",
      "triangles": 7380
     }
    },
@@ -2599,6 +3718,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_c_lod0.glb",
+      "bytes": 5368388,
+      "sha256": "df3882d6a774cdaf94e759fc4214223ca3dde987fcf2a366a1f90fc763bc5e13",
+      "triangles": 34296
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_c_lod1.glb",
+      "bytes": 1532884,
+      "sha256": "05110026491731bbe71b4a338ecddaa6ff78a968ad986108a6a4ffa2d857aca1",
+      "triangles": 7380
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2636,15 +3772,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_cypress/v18/cypress_procedural_lod0.glb",
-     "bytes": 4957992,
-     "sha256": "393e66ecc7496a74685b703f8b3fd4be65b3d5a8d36e04d2f80633c7248b1b91",
+     "url": "production/library/tree_cypress/v19/cypress_procedural_lod0.glb",
+     "bytes": 4327120,
+     "sha256": "f4de549007ce5b265caecc1974098322a1241b5b73d1cccf0bf14dc93ac4678b",
      "triangles": 24776
     },
     "lod1": {
-     "url": "production/library/tree_cypress/v18/cypress_procedural_lod1.glb",
-     "bytes": 1430928,
-     "sha256": "ce5b06851ac9391390fa6e499ad16c0dffcc51cecb59f2eddf6f5b1235b81ac6",
+     "url": "production/library/tree_cypress/v19/cypress_procedural_lod1.glb",
+     "bytes": 1179840,
+     "sha256": "118dda87f7ef7d1dc488e9a80ee4a1fc9515b3f7fce10339a21aacae987f60c5",
      "triangles": 5450
     }
    },
@@ -2670,6 +3806,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_cypress/v18/cypress_procedural_lod0.glb",
+      "bytes": 4957992,
+      "sha256": "393e66ecc7496a74685b703f8b3fd4be65b3d5a8d36e04d2f80633c7248b1b91",
+      "triangles": 24776
+     },
+     "lod1": {
+      "url": "production/library/tree_cypress/v18/cypress_procedural_lod1.glb",
+      "bytes": 1430928,
+      "sha256": "ce5b06851ac9391390fa6e499ad16c0dffcc51cecb59f2eddf6f5b1235b81ac6",
+      "triangles": 5450
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2707,15 +3860,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_plane/v18/plane_a_lod0.glb",
-     "bytes": 9226032,
-     "sha256": "f3fcc3604cb2ab07beb0f1fb18e4492284a70238167fd6a0a513cec54cbf034f",
+     "url": "production/library/tree_plane/v19/plane_a_lod0.glb",
+     "bytes": 9106536,
+     "sha256": "03a8faf101d94add18c1529d8f756300d50af780ef90b8e7b1856ce9d1134402",
      "triangles": 142374
     },
     "lod1": {
-     "url": "production/library/tree_plane/v18/plane_a_lod1.glb",
-     "bytes": 1803908,
-     "sha256": "d4b2c1affef2c02761c7c7e8f7263fc16c09661d812b8930cfbd952a3420d179",
+     "url": "production/library/tree_plane/v19/plane_a_lod1.glb",
+     "bytes": 1696160,
+     "sha256": "fc3ac705b3e77a6e18206e9bbc7afb6b58a9e2b83e19a44aa006d79a95effdd1",
      "triangles": 24722
     }
    },
@@ -2741,6 +3894,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_a_lod0.glb",
+      "bytes": 9226032,
+      "sha256": "f3fcc3604cb2ab07beb0f1fb18e4492284a70238167fd6a0a513cec54cbf034f",
+      "triangles": 142374
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_a_lod1.glb",
+      "bytes": 1803908,
+      "sha256": "d4b2c1affef2c02761c7c7e8f7263fc16c09661d812b8930cfbd952a3420d179",
+      "triangles": 24722
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2778,15 +3948,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_plane/v18/plane_b_lod0.glb",
-     "bytes": 7401208,
-     "sha256": "535937bf7c5c320b791139da0ba37ca80501b1e40f0c410fd52d5e7a65575487",
+     "url": "production/library/tree_plane/v19/plane_b_lod0.glb",
+     "bytes": 7281712,
+     "sha256": "c2d10727ee166b442b5598494cf8df5ab5dee1da2d16de80c24c55f90c8526e8",
      "triangles": 116254
     },
     "lod1": {
-     "url": "production/library/tree_plane/v18/plane_b_lod1.glb",
-     "bytes": 1611904,
-     "sha256": "7dd9dc8d449642ebf30f03bdb49b666c9fa7f874baba9d8a86cb633498d6dbaf",
+     "url": "production/library/tree_plane/v19/plane_b_lod1.glb",
+     "bytes": 1504156,
+     "sha256": "e4c7bc0464725978bc508e4f1d74e0901596e047c7a84b5f93bf913418dd3121",
      "triangles": 20122
     }
    },
@@ -2812,6 +3982,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_b_lod0.glb",
+      "bytes": 7401208,
+      "sha256": "535937bf7c5c320b791139da0ba37ca80501b1e40f0c410fd52d5e7a65575487",
+      "triangles": 116254
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_b_lod1.glb",
+      "bytes": 1611904,
+      "sha256": "7dd9dc8d449642ebf30f03bdb49b666c9fa7f874baba9d8a86cb633498d6dbaf",
+      "triangles": 20122
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2849,15 +4036,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_plane/v18/plane_old_lod0.glb",
-     "bytes": 10890668,
-     "sha256": "60bf53ec3911d714d3e2062ad885941d150a06ebbedf02b8927a27d9393126ce",
+     "url": "production/library/tree_plane/v19/plane_old_lod0.glb",
+     "bytes": 10771172,
+     "sha256": "89bcf2eb6623150d12a9754a03017d1df33d3e32e19d771e5e2fd03658f618ae",
      "triangles": 177986
     },
     "lod1": {
-     "url": "production/library/tree_plane/v18/plane_old_lod1.glb",
-     "bytes": 2043296,
-     "sha256": "239163ece02a5f11eee17768948e79a4459ea878ff3285eee6c574515749814d",
+     "url": "production/library/tree_plane/v19/plane_old_lod1.glb",
+     "bytes": 1935548,
+     "sha256": "5e32bd047ff53ae4e146e8c73a4a8689ffd0be4bf6a83634d38c57f2811845f5",
      "triangles": 30674
     }
    },
@@ -2883,6 +4070,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_old_lod0.glb",
+      "bytes": 10890668,
+      "sha256": "60bf53ec3911d714d3e2062ad885941d150a06ebbedf02b8927a27d9393126ce",
+      "triangles": 177986
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_old_lod1.glb",
+      "bytes": 2043296,
+      "sha256": "239163ece02a5f11eee17768948e79a4459ea878ff3285eee6c574515749814d",
+      "triangles": 30674
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2920,15 +4124,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_plane/v18/plane_young_lod0.glb",
-     "bytes": 5185764,
-     "sha256": "dccc04eba5281130918e37d38ab8ea5761565720093c739ed06fff3d92ae5a1b",
+     "url": "production/library/tree_plane/v19/plane_young_lod0.glb",
+     "bytes": 5066268,
+     "sha256": "b28966f852a4f124c05199406c5b46d8351e9de380985d25eac375a744624d75",
      "triangles": 65106
     },
     "lod1": {
-     "url": "production/library/tree_plane/v18/plane_young_lod1.glb",
-     "bytes": 1235344,
-     "sha256": "a416ba6c0ee6f01325b725b04de12eaa4fabc3fe6faaeb616eccefc5566abbec",
+     "url": "production/library/tree_plane/v19/plane_young_lod1.glb",
+     "bytes": 1127596,
+     "sha256": "644c0c04f875ced34afcfeb3273d56621fced27973a4c75d33d836505b7737f2",
      "triangles": 11320
     }
    },
@@ -2954,6 +4158,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_plane/v18/plane_young_lod0.glb",
+      "bytes": 5185764,
+      "sha256": "dccc04eba5281130918e37d38ab8ea5761565720093c739ed06fff3d92ae5a1b",
+      "triangles": 65106
+     },
+     "lod1": {
+      "url": "production/library/tree_plane/v18/plane_young_lod1.glb",
+      "bytes": 1235344,
+      "sha256": "a416ba6c0ee6f01325b725b04de12eaa4fabc3fe6faaeb616eccefc5566abbec",
+      "triangles": 11320
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -2991,15 +4212,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_stonepine/v18/stonepine_a_lod0.glb",
-     "bytes": 5764044,
-     "sha256": "2626568e144a7e274944b92937a8942c0c93ed373c3776657b79445549f3ab19",
+     "url": "production/library/tree_stonepine/v19/stonepine_a_lod0.glb",
+     "bytes": 5200264,
+     "sha256": "6af2b3b9d52a4b43881ed9416e7b40f999897c365a28b601d3a71c46c2c34832",
      "triangles": 39558
     },
     "lod1": {
-     "url": "production/library/tree_stonepine/v18/stonepine_a_lod1.glb",
-     "bytes": 1699764,
-     "sha256": "b509c0e2a2547cbd5594fc3b204122ed5ca952a9a0959e6ae3a22fac5a4c98a2",
+     "url": "production/library/tree_stonepine/v19/stonepine_a_lod1.glb",
+     "bytes": 1438316,
+     "sha256": "6b859e7e31b32726d292e0b47b1fe777109a38908067f76a4108ce0a13801826",
      "triangles": 9612
     }
    },
@@ -3025,6 +4246,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_a_lod0.glb",
+      "bytes": 5764044,
+      "sha256": "2626568e144a7e274944b92937a8942c0c93ed373c3776657b79445549f3ab19",
+      "triangles": 39558
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_a_lod1.glb",
+      "bytes": 1699764,
+      "sha256": "b509c0e2a2547cbd5594fc3b204122ed5ca952a9a0959e6ae3a22fac5a4c98a2",
+      "triangles": 9612
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -3062,15 +4300,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_stonepine/v18/stonepine_b_lod0.glb",
-     "bytes": 5334296,
-     "sha256": "2991a81228b78997c7c56eed8d1e2f3e81892e9b92027b56e0c3003fd5b1c3fa",
+     "url": "production/library/tree_stonepine/v19/stonepine_b_lod0.glb",
+     "bytes": 4770516,
+     "sha256": "db49992f0b6d0013fff4ec46dfbaafd315455cdc69232bd954f0316e8e075dff",
      "triangles": 30334
     },
     "lod1": {
-     "url": "production/library/tree_stonepine/v18/stonepine_b_lod1.glb",
-     "bytes": 1580620,
-     "sha256": "eb25012e31afedb1d2a3d2ba519f372e29ce46b8f215b0735fd73550b2299d82",
+     "url": "production/library/tree_stonepine/v19/stonepine_b_lod1.glb",
+     "bytes": 1319172,
+     "sha256": "0acd4a69bdd34805c3101b2c2cdae258fc3f7762f8a5faa511f8f37ad52c634a",
      "triangles": 7220
     }
    },
@@ -3096,6 +4334,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_b_lod0.glb",
+      "bytes": 5334296,
+      "sha256": "2991a81228b78997c7c56eed8d1e2f3e81892e9b92027b56e0c3003fd5b1c3fa",
+      "triangles": 30334
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_b_lod1.glb",
+      "bytes": 1580620,
+      "sha256": "eb25012e31afedb1d2a3d2ba519f372e29ce46b8f215b0735fd73550b2299d82",
+      "triangles": 7220
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -3133,15 +4388,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_stonepine/v18/stonepine_c_lod0.glb",
-     "bytes": 5606552,
-     "sha256": "4590da233c0c0ce827f816690373454f14cbf5467eff81c285a40f9b6ba77d20",
+     "url": "production/library/tree_stonepine/v19/stonepine_c_lod0.glb",
+     "bytes": 5042772,
+     "sha256": "6428443ce41dad65014d231547ee23a668510d117b52f75a110c3f9d092e196d",
      "triangles": 37022
     },
     "lod1": {
-     "url": "production/library/tree_stonepine/v18/stonepine_c_lod1.glb",
-     "bytes": 1655396,
-     "sha256": "09e67f2e8c144b71044f5cfb1f0d5de7204a36aaa3e98ae96a6ae8e787f0e0a7",
+     "url": "production/library/tree_stonepine/v19/stonepine_c_lod1.glb",
+     "bytes": 1393952,
+     "sha256": "653d72a3f62448b4a4da796c3f8a06b7bda7747a0791256d285a6d52bb681bdb",
      "triangles": 8866
     }
    },
@@ -3167,6 +4422,23 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_c_lod0.glb",
+      "bytes": 5606552,
+      "sha256": "4590da233c0c0ce827f816690373454f14cbf5467eff81c285a40f9b6ba77d20",
+      "triangles": 37022
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_c_lod1.glb",
+      "bytes": 1655396,
+      "sha256": "09e67f2e8c144b71044f5cfb1f0d5de7204a36aaa3e98ae96a6ae8e787f0e0a7",
+      "triangles": 8866
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
    }
   },
   {
@@ -3204,15 +4476,15 @@
    },
    "lods": {
     "lod0": {
-     "url": "production/library/tree_stonepine/v18/stonepine_young_lod0.glb",
-     "bytes": 5151476,
-     "sha256": "2a92d645badae79cae339aa0d6bb46fa72b7184841a4b8f9c96fa35043f8b6f6",
+     "url": "production/library/tree_stonepine/v19/stonepine_young_lod0.glb",
+     "bytes": 4587696,
+     "sha256": "5466a170d8d0f668ff61afcece4cc485242f9257167217dc586ab460ffd7f8ac",
      "triangles": 25588
     },
     "lod1": {
-     "url": "production/library/tree_stonepine/v18/stonepine_young_lod1.glb",
-     "bytes": 1443128,
-     "sha256": "3f3f94a67cd395c392683e101e9f7913d5398f32c89223eaca7e4b925aef360a",
+     "url": "production/library/tree_stonepine/v19/stonepine_young_lod1.glb",
+     "bytes": 1181680,
+     "sha256": "5d1dd6332f3a21e0fa32c4570fcd1837f6f1099b2f2ae29cb4508d19a63f9ac3",
      "triangles": 4316
     }
    },
@@ -3238,6 +4510,194 @@
      }
     },
     "materials": "bark: diffuse + GL normal + ARM; foliage: RGBA atlas + GL normal + ORM + KHR_materials_diffuse_transmission (translucency map)"
+   },
+   "step19": {
+    "replaces_18A": {
+     "lod0": {
+      "url": "production/library/tree_stonepine/v18/stonepine_young_lod0.glb",
+      "bytes": 5151476,
+      "sha256": "2a92d645badae79cae339aa0d6bb46fa72b7184841a4b8f9c96fa35043f8b6f6",
+      "triangles": 25588
+     },
+     "lod1": {
+      "url": "production/library/tree_stonepine/v18/stonepine_young_lod1.glb",
+      "bytes": 1443128,
+      "sha256": "3f3f94a67cd395c392683e101e9f7913d5398f32c89223eaca7e4b925aef360a",
+      "triangles": 4316
+     }
+    },
+    "change": "foliage material only: leaf RGB dilated into transparent texels (no light fringes at any mip), colour graded to the registered photographs, rim translucency eroded, diffuse transmission <= 0.28, KHR_materials_specular 0.3; geometry, _WIND/_BRANCH and pivots unchanged"
+   }
+  },
+  {
+   "id": "weeping_a",
+   "category": "tree_weeping",
+   "description": "weeping tree (Camperdown-elm habit; species not identified), 5.7 m, crown 4.6 m, variant 'a' (Step 19A)",
+   "height_m": 5.69,
+   "crown_diameter_m": 4.64,
+   "trunk_base_radius_m": 0.23,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs (LeafSet024)",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 5.69,
+    "crownRadiusM": 2.32,
+    "trunkFrequencyHz": 0.25,
+    "branchFrequencyHz": 0.45,
+    "flutterFrequencyHz": 2.6,
+    "maxTrunkBendRad": 0.012,
+    "maxBranchBendRad": 0.16,
+    "flutterAmplitudeM": 0.06,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_weeping/v19/weeping_a_lod0.glb",
+     "bytes": 4375228,
+     "sha256": "686cb1d45dd9cf6769844b4126dc7cad83ac9b975f71a554740201f5ab235130",
+     "triangles": 43428
+    },
+    "lod1": {
+     "url": "production/library/tree_weeping/v19/weeping_a_lod1.glb",
+     "bytes": 858424,
+     "sha256": "fc55dac5dffd7a2e602b204785ae474e6d6d4757fa595681d20f065269d3d545",
+     "triangles": 4308
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "habit from the registered frames and the university photo geopoi/19/134: grafted weeping trees with a dense mound-shaped curtain, trunk visible below ~1.5 m; species not identified",
+   "step19": {
+    "new": true
+   }
+  },
+  {
+   "id": "weeping_b",
+   "category": "tree_weeping",
+   "description": "weeping tree (Camperdown-elm habit; species not identified), 5.3 m, crown 3.9 m, variant 'b' (Step 19A)",
+   "height_m": 5.35,
+   "crown_diameter_m": 3.94,
+   "trunk_base_radius_m": 0.205,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs (LeafSet024)",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 5.35,
+    "crownRadiusM": 1.97,
+    "trunkFrequencyHz": 0.25,
+    "branchFrequencyHz": 0.45,
+    "flutterFrequencyHz": 2.6,
+    "maxTrunkBendRad": 0.012,
+    "maxBranchBendRad": 0.16,
+    "flutterAmplitudeM": 0.06,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_weeping/v19/weeping_b_lod0.glb",
+     "bytes": 4455004,
+     "sha256": "7f33de790a1e45e448a02346d86107c112adaa810d3ff454e0c865d48f953460",
+     "triangles": 44004
+    },
+    "lod1": {
+     "url": "production/library/tree_weeping/v19/weeping_b_lod1.glb",
+     "bytes": 863736,
+     "sha256": "3f831101bf416180816e8600cebf3c6bafb54c3786aee70cbea8f505adc2e105",
+     "triangles": 4242
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "habit from the registered frames and the university photo geopoi/19/134: grafted weeping trees with a dense mound-shaped curtain, trunk visible below ~1.5 m; species not identified",
+   "step19": {
+    "new": true
+   }
+  },
+  {
+   "id": "weeping_small",
+   "category": "tree_weeping",
+   "description": "weeping tree (Camperdown-elm habit; species not identified), 3.1 m, crown 3.1 m, variant 'small' (Step 19A)",
+   "height_m": 3.13,
+   "crown_diameter_m": 3.11,
+   "trunk_base_radius_m": 0.154,
+   "license": "CC0-1.0",
+   "license_url": "https://polyhaven.com/license",
+   "authors": {
+    "Poly Haven": "bark textures",
+    "ambientCG": "leaf photographs (LeafSet024)",
+    "Rob Tuytel / Poly Haven": "-"
+   },
+   "source_page": "https://polyhaven.com/a/chinese_hackberry_bark",
+   "pivot": "trunk base, +Y up, metres",
+   "alpha": "MASK 0.45, double-sided",
+   "wind": {
+    "schema": "bounverse.wind.v1",
+    "heightM": 3.13,
+    "crownRadiusM": 1.55,
+    "trunkFrequencyHz": 0.25,
+    "branchFrequencyHz": 0.45,
+    "flutterFrequencyHz": 2.6,
+    "maxTrunkBendRad": 0.012,
+    "maxBranchBendRad": 0.16,
+    "flutterAmplitudeM": 0.06,
+    "attributes": {
+     "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+     "_BRANCH": "f32 pivot xyz, w stiffness"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/library/tree_weeping/v19/weeping_small_lod0.glb",
+     "bytes": 3271232,
+     "sha256": "ba1fc669cf0fa306ca830eb7321a8c7ba57ae61d833a9898faee039f552e4551",
+     "triangles": 18882
+    },
+    "lod1": {
+     "url": "production/library/tree_weeping/v19/weeping_small_lod1.glb",
+     "bytes": 736984,
+     "sha256": "3a3a102295ea4ef96a375f2b94f4d92edc66e4617b8d5741e31aa7fbcaa045c9",
+     "triangles": 2290
+    }
+   },
+   "derived_from": [
+    "bark: Poly Haven chinese_hackberry_bark (CC0)",
+    "foliage: ambientCG LeafSet024 (CC0)"
+   ],
+   "scale_from_source": 1.0,
+   "source_files_sha256": null,
+   "evidence": "habit from the registered frames and the university photo geopoi/19/134: grafted weeping trees with a dense mound-shaped curtain, trunk visible below ~1.5 m; species not identified",
+   "step19": {
+    "new": true
    }
   },
   {
@@ -3400,8 +4860,8 @@
   "metal railings": "the architectural models already carry separate iron railings (BSC-021_iron); the court fence and stair railing are contract structures rendered by the app",
   "ktx2": "see compression.textures"
  },
- "lightmaps": "production/lightmaps/v18/lightmaps.json",
- "step": "18A",
+ "lightmaps": "production/lightmaps/v20/lightmaps.json",
+ "step": "20A",
  "decals": {
   "assetId": "guney-decals",
   "position": [
@@ -3444,5 +4904,271 @@
    "_BRANCH": "VEC4 float: xyz pivot of the primary branch this vertex belongs to (model space, metres), w stiffness (trunk 0.85, branches 0.25-0.65)"
   },
   "packed": "compressed runtime files (production/compressed/v18) carry the same data as COLOR_1 (= _WIND) and TEXCOORD_1 float (pivot index, stiffness) with node.extras.windPivots, because gltfpack drops custom attributes"
+ },
+ "lawn": {
+  "schema": "bounverse.lawn.v1",
+  "url": "production/lawn/v19/lawn.json",
+  "sha256": "c0be2bf447607ad24874bdc6e72040f7d596363b4f8891cef9e384cf34b0d773"
+ },
+ "vegetation_mapping_v19": {
+  "weeping_tree": {
+   "normal": "weeping_a",
+   "small": "weeping_small",
+   "heights_m": {
+    "normal": 6.5,
+    "small": 3.5
+   },
+   "replaces": "island_tree_02_mature"
+  },
+  "tree_conifer_cedar": {
+   "ids": [
+    "cedar_a",
+    "cedar_b",
+    "cedar_c"
+   ],
+   "pick": "stableSeed % 3",
+   "height_m": "16 x (0.9 + seed % 21 / 100)",
+   "replaces": "cypress_procedural/b/c for these 5 trees"
+  }
+ },
+ "details": {
+  "guney-setts": {
+   "assetId": "guney-setts",
+   "file": "guney_setts_lod0.glb",
+   "path": "osm-way-708771294",
+   "path_width_m": 2.2,
+   "band_width_m": 0.99,
+   "side": "right, walking towards Hamlin Hall",
+   "length_m": 37.7,
+   "track_to_path_mean_m": 0.73,
+   "frames": "TMsyf4WBJ9Q t00400000..t00417666",
+   "status": {
+    "band": "observed",
+    "side": "observed",
+    "width": "estimated from frames",
+    "ends": "start +-2 m; end = last frame + 12 m seen ahead"
+   },
+   "collidable": false,
+   "lods": {
+    "lod0": {
+     "url": "production/details/v19/guney_setts_lod0.glb",
+     "bytes": 780920,
+     "sha256": "89e414a1e82515a0ff4cc9ce93e2f286b7421ca4fe49b8163889db5e8b572be2"
+    }
+   },
+   "render": "opaque overlay on the v18 ground, polygonOffset factor -2 / units -8 like the decals, receive shadows; not collidable",
+   "position": [
+    0,
+    0,
+    0
+   ]
+  },
+  "chainlink-material": {
+   "files": {
+    "chainlink.json": {
+     "url": "production/details/v19/chainlink/chainlink.json",
+     "bytes": 783,
+     "sha256": "917bf5fd83a937c46e107eb60b6387ed69a10a4285ac1553188c59eb6bcabba0"
+    },
+    "chainlink_color.png": {
+     "url": "production/details/v19/chainlink/chainlink_color.png",
+     "bytes": 2337014,
+     "sha256": "14b9839a54b6784b7b25381aae39fa87befdf605907c1e558e3cf9a355e90582"
+    },
+    "chainlink_normal.png": {
+     "url": "production/details/v19/chainlink/chainlink_normal.png",
+     "bytes": 658870,
+     "sha256": "de89f2176896c06d854cf3669a0b0f637fcf4824fadeb9fac442908ca09899ad"
+    },
+    "chainlink_orm.png": {
+     "url": "production/details/v19/chainlink/chainlink_orm.png",
+     "bytes": 1163031,
+     "sha256": "1773047bf9291886ffaf4220be15328dddf63f53e20e259ceff54951ee1311cb"
+    }
+   },
+   "spec": "production/details/v19/chainlink/chainlink.json",
+   "use": "material for the court fence panels drawn by the app (infrastructure, Codex); evidence in chainlink.json"
+  }
+ },
+ "materials20": {
+  "library": {
+   "a20_ashlar_cream": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_ashlar_cream/albedo.jpg",
+     "bytes": 924787,
+     "sha256": "70884707cc4424204860f91f110003735a07a9aee666abbf5c43512fad06b363"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_ashlar_cream/material.json",
+     "bytes": 549,
+     "sha256": "6836c2a13a2d59aa3906e5cb43e074e0cfebbf86cac992e78addc4b29be30ce8"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_ashlar_cream/normal.jpg",
+     "bytes": 563396,
+     "sha256": "5a7fe53ad0989c0bd7636f7717769383fdc8db59b1e188a791bf7d8c38ca6ae5"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_ashlar_cream/orm.jpg",
+     "bytes": 414916,
+     "sha256": "267430d13a452c0df4a1902089345a8ecda9fed36fed09b32829d21bea611b48"
+    }
+   },
+   "a20_iron_paint": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_iron_paint/albedo.jpg",
+     "bytes": 418467,
+     "sha256": "fd6776dddaf8c59cdaa56297d2caac979246a3c3c805244d2dec998d4f042222"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_iron_paint/material.json",
+     "bytes": 497,
+     "sha256": "1d72fa6129348022433369b9b0503bb48837d8b6bfd484df40a01c34ee709963"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_iron_paint/normal.jpg",
+     "bytes": 660752,
+     "sha256": "f9d74751aab134e138afec954a52b33ce23d61d7507c58ade8584e0b1665c93d"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_iron_paint/orm.jpg",
+     "bytes": 394685,
+     "sha256": "bd460ec04c8905365e8124327ed12e20d0d3669cdcd5a9a63202f33ee33d9848"
+    }
+   },
+   "a20_limestone_trim": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_limestone_trim/albedo.jpg",
+     "bytes": 352641,
+     "sha256": "8e72379091bc80f61781dffd679bd7cfe18d51fc60fc915cc1a4c148b742ee2a"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_limestone_trim/material.json",
+     "bytes": 581,
+     "sha256": "70af5795bbbc3d6371b882408fc65d3a93c70a2534099a8ff384483734bd5968"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_limestone_trim/normal.jpg",
+     "bytes": 1089231,
+     "sha256": "b33ab8f58b05543157c7021e4f2aea26a12d0f8d9e2e8119f14bcd2cad5089c0"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_limestone_trim/orm.jpg",
+     "bytes": 587632,
+     "sha256": "a70c3ea294c62e4c3b9339f7ca635fcdcd72365bdf7e33dae02e14bc05651cd8"
+    }
+   },
+   "a20_roof_clay": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_roof_clay/albedo.jpg",
+     "bytes": 1236986,
+     "sha256": "745cf342b1dc3e44e042b42dfc43faf394dc8a1aa84e338e3da4c0466db5cdf4"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_roof_clay/material.json",
+     "bytes": 448,
+     "sha256": "f86e87f6f6914f67891b9ca3ebf861fc5ba6a42d6030cabe906e9b6eaf843adf"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_roof_clay/normal.jpg",
+     "bytes": 1357137,
+     "sha256": "f30e678c01263afeaa94a7f73452fb21e3a162a065629a16b2166f8345d4ed65"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_roof_clay/orm.jpg",
+     "bytes": 628448,
+     "sha256": "d19a775098ffa3a3c133ec638528645f2392c8765e9d16892d91d54d5c74f49c"
+    }
+   },
+   "a20_roof_slate": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_roof_slate/albedo.jpg",
+     "bytes": 991108,
+     "sha256": "2fcc662cc6bd6415515f3be8532a6268c54413131a0b509fe43dd0ec834900aa"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_roof_slate/material.json",
+     "bytes": 449,
+     "sha256": "f44433adda86df2512e5dc493b1d80e9337af179888a468d4e07f2a5975f09cd"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_roof_slate/normal.jpg",
+     "bytes": 1563314,
+     "sha256": "d37dfdc168fa56a0532d42fda561b8add7a741da0fca21637d5ee8a50180ecd5"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_roof_slate/orm.jpg",
+     "bytes": 1006433,
+     "sha256": "377811ea29be20458a5525fa3a02f41246f36564e079ab9bca0d85ce7817cfc4"
+    }
+   },
+   "a20_rubble_coursed": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_rubble_coursed/albedo.jpg",
+     "bytes": 1684654,
+     "sha256": "8c53e178c824fd5b918a4307ece56d06643ecb083703e06de0967fe040152cc1"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_rubble_coursed/material.json",
+     "bytes": 497,
+     "sha256": "f0ee92966694e870783486e8c695ce191de31511801994b1288ea76f2579978e"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_rubble_coursed/normal.jpg",
+     "bytes": 2145451,
+     "sha256": "98b9a3fe737122907179e8efcb7371007b7037339bc993e05e5400224a7762ff"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_rubble_coursed/orm.jpg",
+     "bytes": 1465778,
+     "sha256": "a43660f5e80cd669096bcab3e72e6b211ccaa0bf6e17be7d5e6f7ca077f27f09"
+    }
+   },
+   "a20_rubble_grey": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_rubble_grey/albedo.jpg",
+     "bytes": 1727411,
+     "sha256": "1dd9c023bbb28fb2d63ee74b1e4b90096d9ce4ad84eb441d734f985932a3495b"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_rubble_grey/material.json",
+     "bytes": 641,
+     "sha256": "6a1da6a9df8718df1eb1e214930274bf83d21773f95babdff7b55a1bc016644a"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_rubble_grey/normal.jpg",
+     "bytes": 1800038,
+     "sha256": "24f6775be3a90064614364575859685dea2362fb93317796770b11822fe33554"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_rubble_grey/orm.jpg",
+     "bytes": 585288,
+     "sha256": "0f5ccce324f6ff8f684a4368895bfb43860b5229d43f8aaece608aa81923c8ad"
+    }
+   },
+   "a20_timber_paint": {
+    "albedo.jpg": {
+     "url": "production/materials/v20/a20_timber_paint/albedo.jpg",
+     "bytes": 1279709,
+     "sha256": "eed1049a65a6156601925dd3509c1750a7cbe3f786b4b7bbcc20cfae9015a122"
+    },
+    "material.json": {
+     "url": "production/materials/v20/a20_timber_paint/material.json",
+     "bytes": 622,
+     "sha256": "f2c3733405a18a288981e23aeed122f44fe40c5cdd53b12be8eb5abad934893f"
+    },
+    "normal.jpg": {
+     "url": "production/materials/v20/a20_timber_paint/normal.jpg",
+     "bytes": 1469675,
+     "sha256": "c67762a2489acfcad171350217896527b60a36cb2d2e004765e38ef665ce1bc7"
+    },
+    "orm.jpg": {
+     "url": "production/materials/v20/a20_timber_paint/orm.jpg",
+     "bytes": 505559,
+     "sha256": "ca3c5abc1fdd26a165813f83848ea8977ddf41e92641bcbf2fffd979733ec331"
+    }
+   }
+  },
+  "note": "Step 20A architectural material library: CC0 Poly Haven scans re-toned to colours sampled from campus photographs; tile size and colour evidence in each material.json. Components: pipeline/architecture/components20.py"
  }
 }
