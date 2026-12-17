@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {gradeAt,gradeTerrain,gradeWeight} from './square-grade';
 import R from '@dimforge/rapier3d-compat';
 import type {Campus,PedestrianConnection,SurfaceArea,Structure,Vec2,Vec3} from './types';
 import {EnvironmentMaterials} from './environment-materials';
@@ -28,6 +29,22 @@ export class PedestrianInfrastructure {
     for(const p of this.data.paths)if((p.collisionMode||p.landings||p.stepCount||p.riserM)&&!connections.some(c=>c.sourcePathId===p.id))connections.push({...p,id:p.id,kind:p.type==='steps'?'staircase':'ramp',assetId:this.data.assets.find(a=>a.id==='stairs-'+p.id)?.id});
     this.activeConnections=connections;
     for(const c of connections)if(c.enabled!==false)this.addConnection(c);
+    if(hash===gradeTerrain&&this.sampler&&new URLSearchParams(globalThis.location?.search).get('support')!=='legacy'){
+      for(const f of this.floors){
+        if(f.kind!=='walkable'||!f.collidable||f.priority===80)continue;
+        const previous=f.height;
+        const adjust=(x:number,z:number,y:number)=>{
+          if(!gradeWeight(x,z))return y;
+          const terrain=this.samplerHeight(x,z);
+          return terrain===undefined?y:gradeAt(x,z,y,terrain);
+        };
+        f.height=(x,z)=>adjust(x,z,previous(x,z));
+        const p=f.geometry.attributes.position;
+        for(let i=0;i<p.count;i++)p.setY(i,adjust(p.getX(i),p.getZ(i),p.getY(i)));
+        for(const v of f.probes)v[1]=adjust(v[0],v[2],v[1]);
+        f.geometry.computeVertexNormals();
+      }
+    }
     this.floors.sort((a,b)=>b.priority-a.priority);
     for(let i=0;i<this.floors.length;i++){
       const f=this.floors[i],higher=this.floors.slice(0,i).filter(h=>h.collidable&&h.priority>f.priority);
@@ -117,9 +134,15 @@ export class PedestrianInfrastructure {
         const g=geometry(verts,[0,2,1,1,2,3,4,5,6,5,7,6,0,4,2,2,4,6,1,3,5,3,7,5,2,6,3,3,6,7,0,1,4,1,5,4]);
         if(s.collision!==false)this.collider(g,s.kind==='fence'||s.kind==='railing'?'boundary':'wall',s.id);this.ownedGeometries.add(g);
         if(s.kind==='railing'||s.kind==='fence'){
-          const postHeight=Math.max(.1,pa[1]-p[1]),post=new T.Mesh(new T.CylinderGeometry(.025,.025,postHeight,6),mat);post.position.set(p[0],p[1]+postHeight/2,p[2]);post.castShadow=true;this.group.add(post);this.ownedGeometries.add(post.geometry);
+          const postHeight=Math.max(.1,pa[1]-p[1]),post=new T.Mesh(new T.CylinderGeometry(.025,.025,postHeight,6),mat);post.position.set(p[0],p[1]+postHeight/2,p[2]);post.castShadow=true;
+          if(s.id==='gm-court-fence'&&n%6!==0&&!(s.openings??[]).some(([,end])=>Math.abs(distance+stations[n]-end)<.001))post.userData.courtInfill=true;
+          this.group.add(post);this.ownedGeometries.add(post.geometry);
           const rail=new T.Mesh(new T.CylinderGeometry(.025,.025,new T.Vector3(...pa).distanceTo(new T.Vector3(...qa)),6),mat);rail.position.copy(new T.Vector3(...pa).add(new T.Vector3(...qa)).multiplyScalar(.5));rail.quaternion.setFromUnitVectors(T.Object3D.DEFAULT_UP,new T.Vector3(...qa).sub(new T.Vector3(...pa)).normalize());this.group.add(rail);this.ownedGeometries.add(rail.geometry);
-          if(s.kind==='fence'){const wire=new T.Mesh(g,new T.MeshBasicMaterial({color:0x4f6965,wireframe:true,transparent:true,opacity:.55,side:T.DoubleSide}));this.ownedMaterials.add(wire.material);this.group.add(wire);}
+          if(s.kind==='fence'){const wire=new T.Mesh(g,new T.MeshBasicMaterial({color:0x4f6965,wireframe:true,transparent:true,opacity:.55,side:T.DoubleSide}));if(s.id==='gm-court-fence'){
+            wire.userData.courtInfill=true;
+            wire.userData.courtPanel=[p,q,pa,qa,distance+stations[n],distance+stations[n+1]];
+          }
+          this.ownedMaterials.add(wire.material);this.group.add(wire);}
         }else{const face=new T.Mesh(g,mat);face.castShadow=face.receiveShadow=true;this.group.add(face);}
       }distance+=length;
     }
