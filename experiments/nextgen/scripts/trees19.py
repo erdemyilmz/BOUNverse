@@ -92,7 +92,7 @@ def envelope(sp, rng, age):
 def weeping(rng, age):
     """trunk to the graft height, 5-7 gnarled scaffold limbs that rise, arch and turn down, secondary arcs, and many
     pendulous branchlets hanging to 0.5-1.6 m above the lawn (a dome-shaped curtain)."""
-    H = rng.uniform(5.2, 6.2) * age; R = rng.uniform(2.5, 3.0) * age; Hb = max(1.3, rng.uniform(2.0, 2.5) * min(1.0, age * 1.1))
+    H = rng.uniform(5.2, 6.2) * age; R = rng.uniform(2.2, 2.5) * age; Hb = max(1.3, rng.uniform(2.0, 2.5) * min(1.0, age * 1.1))
     pos, par = [], []; n = max(4, int(Hb / .3)); lean = rng.normal(0, .05, 2)
     for i in range(n + 1):
         y = Hb * i / n; pos.append([lean[0] * y + .04 * np.sin(y * 2.1), y, lean[1] * y]); par.append(i - 1)
@@ -117,7 +117,7 @@ def weeping(rng, age):
     for j, t in arcs:
         if t < .2:
             continue
-        p0 = np.array(pos[j]); drop_to = rng.uniform(.5, 1.6) * max(.6, age)
+        p0 = np.array(pos[j]); drop_to = rng.uniform(1.1, 2.0) * max(.6, age)
         L = p0[1] - drop_to
         if L < .4: continue
         segs = max(2, int(L / .32)); base = j; out = np.array([p0[0], 0, p0[2]]); out /= np.linalg.norm(out) + 1e-6
@@ -346,6 +346,7 @@ def build(sp, var, seed, age, lod):
     elif sp == "weeping":
         pend = [i for i in range(nt, len(pos)) if par[i] >= 0 and pos[i][1] < pos[par[i]][1] - .1]
         crown = [i for i in range(nt, len(pos)) if i not in set(pend) and pos[i][1] > env["Hb"] + .3]   # the arching limbs: dome cover
+        crown += [i for i in range(nt, len(pos)) if i not in set(pend) and np.hypot(pos[i][0], pos[i][2]) < env["R"] * .55 and pos[i][1] > env["Hb"] + .5]  # closed top
         sites = list(rng2.choice(pend, size=int(len(pend) * .8), replace=False)) + crown + crown[::2] + tips
     else:
         sites = tips + list(rng2.choice(fine, size=min(len(fine), len(tips) // 2), replace=False)) if fine else tips

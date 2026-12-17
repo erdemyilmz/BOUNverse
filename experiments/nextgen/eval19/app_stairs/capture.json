@@ -1,0 +1,167 @@
+{
+ "at": "2026-12-16T07:17:22.823Z",
+ "mode": "baked",
+ "info": {
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "env": {
+   "quality": "medium",
+   "hdrReady": true,
+   "error": "",
+   "loadMs": 1029.199999988079,
+   "shadows": true,
+   "shadowMap": [
+    2048,
+    2048
+   ],
+   "shadowRadius": 38,
+   "shadowFilter": "PCF with configurable physical footprint",
+   "sunDirection": [
+    0.6541752155533808,
+    0.7388873244606151,
+    0.16155590087372723
+   ],
+   "hdrPeakRadiance": 12564.5312,
+   "environmentIntensity": 1.15,
+   "hemisphereIntensity": 0,
+   "productionProfile": "daylight",
+   "sunSuppressedIbl": true,
+   "sunSuppressionTexels": 7,
+   "ultraSky": {
+    "loaded": false,
+    "loading": false,
+    "error": ""
+   },
+   "toneMapping": "Neutral",
+   "exposure": 1,
+   "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+   "fogDensity": 0.00024
+  }
+ },
+ "errors": [],
+ "report": [
+  {
+   "name": "s_stair_top",
+   "ok": true,
+   "camera": {
+    "position": [
+     204,
+     -16.349,
+     84
+    ],
+    "rotation": [
+     -0.016883975445041128,
+     0.8329812666744316,
+     0
+    ],
+    "fov": 70
+   },
+   "want": {
+    "name": "s_stair_top",
+    "position": [
+     204,
+     -16.349,
+     84
+    ],
+    "rotation": [
+     -0.016883975445041128,
+     0.8329812666744316,
+     0
+    ],
+    "fov": 70
+   }
+  },
+  {
+   "name": "s_stair_bottom",
+   "ok": true,
+   "camera": {
+    "position": [
+     183,
+     -12.147,
+     63
+    ],
+    "rotation": [
+     -0.2555257929059489,
+     -2.399645385583876,
+     0
+    ],
+    "fov": 70
+   },
+   "want": {
+    "name": "s_stair_bottom",
+    "position": [
+     183,
+     -12.147,
+     63
+    ],
+    "rotation": [
+     -0.2555257929059489,
+     -2.399645385583876,
+     0
+    ],
+    "fov": 70
+   }
+  },
+  {
+   "name": "s_stair_high",
+   "ok": true,
+   "camera": {
+    "position": [
+     206,
+     -9.571,
+     62
+    ],
+    "rotation": [
+     -0.3746194726946544,
+     2.356194490192345,
+     0
+    ],
+    "fov": 70
+   },
+   "want": {
+    "name": "s_stair_high",
+    "position": [
+     206,
+     -9.571,
+     62
+    ],
+    "rotation": [
+     -0.3746194726946544,
+     2.356194490192345,
+     0
+    ],
+    "fov": 70
+   }
+  },
+  {
+   "name": "s_square_curbs",
+   "ok": true,
+   "camera": {
+    "position": [
+     170,
+     -12.088,
+     72
+    ],
+    "rotation": [
+     -0.09946212744887288,
+     -0.4266274931268761,
+     0
+    ],
+    "fov": 70
+   },
+   "want": {
+    "name": "s_square_curbs",
+    "position": [
+     170,
+     -12.088,
+     72
+    ],
+    "rotation": [
+     -0.09946212744887288,
+     -0.4266274931268761,
+     0
+    ],
+    "fov": 70
+   }
+  }
+ ]
+}
