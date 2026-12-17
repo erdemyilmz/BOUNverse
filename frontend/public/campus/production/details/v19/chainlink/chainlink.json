@@ -1,0 +1,22 @@
+{
+ "schema": "bounverse.material.v1",
+ "id": "chainlink_galvanised",
+ "use": "basketball/volleyball court fence panels by the passage cafe (frames r09 KM/TM, r10 KM)",
+ "evidence": "observed: diamond chain-link mesh on steel posts with a top rail, mid-grey; the app draws vertical green bars there",
+ "files": {
+  "baseColor_rgba": "chainlink_color.png (A = opacity)",
+  "normal_gl": "chainlink_normal.png",
+  "orm": "chainlink_orm.png (R AO=1, G roughness, B metalness)"
+ },
+ "tile_m": [
+  1.0,
+  1.0
+ ],
+ "alpha": "MASK 0.5, double-sided, alphaToCoverage recommended",
+ "colour": "grey 118 sRGB (approximate, weathered galvanised steel)",
+ "source": {
+  "id": "ambientCG Fence003",
+  "url": "https://ambientcg.com/view?id=Fence003",
+  "license": "CC0-1.0"
+ }
+}
