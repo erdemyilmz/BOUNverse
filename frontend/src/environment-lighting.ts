@@ -1,3 +1,4 @@
+import {Evening} from './evening';
 import * as T from 'three';
 import {HDRLoader} from 'three/addons/loaders/HDRLoader.js';
 import {Sky} from 'three/addons/objects/Sky.js';
@@ -12,6 +13,7 @@ export const qualitySettings={
 } as const;
 /** A forward-rendered environment: no depth override/post-processing of Gaussian Splats. */
 export class EnvironmentLighting {
+  readonly evening:Evening;
   readonly sun=new T.DirectionalLight(0xfff6ee,3);
   private hemisphere=new T.HemisphereLight(0xd8e6f2,0x77705c,.35);
   private fallback=new Sky();private pmrem?:T.WebGLRenderTarget;private skyTexture?:T.DataTexture;
@@ -21,6 +23,7 @@ export class EnvironmentLighting {
   constructor(private renderer:T.WebGLRenderer,private scene:T.Scene){
     renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.AgXToneMapping;renderer.toneMappingExposure=1;
     renderer.shadowMap.type=T.PCFShadowMap;
+    this.evening=new Evening(scene);
     scene.fog=new T.FogExp2(0xc3d1d8,.0008);scene.background=new T.Color(0xc3d1d8);
     this.sun.castShadow=true;this.sun.shadow.normalBias=.012;this.sun.shadow.bias=-.00004;
     this.sun.shadow.camera.near=.5;this.sun.shadow.camera.far=360;
@@ -63,11 +66,12 @@ export class EnvironmentLighting {
     const reference=profile==='reference';if(!reference&&this.quality==='ultra')void this.loadUltraSky();this.scene.environment=(reference?this.pmrem:this.quality==='ultra'&&this.ultraDiffuse?this.ultraDiffuse:this.skyDiffuse)?.texture??this.pmrem?.texture??null;this.renderer.toneMapping=reference?T.AgXToneMapping:T.NeutralToneMapping;this.renderer.toneMappingExposure=1;this.scene.environmentIntensity=reference?.95:1.15;this.hemisphere.color.set(reference?0xd8e6f2:0xe6ebed);this.hemisphere.groundColor.set(reference?0x77705c:0xa49b84);this.hemisphere.intensity=reference?.12:this.ready?0:.35;this.sun.color.set(reference?0xfff6ee:0xfff3df);this.sun.intensity=reference?3:2.8;(this.scene.fog as T.FogExp2).density=.00024;
   }
   update(camera:T.Camera){
+    this.evening.update(this.sun,this.hemisphere,this.fallback);
     const s=qualitySettings[this.quality],texel=2*s.shadowRadius/s.shadowSize;
     // Stable texel-sized target steps reduce crawling contact shadows.
     this.sun.target.position.copy(camera.position);this.sun.target.position.x=Math.round(camera.position.x/texel)*texel;this.sun.target.position.z=Math.round(camera.position.z/texel)*texel;
     this.sun.position.copy(this.sun.target.position).addScaledVector(this.direction,175);
   }
   snapshot(){return {quality:this.quality,hdrReady:this.ready,error:this.error,loadMs:this.loadMs,shadows:this.renderer.shadowMap.enabled,shadowMap:this.sun.shadow.mapSize.toArray(),shadowRadius:qualitySettings[this.quality].shadowRadius,shadowFilter:'PCF with configurable physical footprint',sunDirection:this.direction.toArray(),hdrPeakRadiance:this.peakRadiance,environmentIntensity:this.scene.environmentIntensity,hemisphereIntensity:this.hemisphere.intensity,productionProfile:this.production,sunSuppressedIbl:this.production==='daylight',sunSuppressionTexels:this.sunSuppressionTexels,ultraSky:{loaded:!!this.ultraTexture,loading:this.ultraLoading,error:this.ultraError,resolution:this.ultraTexture?[this.ultraTexture.image.width,this.ultraTexture.image.height]:undefined},toneMapping:this.production==='daylight'?'Neutral':'AgX',exposure:this.renderer.toneMappingExposure,ambientOcclusion:'authored AO + foundation contact + optional GTAO',fogDensity:(this.scene.fog as T.FogExp2).density};}
-  dispose(){this.active=false;this.ultraRequest++;this.ultraTexture?.dispose();this.ultraDiffuse?.dispose();this.pmrem?.dispose();this.skyDiffuse?.dispose();this.skyTexture?.dispose();this.fallback.geometry.dispose();this.fallback.material.dispose();this.sun.shadow.map?.dispose();}
+  dispose(){this.evening.dispose();this.active=false;this.ultraRequest++;this.ultraTexture?.dispose();this.ultraDiffuse?.dispose();this.pmrem?.dispose();this.skyDiffuse?.dispose();this.skyTexture?.dispose();this.fallback.geometry.dispose();this.fallback.material.dispose();this.sun.shadow.map?.dispose();}
 }
