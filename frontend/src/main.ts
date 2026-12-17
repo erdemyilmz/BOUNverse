@@ -15,7 +15,7 @@ import {EnvironmentPost} from './environment-post';
 
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
- <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · Step 16B</option><option value="production" selected>Production · daylight</option><option value="production-reference">Production · reference light</option><option value="production-baked">Production · baked indirect (experimental)</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
+ <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · Step 16B</option><option value="production" selected>Production · daylight</option><option value="production-reference">Production · reference light</option><option value="production-night">Production · Anderson evening (experimental)</option><option value="production-baked">Production · baked indirect (experimental)</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
  <div id="loading"><div class="loader"></div><p>Opening the campus</p><small>Preparing the world & physics</small></div>
  <main id="welcome" hidden><div class="eyebrow"><span></span> A WORLD TO WANDER</div><h1>A little curiosity.<br>A whole campus.</h1><p id="intro">Explore a synthetic campus built for BOUNverse.<br>Walk the paths. Find your own way.</p><button id="explore" class="primary">Start exploring <span>↗</span></button><button id="explore-preview" hidden>Visit photographic preview · experimental ↗</button><div class="intro-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>↔</kbd> Look around</span></div><div class="demo-note" id="demo-note">SYNTHETIC DEMONSTRATION · NOT THE REAL UNIVERSITY</div></main>
  <div id="crosshair" hidden></div>
@@ -41,7 +41,7 @@ dialog.insertAdjacentHTML(
 );
 $("developer-tools").appendChild($("reconstruction-controls"));
 dialog.insertAdjacentHTML('afterbegin',`<label>Photographic preview variant<select id="preview-variant"><option value="auto">Recommended · Local Brush</option><option value="brush-local-compact">Local Brush compact · experimental</option><option value="atlas-final-hybrid_conformed">Final hybrid · terrain-conformed (initial)</option><option value="atlas-final-hybrid">Final hybrid · true geometry (needs aligned terrain)</option></select></label>`);
-$('reconstruction-controls').insertAdjacentHTML('beforeend',`<label>Zone candidate<select id="photo-candidate"></select></label><button id="photo-preload">Preload selected candidate</button><button id="photo-compare">Switch architectural / comparison</button><label class="check">Reconstruction bounds and viewing path<input id="photo-bounds" type="checkbox"/></label><label class="check">Alignment control points · green target / pink capture<input id="photo-points" type="checkbox"/></label><label>Camera name<input id="camera-name" type="text" maxlength="80" value="Inspection view"/></label><button id="camera-save">Save current camera</button><label>Saved camera<select id="camera-saved"></select></label><button id="camera-restore">Restore saved camera</button><output id="photo-diagnostics"></output>`);
+$('reconstruction-controls').insertAdjacentHTML('beforeend',`<label>Zone candidate<select id="photo-candidate"></select></label><button id="photo-preload">Preload selected candidate</button><button id="photo-compare">Switch architectural / comparison</button><label class="check">Reconstruction bounds and viewing path<input id="photo-bounds" type="checkbox"/></label><label class="check">Alignment control points · green target / pink capture<input id="photo-points" type="checkbox"/></label><button id="anderson-view" type="button">Anderson photo viewpoint</button><label>Vertical FOV °<input id="vertical-fov" type="number" step="any" min="20" max="95" value="62"/></label><label>Eye height m<input id="eye-m" type="number" step=".01" min="1" max="2.1" value="1.62"/></label><output id="horizontal-fov"></output><label>Camera name<input id="camera-name" type="text" maxlength="80" value="Inspection view"/></label><button id="camera-save">Save current camera</button><label>Saved camera<select id="camera-saved"></select></label><button id="camera-restore">Restore saved camera</button><output id="photo-diagnostics"></output>`);
 
 let noticeTimer: number;
 function notify(message: string) {
@@ -114,6 +114,20 @@ async function start() {
     started = false,
     jumpBuffer = 0;
   let comparisonHeld = false;
+  let pendingAnderson=developerMode&&new URLSearchParams(location.search).get('view')==='anderson';
+  let eyeHeight=1.62;
+  const lens=$<HTMLInputElement>('vertical-fov'),eye=$<HTMLInputElement>('eye-m');
+  function calibrate(){
+    if(!developerMode)return;
+    if(!lens.value||!eye.value||!lens.checkValidity()||!eye.checkValidity())return;
+    camera.fov=lens.valueAsNumber;eyeHeight=eye.valueAsNumber;camera.updateProjectionMatrix();
+    $('horizontal-fov').textContent='Horizontal '+(2*Math.atan(camera.aspect*Math.tan(camera.fov*Math.PI/360))*180/Math.PI).toFixed(1)+'°';
+  }
+  lens.onchange=eye.onchange=calibrate;
+  if(developerMode)window.addEventListener('resize',()=>requestAnimationFrame(()=>{
+    $('horizontal-fov').textContent='Horizontal '+T.MathUtils.radToDeg(2*Math.atan(camera.aspect*Math.tan(T.MathUtils.degToRad(camera.fov/2)))).toFixed(1)+'°';
+  }));
+  calibrate();
   let fly=false;
   const walkingAnchor={position:new T.Vector3(),yaw:0,pitch:0};
   const wireframe=new WireframeInspection();
@@ -154,7 +168,7 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
-    if(['nextgen','production','production-reference','production-baked'].includes($<HTMLSelectElement>('visual-mode').value))setVisualMode($<HTMLSelectElement>('visual-mode').value);
+    if(['nextgen','production','production-reference','production-night','production-baked'].includes($<HTMLSelectElement>('visual-mode').value))setVisualMode($<HTMLSelectElement>('visual-mode').value);
     post.setQuality(currentQuality);
     $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);world.production?.setWind($<HTMLInputElement>('foliage-wind').checked);world.nextgen?.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
     $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
@@ -244,8 +258,8 @@ async function start() {
   try{const stored=JSON.parse(localStorage.getItem(cameraStorage)??'[]');if(Array.isArray(stored))savedCameras=stored.filter(validCamera).slice(0,100);}catch{/* Optional developer preferences. */}
   const refreshCameras=()=>{$<HTMLSelectElement>('camera-saved').replaceChildren(...savedCameras.map(p=>new Option(p.name,p.name)));};refreshCameras();
   function saveCamera(name:string){if(!developerMode||!name.trim())return false;name=name.trim().slice(0,80);const p={name,position:camera.position.toArray(),rotation:[pitch,yaw,0],fov:camera.fov};savedCameras=savedCameras.filter(p=>p.name!==name).concat(p).slice(-100);try{localStorage.setItem(cameraStorage,JSON.stringify(savedCameras));}catch{notify('Camera saved for this session; browser storage unavailable.');}refreshCameras();return true;}
-  function restoreCamera(name:string){if(!developerMode)return false;const p=savedCameras.find(p=>p.name===name);if(!p)return false;if(fly)setFly(false);placePlayer(new T.Vector3(p.position[0],p.position[1]-.72,p.position[2]));yaw=p.rotation[1];pitch=p.rotation[0];camera.fov=p.fov;camera.updateProjectionMatrix();holdComparison(true);return true;}
-  function setPhotoMode(mode:string){world.setProduction(false);lighting.setProduction('off');world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
+  function restoreCamera(name:string){if(!developerMode)return false;const p=savedCameras.find(p=>p.name===name);if(!p)return false;if(fly)setFly(false);placePlayer(new T.Vector3(p.position[0],p.position[1]-eyeHeight+.9,p.position[2]));yaw=p.rotation[1];pitch=p.rotation[0];lens.value=String(p.fov);camera.fov=p.fov;camera.updateProjectionMatrix();holdComparison(true);return true;}
+  function setPhotoMode(mode:string){lighting.evening.set(false);world.setProduction(false);lighting.setProduction('off');world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
   function refreshCandidates(){const zones=world.native?.snapshot().zones??[];$<HTMLSelectElement>('photo-candidate').replaceChildren(...zones.map(c=>new Option(`${c.zoneId} · ${c.label}${c.validated?' · validated':' · experimental'}`,JSON.stringify([c.zoneId,c.id]))));const previews=world.native?.entries.filter(e=>e.candidate.experimentalPreview?.enabled&&!e.candidate.surfacePatches)??[];for(const id of ['preview-variant','comparison-candidate']){const select=$<HTMLSelectElement>(id),previous=select.value;select.replaceChildren(...(id==='preview-variant'?[new Option('Recommended photographic candidate','auto')]:[]),...previews.map(e=>new Option(e.candidate.label,e.candidate.id)));select.value=Array.from(select.options).some(o=>o.value===previous)?previous:id==='preview-variant'?'auto':world.native?.recommendedPreviewId()??'';}}
   refreshCandidates();
   $<HTMLSelectElement>('photo-candidate').onchange=e=>{const [zone,id]=JSON.parse((e.target as HTMLSelectElement).value);world.native?.selectCandidate(zone,id);};
@@ -253,6 +267,15 @@ async function start() {
   $('photo-compare').onclick=()=>setPhotoMode(world.native?.viewMode==='architectural'?'comparison':'architectural');
   const inspectZones=()=>world.native?.setInspection($<HTMLInputElement>('photo-bounds').checked,$<HTMLInputElement>('photo-points').checked);
   $<HTMLInputElement>('photo-bounds').onchange=inspectZones;$<HTMLInputElement>('photo-points').onchange=inspectZones;
+  function andersonView(){
+    if(!developerMode||isDemo)return;
+    if(fly)setFly(false);
+    eye.value='1.62';lens.value='41.415323';calibrate();
+    placePlayer(new T.Vector3(135.470475,-12.45-.72,60.569167));
+    yaw=T.MathUtils.degToRad(81.369141);pitch=T.MathUtils.degToRad(3.93859);
+    holdComparison(true);
+  }
+  $('anderson-view').onclick=andersonView;
   $('camera-save').onclick=()=>saveCamera($<HTMLInputElement>('camera-name').value);
   $('camera-restore').onclick=()=>restoreCamera($<HTMLSelectElement>('camera-saved').value);
   function setPreview(enabled:boolean){if(enabled){const e=world.native?.entries.find(e=>e.candidate.id===($<HTMLSelectElement>('preview-variant').value==='auto'?world.native?.recommendedPreviewId():$<HTMLSelectElement>('preview-variant').value));if(!e)return false;world.native?.selectCandidate(e.zone.id,e.candidate.id);}setPhotoMode(enabled?'preview':'architectural');$<HTMLSelectElement>('visual-mode').value=enabled?'preview':'architectural';$('comparison-candidate').hidden=true;$('preview-visit').hidden=!enabled;return true;}
@@ -268,7 +291,7 @@ async function start() {
     if(fly)setFly(false);placePlayer(new T.Vector3(p[0],world.sampleWalkableHeight(p[0],p[2])!+.9,p[2]));const h=e.candidate.experimentalPreview!.observedHeadings.reduce((a,b)=>Math.hypot(a.x-p[0],a.z-p[2])<Math.hypot(b.x-p[0],b.z-p[2])?a:b);yaw=-h.yaw_deg*Math.PI/180;pitch=0;camera.position.copy(current).add(new T.Vector3(0,.72,0));
     lock();void world.native?.preload();return true;
   }
-  function setVisualMode(mode:string){if(mode.startsWith('production')){if(isDemo){$<HTMLSelectElement>('visual-mode').value=mode;return;}world.setNextGen(false);world.native?.setViewMode('architectural');world.setProduction(true);world.production?.setCalibrated(mode!=='production-reference');world.production?.lightmaps.setEnabled(mode==='production-baked');if(mode==='production-baked')void world.production?.refreshLightmaps().catch(console.warn);lighting.setNextGen(false);lighting.setProduction(mode==='production-reference'?'reference':'daylight');camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value=mode;$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}world.setProduction(false);lighting.setProduction('off');if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
+  function setVisualMode(mode:string){lighting.evening.set(mode==='production-night'&&!isDemo);if(mode.startsWith('production')){if(isDemo){$<HTMLSelectElement>('visual-mode').value=mode;return;}world.setNextGen(false);world.native?.setViewMode('architectural');world.setProduction(true);world.production?.setCalibrated(mode!=='production-reference');world.production?.lightmaps.setEnabled(mode==='production-baked');if(mode==='production-baked')void world.production?.refreshLightmaps().catch(console.warn);lighting.setNextGen(false);lighting.setProduction(mode==='production-reference'?'reference':'daylight');camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value=mode;$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}world.setProduction(false);lighting.setProduction('off');if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
   $<HTMLSelectElement>('visual-mode').onchange=e=>setVisualMode((e.target as HTMLSelectElement).value);
   $<HTMLSelectElement>('comparison-candidate').onchange=()=>setVisualMode('comparison');
   $('preview-visit').onclick=()=>void visitPhotographicWalk();
@@ -299,6 +322,7 @@ async function start() {
     return document.pointerLockElement === canvas;
   }
   function lock() {
+    campusAudio.start();
     dialog.close();
     canvas
       .requestPointerLock()
@@ -567,14 +591,21 @@ async function start() {
       accumulator -= 1 / 60;
     }
     camera.position.copy(previous).lerp(current, accumulator * 60);
-    camera.position.y += 0.72;
+    camera.position.y += eyeHeight-.9;
     camera.rotation.set(pitch, yaw, 0);
+    if(pendingAnderson&&world.infrastructure.active&&grounded){
+      pendingAnderson=false;andersonView();
+    }
     lighting.update(camera);
+    if(world.production){
+      world.production.evening.value=lighting.evening.active.value;
+      world.production.stoneDay.value=Number($<HTMLSelectElement>('visual-mode').value==='production');
+    }
     world.vegetation.sunDirection.value.copy(lighting.direction);
     world.native?.setViewCamera(camera);
     world.nextgen?.setCamera(camera);world.production?.setCamera(camera);
     world.update(current, dt);
-    campusAudio.update(world,current.x,current.z,yaw,grounded&&!fly&&!comparisonHeld,dt);
+    campusAudio.update(world,camera.position.x,camera.position.z,yaw,grounded&&!fly&&!comparisonHeld,dt);
     wireframe.update(world.group);
     collisionDebug.update(current,dt);
     if(world.native?.renderPreview(renderer,camera)){post.active=false;const stats=world.native.snapshot().preview.compositor!;post.sceneCalls=stats.calls;post.sceneTriangles=stats.triangles;}else post.render(!!world.production?.enabled||!!world.native&&(world.native.visuallyActive||world.native.mode==='mesh'),[world.vegetation.group,...(world.nextgen?[world.nextgen.vegetation.group]:[]),collisionDebug.group]);
@@ -586,7 +617,7 @@ async function start() {
       $("reconstruction-status").textContent = reconstruction.available
         ? `${reconstruction.splatVisible ? "GAUSSIAN SPLAT" : reconstruction.damagedMeshVisible ? "TEXTURED MESH" : reconstruction.representation?.architectureReady ? "ARCHITECTURAL MODELS" : "CLEAN BUILDING GEOMETRY"} · ${reconstruction.mode==='architecture' ? 'READY' : reconstruction.state === "loading" ? "LOADING SPZ" : reconstruction.state === "error" ? "SPZ FAILED · CLEAN FALLBACK" : reconstruction.state === "ready" ? `${reconstruction.splats?.toLocaleString()} SPLATS` : "READY"}${comparisonHeld ? " · CAMERA HELD" : ""}`
         : "";
-      if(world.production?.enabled){const p=world.production.snapshot();$('source').textContent=p.error?'PRODUCTION UNAVAILABLE · ARCHITECTURE':p.buildings.some(b=>b.error)||p.ground.error?'PRODUCTION · ARCHITECTURAL FALLBACK':p.lightmaps.state==='error'?'INDIRECT BAKE UNAVAILABLE · DAYLIGHT':p.lightmaps.applied>0?'PRODUCTION · BAKED INDIRECT':$<HTMLSelectElement>('visual-mode').value==='production-baked'?'PRODUCTION · INDIRECT BAKE NOT PUBLISHED':p.ground.ready?'PRODUCTION · PHOTO-TEXTURED MESHES':'PRODUCTION LOADING · WALKING ACTIVE';}else if(world.nextgen?.enabled){$('source').textContent='NEXTGEN MESH WORLD · EXPERIMENTAL';}else if(world.native?.viewMode==='preview'){const s=world.native.snapshot();$('source').textContent=s.surfaceRendering.enabled&&s.surfaceRendering.activeIds.length?'LOCALIZED PHOTO SURFACES · EXPERIMENTAL':s.surfaceRendering.enabled&&s.surfaceRendering.loadingIds.length?'LOADING PHOTO SURFACES · WALKING ACTIVE':s.splatVisible?(s.preview.headingDifferenceDeg!==undefined&&s.preview.headingDifferenceDeg>60?'EXPERIMENTAL PHOTO · OBLIQUE / REVERSE':'EXPERIMENTAL PHOTO PREVIEW'):s.preview.groundGap!==undefined&&Math.abs(s.preview.groundGap)>1.75?'PREVIEW · GROUND MISMATCH · ARCHITECTURE':s.zones.find(z=>z.id===s.preview.candidateId)?.state==='loading'?'PREVIEW · LOADING · ARCHITECTURE':s.preview.direction&&!s.preview.direction.eligible?'PREVIEW · UNSUPPORTED DIRECTION · ARCHITECTURE':'PREVIEW · ARCHITECTURAL FALLBACK';}else $('source').textContent=isDemo?'SYNTHETIC CAMPUS':'CAMPUS DATA CONNECTED';
+      if(world.production?.enabled){const p=world.production.snapshot();$('source').textContent=p.error?'PRODUCTION UNAVAILABLE · ARCHITECTURE':p.buildings.some(b=>b.error)||p.ground.error?'PRODUCTION · ARCHITECTURAL FALLBACK':p.lightmaps.state==='error'?'INDIRECT BAKE UNAVAILABLE · DAYLIGHT':lighting.evening.active.value?'PRODUCTION · ANDERSON EVENING':p.lightmaps.applied>0?'PRODUCTION · BAKED INDIRECT':$<HTMLSelectElement>('visual-mode').value==='production-baked'?'PRODUCTION · INDIRECT BAKE NOT PUBLISHED':p.ground.ready?'PRODUCTION · PHOTO-TEXTURED MESHES':'PRODUCTION LOADING · WALKING ACTIVE';}else if(world.nextgen?.enabled){$('source').textContent='NEXTGEN MESH WORLD · EXPERIMENTAL';}else if(world.native?.viewMode==='preview'){const s=world.native.snapshot();$('source').textContent=s.surfaceRendering.enabled&&s.surfaceRendering.activeIds.length?'LOCALIZED PHOTO SURFACES · EXPERIMENTAL':s.surfaceRendering.enabled&&s.surfaceRendering.loadingIds.length?'LOADING PHOTO SURFACES · WALKING ACTIVE':s.splatVisible?(s.preview.headingDifferenceDeg!==undefined&&s.preview.headingDifferenceDeg>60?'EXPERIMENTAL PHOTO · OBLIQUE / REVERSE':'EXPERIMENTAL PHOTO PREVIEW'):s.preview.groundGap!==undefined&&Math.abs(s.preview.groundGap)>1.75?'PREVIEW · GROUND MISMATCH · ARCHITECTURE':s.zones.find(z=>z.id===s.preview.candidateId)?.state==='loading'?'PREVIEW · LOADING · ARCHITECTURE':s.preview.direction&&!s.preview.direction.eligible?'PREVIEW · UNSUPPORTED DIRECTION · ARCHITECTURE':'PREVIEW · ARCHITECTURAL FALLBACK';}else $('source').textContent=isDemo?'SYNTHETIC CAMPUS':'CAMPUS DATA CONNECTED';
       map();
       const diagnostic=world.native?.snapshot();const sortedFrames=[...frameTimes].sort((a,b)=>a-b);$('photo-diagnostics').textContent=`${diagnostic?.viewMode??'architectural'} · ${diagnostic?.zones.filter(z=>z.validated).length??0} validated candidates · p95 ${sortedFrames[Math.floor(sortedFrames.length*.95)]?.toFixed(1)??'—'} ms · SPZ ${((diagnostic?.residentBytes??0)/1048576).toFixed(1)} MiB · ${renderer.info.memory.textures} textures / ${renderer.info.memory.geometries} geometries · ${diagnostic?.zones.reduce((n,z)=>n+z.alignment.controlPoints.length,0)??0} alignment points`;
       $('developer-position').textContent=`X ${current.x.toFixed(2)} · Z ${current.z.toFixed(2)} · feet Y ${(current.y-.85).toFixed(2)} m · elevation ${(campus.origin.elevation+current.y-.85).toFixed(2)} m${fly?' · FLY':''}`;
@@ -607,7 +638,7 @@ async function start() {
   }
   $("loading").hidden = true;
   welcome.hidden = false;
-  if(new URLSearchParams(location.search).has('production'))setVisualMode(new URLSearchParams(location.search).get('production')==='baked'?'production-baked':'production');else if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
+  if(new URLSearchParams(location.search).has('production'))setVisualMode(new URLSearchParams(location.search).get('production')==='baked'?'production-baked':new URLSearchParams(location.search).get('production')==='night'?'production-night':'production');else if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
   requestAnimationFrame(frame);
   // Small read-only diagnostics surface for integration checks and browser smoke tests.
   Object.assign(window, {
