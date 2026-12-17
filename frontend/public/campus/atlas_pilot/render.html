@@ -157,6 +157,16 @@ async function lighting(cfg) {
     scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
     scene.environmentIntensity = 1; scene.background = new THREE.Color(0xb8bcc0); scene.userData.lit = true;
   }
+  if (cfg.night) {                                     // Step 20A experimental night: dim sky, no sun, warm facade floodlights
+    const n = cfg.night; scene.environmentIntensity *= n.env ?? .02; scene.background = new THREE.Color(n.sky ?? 0x1b2a4a);
+    if (scene.userData.sun) scene.userData.sun.intensity = 0; if (scene.userData.hemi) scene.userData.hemi.intensity = n.hemi ?? .03;
+    renderer.toneMappingExposure = n.exposure ?? 1;
+    for (const L of n.lights ?? []) {
+      const l = L.kind === "point" ? new THREE.PointLight(L.color, L.intensity, L.distance ?? 0, 2) : new THREE.SpotLight(L.color, L.intensity, L.distance ?? 0, L.angle ?? .6, L.penumbra ?? .6, 2);
+      l.position.set(...L.position); l.castShadow = !!L.shadow; if (l.castShadow) { l.shadow.mapSize.setScalar(1024); l.shadow.bias = -.0002; }
+      if (l.target) { l.target.position.set(...L.target); scene.add(l.target); } scene.add(l);
+    }
+  }
 }
 
 window.setup = async (cfg) => {
