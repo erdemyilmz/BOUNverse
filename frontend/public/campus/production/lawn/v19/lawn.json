@@ -1,0 +1,210 @@
+{
+ "schema": "bounverse.lawn.v1",
+ "generated_at": "2026-12-16T06:59:18+00:00",
+ "zone": {
+  "x0": 20.0,
+  "z0": 0.0,
+  "x1": 260.0,
+  "z1": 180.0,
+  "metres_per_texel": 0.25,
+  "row0": "z0",
+  "col0": "x0"
+ },
+ "layers": {
+  "base": {
+   "source": "ambientCG Grass005",
+   "source_page": "https://ambientcg.com/view?id=Grass005",
+   "licence": "CC0-1.0",
+   "tile_m": 2.2,
+   "target_albedo_srgb": [
+    77,
+    102,
+    19
+   ],
+   "files": [
+    "base_albedo.jpg",
+    "base_normal.jpg",
+    "base_orh.jpg"
+   ]
+  },
+  "lush": {
+   "source": "ambientCG Grass001",
+   "source_page": "https://ambientcg.com/view?id=Grass001",
+   "licence": "CC0-1.0",
+   "tile_m": 2.4,
+   "target_albedo_srgb": [
+    58,
+    86,
+    18
+   ],
+   "files": [
+    "lush_albedo.jpg",
+    "lush_normal.jpg",
+    "lush_orh.jpg"
+   ]
+  },
+  "dry": {
+   "source": "ambientCG Grass003",
+   "source_page": "https://ambientcg.com/view?id=Grass003",
+   "licence": "CC0-1.0",
+   "tile_m": 2.6,
+   "target_albedo_srgb": [
+    112,
+    106,
+    54
+   ],
+   "files": [
+    "dry_albedo.jpg",
+    "dry_normal.jpg",
+    "dry_orh.jpg"
+   ]
+  },
+  "thin": {
+   "source": "ambientCG Ground037",
+   "source_page": "https://ambientcg.com/view?id=Ground037",
+   "licence": "CC0-1.0",
+   "tile_m": 2.0,
+   "target_albedo_srgb": [
+    86,
+    86,
+    52
+   ],
+   "files": [
+    "thin_albedo.jpg",
+    "thin_normal.jpg",
+    "thin_orh.jpg"
+   ]
+  },
+  "soil": {
+   "source": "Poly Haven park_dirt",
+   "source_page": "https://polyhaven.com/a/park_dirt",
+   "licence": "CC0-1.0",
+   "tile_m": 1.8,
+   "target_albedo_srgb": [
+    80,
+    68,
+    52
+   ],
+   "files": [
+    "soil_albedo.jpg",
+    "soil_normal.jpg",
+    "soil_orh.jpg"
+   ]
+  }
+ },
+ "control": {
+  "control_a": "R dry, G lush, B thin, A soil; base = 1 - sum",
+  "control_b": "R lawn coverage, G macro brightness (0.5 = x1, +-0.5 = +-50 %), B macro hue (0.5 neutral; +0.1 = yellower), A distance to lawn edge in metres x 25"
+ },
+ "stats": {
+  "lawn_m2": 15626.75,
+  "mean_weights": {
+   "dry": 0.18509960197228809,
+   "lush": 0.19834099994083423,
+   "thin": 0.07537180352120079,
+   "soil": 0.003936043242951719
+  },
+  "soil_texels_over_0.5_outside_1.4m_of_trunks": 0
+ },
+ "files": {
+  "layers/base_albedo.jpg": {
+   "url": "production/lawn/v19/layers/base_albedo.jpg",
+   "bytes": 520870,
+   "sha256": "da93dcdeaea01963da35a02991c3150dc5fb0ba5d5a32d0cf0cdad94603d7339"
+  },
+  "layers/base_normal.jpg": {
+   "url": "production/lawn/v19/layers/base_normal.jpg",
+   "bytes": 570702,
+   "sha256": "85dc59d4879504fb5b0dbf376d58651b16ec6f8812dfa0002eb7d543af498507"
+  },
+  "layers/base_orh.jpg": {
+   "url": "production/lawn/v19/layers/base_orh.jpg",
+   "bytes": 613716,
+   "sha256": "27aa7fe211d4a192b4d764bbc6a6d545ea09e759197115873ff47c22c3f07053"
+  },
+  "layers/dry_albedo.jpg": {
+   "url": "production/lawn/v19/layers/dry_albedo.jpg",
+   "bytes": 588321,
+   "sha256": "8246d2b2c54d0d65da4e148fda6ae665bb6aef92d7e5c3f9b808b5b4ac90324b"
+  },
+  "layers/dry_normal.jpg": {
+   "url": "production/lawn/v19/layers/dry_normal.jpg",
+   "bytes": 686181,
+   "sha256": "cc1d91909c828f456201623de21a9be5f89168a36524489caca5374488e0593b"
+  },
+  "layers/dry_orh.jpg": {
+   "url": "production/lawn/v19/layers/dry_orh.jpg",
+   "bytes": 585045,
+   "sha256": "14a88e4651206e4384cfe6f13a02a35e028905150efdf73d44ae3c1ef499ee06"
+  },
+  "layers/lush_albedo.jpg": {
+   "url": "production/lawn/v19/layers/lush_albedo.jpg",
+   "bytes": 472733,
+   "sha256": "f60efddc207e2661d325bf40bb7051ffbdea44476e15e31fd52d6f2eb7906d36"
+  },
+  "layers/lush_normal.jpg": {
+   "url": "production/lawn/v19/layers/lush_normal.jpg",
+   "bytes": 681327,
+   "sha256": "1278e3528c96a81c3920eb58d2cbacc2c2332e307b37aa94fdb028d6297d9875"
+  },
+  "layers/lush_orh.jpg": {
+   "url": "production/lawn/v19/layers/lush_orh.jpg",
+   "bytes": 570451,
+   "sha256": "7fa2db3aefb4c0ad7bd0761765233fa5e5680c2d42d293d471a7ca4673dda12a"
+  },
+  "layers/soil_albedo.jpg": {
+   "url": "production/lawn/v19/layers/soil_albedo.jpg",
+   "bytes": 494509,
+   "sha256": "632c02d3a6081ec4989ba301face20fd8d150414165efc5cdc1f2b1a761f5ddf"
+  },
+  "layers/soil_normal.jpg": {
+   "url": "production/lawn/v19/layers/soil_normal.jpg",
+   "bytes": 504864,
+   "sha256": "701f3c245ebef4e19b426a56c09f560ae6f0c30cf81617dbbc02e8d1952bbe19"
+  },
+  "layers/soil_orh.jpg": {
+   "url": "production/lawn/v19/layers/soil_orh.jpg",
+   "bytes": 417105,
+   "sha256": "7055a1561bdae8f73d677a12078bd66445adb8d82c0b35713afad3b1f0e5c968"
+  },
+  "layers/thin_albedo.jpg": {
+   "url": "production/lawn/v19/layers/thin_albedo.jpg",
+   "bytes": 573619,
+   "sha256": "4e0c5ef48347e67576e53dccd6668eae6865097ab9c11dfe8c1da6252d8bc221"
+  },
+  "layers/thin_normal.jpg": {
+   "url": "production/lawn/v19/layers/thin_normal.jpg",
+   "bytes": 694307,
+   "sha256": "68f06c2e1b9772208b54f827c08a3b2dffe871304645057e9cc64d98ff0e2bbf"
+  },
+  "layers/thin_orh.jpg": {
+   "url": "production/lawn/v19/layers/thin_orh.jpg",
+   "bytes": 201711,
+   "sha256": "3d871c98ef5ab5435b7c0c8de64e28ecb5b066ed443ed4bb740bc3b3fbef90b5"
+  },
+  "control_a.png": {
+   "url": "production/lawn/v19/control_a.png",
+   "bytes": 361535,
+   "sha256": "b39890dedc641c748c71b05219ec49d03064624b4b1b3b026c9b2af49baa6572"
+  },
+  "control_b.png": {
+   "url": "production/lawn/v19/control_b.png",
+   "bytes": 1321457,
+   "sha256": "32d31318d913d07582dde340477ed9eabdf0ccf6b5085b5540fecd4adbf62bf2"
+  },
+  "lawn_reference.js": {
+   "url": "production/lawn/v19/lawn_reference.js",
+   "bytes": 5651,
+   "sha256": "37cfa8ed8268497d4a79059854ca4e6d1268d7a604870276c1d7a0c4eda61d0b"
+  }
+ },
+ "runtime": {
+  "applies_to": "the campus terrain material inside the zone (world XZ mapping; outside the zone or where control_b.R = 0 the existing terrain look stays)",
+  "sampling": "each layer at its tile_m, two scales (1 and 3.7x rotated, mix 0.28), per-cell random offset (stochastic no-tile); height-blend by ORH.B + 1.6 x weight, window 0.35",
+  "albedo": "sRGB; ORH: R ambient occlusion, G roughness, B height (linear)",
+  "normal": "OpenGL, tangent space = world XZ (x east, z south)",
+  "macro": "multiply albedo by 1 + (control_b.G - 0.5); hue from control_b.B (yellower above 0.5, cooler below)",
+  "beyond_grass_geometry": "designed to read as grass with no blade geometry: keep it at all distances; the veg_* grass patches sit on top near the camera",
+  "reference_shader": "lawn_reference.js (three.js onBeforeCompile patch used by the QA renderer frontend/public/campus/atlas_pilot/render.html, lawnPatch)"
+ }
+}
