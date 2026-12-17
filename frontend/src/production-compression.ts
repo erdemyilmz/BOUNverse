@@ -1,3 +1,4 @@
+import sharedTrees from './shared-trees.json';
 import * as T from 'three';
 import {KTX2Loader} from 'three/addons/loaders/KTX2Loader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
@@ -11,21 +12,42 @@ export function validateCompressedIndex(value:unknown):Index {const i=value as I
 
 /** One Basis worker pool and shared decoded Sources; each GLTF receives an owned texture clone. */
 export class ProductionCompression {
- readonly loader:KTX2Loader;private originals=new Map<string,Promise<T.Texture>>();private owned=new Set<T.Texture>();private variants=new Map<string,ProductionFile>();private maps=new Map<string,CompressedLightmap>();active=true;ready=false;error='';hits=0;requests=0;
+ readonly loader:KTX2Loader;private originals=new Map<string,Promise<T.Texture>>();private owned=new Set<T.Texture>();private textureBytes=0;private variants=new Map<string,ProductionFile>();private maps=new Map<string,CompressedLightmap>();active=true;ready=false;error='';hits=0;requests=0;
  constructor(renderer:T.WebGLRenderer){
   this.loader=new KTX2Loader().setTranscoderPath('/environment/production/basis/').setWorkerLimit(2).detectSupport(renderer);
   if(!workersConfigured&&MeshoptDecoder.supported){MeshoptDecoder.useWorkers(2);workersConfigured=true;}
   const original=this.loader.load.bind(this.loader);
   this.loader.load=(url,onLoad,onProgress,onError)=>{
    const key=new URL(url,location.href).href;
-   if(!this.originals.has(key)){this.requests++;this.originals.set(key,new Promise<T.Texture>((resolve,reject)=>original(url,t=>{if(!this.active){t.dispose();reject(Error('Compression owner disposed'));return;}this.owned.add(t);resolve(t);},onProgress,reject)));}else this.hits++;
+   if(!this.originals.has(key)){
+    this.requests++;
+    const source=new Promise<T.Texture>((resolve,reject)=>{
+     const done=(t:T.Texture)=>{if(!this.active){t.dispose();reject(Error('Compression owner disposed'));return;}this.owned.add(t);resolve(t);};
+     const digest=/^\/environment\/production\/trees19\/([a-f0-9]{64})\.ktx2$/.exec(new URL(key).pathname)?.[1];
+     if(!digest){original(url,done,onProgress,reject);return;}
+     void fetch(key,{signal:AbortSignal.timeout(30000)}).then(async response=>{
+      if(!response.ok)throw Error('Tree texture HTTP '+response.status);
+      const data=await response.arrayBuffer();
+      const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
+      if(actual!==digest||!this.active)throw Error('Tree texture integrity failure or disposed owner');
+      this.textureBytes+=data.byteLength;
+      this.loader.parse(data,done,reject);
+     }).catch(reject);
+    });
+    this.originals.set(key,source);
+   }else this.hits++;
    this.originals.get(key)!.then(t=>{if(!this.active)throw Error('Compression owner disposed');const clone=t.clone();clone.userData.productionCompressed=true;onLoad?.(clone as T.CompressedTexture);}).catch(onError??(()=>{}));
   };
  }
- async publish(url:string,manifest:ProductionManifest){if(!/^production\/[\w./-]+\.json$/.test(url)||url.includes('..'))throw Error('Unsafe compression index');try{const response=await fetch('/campus/'+url);if(!response.ok)throw Error('Compression index HTTP '+response.status);const i=validateCompressedIndex(await response.json());for(const asset of [...manifest.library,...(manifest.decals?[manifest.decals]:[])]){const variants=i.assets[asset.id??asset.assetId!];if(variants)for(const lod of ['lod0','lod1'] as const)this.variants.set(asset.lods[lod].sha256,variants[lod]);}for(const f of Object.values(i.lightmaps))this.maps.set(f.master,f);this.ready=true;}catch(e){this.error=String(e);throw e;}}
+ async publish(url:string,manifest:ProductionManifest){if(!/^production\/[\w./-]+\.json$/.test(url)||url.includes('..'))throw Error('Unsafe compression index');try{const response=await fetch('/campus/'+url);if(!response.ok)throw Error('Compression index HTTP '+response.status);const i=validateCompressedIndex(await response.json());for(const asset of [...manifest.library,...(manifest.decals?[manifest.decals]:[])]){const variants=i.assets[asset.id??asset.assetId!];if(variants)for(const lod of ['lod0','lod1'] as const){
+ const master=asset.lods[lod],variant=variants[lod];
+ if(variant.masterSha256&&variant.masterSha256!==master.sha256||variant.master&&variant.master!==master.url)continue;
+ if(master.url.includes('/v19/')&&!variant.masterSha256)continue;
+ this.variants.set(master.sha256,(sharedTrees as Record<string,ProductionFile>)[variant.sha256]??variant);
+ }}for(const f of Object.values(i.lightmaps))this.maps.set(f.master,f);this.ready=true;}catch(e){this.error=String(e);throw e;}}
  variant(file:ProductionFile){return this.variants.get(file.sha256);}
  lightmap(url:string,sha256:string){const f=this.maps.get(url);return f?.masterSha256===sha256?f:undefined;}
- snapshot(){return {ready:this.ready,error:this.error,variants:this.variants.size,lightmaps:this.maps.size,sharedSources:this.originals.size,textureRequests:this.requests,sharedHits:this.hits,workers:2,policy:'shared decoded texture Sources; owned GLTF clones release GPU references normally'};}
+ snapshot(){return {ready:this.ready,error:this.error,variants:this.variants.size,lightmaps:this.maps.size,sharedTreeBytes:this.textureBytes,sharedSources:this.originals.size,textureRequests:this.requests,sharedHits:this.hits,workers:2,policy:'shared decoded texture Sources; owned GLTF clones release GPU references normally'};}
  dispose(){this.active=false;this.loader.dispose();this.owned.forEach(t=>t.dispose());this.owned.clear();this.originals.clear();}
 }
 
