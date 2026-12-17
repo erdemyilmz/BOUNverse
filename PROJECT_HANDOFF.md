@@ -1,5 +1,37 @@
 # BOUNverse continuation handoff
 
+## Current state | Step 20B on 20A | 17 December 2026
+
+Start with [QA](qa_review/iteration_20b/QA_REPORT.md), [gallery](qa_review/iteration_20b/index.html), [support changes](qa_review/iteration_20b/SUPPORT.md), [camera and architectural findings](qa_review/iteration_20b/PRESENTATION.md), [recorded ascent](qa_review/iteration_20b/hall20/walk.mp4), [20A handoff](ENVIRONMENT_ASSETS_HANDOFF_20A.md), [publisher report](experiments/nextgen/REPORT20.md) and the latest [coordination entry](NEXTGEN_RENDERING_HANDOFF.md). Earlier reports and the preliminary 19A captures in the 20B directory are historical. Use a fresh QA directory for future work.
+
+- The [20A manifest](frontend/public/campus/production/manifest.json) supplies new Anderson and Washburn LODs, textures and maps. Keep the existing registered transforms and building colliders. The 20B startup snapshot stores the earlier manifest. Do not restore that over the publisher's work. Currently select the v20 compression index by versioned URL. The step19 slot still advertises v19. Optional per-LOD presentation fields are described in the shared handoff. The browser exposes loaded bounds and material names through production.revisions.
+- [Ordinary play](http://127.0.0.1:5173/?production=1) keeps Production daylight and normal spawning. [Evening comparison](http://127.0.0.1:5173/?production=night&dev=1&view=anderson) selects the fitted pose in development. Use a portrait viewport matching the owner image. The photography controls live with the existing developer camera tools. Normal 62 degree FOV and nominal 1.62 m eye height remain. Evening is an optional local experiment without daytime bakes. WebGL2 and Spark are unchanged.
+- The owner explicitly authorized a bounded physical correction in 20B. In infrastructure.ts and square-grade.ts the embedded topography with terrain hash f04abf23 receives nine walkable collider edits. The ramps and retaining structures remain. [Original vertices](qa_review/iteration_20b/before/floors.json), [all changes](qa_review/iteration_20b/final-colliders.json) and [current publisher reference](qa_review/iteration_20b/support20.json) are retained. Use support=legacy only for comparison. The earlier physical-support-reference.json is obsolete. The renderer adapts the two old ground masters and excludes changed ground from bakes. New masters must be revalidated and rebaked. There are still unresolved grade and bank issues. No further physical changes are implicit.
+- The 20A north and south stair walks and recorded-passage route passed in both directions. Balanced QHD reached the selected gate in 24.07 s fresh and 10.67 s on repeat navigation. The worst sampled Ultra frame took 233.4 ms. [Timing and collider evidence](qa_review/iteration_20b/final-audit.json) and [clip checks](qa_review/iteration_20b/verification.json) are separate.
+- Next priorities are a fresh ground publication, remaining off-route lips and folded banks, better evidence for the garden and eastern silhouette, and reducing frame stalls. Current terrace placements are inferred. Preserve the source files and existing working tree. No commits or staging were performed by the 20B task.
+
+Validation on 20A passed 74 frontend tests, six focused regression checks, production build, browser, campus and splat suites. See [QA](qa_review/iteration_20b/QA_REPORT.md) for the failed intermediate checks and remaining gaps.
+
+## Previous handoff | Step 19B
+
+
+### 16 December 2026 · Step 19B with published 19A
+
+Start with [current QA](qa_review/iteration_19b/PUBLISHED_QA.md), [priorities](qa_review/iteration_19b/PUBLISHED_REVIEW.md), [photo and QHD comparisons](qa_review/iteration_19b/published.html), [walk with audio](qa_review/iteration_19b/published/walk.mp4), [19A publication](ENVIRONMENT_ASSETS_HANDOFF_19A.md) and the latest [coordination notes](NEXTGEN_RENDERING_HANDOFF.md). The older 18B and preliminary 19B sections are historical. The app remains Three.js WebGL2 with Spark 2.4.0. [Production daylight](http://127.0.0.1:5173/?production=1) remains the best playable mode. No engine, lighting-default or geography switch.
+
+The shared working tree changed independently during this task. HEAD advanced to 0cf2918 before the final integration. Inspect Git status, including untracked runtime modules, renderer derivatives and publisher assets. No staging, commits, resets or cleanup by this task. Retain the publisher's 19A manifest beginning 0b27722c7e5f, its campus files, experiments and the separate renderer-owned copies. Use a new QA iteration for subsequent work. Do not rerun old evidence writers in place.
+
+- **Runtime** — photographic-lawn.ts, environment-materials.ts and living-meadow.ts share world controls between terrain, short patches and blades. environment-wind.ts retains branch deformation and coverage. The legacy SHA leaf table is for 18A only. The 19A masters have their own color and specular response. See production-library.ts for the new cedar and weeping choices. Do not recenter the roots or change v1-final pivot decoding.
+- **Streaming** — production-compression.ts and production-assets.ts use shared-trees.json and environment/production/trees19 only for matched compact sources. The 40 derivatives preserve meshopt and externalize repeated images. Retain KTX2 clone ownership, native fallback, bounded preparation and prescheduling. Revalidate derivatives if source hashes change. Never generate into campus. The current first visual gate measured 22.75 s fresh and 10.45 s on reload. Ultra QHD sustained 115.9 and 90.6 mean FPS on the outward and return legs. A 233 ms hitch remains.
+- **Ground** — production-ground-v18.ts corrects shared mask seams. passage-return.ts covers the exposed curb below the rail only on matching GLBs. court-mesh.ts uses station data tagged on visual objects in infrastructure.ts. Setts and fence infill are visual. No collision shape or physical support changes. All 126 bake keys passed. Do not treat the 136 masked high terrain hits as full alignment. Paving still needs exporter review.
+- **Audio** — campus-audio.ts and main.ts provide gesture activation, stored mix controls and surface footsteps. [Audio credits](frontend/public/environment/audio/SOURCES.md). Current footage is in published, with working copies from earlier passes retained. GPU runs are sequential and offline encoding follows timing.
+- **Next priorities** — resolve the first reference camera inside gm-001 with the publisher, repair folded paving and entrance support at source, investigate long frames, then improve the distant skyline, path hedges, bench silhouette and thin foliage and fence motion. Never conceal these issues with camera restrictions or whole-terrain suppression.
+
+**Final validation** — 74/74 unit tests, build (large chunk advisory), browser, campus, splats, four presets and two bidirectional runs passed. The 1,794 colliders matched across 11 checks. [Video verification](qa_review/iteration_19b/published-verification.json) passed for all three clips. The recording uses about 11.2 distinct frames/s on a 15 Hz timeline. See the interactive ledger for renderer performance.
+
+## Previous handoff · 18B
+
+
 Prepared **16 December 2026, Europe/Istanbul**, after Step 18B. This handoff task changes documentation only. No application functionality, source assets, Git history or existing work is changed.
 
 ## Start here
@@ -264,6 +296,16 @@ Videos, raw recording frames, downloaded audio archives, tools and previously ex
 research intermediates remain local. Selected screenshots, reports, provenance and
 runtime audio assets are retained. Existing 18B visual limitations still apply; this
 Git publication adds no new visual-realism or performance acceptance claim.
+
+The 17 December Git publication organizes the subsequent 19A/20A and 19B/20B
+snapshot into 27 commits after `0cf2918`. Fresh checks passed 74 frontend unit tests,
+six isolated 20B regression tests and the production build. A concurrent 21B GPU
+capture was active, so browser suites and archived capture scripts were not rerun
+for this publication; the existing 20B browser results above remain historical
+evidence. Iteration 21B and subsequent concurrent edits are outside this snapshot.
+Videos, raw recording frames, tools, research intermediates and the local-only
+Anderson owner reference photo remain excluded. This is a Git publication checkpoint,
+not new visual or geographical acceptance.
 
 1. Read AGENTS and this handoff, then the final visual review and actual production manifest. Check Git status and the live server without altering them.
 2. Inspect the actual current game at matched quad, passage/stair, grass and tree viewpoints, including rotations. Verify what is visible/loaded rather than relying on the mode label.
