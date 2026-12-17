@@ -1,12 +1,13 @@
 import * as T from 'three';
 
 export interface WindSettings {enabled:boolean;direction:number;strength:number;gusts:number}
-export interface WindProfile {schema?:string;layout?:string;heightM?:number;trunkFrequencyHz?:number;branchFrequencyHz?:number;flutterFrequencyHz?:number;maxTrunkBendRad?:number;maxBranchBendRad?:number;maxBendRad?:number;flutterAmplitudeM?:number}
+export interface WindProfile {schema?:string;layout?:string;heightM?:number;crownRadiusM?:number;trunkFrequencyHz?:number;branchFrequencyHz?:number;flutterFrequencyHz?:number;maxTrunkBendRad?:number;maxBranchBendRad?:number;maxBendRad?:number;flutterAmplitudeM?:number}
 export const isFoliageMaterial=(material:T.Material)=>material.userData.livingTransmissionFactor!==undefined||(!/bark|wood|trunk|branch/i.test(material.name)&&/leaf|leav|foliage|grass|needle|veg18_atlas/i.test(material.name));
 export const isTreeCategory=(category:string|undefined)=>category==='tree'||category?.startsWith('tree_')===true;
 export const isVegetationCategory=(category:string|undefined)=>isTreeCategory(category)||['grass','shrub','hedge','weed','shrub_low','ground_cover'].includes(category??'');
 /** One travelling field in campus metres. No per-instance CPU animation. */
 export class EnvironmentWind {
+ lawn?:import('./photographic-lawn').PhotographicLawn;
  readonly time={value:0};readonly direction={value:new T.Vector2(.86,.51).normalize()};
  readonly strength={value:.65};readonly gusts={value:.65};readonly enabled={value:1};
  private heading=31;
@@ -96,7 +97,8 @@ export function foliageLighting(material:T.MeshStandardMaterial,transmission=.17
  if(native)transmission=T.MathUtils.clamp(sourceFactor,0,1)*T.MathUtils.clamp(material.userData.livingTransmissionScale??.35,0,1);
  const before=material.onBeforeCompile.bind(material),key=material.customProgramCacheKey();
  material.onBeforeCompile=(shader,renderer)=>{before(shader,renderer);// Center the MSAA ramp around the cutout. Preserve the authored cutoff without MSAA.
- shader.fragmentShader=shader.fragmentShader.replace('#include <alphatest_fragment>',T.ShaderChunk.alphatest_fragment.replace('alphaTest, alphaTest + fwidth( diffuseColor.a )','alphaTest - .5*fwidth(diffuseColor.a), alphaTest + .5*fwidth(diffuseColor.a)'));
+ shader.fragmentShader=shader.fragmentShader.replace('#include <alphatest_fragment>',T.ShaderChunk.alphatest_fragment.replace('alphaTest, alphaTest + fwidth( diffuseColor.a )','alphaTest - max(.025,.65*fwidth(diffuseColor.a)), alphaTest + max(.025,.65*fwidth(diffuseColor.a))'));
+ if(material.userData.calibratedLeaf)shader.fragmentShader=shader.fragmentShader.replace('#include <lights_physical_fragment>','#include <lights_physical_fragment>\nmaterial.specularColor*=.30; material.roughness=max(material.roughness,.78);');
  shader.uniforms.livingLeafGain={value:transmission};shader.fragmentShader='uniform float livingLeafGain;\n'+shader.fragmentShader;if(texture){texture.updateMatrix();shader.uniforms.livingLeafMap={value:texture};shader.uniforms.livingLeafMatrix={value:texture.matrix};shader.vertexShader='uniform mat3 livingLeafMatrix;varying vec2 livingLeafUv;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <uv_vertex>','#include <uv_vertex>\nlivingLeafUv=(livingLeafMatrix*vec3(uv,1.0)).xy;');shader.fragmentShader='uniform sampler2D livingLeafMap;varying vec2 livingLeafUv;\n'+shader.fragmentShader;}shader.fragmentShader=shader.fragmentShader.replace('#include <lights_physical_pars_fragment>',`#include <lights_physical_pars_fragment>
  void RE_Direct_Living(const in IncidentLight directLight,const in vec3 geometryPosition,const in vec3 geometryNormal,const in vec3 geometryViewDir,const in vec3 geometryClearcoatNormal,const in PhysicalMaterial material,inout ReflectedLight reflectedLight){
   vec3 livingPrevious=reflectedLight.directDiffuse;
@@ -114,7 +116,7 @@ export function foliageLighting(material:T.MeshStandardMaterial,transmission=.17
  }
  #undef RE_Direct
  #define RE_Direct RE_Direct_Living
- `);};material.customProgramCacheKey=()=>key+':thin-leaf-v3-'+Number(native)+'-'+Number(!!texture)+'-'+JSON.stringify(colour)+'-'+(material.userData.livingTransmissionChannel??'a');material.userData.livingTransmission=transmission;
+ `);};material.customProgramCacheKey=()=>key+':thin-leaf-v4-'+Number(!!material.userData.calibratedLeaf)+'-'+Number(native)+'-'+Number(!!texture)+'-'+JSON.stringify(colour)+'-'+(material.userData.livingTransmissionChannel??'a');material.userData.livingTransmission=transmission;
 }
 
 export function animatedShadows(mesh:T.Mesh,wind:EnvironmentWind,options:WindOptions){
