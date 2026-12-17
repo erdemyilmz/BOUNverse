@@ -1,0 +1,46 @@
+{
+ "registryId": "BSC-018",
+ "step": "20A",
+ "change": "corner tower added to the standalone model (nothing else changed)",
+ "tower": {
+  "plan_world_xz": [
+   [
+    223.2,
+    52.8
+   ],
+   [
+    227.7,
+    56.8
+   ],
+   [
+    222.7,
+    62.5
+   ],
+   [
+    218.2,
+    58.5
+   ]
+  ],
+  "plan_status": "observed (GIS footprint projection, vertices 19-21; 4th corner closes the square inside the main block)",
+  "cornice_top_m": [
+   22.0,
+   "estimated (+-1.5 m) from the 1922 and 2019 photos: about one storey above the 17.2 m eave"
+  ],
+  "storeys": [
+   "inferred",
+   "sills / heads of the main block's measured passage face: 5.26-7.51, 9.86-12.21, 14.09-15.96"
+  ],
+  "top_storey": [
+   "observed (1922)",
+   "three round-arched openings per face, 17.6-20.3 m"
+  ],
+  "door": [
+   "observed (1922)",
+   "arched door at the foot of the court face"
+  ],
+  "roof": [
+   "inferred",
+   "flat behind the cornice"
+  ]
+ }
+}

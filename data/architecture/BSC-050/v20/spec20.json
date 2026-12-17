@@ -1,0 +1,223 @@
+{
+ "registryId": "BSC-050",
+ "name": "Anderson Hall",
+ "step": "20A",
+ "frame": {
+  "origin_xz": [
+   55.76,
+   27.82
+  ],
+  "u_dir_xz": [
+   -0.17326292169304733,
+   0.9848756063414247
+  ],
+  "v_dir_xz": [
+   -0.9848756063414247,
+   -0.17326292169304733
+  ],
+  "length_m": 41.49762643814704,
+  "depth_m": 16.6,
+  "status": "observed",
+  "source": "official GIS footprint (university ykr_yapi), east wall NE -> SE corner"
+ },
+ "heights": {
+  "cornice_top": [
+   19.0,
+   "observed",
+   "night photo 19.0 m (range 18.2-19.8 over pitch, stair-node elevation and eye-height assumptions)"
+  ],
+  "soffit": [
+   18.8,
+   "observed",
+   "night photo 18.7 +-0.8"
+  ],
+  "frieze": [
+   [
+    18.1,
+    18.65
+   ],
+   "observed",
+   "night photo: plain band with paired brackets above the top-floor heads"
+  ],
+  "ridge": [
+   23.25,
+   "observed",
+   "night photo 23.25 (22.4-24.1)"
+  ],
+  "gable_cap": [
+   21.6,
+   "observed",
+   "night photo 21.7 / 21.4 (north / south bay)"
+  ],
+  "gable_shoulder": [
+   20.0,
+   "observed",
+   "night photo, bay parapet shoulders"
+  ],
+  "storeys": {
+   "ground": [
+    [
+     1.9,
+     4.4
+    ],
+    "inferred",
+    "1922 photo proportions; hidden by trees today"
+   ],
+   "second": [
+    [
+     6.45,
+     8.7
+    ],
+    "observed",
+    "night photo sill 6.45, head 8.71 (south bay tripartite window and main wall)"
+   ],
+   "third": [
+    [
+     10.75,
+     13.9
+    ],
+    "observed",
+    "night photo sill 10.75, segmental crown 13.88, keystone above"
+   ],
+   "top": [
+    [
+     15.9,
+     18.07
+    ],
+    "observed",
+    "night photo sill 15.90, head 18.07"
+   ]
+  },
+  "hoods": [
+   [
+    15.55,
+    15.9
+   ],
+   "observed",
+   "dark sloped tops under the top-floor sills (night photo, 670 s frame): one per third-floor window, 2.5 m wide"
+  ],
+  "bands": [
+   [
+    [
+     0.0,
+     0.92
+    ],
+    "inferred",
+    "plinth"
+   ],
+   [
+    [
+     5.3,
+     5.55
+    ],
+    "inferred",
+    "string course under the second floor (1922 photo shows one)"
+   ],
+   [
+    [
+     10.3,
+     10.78
+    ],
+    "observed",
+    "sill course of the third floor (night photo 10.4-10.8)"
+   ]
+  ]
+ },
+ "front_axes_u": [
+  [
+   2.0,
+   5.8,
+   14.65,
+   17.7,
+   20.75,
+   23.8,
+   26.85,
+   35.7,
+   39.5
+  ],
+  "observed",
+  "photo-fitted window axes 2.09, 5.86, 14.64, 17.66, 20.72, 23.67, 26.81, 35.77 (symmetric about 20.75)"
+ ],
+ "window_w": [
+  1.15,
+  "observed",
+  "top-floor window 77 px at 66.9 px/m"
+ ],
+ "bays": {
+  "centres_u": [
+   10.55,
+   30.95
+  ],
+  "width": 5.0,
+  "proud": 0.45,
+  "status": {
+   "centres": "observed",
+   "width": "observed (night photo 4.6-5.1 m)",
+   "proud": "inferred (cornice returns visible; depth not measurable)"
+  },
+  "arch": {
+   "w": 3.3,
+   "bottom": 10.75,
+   "spring": 17.55,
+   "status": "observed: two-storey round-arched recess, crown just above the main cornice line (2016 photo)"
+  },
+  "recess_depth": [
+   1.65,
+   "inferred"
+  ],
+  "balcony": {
+   "floor": 14.9,
+   "rail_top": 15.65,
+   "status": "observed (night photo), stone balusters"
+  },
+  "loggia_window": {
+   "w": 2.3,
+   "bottom": 15.0,
+   "spring": 16.95,
+   "status": "observed: round-headed window behind the balcony"
+  },
+  "lower_window": {
+   "w": 2.5,
+   "sill": 10.95,
+   "head": 13.3,
+   "status": "observed (2016 photo): tripartite narrow / wide / narrow"
+  },
+  "second_floor": {
+   "pattern": "tripartite 0.55 / 1.3 / 0.55",
+   "status": "observed (night photo, south bay)"
+  },
+  "entrance": {
+   "w": 1.8,
+   "spring": 3.0,
+   "status": "inferred from the 1922 photo (arched doorways at the head of the twin stairs)"
+  },
+  "gable": {
+   "cap_half": 0.55,
+   "neck_half": 0.45,
+   "status": "observed outline (night photo, 670 s frame)"
+  }
+ },
+ "corner_strip_w": [
+  0.8,
+  "observed",
+  "plain light ashlar at the corners (night photo)"
+ ],
+ "pier_chains": [
+  "observed",
+  "light rusticated chain (alternating long/short blocks) in the middle of every pier; grey rubble panels between"
+ ],
+ "roof": {
+  "type": "hip",
+  "overhang": 0.85,
+  "material": "red clay tile",
+  "status": "observed (Commons 2005 PD, 2016 CC BY-SA 2.0, 1922)"
+ },
+ "sides_and_rear": [
+  "inferred",
+  "same vocabulary as the front without bays; windows dropped where the terrain (rear is ~5 m higher) covers them"
+ ],
+ "rear_annex": [
+  "inferred",
+  "rear projection on the official footprint (stair wing); height assumed equal to the main block"
+ ]
+}
