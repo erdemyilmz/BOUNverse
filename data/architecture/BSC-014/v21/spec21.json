@@ -1,0 +1,49 @@
+{
+ "registryId": "BSC-014",
+ "step": "21A",
+ "facade_offset_m": 0.088,
+ "facade": "south (street) side, estimated",
+ "gables": [
+  {
+   "u_m": 4.19,
+   "fraction": 0.115,
+   "width_m": 3.0,
+   "apex_above_eave_m": 3.4,
+   "kind": "small",
+   "status": "observed (presence, order) / estimated (position, size)"
+  },
+  {
+   "u_m": 14.22,
+   "fraction": 0.39,
+   "width_m": 5.0,
+   "apex_above_eave_m": 4.8,
+   "kind": "large (entrance bay)",
+   "status": "observed (presence, order) / estimated (position, size)"
+  },
+  {
+   "u_m": 20.78,
+   "fraction": 0.57,
+   "width_m": 2.6,
+   "apex_above_eave_m": 3.4,
+   "kind": "small",
+   "status": "observed (presence, order) / estimated (position, size)"
+  },
+  {
+   "u_m": 26.25,
+   "fraction": 0.72,
+   "width_m": 2.6,
+   "apex_above_eave_m": 3.4,
+   "kind": "small",
+   "status": "observed (presence, order) / estimated (position, size)"
+  },
+  {
+   "u_m": 30.99,
+   "fraction": 0.85,
+   "width_m": 5.5,
+   "apex_above_eave_m": 4.8,
+   "kind": "large",
+   "status": "observed (presence, order) / estimated (position, size)"
+  }
+ ],
+ "evidence": "Evidence (reference only, nothing used as texture):\n  observed : five straight-sided stone gables rising above the eave of the long street facade - two large ones over\n             projecting bays (one over the arched entrance) and three small dormer gables - each with a stone coping,\n             kneelers at the shoulders and a window in the gable (Robert College photograph 'Theodorus Hall', 1922,\n             public domain; university GIS POI photo geopoi/54/49: entrance under a gable, arched red-brown door)\n  estimated: positions along the facade from the 1922 photograph (fractions of the facade length 0.115, 0.39, 0.57,\n             0.72, 0.85 from the west end), widths 3.0 / 5.0 / 2.6 / 2.6 / 5.5 m, apex 2.8 m (small) and 4.2 m (large)\n             above the 11.6 m eave (+-0.7 m)\n  estimated: the gabled facade is the south (street) side, facing Anderson Hall: both photographs show it from a\n             road with a stone retaining wall in front\n  inferred : two-light mullioned gable windows, slate gable roofs running back into the main roof.\nCollider unchanged (the gables are above the eave). usage: python -m architecture.theodorus21  (pipeline venv)"
+}
