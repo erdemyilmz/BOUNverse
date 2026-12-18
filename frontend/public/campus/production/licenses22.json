@@ -1,0 +1,74 @@
+{
+ "step": "22A",
+ "items": [
+  {
+   "asset": "distant/v22 terrain",
+   "sources": [
+    {
+     "id": "Copernicus GLO-30 DEM",
+     "license": "Copernicus DEM licence (free use with attribution): 'produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA'"
+    }
+   ]
+  },
+  {
+   "asset": "distant/v22 coastline, land cover, roads, landmarks",
+   "sources": [
+    {
+     "id": "OpenStreetMap (Overpass API)",
+     "license": "ODbL-1.0",
+     "attribution": "(c) OpenStreetMap contributors"
+    }
+   ]
+  },
+  {
+   "asset": "distant/v22 buildings, vegetation exclusion",
+   "sources": [
+    {
+     "id": "Overture Maps Foundation, buildings theme, release 2026-11-18.0",
+     "license": "ODbL-1.0 (OSM-derived) / CDLA-Permissive-2.0 (ML footprints); attribution: © OpenStreetMap contributors, Overture Maps Foundation",
+     "counts": {
+      "OpenStreetMap": 91293,
+      "Microsoft ML Buildings": 41557
+     }
+    }
+   ]
+  },
+  {
+   "asset": "distant/v22 bridge dimensions",
+   "sources": [
+    {
+     "id": "Wikipedia / Structurae / ICE pages for the 15 July Martyrs, Fatih Sultan Mehmet and Yavuz Sultan Selim bridges",
+     "license": "facts only"
+    }
+   ]
+  },
+  {
+   "asset": "comparison photographs (reference only, never used as textures)",
+   "sources": [
+    {
+     "id": "The Bosphorus from the Campus of Boğaziçi University (Panoramio, 2005)",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Bosphorus_from_the_Campus_of_Bo%C4%9Fazi%C3%A7i_University_-_panoramio.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "id": "Istanbul photos by J.Lubbock 2015 876, 877",
+     "url": "https://commons.wikimedia.org/wiki/File:Istanbul_photos_by_J.Lubbock_2015_876.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "id": "owner's Hamlin Hall photograph and gameplay screenshot",
+     "license": "owner-supplied, project use"
+    }
+   ]
+  },
+  {
+   "asset": "buildings/v22 BSC-021, ground/v22",
+   "sources": [
+    {
+     "id": "materials as 17A-21A (Poly Haven / ambientCG CC0 scans, photo-projected walls)",
+     "license": "CC0-1.0 / project photographs"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "schema": "bounverse.production.v1",
- "generated": "2026-12-16T23:46:26+00:00",
+ "generated": "2026-12-17T17:40:03+00:00",
  "frame": {
   "units": "metres",
   "axes": "campus local: X east, Y up, Z south",
@@ -18,7 +18,7 @@
   "textures": "JPEG (colour, normal, ORM), PNG only for alpha cards. KTX2/Basis not produced here (needs an external encoder binary); the textures are power-of-two and can be transcoded without changes",
   "lightmaps": "Radiance RGBE (.hdr), linear float; LOD0 2048 px, LOD1 1024 px; KTX2/BC6H would cut the size ~4x but needs an external encoder",
   "step18": {
-   "index": "production/compressed/v20/compressed.json",
+   "index": "production/compressed/v22/compressed.json",
    "trees": "meshopt + KTX2 (ETC1S colour, UASTC normal/ORM), shared textures per species; wind packed (see manifest.wind.packed)",
    "atlases": "UASTC + zstd KTX2 (PSNR >= 30 dB normals, >= 35 dB colour after transcoding)",
    "lightmaps": "R16G16B16A16_SFLOAT KTX2 + zstd, bit-exact to the RGBE masters, -24 % bytes",
@@ -32,6 +32,13 @@
   "step20": {
    "index": "production/compressed/v20/compressed.json",
    "buildings": "meshopt + KTX2 variants of the two Step 20A buildings under compressed/v20/buildings (listed in compressed.json 'buildings20', keyed by master url + sha256; optional)"
+  },
+  "step21": {
+   "index": "production/compressed/v21/compressed.json",
+   "note": "optional meshopt + KTX2 variants of every 21A file, keyed by master url + sha256"
+  },
+  "step22": {
+   "index": "production/compressed/v22/compressed.json"
   }
  },
  "lod": {
@@ -74,16 +81,16 @@
    "collider_note": "geometry surfaces are the authored model's (masonry only subdivided in-plane), so the existing collider stays valid",
    "lods": {
     "lod0": {
-     "url": "production/buildings/v17/BSC-021_lod0.glb",
-     "bytes": 21022760,
-     "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc",
-     "triangles": 395777
+     "url": "production/buildings/v22/BSC-021_lod0.glb",
+     "bytes": 20196020,
+     "sha256": "40f34bf39053786ff25f2bb84c4b23a5c745da668cfc21daf1263654b429b44d",
+     "triangles": 366949
     },
     "lod1": {
-     "url": "production/buildings/v17/BSC-021_lod1.glb",
-     "bytes": 13647696,
-     "sha256": "63ae1759a19d86ce72fa4b32ee5b70f3bac5e9ccc30b0f01bb1ee5865676930e",
-     "triangles": 179630
+     "url": "production/buildings/v22/BSC-021_lod1.glb",
+     "bytes": 12689704,
+     "sha256": "e800fc3c33587373d932453f224a9da799f4df61026f045f53ffbe7738696843",
+     "triangles": 164568
     }
    },
    "evidence": "observed",
@@ -153,6 +160,43 @@
      }
     },
     "geometry": "unchanged since 17A (same GLB, same sha256)"
+   },
+   "step22": {
+    "change": "roof zone rebuilt against the owner's lawn photograph: main mansard lower slope 4.6 m (was a low navy hip), grey slate; one bonnet-pedimented dormer per window axis; four raised square mansard pavilions at the GIS footprint's corner projections; two brick chimneys; window frames white-painted timber; wrought-iron balconettes removed from the lower floors of the lawn (NW) face; glass darker and more reflective. Walls below 15.5 m are the 17A photo-projected walls, unchanged",
+    "evidence": {
+     "observed": "mansard colour and proportion, dormer form and rhythm, corner pavilions, NE chimney, white frames, balconettes on the upper row only (owner photograph, data/references/hamlin22)",
+     "estimated": "mansard heights (+-0.4 m), dormer size (+-0.2 m), pavilion size (GIS corner projections, +-0.5 m)",
+     "inferred": "second chimney position, pavilion and dormer details on faces not in the photograph"
+    },
+    "spec": "data/architecture/BSC-021/v22",
+    "builder": "pipeline/architecture/hamlin22.py + experiments/nextgen/scripts/ham22_merge.py, win22.py",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v22/BSC-021_lod0.hdr",
+      "bytes": 13080532,
+      "sha256": "81d609c0297a52c292b8864bb8ca56533d3c092ed8cd7c7d5272c69ce7a96220"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v22/BSC-021_lod1.hdr",
+      "bytes": 3231068,
+      "sha256": "31c4ec03337aa69c44862f9dd62919b8a144034cb70152371a37b8793ccac439"
+     }
+    },
+    "replaces_lods": {
+     "lod0": {
+      "url": "production/buildings/v17/BSC-021_lod0.glb",
+      "bytes": 21022760,
+      "sha256": "e0bd86031e334f9c2833afcbafb8cccce668e6fb4bc0a0472f868937fa9dc8bc",
+      "triangles": 395777
+     },
+     "lod1": {
+      "url": "production/buildings/v17/BSC-021_lod1.glb",
+      "bytes": 13647696,
+      "sha256": "63ae1759a19d86ce72fa4b32ee5b70f3bac5e9ccc30b0f01bb1ee5865676930e",
+      "triangles": 179630
+     }
+    },
+    "collider": "unchanged (all changes are above the 15.5 m eave or flush with the wall)"
    }
   },
   {
@@ -823,16 +867,16 @@
    "collider_note": "footprint prism from the architecture pipeline; the placeholder collider of the same footprint can stay",
    "lods": {
     "lod0": {
-     "url": "production/buildings/v19/BSC-014_lod0.glb",
-     "bytes": 4709656,
-     "sha256": "28e7cda5d05dcbc3cc27be8751f103a00b266dc0844d0713a1e64710686346aa",
-     "triangles": 15558
+     "url": "production/buildings/v21/BSC-014_lod0.glb",
+     "bytes": 4761500,
+     "sha256": "28083df640fcc0230e61e23c1c446b82883cce5c6f6d16af312dfa3a8bfe15cd",
+     "triangles": 16213
     },
     "lod1": {
-     "url": "production/buildings/v19/BSC-014_lod1.glb",
-     "bytes": 4128200,
-     "sha256": "d4a2b5515ae401076b5eb88e4c0698b69af048fa687d4b44ff628fa4a889bb8d",
-     "triangles": 7110
+     "url": "production/buildings/v21/BSC-014_lod1.glb",
+     "bytes": 4176516,
+     "sha256": "7dcd761a837eb42f23bd5bdb274b78a5ba4b9df7e1d2917cc0b566ad0a2e995b",
+     "triangles": 7705
     }
    },
    "evidence": "Theodorus Hall (dormitory). The university POI photo (geopoi/54/49) shows the entrance front: light buff coursed ashlar, rectangular timber windows in dressed stone surrounds with mullions, a pointed-arch red timber double door in a stone surround, gabled bays rising above the eaves, an iron railing and gate. The Commons film photograph (CC BY-SA 4.0) shows three storeys and steep gables. Roof pitch and material, rear fronts and the window count are inferred.",
@@ -924,6 +968,39 @@
      }
     },
     "spec": "pipeline/config/architecture/BSC-014.json"
+   },
+   "step21": {
+    "change": "five stone gables (two large over projecting bays, one over the entrance, three small dormer gables) added on the street facade; rest of the 19A model unchanged",
+    "evidence": "observed: presence and order (1922 Robert College photograph, public domain; university POI photo geopoi/54/49); estimated: positions and sizes (+-0.7 m); inferred: gable windows",
+    "spec": "data/architecture/BSC-014/v21/spec21.json",
+    "builder": "pipeline/architecture/theodorus21.py",
+    "lightmap_files": {
+     "lod0": {
+      "url": "production/lightmaps/v21/BSC-014_lod0.hdr",
+      "bytes": 10736261,
+      "sha256": "4ace9e5655b0e055a745db6040125c33e7fe7a11d1ab4cc0d51ba4f7b8f105e8"
+     },
+     "lod1": {
+      "url": "production/lightmaps/v21/BSC-014_lod1.hdr",
+      "bytes": 2992440,
+      "sha256": "520af5b5fbb808246c314931c0bcc3a5cbd39fe2b6d2aa3fe058412e1f69b2aa"
+     }
+    },
+    "replaces_lods": {
+     "lod0": {
+      "url": "production/buildings/v19/BSC-014_lod0.glb",
+      "bytes": 4709656,
+      "sha256": "28e7cda5d05dcbc3cc27be8751f103a00b266dc0844d0713a1e64710686346aa",
+      "triangles": 15558
+     },
+     "lod1": {
+      "url": "production/buildings/v19/BSC-014_lod1.glb",
+      "bytes": 4128200,
+      "sha256": "d4a2b5515ae401076b5eb88e4c0698b69af048fa687d4b44ff628fa4a889bb8d",
+      "triangles": 7110
+     }
+    },
+    "collider": "unchanged (the gables are above the eave)"
    }
   },
   {
@@ -1822,7 +1899,288 @@
    "method": "every paving vertex takes the height of the runtime support function that owns it (coverage order, padding and profiles as frontend/src/infrastructure.ts), queried from the running app; +0.015 m lift. Vertical curb faces where neighbouring floors differ by > 1 cm, skirts into the terrain at open edges. Staircase ramps are not paved over: the existing stair visuals stay and no stair geometry is made from collision ramps.",
    "runtime": "skip conformGround for this file (vertices already sit on the support), or treat |delta| <= 0.02 m as conformed; collision is unchanged"
   },
-  "supportConformed": "bounverse.runtime-support-reference.v1"
+  "supportConformed": "bounverse.runtime-support-reference.v1",
+  "step21_candidate": {
+   "change": "regenerated on Codex's Step 20B support export: every vertex inside a support region takes the engine's own height (checked: max deviation 0.0 m on 20794 LOD0 vertices); court surface re-toned to the blue acrylic seen in the 2019 Commons photograph and the r10 frame",
+   "support": "work/v21/support (support20.json, 20B)",
+   "meta": {
+    "validation": {
+     "lod0": {
+      "vertices_checked": 20794,
+      "max_abs_dev_m": 0.0,
+      "p99_m": 0.0,
+      "over_5mm": 0
+     },
+     "lod1": {
+      "vertices_checked": 8076,
+      "max_abs_dev_m": 0.0,
+      "p99_m": 0.0,
+      "over_5mm": 0
+     }
+    }
+   },
+   "lightmap_files": {
+    "lod0": {
+     "url": "production/lightmaps/v21/guney_ground_lod0.hdr",
+     "bytes": 12533440,
+     "sha256": "17577ca8473653092b7ebe85a57d6b8fb1b712d3282a69080239dd6450b2f2b7"
+    },
+    "lod1": {
+     "url": "production/lightmaps/v21/guney_ground_lod1.hdr",
+     "bytes": 3288952,
+     "sha256": "b8b7222d2af4b4d7dbc527031b84fe09f7e16958addbb2a0f485ea19be629808"
+    }
+   },
+   "replaces_lods": {
+    "lod0": {
+     "url": "production/ground/v18/guney_ground_lod0.glb",
+     "bytes": 7682296,
+     "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0",
+     "triangles": 60711
+    },
+    "lod1": {
+     "url": "production/ground/v18/guney_ground_lod1.glb",
+     "bytes": 2721336,
+     "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73",
+     "triangles": 29532
+    }
+   },
+   "builder": "experiments/nextgen/scripts/ground21.py",
+   "status": "published but NOT active: the app runtime support verification rejected it (max 0.61 m, p99 1 mm, outliers around the passage x 165-177 z 64); ground.lods is back on v18 until Codex confirms the live support",
+   "candidate_lods": {
+    "lod0": {
+     "url": "production/ground/v21/guney_ground_lod0.glb"
+    },
+    "lod1": {
+     "url": "production/ground/v21/guney_ground_lod1.glb"
+    }
+   }
+  },
+  "step22": {
+   "change": "21A paving with every upward triangle unwelded; each corner takes the live runtime support (infrastructure.supportHeight) at exactly the verifier's probe point (0.1 % toward its own triangle) + 0.015 m; vertical skirts close the seams where two sides now differ by > 5 mm (normal.y = 0, skipped by the verifier like curbs)",
+   "why": "Codex 21B SUPPORT: v21 failed verifyConformedGround (647 / 95,490 probes > 2 cm, max 0.61 m) because shared corners belonged to two support floors; advice was to split shared corners",
+   "check": {
+    "method": "re-probed the exported GLB in the running app (support_query.mjs, read-only) with the verifier's rule",
+    "lod0": {
+     "checked": 95295,
+     "missing": 0,
+     "p99_m": 0.0,
+     "max_m": 0.0858,
+     "over_2cm": 1
+    },
+    "lod1": {
+     "checked": 30273,
+     "missing": 0,
+     "p99_m": 0.0,
+     "max_m": 0.0,
+     "over_2cm": 0
+    }
+   },
+   "build": {
+    "source": "work/v21/ground (Step 21A paving)",
+    "support": "live app infrastructure.supportHeight at the verifier probe points",
+    "result": {
+     "lod0": {
+      "probes": 95535,
+      "missing": 0,
+      "moved_over_2cm": 651,
+      "skirt_quads": 1098,
+      "max_move_m": 0.607
+     },
+     "lod1": {
+      "probes": 30411,
+      "missing": 0,
+      "moved_over_2cm": 397,
+      "skirt_quads": 279,
+      "max_move_m": 0.527
+     }
+    }
+   },
+   "lightmap_files": {
+    "lod0": {
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "bytes": 12607463,
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8"
+    },
+    "lod1": {
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "bytes": 3261431,
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd"
+    }
+   },
+   "lods": {
+    "lod0": {
+     "url": "production/ground/v22/guney_ground_lod0.glb",
+     "bytes": 7974492,
+     "sha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "triangles": 65144
+    },
+    "lod1": {
+     "url": "production/ground/v22/guney_ground_lod1.glb",
+     "bytes": 2847880,
+     "sha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "triangles": 30671
+    }
+   },
+   "replaces_lods": {
+    "lod0": {
+     "url": "production/ground/v18/guney_ground_lod0.glb",
+     "bytes": 7682296,
+     "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0",
+     "triangles": 60711
+    },
+    "lod1": {
+     "url": "production/ground/v18/guney_ground_lod1.glb",
+     "bytes": 2721336,
+     "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73",
+     "triangles": 29532
+    }
+   },
+   "builder": "experiments/nextgen/scripts/ground22.py",
+   "status": "candidate: ground.lods still points at v18; to switch, set ground.lods = ground.step22.lods and replace the guney-ground entries of lightmaps/v22/lightmaps.json with ground.step22.lightmap_entries",
+   "lightmap_entries": [
+    {
+     "assetId": "guney-ground",
+     "lod": "lod0",
+     "material": "ground_cobblestone",
+     "geometrySha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod0",
+     "material": "ground_concrete",
+     "geometrySha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod0",
+     "material": "ground_court",
+     "geometrySha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod0",
+     "material": "ground_curb",
+     "geometrySha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod0",
+     "material": "ground_stairs_stone",
+     "geometrySha256": "c8860982226e61b717f7dcfedeb2086e65b256b6abb33986b6451acc12cd08e3",
+     "url": "production/lightmaps/v22/guney_ground_lod0.hdr",
+     "sha256": "7389c453dc067e945d74b026549fd19682adadfb76ec4220cad4a469521a1fe8",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod1",
+     "material": "ground_cobblestone",
+     "geometrySha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod1",
+     "material": "ground_concrete",
+     "geometrySha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod1",
+     "material": "ground_court",
+     "geometrySha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod1",
+     "material": "ground_curb",
+     "geometrySha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    },
+    {
+     "assetId": "guney-ground",
+     "lod": "lod1",
+     "material": "ground_stairs_stone",
+     "geometrySha256": "41aa25fcb92be7e3e1262b97fab72bf5500de0eb882395ad50d5d9fd753e5170",
+     "url": "production/lightmaps/v22/guney_ground_lod1.hdr",
+     "sha256": "c951f14a8c579791706221393a7b6173ca2ed3d6406ae7eeeff49fe81eed67fd",
+     "uvChannel": 2,
+     "encoding": "rgbe",
+     "intensity": 1.0,
+     "indirectOnly": true,
+     "includesAO": true,
+     "includesSkyBounce": true
+    }
+   ]
+  }
  },
  "library": [
   {
@@ -4860,8 +5218,8 @@
   "metal railings": "the architectural models already carry separate iron railings (BSC-021_iron); the court fence and stair railing are contract structures rendered by the app",
   "ktx2": "see compression.textures"
  },
- "lightmaps": "production/lightmaps/v20/lightmaps.json",
- "step": "20A",
+ "lightmaps": "production/lightmaps/v22/lightmaps.json",
+ "step": "22A",
  "decals": {
   "assetId": "guney-decals",
   "position": [
@@ -5170,5 +5528,849 @@
    }
   },
   "note": "Step 20A architectural material library: CC0 Poly Haven scans re-toned to colours sampled from campus photographs; tile size and colour evidence in each material.json. Components: pipeline/architecture/components20.py"
+ },
+ "landscape21": {
+  "placements": {
+   "url": "production/landscape/v21/landscape21.json",
+   "bytes": 128393,
+   "sha256": "ac86ff0a97ff79494f6f8b2db82832ce431df67e5f1e3c4440604b9c6a882b18"
+  },
+  "schema": "bounverse.landscape.v1",
+  "library": {
+   "ovoid21_a": {
+    "id": "ovoid21_a",
+    "category": "tree_ovoid",
+    "species": "ovoid evergreen small tree, bay / cherry-laurel habit (species not identified)",
+    "variant": "a",
+    "age_factor": 1.0,
+    "height_m": 8.46,
+    "crown_diameter_m": 6.02,
+    "trunk_base_radius_m": 0.2,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_ovoid/ovoid21_a_lod0.glb",
+      "bytes": 2821104,
+      "sha256": "ef5f378c713090cd999c35228619c3f43df9c5fe5e30a898c45e666debcbe92f",
+      "triangles": 23656,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_ovoid/ovoid21_a_lod0_meshopt_ktx2.glb",
+       "bytes": 2027004,
+       "sha256": "e56bbbfe0ecb3a413ce4b027560a24ec977704e7b33aee43fe0c07b3b8add01c",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_ovoid/ovoid21_a_lod1.glb",
+      "bytes": 662324,
+      "sha256": "fdb7b0f84da0b7d2ba1fc2b633c64f247dfa19db69b1e54cb8b5a6182bda184d",
+      "triangles": 3226,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_ovoid/ovoid21_a_lod1_meshopt_ktx2.glb",
+       "bytes": 578512,
+       "sha256": "fa23f2502c319977016eb61113b8790e07b3fc17ab67775839a9c52d6d7ca371",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 8.46,
+     "crownRadiusM": 3.01,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.02,
+     "maxBranchBendRad": 0.08,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "ovoid21_b": {
+    "id": "ovoid21_b",
+    "category": "tree_ovoid",
+    "species": "ovoid evergreen small tree, bay / cherry-laurel habit (species not identified)",
+    "variant": "b",
+    "age_factor": 0.85,
+    "height_m": 8.02,
+    "crown_diameter_m": 5.14,
+    "trunk_base_radius_m": 0.18,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_ovoid/ovoid21_b_lod0.glb",
+      "bytes": 2396660,
+      "sha256": "6ad5e90e795da5223393729974f56be6fd930928e9bab22c283476e468cad4e8",
+      "triangles": 16630,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_ovoid/ovoid21_b_lod0_meshopt_ktx2.glb",
+       "bytes": 1931796,
+       "sha256": "96d71263e9285acd9ab4dccd0f13b17fcca900f34546573ec1d25a6cab07525b",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_ovoid/ovoid21_b_lod1.glb",
+      "bytes": 622624,
+      "sha256": "f6f25f017833a4b88ef288894a5b0e37d8aa71f209516ff2db7a53052aabd822",
+      "triangles": 2442,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_ovoid/ovoid21_b_lod1_meshopt_ktx2.glb",
+       "bytes": 569016,
+       "sha256": "cd424e7f1bba4fd5401d2a0232eb86f618eec3e7d758b4e9187657e3c4a919b9",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 8.02,
+     "crownRadiusM": 2.57,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.02,
+     "maxBranchBendRad": 0.08,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "terrace21_a": {
+    "id": "terrace21_a",
+    "category": "tree_terrace",
+    "species": "terrace broadleaf, mature, leaning one-sided crown (species not identified)",
+    "variant": "a",
+    "age_factor": 1.0,
+    "height_m": 14.34,
+    "crown_diameter_m": 11.07,
+    "trunk_base_radius_m": 0.42,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_terrace/terrace21_a_lod0.glb",
+      "bytes": 6797528,
+      "sha256": "d184ebf31019a05522aadf9c181f912983636d7fc3cbb71558c9d112fcc9cca4",
+      "triangles": 96510,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_a_lod0_meshopt_ktx2.glb",
+       "bytes": 2958484,
+       "sha256": "b242d70d8f650e6b0b97e372552ee1ebc664fc03d74358e66b7c52dc59ded13e",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_terrace/terrace21_a_lod1.glb",
+      "bytes": 1198016,
+      "sha256": "11e5f1ab9ff09b6d96aeb1081fcd7b3541002c2da0c259f5f769c93a1ce7e959",
+      "triangles": 13724,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_a_lod1_meshopt_ktx2.glb",
+       "bytes": 727552,
+       "sha256": "92b03d8ad403ddc7d17ad187a5ed02fa9554d6d1ed0f6cde035adc4e05fa77b8",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 14.34,
+     "crownRadiusM": 5.53,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.03,
+     "maxBranchBendRad": 0.13,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "terrace21_b": {
+    "id": "terrace21_b",
+    "category": "tree_terrace",
+    "species": "terrace broadleaf, mature, leaning one-sided crown (species not identified)",
+    "variant": "b",
+    "age_factor": 0.9,
+    "height_m": 15.61,
+    "crown_diameter_m": 10.18,
+    "trunk_base_radius_m": 0.393,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_terrace/terrace21_b_lod0.glb",
+      "bytes": 5815676,
+      "sha256": "d1bd81960f9e6fd4c862c10df82780e31303af19ef28359915503fad25e6c7b5",
+      "triangles": 79988,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_b_lod0_meshopt_ktx2.glb",
+       "bytes": 2736860,
+       "sha256": "9c8fc602dd044e758706d9cd0217f11ede09d013122f5e053c059b815dc3db83",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_terrace/terrace21_b_lod1.glb",
+      "bytes": 1377160,
+      "sha256": "b5dc4ec767e9b37bedc4438a0f752631155e0f2285e1d0bffaf68c55c7b4e50c",
+      "triangles": 16996,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_b_lod1_meshopt_ktx2.glb",
+       "bytes": 766700,
+       "sha256": "1c80781f7f4214f8cd31a1679efc323af90786f2d50b5fbdbfa8a653ec509de8",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 15.61,
+     "crownRadiusM": 5.09,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.03,
+     "maxBranchBendRad": 0.13,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "terrace21_c": {
+    "id": "terrace21_c",
+    "category": "tree_terrace",
+    "species": "terrace broadleaf, mature, leaning one-sided crown (species not identified)",
+    "variant": "c",
+    "age_factor": 1.1,
+    "height_m": 15.68,
+    "crown_diameter_m": 14.02,
+    "trunk_base_radius_m": 0.447,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_terrace/terrace21_c_lod0.glb",
+      "bytes": 7848500,
+      "sha256": "b957d4693af9bcdc94fc8bb0a7d45b062a0379769fe625f85b98c212426ba06c",
+      "triangles": 113944,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_c_lod0_meshopt_ktx2.glb",
+       "bytes": 3167504,
+       "sha256": "564ce9b52bc49f07fc7c333f67a3f0bdb23a569effc5956cc9047158420ec4c4",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_terrace/terrace21_c_lod1.glb",
+      "bytes": 1319872,
+      "sha256": "30d815cf5abdb3bbc5a44e5214dee451216680a563d7bc08de5983fe1bb9bc85",
+      "triangles": 16272,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_terrace/terrace21_c_lod1_meshopt_ktx2.glb",
+       "bytes": 753836,
+       "sha256": "f0a91a35ee228adde757221f0dfe43f2937ec7068a9dc35fbd3c3d9bbcad6bc7",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 15.68,
+     "crownRadiusM": 7.01,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.03,
+     "maxBranchBendRad": 0.13,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "spreading21_a": {
+    "id": "spreading21_a",
+    "category": "tree_spreading",
+    "species": "spreading old broadleaf, broad dome (species not identified)",
+    "variant": "a",
+    "age_factor": 1.0,
+    "height_m": 11.15,
+    "crown_diameter_m": 14.4,
+    "trunk_base_radius_m": 0.55,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_spreading/spreading21_a_lod0.glb",
+      "bytes": 8291376,
+      "sha256": "df9119b977886b35e8d1a01bd032418bf23a57af5c5f3a94603a9fc0b68e963f",
+      "triangles": 123118,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_spreading/spreading21_a_lod0_meshopt_ktx2.glb",
+       "bytes": 3354380,
+       "sha256": "d03aed96c29af0ed2fb78b692082080a67ab500f7d77a966e0fcb0c5fd243f3a",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_spreading/spreading21_a_lod1.glb",
+      "bytes": 1823220,
+      "sha256": "af6bb1dbb21d8fd83ecde92988f3488e10d41f3a8cc89bb3915957ea454ef7f5",
+      "triangles": 25602,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_spreading/spreading21_a_lod1_meshopt_ktx2.glb",
+       "bytes": 896056,
+       "sha256": "779d8313d90e8e74930b40cf8789137599717227c6c6f6d8bebc37603dfd83f8",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 11.15,
+     "crownRadiusM": 7.2,
+     "trunkFrequencyHz": 0.15,
+     "branchFrequencyHz": 0.5,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.02,
+     "maxBranchBendRad": 0.12,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "spreading21_b": {
+    "id": "spreading21_b",
+    "category": "tree_spreading",
+    "species": "spreading old broadleaf, broad dome (species not identified)",
+    "variant": "b",
+    "age_factor": 0.9,
+    "height_m": 10.43,
+    "crown_diameter_m": 14.83,
+    "trunk_base_radius_m": 0.514,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_spreading/spreading21_b_lod0.glb",
+      "bytes": 7620524,
+      "sha256": "270e95fb954d54f1b3c0333f303dd4487a2efd2f3509c9bfc160efe118bbf109",
+      "triangles": 110430,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_spreading/spreading21_b_lod0_meshopt_ktx2.glb",
+       "bytes": 3206748,
+       "sha256": "2cd5879df895e7ce4ed45acdabe090ed024f355556604a90aac3afaa094df1bb",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_spreading/spreading21_b_lod1.glb",
+      "bytes": 1695732,
+      "sha256": "c673b0d6aff4a7c083f346e0554ee6b30b6c14e88098a975b08178c01c14f838",
+      "triangles": 23002,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_spreading/spreading21_b_lod1_meshopt_ktx2.glb",
+       "bytes": 866168,
+       "sha256": "a9739ae6246d805e5d132ad06c3eaa38ac7b1e884b3fa9afdc6ab7a6f6a605a9",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 10.43,
+     "crownRadiusM": 7.42,
+     "trunkFrequencyHz": 0.15,
+     "branchFrequencyHz": 0.5,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.02,
+     "maxBranchBendRad": 0.12,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "multistem21_a": {
+    "id": "multistem21_a",
+    "category": "tree_multistem",
+    "species": "multi-stem small tree, vase habit (species not identified)",
+    "variant": "a",
+    "age_factor": 1.0,
+    "height_m": 5.31,
+    "crown_diameter_m": 6.01,
+    "trunk_base_radius_m": 0.15,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_multistem/multistem21_a_lod0.glb",
+      "bytes": 2527440,
+      "sha256": "d1240e04f64c502a545f43500161a13608040ff8217e814766b8a60f22f04171",
+      "triangles": 13662,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_multistem/multistem21_a_lod0_meshopt_ktx2.glb",
+       "bytes": 2069928,
+       "sha256": "4229f253d5efe40b9aa3d25110357d26d3fb00b2f3fbbc041622f3705bbce480",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_multistem/multistem21_a_lod1.glb",
+      "bytes": 700544,
+      "sha256": "f248ed3a0d2de7a31741a30cb11c1d7852dac912b20e70fb284d4076f3de7ccf",
+      "triangles": 1812,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_multistem/multistem21_a_lod1_meshopt_ktx2.glb",
+       "bytes": 612780,
+       "sha256": "51da5ae0e9815ddf4a2a7140dced6b21a5f89103ab46063d088d82f3f9c1a38b",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 5.31,
+     "crownRadiusM": 3.01,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.03,
+     "maxBranchBendRad": 0.13,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "multistem21_b": {
+    "id": "multistem21_b",
+    "category": "tree_multistem",
+    "species": "multi-stem small tree, vase habit (species not identified)",
+    "variant": "b",
+    "age_factor": 0.85,
+    "height_m": 4.71,
+    "crown_diameter_m": 6.28,
+    "trunk_base_radius_m": 0.135,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/tree_multistem/multistem21_b_lod0.glb",
+      "bytes": 2469612,
+      "sha256": "c2f0225a2c3f70d474fddb8db51c7d0c85ab5f15c1d1f6186b3e77ddcb10090b",
+      "triangles": 12296,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_multistem/multistem21_b_lod0_meshopt_ktx2.glb",
+       "bytes": 2056604,
+       "sha256": "7e7368e3d5d95190a6508901fd724217c10777d07a39bb0c507e3a35c791d0c7",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/tree_multistem/multistem21_b_lod1.glb",
+      "bytes": 682852,
+      "sha256": "6b26b236399723c216728faccfe29905990c88acbc29414da4b9d0ea6eaa583a",
+      "triangles": 1432,
+      "compressed": {
+       "url": "production/compressed/v21/library/tree_multistem/multistem21_b_lod1_meshopt_ktx2.glb",
+       "bytes": 607924,
+       "sha256": "9b448009073f5184eed3eec5d36dfe24658cc0979a558d9ded33d5df51a37ea7",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 4.71,
+     "crownRadiusM": 3.14,
+     "trunkFrequencyHz": 0.22,
+     "branchFrequencyHz": 0.6,
+     "flutterFrequencyHz": 3.2,
+     "maxTrunkBendRad": 0.03,
+     "maxBranchBendRad": 0.13,
+     "flutterAmplitudeM": 0.05,
+     "attributes": {
+      "_WIND": "u8n x trunk (h/H)^1.5, y branch 0 base..1 tip, z flutter, w phase",
+      "_BRANCH": "f32 pivot xyz, w stiffness"
+     }
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "pivot": "trunk base",
+    "step": "21A"
+   },
+   "topiary_ball21": {
+    "id": "topiary_ball21",
+    "category": "shrub_clipped",
+    "description": "clipped ball shrub 1.6 x 1.25 m",
+    "height_m": 1.2,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/shrub_clipped/topiary_ball21_lod0.glb",
+      "bytes": 2889880,
+      "sha256": "b9bf9952f881449e1c39bee0b10ae2f77bf7ec1b65bda4c3156e7ab995ed0195",
+      "triangles": 1170,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/topiary_ball21_lod0_meshopt_ktx2.glb",
+       "bytes": 2068188,
+       "sha256": "0d995a48a3b5d9b528ccde8de332457fc1bb24ae46cae24abf9d42b05912b09f",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/shrub_clipped/topiary_ball21_lod1.glb",
+      "bytes": 987836,
+      "sha256": "0f0885b16d4b9dda1cad883fc4106c6d819b49992041afd5e50005fd06f0e2d6",
+      "triangles": 234,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/topiary_ball21_lod1_meshopt_ktx2.glb",
+       "bytes": 647824,
+       "sha256": "f37aa7808c39f2e90f22dc63198d7754190d071ed79c13e30f88663d8c8d42ae",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "gece photo: clipped ball north of the north Anderson stair (observed form; species not identified)",
+    "foliage": "smallleaf",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 1.2,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "topiary_column21": {
+    "id": "topiary_column21",
+    "category": "shrub_clipped",
+    "description": "clipped column 0.9 x 2.5 m",
+    "height_m": 2.49,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/shrub_clipped/topiary_column21_lod0.glb",
+      "bytes": 2918656,
+      "sha256": "bb257606f4741be13954e90667574ef187035c00925fe5e45865dd698594daa4",
+      "triangles": 1452,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/topiary_column21_lod0_meshopt_ktx2.glb",
+       "bytes": 2075608,
+       "sha256": "33a32056c69442fbfb5cbd707befc288f46061868a742f6f9ac3c486ea910d57",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/shrub_clipped/topiary_column21_lod1.glb",
+      "bytes": 993556,
+      "sha256": "9cd3e023ec3dcf07a6bb5ca78f994e88fadb5956f18fe3c61742687f6b39f2a6",
+      "triangles": 290,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/topiary_column21_lod1_meshopt_ktx2.glb",
+       "bytes": 649296,
+       "sha256": "e7591556b233159130c029fcc5f5cde6d0896f07d2f35116f5612984717a8e85",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "gece photo: clipped column shrub at the north end of the stepped seating (observed form)",
+    "foliage": "smallleaf",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 2.49,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "clipped_mound21": {
+    "id": "clipped_mound21",
+    "category": "shrub_clipped",
+    "description": "large clipped shrub mound ~3.6 x 2.6 x 1.85 m",
+    "height_m": 1.86,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/shrub_clipped/clipped_mound21_lod0.glb",
+      "bytes": 3020448,
+      "sha256": "8ab71c179485cb83ff646d9bd063445547629fee1473e18881cc02ca78eb1a31",
+      "triangles": 2450,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/clipped_mound21_lod0_meshopt_ktx2.glb",
+       "bytes": 2102436,
+       "sha256": "4ecbd7e822594372daa6a5dbdb50e73a085bbd464241c354ffe14d8461f4d6d8",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/shrub_clipped/clipped_mound21_lod1.glb",
+      "bytes": 1014160,
+      "sha256": "dc6bac51ed4a1285fc2d154b9a5d5cb757032874b170ab6086276170ddaefc5a",
+      "triangles": 492,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub_clipped/clipped_mound21_lod1_meshopt_ktx2.glb",
+       "bytes": 654688,
+       "sha256": "8259fe37b6aaefa8de097ebde6f6063d1a0f42e5ad879aca3167cbbd35a2dc89",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "Commons December 2016 Anderson photo: large clipped mounds on the lawn in front of the stepped seating (observed form)",
+    "foliage": "smallleaf",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 1.86,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "hedge_box21": {
+    "id": "hedge_box21",
+    "category": "hedge",
+    "description": "clipped hedge module 2.1 x 0.84 x 1.1 m (tile at 2.0 m)",
+    "height_m": 1.12,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/hedge/hedge_box21_lod0.glb",
+      "bytes": 2879872,
+      "sha256": "1a602ee947f45dfce9abca3ed4afdd107d7a51a0d4f5bcb2f6f9c97ceb80de3a",
+      "triangles": 1072,
+      "compressed": {
+       "url": "production/compressed/v21/library/hedge/hedge_box21_lod0_meshopt_ktx2.glb",
+       "bytes": 2065328,
+       "sha256": "af372a7f48ca127c35db4d89e285b3c78deb3ab55da378867adb5b04942849b6",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/hedge/hedge_box21_lod1.glb",
+      "bytes": 985988,
+      "sha256": "b12a058ca26ba199400d20bf6f12acf5c5b31ee53cdae63634aae6526e18445c",
+      "triangles": 216,
+      "compressed": {
+       "url": "production/compressed/v21/library/hedge/hedge_box21_lod1_meshopt_ktx2.glb",
+       "bytes": 647252,
+       "sha256": "7be2c7e373e7cd33fb3c9f9f95aa699ea80cd647255eb0e75aed63a59e2f19c1",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "gece photo: clipped hedge band along the Anderson terrace edge; Güney Meydan hedges (19A refs)",
+    "foliage": "smallleaf",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 1.12,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "shrub_informal21": {
+    "id": "shrub_informal21",
+    "category": "shrub",
+    "description": "informal evergreen shrub ~2.2 x 1.5 m",
+    "height_m": 1.63,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/shrub/shrub_informal21_lod0.glb",
+      "bytes": 1410284,
+      "sha256": "5ddafeda78c6773947c12f55237c227fe50aa0ab20694da94f065c0889ba3889",
+      "triangles": 620,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub/shrub_informal21_lod0_meshopt_ktx2.glb",
+       "bytes": 1128212,
+       "sha256": "cea9dc2e0066648bb493d4da8a441ef3f6df5e64de6fd8358fd9d62a70517ece",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/shrub/shrub_informal21_lod1.glb",
+      "bytes": 488392,
+      "sha256": "79d97a29297dd93fdc0aafc762bf83b9fe56c4f9daa907b35767988e05dd62a5",
+      "triangles": 120,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub/shrub_informal21_lod1_meshopt_ktx2.glb",
+       "bytes": 391768,
+       "sha256": "2fd750a64f253f3842152ccf17b6cbad3911d64be5b27cd3cf3c8f1304d70e3b",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "gece / December 2016 photos: loose evergreen shrubs on the garden banks (observed presence, species not identified)",
+    "foliage": "laurel",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 1.63,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "shrub_bed21": {
+    "id": "shrub_bed21",
+    "category": "shrub",
+    "description": "low mixed shrub bed ~3.2 x 1.5 x 0.7 m",
+    "height_m": 0.84,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/shrub/shrub_bed21_lod0.glb",
+      "bytes": 1426584,
+      "sha256": "02ac157c3b9c0a3b722b45f1cb7dc402a2b3958501b706532745ce6c11b05900",
+      "triangles": 780,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub/shrub_bed21_lod0_meshopt_ktx2.glb",
+       "bytes": 1132492,
+       "sha256": "01acd60d7f68bce76fe22de4b807b7f53fd3526da26c663cf17476b5133e345e",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/shrub/shrub_bed21_lod1.glb",
+      "bytes": 492864,
+      "sha256": "4398d53fd9c679f0f4d864ab37cf17f4204ef22e64d5b388d708b58dff935d84",
+      "triangles": 164,
+      "compressed": {
+       "url": "production/compressed/v21/library/shrub/shrub_bed21_lod1_meshopt_ktx2.glb",
+       "bytes": 392968,
+       "sha256": "74395b03a5462c53d3de3ff8f6109ea9554e3d9c67771a091ee8bf4ca148cc69",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "gece photo: low planted bed at the foot of the south stair (observed; flowering/species not determinable at night)",
+    "foliage": "laurel",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 0.84,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   },
+   "ivy_mat21": {
+    "id": "ivy_mat21",
+    "category": "climber",
+    "description": "climbing ivy mat 1 x 1 m on a vertical wall (+Z out of the wall), tile/scale to coverage",
+    "height_m": 0.84,
+    "lods": {
+     "lod0": {
+      "url": "production/library/v21/climber/ivy_mat21_lod0.glb",
+      "bytes": 1857564,
+      "sha256": "d52aceab448ff85d2a5d6256f200af1168cf5077810eadb9e0c581518215ebfe",
+      "triangles": 96,
+      "compressed": {
+       "url": "production/compressed/v21/library/climber/ivy_mat21_lod0_meshopt_ktx2.glb",
+       "bytes": 1398332,
+       "sha256": "70441da579c20abc0fcc34fb56fea96f65d9c54d83ce4310c5577d87483e7872",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     },
+     "lod1": {
+      "url": "production/library/v21/climber/ivy_mat21_lod1.glb",
+      "bytes": 644504,
+      "sha256": "212f8beae6e1c963f8cfe64d834dbc11d73547aaf2787e5228e380448ec995d7",
+      "triangles": 30,
+      "compressed": {
+       "url": "production/compressed/v21/library/climber/ivy_mat21_lod1_meshopt_ktx2.glb",
+       "bytes": 473928,
+       "sha256": "31558e548a1aeab2784fdcc40706c67de348bb4561e884ffe111a7e91d87e1f2",
+       "encoding": "wind-packed (COLOR_1 = _WIND, TEXCOORD_1 = _BRANCH, node.extras.windPivots, as 18A) + meshopt + KTX2"
+      }
+     }
+    },
+    "evidence": "Rectorate (Commons 2019) ivy on the stone walls; use only where photographs show coverage",
+    "foliage": "ivy",
+    "wind": {
+     "schema": "bounverse.wind.v1",
+     "heightM": 0.84,
+     "trunkFrequencyHz": 0.3,
+     "branchFrequencyHz": 0.9,
+     "flutterFrequencyHz": 3.0,
+     "maxTrunkBendRad": 0.006,
+     "maxBranchBendRad": 0.02,
+     "flutterAmplitudeM": 0.02
+    },
+    "alpha": "MASK 0.45, double-sided",
+    "step": "21A",
+    "license": "CC0-1.0 (ambientCG leaf scans), generated geometry"
+   }
+  },
+  "contract": "ENVIRONMENT_ASSETS_HANDOFF_21A.md (project root)",
+  "note": "Step 21A landscape: placements with status observed / estimated / inferred and evidence; hides for 18A/19A items they replace; garden meshes are visual only (no colliders, they sit on the existing walkable support)"
+ },
+ "rollback21": {
+  "manifest": "production/manifest.v20.json",
+  "note": "copy manifest.v20.json over manifest.json to return to Step 20A; every 20A file is still in place"
+ },
+ "distant22": {
+  "url": "production/distant/v22/environment22.json",
+  "bytes": 275978,
+  "sha256": "ebcabadb94b68de73269d340b8ca72420d9a8e8f8e8616216a35bd39a50f3d82",
+  "schema": "bounverse.distant.v1",
+  "files_total_bytes": 28786079,
+  "contract": "ENVIRONMENT_ASSETS_HANDOFF_22A.md, section 'Bosphorus environment' (project root)",
+  "note": "Step 22A Bosphorus environment: absolute campus-local coordinates, sea at y -101.118 (0 m, the same height as terrain.glb's own 'sea' mesh); the campus rectangle of the heightfield is cut out of the distant terrain"
+ },
+ "rollback22": {
+  "manifest": "production/manifest.v21.json",
+  "note": "copy manifest.v21.json over manifest.json to return to Step 21A; every 21A file is still in place"
  }
 }
