@@ -1,0 +1,17 @@
+# BOUNverse public release · 18 December 2026
+
+[Explore the campus](https://bounverse.github.io/) · [Site repository](https://github.com/bounverse/bounverse.github.io) · [Deployment](https://github.com/bounverse/bounverse.github.io/actions/runs/50176131789) · [Verification](https://github.com/bounverse/bounverse.github.io/actions/runs/50176129846)
+
+The owner created the free organization and authorized release. The new public repository has separate history. No push, transfer, Pages change or visibility change was made to erdemyilmz/BOUNverse. The deployment used GitHub Pages with HTTPS enforced. No custom domain, CDN or paid service was activated. PAGES_RELEASE_ENABLED was reset to false and verified. The site remains live. This flag prevents future publication until explicitly enabled again.
+
+The organization site is the architectural preview. Its 333 pinned inputs include project geometry rebuilt without the embedded façade photographs, licensed map, terrain, vegetation, surface and audio content and credits. It excludes the full Production imagery, reconstruction meshes, SPZ and raw footage. The existing development repository has a separate history and rights review.
+
+Release commit a4c296c2b67886b9924d96c98e3d497efd871df1 on main. The earlier branch-based automatic Pages run was cancelled. Initial hosted Chromium timed out during the start click. The follow-up commit adjusted only the smoke harness for slow software rendering, allowing more time, checking actual motion in both directions and avoiding screen readback in CI. Both hosted checks passed. The Actions runner reported older Node action compatibility and ignored an unsupported include-hidden-files input. The hidden .nojekyll marker was excluded from the HTTP audit and is unnecessary for workflow publishing.
+
+The [committed build](committed-release/frontend/site-root.audit.json) contains 342 files totaling 63,822,395 bytes including the empty marker. SHA-256 of the ordered build inventory was d2d2752a880fdb410ad2aef2b384a2d5496d147925ab774cd99290ee454d0878. Git normalized line endings in index.html, removing 14 bytes. The HTML matched after line-ending normalization. Every other file matched the previously approved root package. All 341 public resources returned HTTP 200 and matched SHA-256 in the [live audit](live-integrity.json).
+
+[Live Chromium report](public-https/report.json) · [Start](public-https/fresh.png) · [Walk](public-https/walk.png) · [Evening](public-https/evening.png)
+
+The live Chromium smoke run reached the start screen in 9.29 s on first navigation and 4.02 s on reload. Resource Timing measured 35.96 MB through the first ready sample. The repeat sample reported zero bytes before walking. Browser caching and network conditions vary. Forward and reverse motion, evening, Low and return to daylight passed with no page errors, console errors or failed requests. All checkpoints from first readiness remained grounded. Public Pages served GLB as model/gltf-binary and the root with max-age=600.
+
+For future changes, use the separate site repository and review the file inventory again. Follow the verification and release gate in [DEPLOYMENT.md](../../DEPLOYMENT.md). Do not repeat the initial organization or repository creation steps. The isolated local site clone lives under qa_review/iteration_22c/bounverse.github.io. Never add that nested repository or the QA parent to the development repository.
