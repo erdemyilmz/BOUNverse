@@ -1,0 +1,442 @@
+{
+  "base": "/",
+  "kind": "normal",
+  "version": "160.0.8195.19",
+  "states": [
+    {
+      "label": "opening",
+      "ms": 2118,
+      "bytes": 5291699,
+      "resources": 7,
+      "transition": {
+        "busy": true,
+        "startup": true,
+        "stage": "Checking walking surfaces",
+        "detail": "1265 colliders initialized",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 0
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.010000228881836,
+        "z": 111.5999984741211
+      },
+      "memory": {
+        "textures": 3,
+        "geometries": 0,
+        "jsHeapBytes": 77017227
+      },
+      "grounded": false,
+      "demo": false,
+      "colliders": 1265,
+      "quality": "low",
+      "status": "BOUNverse\n\nChecking walking surfaces\n\n1265 colliders initialized"
+    },
+    {
+      "label": "fresh",
+      "ms": 16346,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 14253.699999988079
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13376522064209,
+        "z": 111.5999984741211
+      },
+      "memory": {
+        "textures": 438,
+        "geometries": 210,
+        "jsHeapBytes": 425704825
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "play",
+      "ms": 17106,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 14253.699999988079
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133624076843262,
+        "z": 111.5999984741211
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 210,
+        "jsHeapBytes": 427682712
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "walk",
+      "ms": 17458,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 14253.699999988079
+      },
+      "position": {
+        "x": 142.68824768066406,
+        "y": -13.123183250427246,
+        "z": 110.38377380371094
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 210,
+        "jsHeapBytes": 421413484
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "return",
+      "ms": 18139,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 14253.699999988079
+      },
+      "position": {
+        "x": 142.68643188476562,
+        "y": -13.133987426757812,
+        "z": 111.61866760253906
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 270,
+        "jsHeapBytes": 422696712
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "production-night",
+      "ms": 32195,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production-night",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production-night",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 14007.400000035763
+      },
+      "position": {
+        "x": 142.68629455566406,
+        "y": -13.134810447692871,
+        "z": 111.72447967529297
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 274,
+        "jsHeapBytes": 404035033
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "low",
+      "ms": 33267,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production-night",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production-night",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1043.699999988079
+      },
+      "position": {
+        "x": 142.68629455566406,
+        "y": -13.134866714477539,
+        "z": 111.72447967529297
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 274,
+        "jsHeapBytes": 400054239
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    },
+    {
+      "label": "production",
+      "ms": 34349,
+      "bytes": 147038454,
+      "resources": 250,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1054.7999999523163
+      },
+      "position": {
+        "x": 142.68629455566406,
+        "y": -13.134787559509277,
+        "z": 111.72447967529297
+      },
+      "memory": {
+        "textures": 440,
+        "geometries": 274,
+        "jsHeapBytes": 398382115
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "low",
+      "status": "\n \n \n \n BOUNverseCampus readyCancel"
+    }
+  ],
+  "errors": [],
+  "bad": [],
+  "logs": [],
+  "frames": [
+    5.600000000002183,
+    8.399999999997817,
+    8.299999999999272,
+    8.30000000000291,
+    8.299999999999272,
+    11.099999999998545,
+    5.600000000002183,
+    5.5,
+    5.5,
+    8.399999999997817,
+    11.200000000000728,
+    11.099999999998545,
+    5.5,
+    11.100000000002183,
+    8.399999999997817,
+    8.30000000000291,
+    8.299999999999272,
+    8.299999999999272,
+    8.299999999999272,
+    8.400000000001455,
+    5.599999999998545,
+    8.299999999999272,
+    8.400000000001455,
+    5.5,
+    5.5,
+    8.299999999999272,
+    5.600000000002183,
+    2.7999999999992724,
+    5.5,
+    5.599999999998545,
+    5.600000000002183,
+    5.5,
+    5.599999999998545,
+    5.5,
+    5.599999999998545,
+    8.30000000000291,
+    5.599999999998545,
+    5.5,
+    5.5,
+    2.900000000001455,
+    8.19999999999709,
+    8.5,
+    5.5,
+    5.600000000002183,
+    2.7000000000007276,
+    11.099999999998545,
+    8.400000000001455,
+    5.5,
+    2.7999999999992724,
+    5.599999999998545,
+    8.299999999999272,
+    8.30000000000291,
+    2.7999999999992724,
+    8.299999999999272,
+    5.599999999998545,
+    5.5,
+    5.600000000002183,
+    8.299999999999272,
+    8.400000000001455,
+    8.299999999999272,
+    5.5,
+    8.399999999997817,
+    5.5,
+    5.5,
+    2.900000000001455,
+    8.299999999999272,
+    5.5,
+    5.700000000000728,
+    8.200000000000728,
+    5.599999999998545,
+    5.5,
+    5.600000000002183,
+    8.399999999997817,
+    5.5,
+    2.7999999999992724,
+    5.5,
+    5.5,
+    5.600000000002183,
+    5.599999999998545,
+    8.299999999999272,
+    5.5,
+    8.30000000000291,
+    5.69999999999709,
+    8.30000000000291,
+    8.399999999997817,
+    5.600000000002183,
+    361,
+    8.299999999999272,
+    8.299999999999272,
+    2.900000000001455,
+    8.399999999997817,
+    8.200000000000728,
+    5.599999999998545,
+    8.30000000000291,
+    5.5,
+    2.7999999999992724,
+    8.299999999999272,
+    5.599999999998545,
+    2.8000000000029104,
+    8.299999999999272,
+    8.399999999997817
+  ],
+  "pass": true
+}

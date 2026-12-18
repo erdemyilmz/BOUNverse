@@ -1,0 +1,3217 @@
+{
+  "base": "/",
+  "remote": "",
+  "version": "2f6b852292ebb30b2700",
+  "total": 988823717,
+  "digest": "57b6c6f9c932789a532089a299f3f3073da5520ac4b59fa68067d5da25b0bd67",
+  "output": {
+    ".nojekyll": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "index.html": {
+      "size": 991,
+      "sha256": "1632bee87ae5d003296ee33de036a5a33d200ad97d65fd8bd15b4d5f38a0bcc2"
+    },
+    "licenses.txt": {
+      "size": 19967,
+      "sha256": "fd692ef163bbd0ba37d81ea6631ea232ca66de65e770be0059e3e6571084afa6"
+    },
+    "assets/index-9XMOZdWt.css": {
+      "size": 10660,
+      "sha256": "b192999bf3684db3026d6282c243ad8b3740b5c0eb1941809e1c2d9f0db91568"
+    },
+    "assets/index-Bh5x1mwc.js": {
+      "size": 300731,
+      "sha256": "7ef16a727d7e5f9d2bd80fc0d7d09d93aa8b7f8801ed3f0d13579f7efb4a9d12"
+    },
+    "assets/physics-xiuHkMuc.js": {
+      "size": 2235456,
+      "sha256": "3aa88c30fe3f2dc05737e2a81866b0223f31f3264b8e9568037b9ab127f4685a"
+    },
+    "assets/three-BLrAInMZ.js": {
+      "size": 793588,
+      "sha256": "abcf62d0225e9792bcb18cae232ae615cada9b038668ffc17b7d09113d99eadf"
+    },
+    "assets/validation-CzHhm-iY.js": {
+      "size": 125621,
+      "sha256": "843300da75155d0c91366e04f2301b3d9721a386e619e56c5872011ccbcfedf3"
+    },
+    "content/2f6b852292ebb30b2700/inventory.json": {
+      "size": 172733,
+      "sha256": "2f6b852292ebb30b2700244881e44d90fa6e4069d28365ca4c3e7c5628fb48b6"
+    },
+    "content/2f6b852292ebb30b2700/campus/ATTRIBUTION.txt": {
+      "size": 13485,
+      "sha256": "d650d8ed27748a7e7ea1014456044c2ff43b6ee9ce43c338f495383f61e2cb5a"
+    },
+    "content/2f6b852292ebb30b2700/campus/campus.json": {
+      "size": 388424,
+      "sha256": "5b9dc909106073d589fe699ac7eb586229fb7dc4e65312f6adbbfa8c9153c3ec"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/manifest.json": {
+      "size": 239081,
+      "sha256": "a433da0be639cd301fc1f2ed353081f967478c2a44d75cce5264dc5fe52e8c2f"
+    },
+    "content/2f6b852292ebb30b2700/campus/textures/landcover.png": {
+      "size": 102881,
+      "sha256": "c3691325abd5935891b08c06d84493aa1ae854e63911f3ecd97a023d6084ee9f"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/birds.ogg": {
+      "size": 234669,
+      "sha256": "495874e8123f8a3e88fc65f1d02bef88101abee32014d0567ef2e08b9add0936"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/cafe1.ogg": {
+      "size": 10337,
+      "sha256": "dfe761c53bf7636bd79ccad9ca5b8388a84d07198dba2cfc4c8392486587e972"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/cafe2.ogg": {
+      "size": 7988,
+      "sha256": "99a1fecaf2f70861c1800bd6fa73b64ef49930ebb5dbf656bea353ccbdb63521"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/cafe3.ogg": {
+      "size": 8244,
+      "sha256": "f2227e7372a524e7e98b7e824eaca23e0c85eb4d11aa47b040a9d151251855ce"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/city.ogg": {
+      "size": 102499,
+      "sha256": "0f43e63a4b4636782fbf574cb8af9cb0596af96cac41c5b8c0480cf29162d221"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandL1.ogg": {
+      "size": 10440,
+      "sha256": "fe6ec00cbe8790be0f37540cb8db8d245ca062337b121003685b6a96700cd0ae"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandL2.ogg": {
+      "size": 8922,
+      "sha256": "68ba66063efa32b3a83979194582b1420f808cd217ccb5839c382d0e08522e18"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandL3.ogg": {
+      "size": 8246,
+      "sha256": "0a526053424687c18735bca107b7234e48aceeb6bf12eec1f182d89aaf792b71"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandR1.ogg": {
+      "size": 9796,
+      "sha256": "439ffe4d6fdf38194caf87e103897354756d69607bd4e48cef923e1ade68ee70"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandR2.ogg": {
+      "size": 8716,
+      "sha256": "5eec48117da8fa433963ba06a93f67705f0bbd86ac3f473ab7b3bd120bf55fce"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-SandR3.ogg": {
+      "size": 8635,
+      "sha256": "7498c4e50282acc4e7e0442a9f2e551fae685898f8261152dbc627f04901ddbe"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneL1.ogg": {
+      "size": 8889,
+      "sha256": "2d85768f04a85b6068f3548b33d6e0b0424c5e62b0941042d593affd3a9555d4"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneL2.ogg": {
+      "size": 8516,
+      "sha256": "1cdd36f02590d2b968b1dd311334e71db8514d7c276e62ad474d01c26b37d4de"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneL3.ogg": {
+      "size": 8207,
+      "sha256": "6e008bba3c24c6adc20151126768eba8c9259ec9f40b7c0b8399d60a9ca67812"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneR1.ogg": {
+      "size": 8855,
+      "sha256": "d6949efd0255d50efe4853cc077b18e3ee96b155707ccf4199fd530aaac82d58"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneR2.ogg": {
+      "size": 8346,
+      "sha256": "075c27afbf29b7771cb01a7bf51530b835e82c56698ca5551318fa0c6b7adb9f"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/Fantozzi-StoneR3.ogg": {
+      "size": 8404,
+      "sha256": "73bbdfc3d9e891bc1afbab7050de3bd59adf13cf5145ff3fb2f1fa7b251d6d82"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/grass.ogg": {
+      "size": 7825,
+      "sha256": "30de4dc13581bae6a21b03d10af727d1dc81acef22873218ca8619218e44c90d"
+    },
+    "content/2f6b852292ebb30b2700/environment/audio/wind.ogg": {
+      "size": 244551,
+      "sha256": "bea5e2a2dc7167c4e59c2d99a35998cf3fbedbc8f60223f681500a4458ebc889"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/base_albedo.jpg": {
+      "size": 81147,
+      "sha256": "8e9025020aa73382170fb2d550a1d2bddaad521e6107938513922b7d170fb035"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/base_normal.jpg": {
+      "size": 62205,
+      "sha256": "a5c65c72e7a3f6bb266f9e7d4a2c2782af5f7a23f93fa9ecca5c15e69cdc67f1"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/base_orh.jpg": {
+      "size": 81242,
+      "sha256": "0e2be0e17dff4957ae6bac4403cccfb074ab782df71392f1b1b69c3f22c330a9"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/controls.gz": {
+      "size": 967579,
+      "sha256": "0937eb80848070b4d9fe8dbd7e63069a5b7e2d4be4281bb393599b82e76af158"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/dry_albedo.jpg": {
+      "size": 106600,
+      "sha256": "f615f9bb438e5d119662eab9165cb246b747b29eaa41ff30d9c74e49d90bd9b3"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/dry_normal.jpg": {
+      "size": 101852,
+      "sha256": "16fc19c610d3bbc3b76a69799620c5bf59c3d03400be8badabeed8e013472494"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/dry_orh.jpg": {
+      "size": 88598,
+      "sha256": "13d064a697ef9e87012a133f43c0619b842efb712507ed105ff9c6e5bbf63ff1"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/lush_albedo.jpg": {
+      "size": 76137,
+      "sha256": "bb9cabb04c1a15a3d0c308964f4a0885e60801817fe404757935509f1f0449de"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/lush_normal.jpg": {
+      "size": 101449,
+      "sha256": "ada5a1ea66fff93f6ef0147eb9975c551932868e03a9bfdd24268de9ea28e2f3"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/lush_orh.jpg": {
+      "size": 85818,
+      "sha256": "b8dc4a90c84535967f0a6b2eb21989e78b42a873232c6294e0a4f690a7510888"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/soil_albedo.jpg": {
+      "size": 74124,
+      "sha256": "5c48e89af9754fdf2b507c34e3eddf4c89303b83fa05008e282ae0bbf47d78c4"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/soil_normal.jpg": {
+      "size": 61782,
+      "sha256": "c163156bef94efc0a9b21bf02c4b36fa5842c4e56d2cf7158aa03b58d23ed0d7"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/soil_orh.jpg": {
+      "size": 75048,
+      "sha256": "5ace11bf0ab311a9676219d4a4cff61787b51d347a180d34368c322b1c7226a1"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/thin_albedo.jpg": {
+      "size": 83717,
+      "sha256": "8e40df36d82b3a5d982af48976c6d381d4466a94f3f543b7d5bcc16eab4e2772"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/thin_normal.jpg": {
+      "size": 90854,
+      "sha256": "af7d6955e84e0bdeef51b879278552d39d54686548f620daf5eaebb7c4bffb97"
+    },
+    "content/2f6b852292ebb30b2700/environment/lawn19/thin_orh.jpg": {
+      "size": 23674,
+      "sha256": "bb1b6a11bcefd91dd39d82ffc32e153ca6928fbc2b47c4dd4bb1100fd366cb18"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/bosphorus-context.glb": {
+      "size": 860772,
+      "sha256": "bcadaee399c007faa5b9ac53a41445fe0341bd09b30c58387523fddbc4cab82c"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/distant-urban-context.json": {
+      "size": 170750,
+      "sha256": "9e46ec8721a0fa71b591e45896e7795631133335e590f78e5e109272da9f424f"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/daylight-4k.hdr": {
+      "size": 20674857,
+      "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/distant-woodland.json": {
+      "size": 69033,
+      "sha256": "14ae501ae1ced05e9f00d9971c03f6fe409fed52d31509e0ac0623b7fbf82016"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/ground-coverage.png": {
+      "size": 108633,
+      "sha256": "b3baf1d0f2214a42f6cc766d8d1ed1e8a2c802f1599a6b42009b264c699579f4"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/opposite-shore.glb": {
+      "size": 4005340,
+      "sha256": "0815ad895d2ce2e68d124be63a38f5f2ec446c73077dd31fa41d587bf862cfb2"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/placements.json": {
+      "size": 23020,
+      "sha256": "41f1d49e7279335a158852aa9c919e6c3e56657412c592b7a950486118a73761"
+    },
+    "content/2f6b852292ebb30b2700/environment/sky/daylight.hdr": {
+      "size": 1435119,
+      "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+    },
+    "content/2f6b852292ebb30b2700/environment/strait22/568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e.bin": {
+      "size": 19674564,
+      "sha256": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e"
+    },
+    "content/2f6b852292ebb30b2700/environment/strait22/index.json": {
+      "size": 10634,
+      "sha256": "80c8e1e9bd56c8b54f3d866ff2978234ca7c6db41ded5b0cf8346405a4caf565"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/ash.png": {
+      "size": 181423,
+      "sha256": "5ec987db3829a839856c32c79b18a33a78f209e911cad55c65abfb77f30e2d29"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/bark-arm.jpg": {
+      "size": 232742,
+      "sha256": "6bd86d37b3b9b40cc30a4b661e382ec41fa7463a8b1144ff44708b19fa675af1"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/bark-color.jpg": {
+      "size": 659592,
+      "sha256": "920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/bark-normal.jpg": {
+      "size": 1015623,
+      "sha256": "0d5e691e8ad8bcd093a3587887fda2a6b4a948b5708a4f256f7919584c6eb857"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/broadleaf-0-atlas.png": {
+      "size": 1096990,
+      "sha256": "eadb04b2d8eed9b2939539c9b492115e6fdab1c2a738176187d18c91ddc45a02"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/broadleaf-0.glb": {
+      "size": 948196,
+      "sha256": "e6331de21f349e3725aab981ef698f874a8fe10aaa51bad0b10675fc5daeb3d2"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/broadleaf-1-atlas.png": {
+      "size": 971245,
+      "sha256": "9c0a55e42fd47872add9c5e5a5ab36d1f008ee0573d57d448571f1e289887327"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/broadleaf-1.glb": {
+      "size": 948200,
+      "sha256": "df28972e7980eb83486c31c383b2c71f651a19ba7634176becb8eb0dad879b97"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/conifer-0-atlas.png": {
+      "size": 541012,
+      "sha256": "211343fb4f757e64ed46da37e3c5760ce939e715adebf903e4069529bb69be55"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/conifer-0.glb": {
+      "size": 437120,
+      "sha256": "1c8f14b07609e138d8f4949f7bde30d2ca708bea8fd0e4ba6fa69e7594367d68"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/conifer-1-atlas.png": {
+      "size": 527730,
+      "sha256": "9920f13f28e834457f32b937937b52e7e53881d535e77be1e3066c61a3cf11c0"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/conifer-1.glb": {
+      "size": 437124,
+      "sha256": "b341d8bcdf85bd1f9244208e90c73277408cf9c4eb990284943a950fe41765a4"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/models.json": {
+      "size": 2488,
+      "sha256": "cdd9334a8324ece64e480638568ad82f04eaceea30c1893a4171250a4c3b73c5"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/oak.png": {
+      "size": 238115,
+      "sha256": "24451223cf396d22910a4932b8bb996a7274e63d81e24128c96a430ab67822b1"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/pine.png": {
+      "size": 303684,
+      "sha256": "88be36a2387554ac4b7c7d1549eae454a37ad896e8e33a7d6ae5956bd169ab08"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/umbrella-0-atlas.png": {
+      "size": 1032981,
+      "sha256": "6655042672e6e4a950c4107cfb5bb106d42d56cd877518fb13bab8048fda59d9"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/umbrella-0.glb": {
+      "size": 948224,
+      "sha256": "cf4134f2ee6a37dd6855510d700455c4bae01734be267e9220b6c228b0c869be"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/umbrella-1-atlas.png": {
+      "size": 1030557,
+      "sha256": "e1c213e516887bec9fd99129186af9a27505dcd358cbf723a005b45515e7f249"
+    },
+    "content/2f6b852292ebb30b2700/environment/vegetation/umbrella-1.glb": {
+      "size": 948224,
+      "sha256": "e3350f88ba950b788abc2b425c2b31262363dbf9e38d69cf8e845d6d6ec58536"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-018.glb": {
+      "size": 8502968,
+      "sha256": "face6b3d94ea67d1ae8ba83b463112d456ee578df0772f46989fea329b40b1ba"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-018_collider.glb": {
+      "size": 2496,
+      "sha256": "348a17f56dc5f106ce5f135267e8e39471cd87e4f3b9df37d25af2ae54f9483c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-021.glb": {
+      "size": 10846228,
+      "sha256": "f8059cb7c01e8ac078188900300e7b829cf87b83b7c0b11185f962d34e8f48c8"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-021_collider.glb": {
+      "size": 2712,
+      "sha256": "d8b8c950563936c12035cdd648d6b1db7d05215511d227663887dbe11259a512"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-023.glb": {
+      "size": 6332176,
+      "sha256": "ed827877b99b8a24294f5f0bed71ac184331efb5bd2b9cd6a22f12bb713aa9ab"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-023_collider.glb": {
+      "size": 1748,
+      "sha256": "3318bc1570a26d9b09a1430e883efb77c5794c3cc9882ff9aecc93b428b1141f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-050.glb": {
+      "size": 11180180,
+      "sha256": "73f030735ad7b45c7b7de5453199d31d1fbd5ddc48442e274e8f697b30aadcb7"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-050_collider.glb": {
+      "size": 4412,
+      "sha256": "3ca84f1fbff08d155ebea787b2b35a12648fb39bd9c5f2fbcecd58f61de7bb1c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-057.glb": {
+      "size": 6715220,
+      "sha256": "3747e7f0c76a2ca6b70b2d3e3cce706ac39d44f288efc8e07758be13c6cad309"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/architecture/BSC-057_collider.glb": {
+      "size": 5660,
+      "sha256": "99ba55980d93132ce8336eccbfaeb9b9da03a6eb414e9e296aa6efd292c0f250"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-108.glb": {
+      "size": 3028,
+      "sha256": "97c3801fda3623459ea0f32633b498c2454e481a2bb4207fb1891d23909be350"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-125.glb": {
+      "size": 2352,
+      "sha256": "c8ef07306eddcc6c0eda43e39ce34b1bb20d00a141c3af52eaf11bb5e16c7455"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-27.glb": {
+      "size": 2120,
+      "sha256": "3949e29ed8627c8d34e8758e66209bf9b96d6ad739f1b05e3eb74c0f945715c2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-341.glb": {
+      "size": 2120,
+      "sha256": "81fe5d3613bd548c8b03d3fda887473b355dafb73cff8d1fb8c1c7dcd124780a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-353.glb": {
+      "size": 2348,
+      "sha256": "93b7e1ca575889df1adbb2d4e2603e3baead34d3c192ee56192bf51be5e1a6ce"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-358.glb": {
+      "size": 2348,
+      "sha256": "bf77e134c5796512bf2c6a8dd816ab250b7f14bebfccc316667537e69d5bb612"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-359.glb": {
+      "size": 2804,
+      "sha256": "d3db8535fcb91d312356e13db03852ac6d7e2bd138fe68b74215a0ffc08d8a4f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-360.glb": {
+      "size": 3256,
+      "sha256": "3b3616a76061f77554e75422fca23009abef0aefe6aad7ce1dc94292f2973e8b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-361.glb": {
+      "size": 2688,
+      "sha256": "2b34c7c4131babac1467f5e438d5d55c3e095a558dfd6c98482b9a66238bcdcb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-386.glb": {
+      "size": 2116,
+      "sha256": "604e4dfb55446b5ab68226e1336b8a3d50d718c1f19413a2888a4e614bca3c6d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-396.glb": {
+      "size": 2120,
+      "sha256": "745ab0e2d6a42ac34479b786464d99c9664a330ae107ad13fccf7bcb2131c0d6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-400.glb": {
+      "size": 2120,
+      "sha256": "a62df9a4f58235eba3990b56017883c23b5a4dbb6abc7da2c4101936ee75308b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-405.glb": {
+      "size": 2120,
+      "sha256": "aa38509dd2076e7ac700d69ee1c881118b9bbda8bd18d578c8ba6b0ea8ea2161"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-485.glb": {
+      "size": 2352,
+      "sha256": "ae8b7c0f97960c16468d2a28fef2f59e5291bcd22102f4050c07169fffa50b3b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-69.glb": {
+      "size": 2116,
+      "sha256": "3b145ed8422fc112ff338521eca7c0ab84a239dd2b42c2a8e2fd12b104365b0d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-79.glb": {
+      "size": 2120,
+      "sha256": "1eba533e98b3572bdde45c1fc3b5a9cddab89fbd2ce6378400b5cc83002134a9"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/gis-yapi-80.glb": {
+      "size": 2124,
+      "sha256": "0d900624b9297c89d73489be9b2912842dde45ac7e20e067477b3e99bcc09eeb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-relation-9856919.glb": {
+      "size": 4612,
+      "sha256": "e9b1db90faed7ae85bcd4573262f3e6a18148800a41b5bd44b1bd3ce0335bcbc"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1095709451.glb": {
+      "size": 2264,
+      "sha256": "0790741d7b04cef128106f95eaeb12d717dcc60c5229b03a8829dd6e734fbff4"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1095709454.glb": {
+      "size": 3388,
+      "sha256": "e61f2a6e3beac8a31875a1866c95dc79c869b1db5aa3e943d67919d18598a039"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1095709455.glb": {
+      "size": 2148,
+      "sha256": "ada1ea6ceafb2887d99c409a51918e78598531bdde43b7cf0d9045ab7e7f94a9"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1095709463.glb": {
+      "size": 3948,
+      "sha256": "77306b988204bf0ee7925c360c38d44a5599518b45c6b5220f5f85b52345865b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168537.glb": {
+      "size": 4628,
+      "sha256": "2cceb7b23cd54961ff9fcae207affa43509a7436cc42eb5869840653256031ce"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168538.glb": {
+      "size": 2832,
+      "sha256": "8e91863fd99e624a3f6cb2d9342cea29d78739b40f02160950714b9cfbfea7fc"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168539.glb": {
+      "size": 2380,
+      "sha256": "104174ab9137f89ad955c90e206f2efefca842fc667f5ed03ee3b8a3f0552f4c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168540.glb": {
+      "size": 2148,
+      "sha256": "0b01bccd168ef39f2fb5b1917e417e2035213835087d25fe52703eaad308984b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168541.glb": {
+      "size": 2716,
+      "sha256": "fcc2314988976a382bdf99163f43be0f9b36bf94cb964c28620fa3d5f5521881"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168542.glb": {
+      "size": 3620,
+      "sha256": "fe5dd78667bb531862aea53e9b8e72c9880972c7125226ee68abe138e004f584"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1251168543.glb": {
+      "size": 2376,
+      "sha256": "a682bc6e1750b808efff4ae0630a702689c56ee231ec01b7e2870f2ca9eefd52"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1318604578.glb": {
+      "size": 2156,
+      "sha256": "dbf00603e65e4b6990a240ae01c588d052068d3e86ed9a533634ace1c0a5ac2d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1318604579.glb": {
+      "size": 2152,
+      "sha256": "6d38bd5fcfd1dae4c70c33684c685aa1fd2c02283169898ea6835aa5d1d5c945"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1318604580.glb": {
+      "size": 2152,
+      "sha256": "b28530f2dec3a35a6010de27f0c1394ce5fce557f967482f623a8376aef3a974"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130654.glb": {
+      "size": 2148,
+      "sha256": "4e06254087ac581c358daa77a4c02c1fc24fca9440de03234fe5875a5528f8bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130660.glb": {
+      "size": 3056,
+      "sha256": "08304135ffb68d1973993125807cb5e359fedde8c2c8ecff3390ff1f140aef36"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130665.glb": {
+      "size": 2152,
+      "sha256": "10af885d76c4ff5ea933a09cc05f224fcb63b7cd49bf43faa7c68e739ab57ad6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130670.glb": {
+      "size": 4632,
+      "sha256": "d2f186899c8374f9abf47baf9eefacaa30a97fb97463b21945e3f00f7d1779b0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130704.glb": {
+      "size": 3616,
+      "sha256": "e146157f33b15057fb5bebf00fb6f5625e116e355334270623e835008cc5cdbe"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130711.glb": {
+      "size": 2380,
+      "sha256": "f64f6e8e69134bf93b860f767ff2aa60d10d16e17e6a910655d82f983ab8a9f4"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130719.glb": {
+      "size": 2152,
+      "sha256": "bc626af0db6c2317438099607855a9b12c41ea524b43a260590af048a94507bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130765.glb": {
+      "size": 4180,
+      "sha256": "0c94c47a28631569a45134a9b4d0a56592b617c53838600b3f02f5bccd606252"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130780.glb": {
+      "size": 2144,
+      "sha256": "d9b10976e34435e2e0764ba24ccefe50c2fd593c659e07a105e66bd9386044e6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130789.glb": {
+      "size": 2148,
+      "sha256": "2ef340ba6a20f101de68bf52b709495dd07c3fb6e3c9d2fe93e75b93c0e4c635"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130859.glb": {
+      "size": 3620,
+      "sha256": "be6332202357e519b0df0d5c569a553617ed8d5316e0a442305b8701a50e6bde"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130883.glb": {
+      "size": 2148,
+      "sha256": "d7430c03a68ee49148231d17bff4e55fc642fff8ce8fd2f72620094bc0102887"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130886.glb": {
+      "size": 2156,
+      "sha256": "d28b5c8a1582a08d76cdd04d6e260a94dd9e6dbcc3c031a173d18eaf0bbee586"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130891.glb": {
+      "size": 2148,
+      "sha256": "b996044346e2ff0638b32c7c9cb35a102c5be997b3628062fbe9716a06050a24"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130900.glb": {
+      "size": 2152,
+      "sha256": "d42c59712b1d21f0fd193c68df0e445b110b4174486fd9bca9e179deaa23b65f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130911.glb": {
+      "size": 2148,
+      "sha256": "ceb823883527281dd018c39966a44cbdfb2a0c665752c730429480c99e33e8e2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130914.glb": {
+      "size": 2380,
+      "sha256": "da4b6280a6f14c17aaef1785b5ec0dbb00100b10aa5f2ce7d1b489a00c3e210f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130915.glb": {
+      "size": 4176,
+      "sha256": "bb1ae74466880ec8f4dd876b55d216647b698b17b678e52a594f427b378e2b82"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130948.glb": {
+      "size": 4180,
+      "sha256": "061735aab4fd42c150528eb9001fbcf1ef6ecee3592d59ead58dc4335f8090d2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322130960.glb": {
+      "size": 2148,
+      "sha256": "a06ad1e43d431250d770d8ceaf4620731e27e931e65ef5c3c5ecf460f60b4d45"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131024.glb": {
+      "size": 2144,
+      "sha256": "6760b5dc33f3546caebdf32985a7cbe94c406632ab676ebfe10b658dfb5a36a2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131039.glb": {
+      "size": 2148,
+      "sha256": "3b861546507902646bf6bdf24e7085ace1a45b50463f4f839d375ec52db93413"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131087.glb": {
+      "size": 3732,
+      "sha256": "671a9fc9ede840f6c30594c54423c963923fa37aff28d417db254c15cd1fae33"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131125.glb": {
+      "size": 2148,
+      "sha256": "c2e91bbb37320b1194f835a56258968da95b2ae2dafbc358ff9c8aa8095b14ee"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131130.glb": {
+      "size": 2124,
+      "sha256": "c70c53b747e0d7aa3ea884f46331367968d690de981565cf84a923088ead6338"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131145.glb": {
+      "size": 2148,
+      "sha256": "a28928e75fe772db07cdc819127f5684bc2a0c42c1433917020ea1c26d4f5178"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131156.glb": {
+      "size": 2144,
+      "sha256": "0d0897c91e8348f627b8d8f31835d65e8f575e51f1fa7d665a4adefa0388fb3f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131164.glb": {
+      "size": 2152,
+      "sha256": "40710a67d9c13c864b1cd3410eade461bab5d38f3967c3f9eba652b25cd40a05"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131181.glb": {
+      "size": 2836,
+      "sha256": "344aa55fcc645b0e29fada6ada0a2d88ea7cc6d14192b52d7f756a80fd335e34"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131206.glb": {
+      "size": 2144,
+      "sha256": "505bdec0824ff59515e6e97bbcb76d876e8174aaa0c6aa0d2712736c1aa17b43"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131225.glb": {
+      "size": 2148,
+      "sha256": "eb3ce663900d27c073a5248753979a895e813d5133ed7e43c574c16cffb29938"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131234.glb": {
+      "size": 2148,
+      "sha256": "bc290b213f04543cf24cab1acd917d7b4a5e6ac84d20c214de76beb7a60cd87b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131280.glb": {
+      "size": 2152,
+      "sha256": "cb9145ae2e8ed4523e821c502484addf4cdf0e772038021134cd2561fcda8439"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131296.glb": {
+      "size": 3060,
+      "sha256": "3baab30a12baee22f2e2fed2face591d8153b1bb7e88daa46e3012f778f767ea"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131321.glb": {
+      "size": 4516,
+      "sha256": "5fb203770971eda2deb8f3a82b120ecf37467eaaed18c47117809a51b8aa7fbd"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131325.glb": {
+      "size": 3396,
+      "sha256": "fa88cc0bcf50db86e5ca21692243c60889158c2d15fe40788374a0facf732d5e"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131329.glb": {
+      "size": 2124,
+      "sha256": "5b95e553fe1f45d3a96ddda2c267f25faf63b84f002757be220dc034103e1845"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131330.glb": {
+      "size": 4408,
+      "sha256": "b9d3e6160bb86f907e691df24773f4132221e21d85ce63c81f824b0adbbf1be5"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131335.glb": {
+      "size": 2148,
+      "sha256": "fc3b87ab5c75bca2cd59bb1070971a8c5ecf5f4d96a36457a1c5aceaa0681a77"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131344.glb": {
+      "size": 2144,
+      "sha256": "cfaf24f974b169e85ee77826655935f33dc34b635eac3ce6205f99d083086358"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131351.glb": {
+      "size": 2384,
+      "sha256": "7adfea35af59bb9ee7fcdbe13761ab14a0fa623a48fce3a72bba4041bfd15d71"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131360.glb": {
+      "size": 2604,
+      "sha256": "41ebd964246bc7d8ddf6a1a7347352a6bb6cd8734e86324e64e3a5f5ad23c095"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131365.glb": {
+      "size": 2148,
+      "sha256": "16873b83e4ac30e2baafa6c8e80e003ba756be8d6bff844395327424891003df"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131366.glb": {
+      "size": 2264,
+      "sha256": "4bace085b076ae8a92c03e4d61e2f860dfaa1368751dd16bdab2373febff2891"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131390.glb": {
+      "size": 2604,
+      "sha256": "a7f87ed6d20449a2405fb8e0a5321355f5e60a52c05d66fe6418caec53708e64"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131405.glb": {
+      "size": 2152,
+      "sha256": "5553ac6d5b0fde80974e38963e1c0c2a07166949ac4e43d04adc4324e3e5a225"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131457.glb": {
+      "size": 2148,
+      "sha256": "bbeb93a60e94c51095bf3e2c976423aea575c61b54e38dcf9c1406f1a56e4971"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131464.glb": {
+      "size": 2120,
+      "sha256": "c16383608d191e0bf850b89bc7b526e902c501a5bcbe1c8163971e9f859680dd"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131472.glb": {
+      "size": 2144,
+      "sha256": "8ea790c0c33080a9b9c5e36026e9e17f8a259574d02fbb9de9ae3edb87a3d96d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131475.glb": {
+      "size": 4624,
+      "sha256": "5f5e03a0d1718c2ac23a6003f7b00864e59f83047dfc1a6b33589a2feeba439d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131492.glb": {
+      "size": 3728,
+      "sha256": "3ccdd21436351cb5103b8f02d9a913fde3c848b2f30e0fb56740a4fa7b46e241"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131500.glb": {
+      "size": 2832,
+      "sha256": "8374558878680af0e158d4542fb3ca0e4f55b898c3311c9a598d34bc97f00615"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131503.glb": {
+      "size": 2152,
+      "sha256": "2ddbee0400e96ae73441c45bbbaf266919293b421b793b8f7588c1cbc24c2acb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131545.glb": {
+      "size": 4184,
+      "sha256": "c8010517895e00c61345fc298edf01fcfa267219bceefe46f37afafb4c67e5cc"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131554.glb": {
+      "size": 4964,
+      "sha256": "e0d3751ca29b0df124a253c81ddd74d58cf5791e86824e5b3a77e77df338227d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131587.glb": {
+      "size": 2152,
+      "sha256": "c1a04e98b77000e9ea47fd687f84c5779ee5ef15cc7e968dfe03835b669229a2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131608.glb": {
+      "size": 2380,
+      "sha256": "1d77ff1003d8fdb7f513862d9271620dc2051c3edb8c3de942e8c299e94eb5f4"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131614.glb": {
+      "size": 3396,
+      "sha256": "e18d9cf37d9d3bbc306d63e0f52005a9b3e2cbc713cfe8ff9de53c08825579c0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131622.glb": {
+      "size": 2380,
+      "sha256": "209b492c8fa50d3e5248fb8ddad44fb3f2961d5958458cb4fc1e1c4659e92eb7"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131644.glb": {
+      "size": 2384,
+      "sha256": "4052fb22d2b887256214c524ebb73efc8cc99b8313f3d56d64e06b38c6dd9b4b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131645.glb": {
+      "size": 4180,
+      "sha256": "398f55553590e17188e80d0ae46b387efa034a8f934a56978df2d305ec008728"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131688.glb": {
+      "size": 2152,
+      "sha256": "1242b1a001a75ded7d1838009335a9de65f4c996be24fe4a9e8756a5c77a5f18"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131692.glb": {
+      "size": 2148,
+      "sha256": "51dcc1f7850d06fc7dccd07eefe16c6e5c2ad8c0dbeff504ea1ecd147d201d55"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131700.glb": {
+      "size": 2380,
+      "sha256": "291d76cb76acbbd044413d87e0ddc5928766c2365341017eaafc94f939308140"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131728.glb": {
+      "size": 3728,
+      "sha256": "e815d2e2405c1f34962ca6ec1eb3428550252bf85e7155c7e964c1cf91a8fce7"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131749.glb": {
+      "size": 2268,
+      "sha256": "347d26f98db8aee26e4ee5efa3db4f8695ba2f702df0605031b77f94582c527e"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131762.glb": {
+      "size": 2612,
+      "sha256": "8add713090915adeba3749c3cedd61fd96b752c4f41271bc70b41c7bea21309c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131766.glb": {
+      "size": 2148,
+      "sha256": "081c80cd2a37d24d75bcd6c043a61ae3f37d9bd880ec889193036954a4fd9d4d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131791.glb": {
+      "size": 2148,
+      "sha256": "5d8d8f8873d225a2202d13eeb734c481417994e9e38f0fc8c94456de9e828db0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131796.glb": {
+      "size": 2144,
+      "sha256": "36b7bc17a9d394deb53097689c6f67cf511f28431491904ece5977a8ad301ff0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131809.glb": {
+      "size": 2380,
+      "sha256": "85725863a9878049aa27b90f15902cfcbb59f1b12eab29004880d23f20bdafec"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131817.glb": {
+      "size": 2828,
+      "sha256": "e6d7a407a54dbac0ccd2986d293d0af894165e0657df1b20da7ce5b294f32634"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131824.glb": {
+      "size": 2268,
+      "sha256": "164d5c1f42c843df05d8ed01ab0310f3a937780dac9bec976b7e03f54e2a6e28"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131843.glb": {
+      "size": 2600,
+      "sha256": "11560a13a85ae7ee0ede32a7be41c1b6309e1f1526bb913a260a3dabf449b7ca"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131866.glb": {
+      "size": 2152,
+      "sha256": "9c13f991e6bb699828ae52f2b15af093b6401022bb1e19abc65de2aa58a76978"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131886.glb": {
+      "size": 2380,
+      "sha256": "f0ecfe336595ed3bc1405db0ba5236d1f45bcce21eb5481c279024c386f8b78b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131934.glb": {
+      "size": 2152,
+      "sha256": "2fc534c2731a1e50b7666a83ab4ea60b5fd4503574c90b17014bf54838708e26"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131954.glb": {
+      "size": 4408,
+      "sha256": "6169fb4857a1b96519ac9ea150b148e1475d217b4ceac4f7d372add21202ee7f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322131981.glb": {
+      "size": 3052,
+      "sha256": "df48b8c0b5fa2fe1774ffaee6c22a768363b6bd1246a4dad6f31cb8a72c48392"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132016.glb": {
+      "size": 2376,
+      "sha256": "7db8cfa3f018917f30689d92e269d8fc80ce62d7ceb8260a6d7edaf28871da5b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132044.glb": {
+      "size": 2148,
+      "sha256": "0572c39fd27450364a6a8a8e361dce4e2d0ddb2e58cc96566d28039d6e59f7fc"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132048.glb": {
+      "size": 2832,
+      "sha256": "b03cb304eefc0a701652bd54f99b470a6dbac891ff7215561f93a07edf8871d0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132062.glb": {
+      "size": 2376,
+      "sha256": "28d6a3299922e5230f59bcc965468199bb6e6e338dc4bf47cf242fc3363ff289"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132078.glb": {
+      "size": 3732,
+      "sha256": "13f04ffe53b07110b6b98940dc1635f88789d270abc23c766b2477a323203f70"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132082.glb": {
+      "size": 2148,
+      "sha256": "76793c8d7ea9cc669838404d947c0f22591232cd1b7df76b20b56f83ce33e02d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132090.glb": {
+      "size": 2148,
+      "sha256": "f3f7fc1a5b564ae48f0a7e05690e1f682d9fdf2b10758427a7439f66cff54482"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132097.glb": {
+      "size": 2148,
+      "sha256": "bfe72e81d8abaa4cd4b8075a9b9e52c05426df3f79fc5a8891e2f427067c8672"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132101.glb": {
+      "size": 3060,
+      "sha256": "e4fdc215ac7600035652fee5877fdcd1a0978a13125148864b1a1d96aa4355e1"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132107.glb": {
+      "size": 2152,
+      "sha256": "a3b8eaaee299e7cd4d6bca0ccf5e6b59a6c0fb9aa51718885eec5f6fc5c3213b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132140.glb": {
+      "size": 2148,
+      "sha256": "50bb60688df23d59f327b75c4a88d4632454b9e4f11b103e7cd195fa51316f6b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132149.glb": {
+      "size": 2148,
+      "sha256": "b20426717c5b39061270e8c4e28abead9557269d01a4d5db236408e2514f2896"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132158.glb": {
+      "size": 2600,
+      "sha256": "da73ca301a78947c0d033885cfd066526bf122ec5f88be52bd887356a0eb29ca"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132172.glb": {
+      "size": 2376,
+      "sha256": "5be1c2a837f5759f35bf996a668c9a968fa8c321a08be64b3736be26c3366edb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132196.glb": {
+      "size": 3956,
+      "sha256": "abb0c4ab4f604d0d0cf8906d8d52aa940f39baf8099b418884542ef55394a6ae"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132213.glb": {
+      "size": 2152,
+      "sha256": "c0ccdf1ac8f2a8beea51ccc692ad7b05287016af624b62cb64c64fc753452cd2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132221.glb": {
+      "size": 2148,
+      "sha256": "2c46bc55b7d183bd44373eb645f598ed7c49f0326fb9b0db17a9bc8c308c9123"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132223.glb": {
+      "size": 2152,
+      "sha256": "2c47e28b7b94b8597a5ddab87b3b82dcd9284782c1e685e095e85b095c960cd7"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132242.glb": {
+      "size": 2152,
+      "sha256": "683f66d12f35eba7d1a750bff66a433077d7af60bf15383e6ff97133d54de1df"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132246.glb": {
+      "size": 3956,
+      "sha256": "948ef754e08709ae7a199a5586ef56250169d9adbb0719cc51a9be92a9a3e70a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132265.glb": {
+      "size": 3276,
+      "sha256": "844450504bc91eb84afed15d2ab65a6e6773b7ca22db76671b9214016acd1e90"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132267.glb": {
+      "size": 2152,
+      "sha256": "e63ff1285dc585c7db9e2ef36a0e142db555dfdcd1e504ca81691986a31a258c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132312.glb": {
+      "size": 2152,
+      "sha256": "c02f3e06eb936b120638f6725ee5d83749569f5fdd0f4894811ab56c8949c632"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132315.glb": {
+      "size": 2148,
+      "sha256": "b1898e8f0c6dc7a22402475a98fcfd6d8d4ac4c54988934d90d9b8ae652583d4"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132340.glb": {
+      "size": 2152,
+      "sha256": "c1dbb0a5058795382848a92881de7efad9082198509c830c0d581596b6a1f796"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132348.glb": {
+      "size": 2152,
+      "sha256": "fb4512d5d577bf163234b8090ef7012c9f8c052f9b41759bb59e50e661ec0a1f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132364.glb": {
+      "size": 2148,
+      "sha256": "a7547d0e7f67968f9ced7f549154726e157092f43e09f19427f0a648aa25cb2e"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132387.glb": {
+      "size": 3060,
+      "sha256": "c02f3d14c23446111479124b88e7318731406aa875e6b21dbd4b7b1946f7ba01"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132411.glb": {
+      "size": 2604,
+      "sha256": "1fead84fdb4b2bf84b8663e6ec9404f0d38128cb59c3a53d3879000282755216"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132425.glb": {
+      "size": 4172,
+      "sha256": "8f54d6cab173877cbbe824b94f98c64a309d1648e49ec697d972830f93c1422f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132427.glb": {
+      "size": 2152,
+      "sha256": "9d36baacf3197a6e09991cf817f15f02f6883ca625e87086116939dc070cfab5"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132463.glb": {
+      "size": 2144,
+      "sha256": "a6b067fa57b0501e27f29f86ff39cb34aa82655e6506154e4736044007de4aee"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132485.glb": {
+      "size": 3280,
+      "sha256": "23160ba5b54f17e89360b4fff99c7bf04d462ccda7d03618c0a3caa9d682f0f2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132501.glb": {
+      "size": 2124,
+      "sha256": "85f4d33bae703c28f77037f559116c8a9f948ca193254d6905f9f1ec09e3600b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132511.glb": {
+      "size": 2144,
+      "sha256": "424c5411c370507c53249c093028723e410d1d20f114aefd69bee173ea5649eb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132521.glb": {
+      "size": 2372,
+      "sha256": "790baa1bc83eed403bfeb0b178628f37188f064189718e1732a8717aa768cc76"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132528.glb": {
+      "size": 2148,
+      "sha256": "0fa6d522f60f9ac4bbc78b31c69b2c38d6fdc9886d0ee27ae56b62fbf997b652"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132545.glb": {
+      "size": 2600,
+      "sha256": "962458625f0eb6409e0757109e9783a1c8f50913cda7b41e714c0ed81004f163"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132565.glb": {
+      "size": 2144,
+      "sha256": "b63563809290ec23431a4fc93a0b5a96228a380efa8ed97a7181d88d7771c79a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132586.glb": {
+      "size": 5976,
+      "sha256": "43a97a54d1aa0d2dc1c1bae1343329b469719f5f42b7dbd42d7909b126a773c2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132602.glb": {
+      "size": 2148,
+      "sha256": "c4317f96f353389167ea7b0401ccf3143ea1e79b722592e4389588e47bc79795"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132615.glb": {
+      "size": 2120,
+      "sha256": "94e0b1381293c2f4a321b47d79d666621fafce73a1bb267f5c84a502c3bceb92"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132636.glb": {
+      "size": 2148,
+      "sha256": "5fb8cf675ee8b8e764716d4e8deab87125858252990c54bf906c756548267688"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132644.glb": {
+      "size": 2152,
+      "sha256": "db84276040605c1ec3be3743c2d8c445e7bf0f3132e2d9fae94cebfe7eddadf2"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132646.glb": {
+      "size": 2152,
+      "sha256": "0ce7c0b4201c7b17fb7ece72f28fa24db3bc07c1cf2020863463e5d719f58708"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1322132648.glb": {
+      "size": 3956,
+      "sha256": "ec6383bc7bf42eefb7f78ca688aa151e5859a6b86a993a0929784d315870ab2f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796535.glb": {
+      "size": 2144,
+      "sha256": "3093d6a2a913e72180e6c369eaf3be6de08d6be25989be5df7b78622a0afd07f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796536.glb": {
+      "size": 2144,
+      "sha256": "0f38873b157231777a474fc74e54aebad87a48c0e8beeb3ef56c7911bf731139"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796537.glb": {
+      "size": 2124,
+      "sha256": "010b62431eb994af7e845af2fdc17adec687e26dba22775dea8033d5ad37021f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796538.glb": {
+      "size": 2120,
+      "sha256": "b922d2155861d88ee0045e4f3802d59128af01874e8c4dbd5bd4698e40992ce8"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796539.glb": {
+      "size": 2148,
+      "sha256": "c22c8f8e03dfad5bc89031a94c8146b92cfdb75f69683504b1ecdc5ba6ce59ba"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796540.glb": {
+      "size": 2148,
+      "sha256": "71547b9beba74044aedd9fd049a42394a5c745f6aa1beb5084114dce05d4c45a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1353796541.glb": {
+      "size": 2192,
+      "sha256": "382e2825554806643094e99603b96af404ce6b738689ce6aeedbaad42163b144"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506916.glb": {
+      "size": 2380,
+      "sha256": "eb7851b77ee135e00af47362df7a987fa1bec38667fe511896309c1fdab4e61f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506920.glb": {
+      "size": 2376,
+      "sha256": "e4cdcb1e43a81e4a6e1f659863f5efd9ab5f76846a5b5716639d8e29654d472b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506921.glb": {
+      "size": 2268,
+      "sha256": "ca2f7b67c622034cf8a0c663233fc278a926a09f4ceebff92121e4d43ad0c1c3"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506922.glb": {
+      "size": 2148,
+      "sha256": "ce95c4472e7b8393e781a5328aaa842089321a683b9ff05a409548e3d55970a1"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506923.glb": {
+      "size": 2144,
+      "sha256": "bb3ddd322a86d011ef7c4d8669711e3b6f45c94eb7ef91a8e43adb080d1264d9"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506924.glb": {
+      "size": 2272,
+      "sha256": "c960830407e4b4ff9c12f20f3ee24cad27cae67aa977866c91436f29045b80e6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506925.glb": {
+      "size": 2272,
+      "sha256": "a5be6fe20474157dd6501342594b6615a6077ff1b92ec0df4453d3e1b5c93277"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-1491506928.glb": {
+      "size": 2264,
+      "sha256": "3e68d6c38b21afbb69316b60e5eccad587eab46b64c419eb212d57fd59119713"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162767860.glb": {
+      "size": 2600,
+      "sha256": "c72018dc042c17ac2ff7e69ff9e402cd42d5f2314103b0c02294cd3007d8a0af"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852658.glb": {
+      "size": 2604,
+      "sha256": "6adf195e20925350918dff2d83ece3f7f24063aafa33b92b6ca184ec492d2632"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852660.glb": {
+      "size": 2144,
+      "sha256": "23923d70f0f5a07fb7350a899a9c862f8b9233ac92210d741d5c0c52ba32c08b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852666.glb": {
+      "size": 3724,
+      "sha256": "b280b5e3a9d592281a8fbcf23560e1d94fa3a3d521d4001e4a16b4bd8d60cad1"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852671.glb": {
+      "size": 3056,
+      "sha256": "5a7adf355e405b2e4e769fb19283806e9e07b0f7c588b79f238a3d20a7aa92e9"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852672.glb": {
+      "size": 2148,
+      "sha256": "08a034cd54964f47fe4f460c9ac8ed7f93aa1d04dcf9db6c07711f3f1e8884f3"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852683.glb": {
+      "size": 2152,
+      "sha256": "16cbef03229215602201bd42883fdd3c7644eefa6fbe603faa604bdd7b8864e8"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-162852688.glb": {
+      "size": 3504,
+      "sha256": "071e5991e035d87c59cea2d2e85c5642e57af6361078c2a00ea80f9d239fe794"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449851.glb": {
+      "size": 2412,
+      "sha256": "c741e11d47b8bbeeba74035220e0e03996c0f9e37cb92b70b55ba097107d3a28"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449860.glb": {
+      "size": 2148,
+      "sha256": "9dcfa4f407c89a2b4cdd1f8e0c8d36f582132dcdb61eb416cd064e322cb94064"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449861.glb": {
+      "size": 2144,
+      "sha256": "270e56ce928fdf6d90e17b490e55f7b48b70b8e69fbc68f0ef468a5340b46c5b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449862.glb": {
+      "size": 4624,
+      "sha256": "af5bdd3af9973a26e132a25fae00617c49f535daaa1ac8f721154483118d25fe"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449866.glb": {
+      "size": 2144,
+      "sha256": "92bc6d708eadd6766595c24f460098c0ebecfbeecbfb55530e2ca45dd01926fa"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449877.glb": {
+      "size": 2140,
+      "sha256": "75cf941f50036b657e581375dedd3a041f513ff1be9df37207c26bcde4aa1494"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-167449883.glb": {
+      "size": 2148,
+      "sha256": "4d3417bb93e43f2a24068b0fe6eb389f15a11c0e2c5e4b499cd83870438b528f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-215083944.glb": {
+      "size": 2828,
+      "sha256": "3daa29ec1bbf95228c9bbc6c3af21660c1bc15e7f7566eaab5100c35a2ab10da"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-277630503.glb": {
+      "size": 2148,
+      "sha256": "591920d88d3ac22bb4800fee5d474bcb35ee9ffbbcbd154801a4698da3430aff"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-277633764.glb": {
+      "size": 4848,
+      "sha256": "3f7dc9bd5e34b95674af84d6d0d665d9c4a84300dc91890c5d9fbb8faa76a3ec"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-310825527.glb": {
+      "size": 2264,
+      "sha256": "919629dd56ee19d1957ddf3bf151c2cd614c3e641a0c7d5b849034dc47dd1d90"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-350966143.glb": {
+      "size": 2144,
+      "sha256": "f2c51269f7a0b1ba65bffa4ab7d582a332e592991a6f440d1c5168e302bedc65"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-397800360.glb": {
+      "size": 2140,
+      "sha256": "aeefc071577e36a1635c0cd66b14329a86f43be925bf8ed5b1ecf2c632ac30a1"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-501596224.glb": {
+      "size": 2140,
+      "sha256": "2079bcc2753a6ddedadc6f100344e31022d7f79a1cefa2a5e4a9db47b1b6cad0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-583786068.glb": {
+      "size": 2144,
+      "sha256": "918fae1cf1ee177ef77794baf40ec799c7b97978ee0f95d30593e9d3169f62ff"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-583786069.glb": {
+      "size": 2376,
+      "sha256": "0ebc6bd120fab11f2bd7321bd99bf596d1204e45c1c4e942115726e0e51fcbaa"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-583786070.glb": {
+      "size": 2260,
+      "sha256": "0278267abc3e9d349e1cc6995715f8eceecd49c9a90a32b4d2cf6392acbd06e9"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-738177370.glb": {
+      "size": 2140,
+      "sha256": "1c979c41be4f41ade702a8ec509cf7293c3662de17a9c51464285fd2e4b7b8c5"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-738177372.glb": {
+      "size": 2140,
+      "sha256": "5e713d6563d8cd5cda0461f2578fbae193cb67e8f1714f8e792d517f8227e901"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-738177373.glb": {
+      "size": 2136,
+      "sha256": "67b14cde8fabe7af948957f04ac043c4cca27dd536a82254fad6f069d2a285d7"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-738177374.glb": {
+      "size": 2592,
+      "sha256": "4acb661e364f26468af7de4b4c309844b588917aefb6cac98d4d77431140364a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-738177377.glb": {
+      "size": 3608,
+      "sha256": "3f5ad02cedd04f934d4ee84b41cf38def5087e55bb67bd29ca9575340511a7f5"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-740005758.glb": {
+      "size": 2600,
+      "sha256": "412db2d825aad3d9bcfebfefd9ee3d493f2302b66874bca7693f26e93fc02d8c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746783197.glb": {
+      "size": 2144,
+      "sha256": "401fe610b291dd5e9a88036ee1035d23ddf5dacc6d525589d22fc72e1faa13ba"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746788640.glb": {
+      "size": 2140,
+      "sha256": "9dcdd7f8cc546b042d558978a17dcabcd41b091d260e1db42502b1db7e06c400"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746788644.glb": {
+      "size": 2152,
+      "sha256": "ffe4ee86f726b9607f526fc745e2549aa1d33f7965b68d39c238ce2df5b7fa52"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746788646.glb": {
+      "size": 2140,
+      "sha256": "46212959e512a3158b6fc568ee2d5cad58624c34e94ff1d5c04dd2f1e1afe1bb"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746789615.glb": {
+      "size": 2148,
+      "sha256": "b7cf0b62173f541daf13748d5ba37d33eef983f2750d376a3b1acb5b6a3eed2f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746790966.glb": {
+      "size": 2604,
+      "sha256": "b928b5fe92e0349a90039789b0c8c933443039f31f416915e7dd50156b36c46a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746907534.glb": {
+      "size": 3832,
+      "sha256": "497019fd568db633ac6b8651a10240e21e5f5b59efe22872f69ea428b863217a"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746907535.glb": {
+      "size": 2140,
+      "sha256": "413d248e7c1282dc8a49703c4c4017e522e9a4533e7bc31c91cf0e732cce0b72"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746912646.glb": {
+      "size": 2148,
+      "sha256": "7bce5d81673cd885b04fc7dad84ae01271f0bd875dc9ab1784a92db4776267df"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746914012.glb": {
+      "size": 2140,
+      "sha256": "3d71dc3006f98e92314ec30d04f77ee656279731481f74e731459891d0e7e4ad"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746914013.glb": {
+      "size": 2140,
+      "sha256": "85128eae5c6b89c2ab96cfd5a0b25c15ef02224b65fce89b5d06ef9fdcca96af"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746941419.glb": {
+      "size": 2144,
+      "sha256": "c95a423e43787a70ee6f1e6e4aebd5a6059a4739192d97bc16e56dc17a4d87ed"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746948404.glb": {
+      "size": 2144,
+      "sha256": "df42a5c28c7be82695a7c1b8f7497f9742c2c18786b8340669e22ace84519f7c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-746971896.glb": {
+      "size": 2148,
+      "sha256": "5155b88d48578ef4f3ab716a815388858a3b188997a94fcf5af71e753c3e3a64"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-783829841.glb": {
+      "size": 2140,
+      "sha256": "f6e41986affa09d8fd13a8350677ce74b308cce501c19fdf28bd0b456a3e058b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-807584901.glb": {
+      "size": 2148,
+      "sha256": "9a049eadd494e6370fcbc3501ba706c53bb0bf601faf379f7576671b5ea05231"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-844759890.glb": {
+      "size": 3052,
+      "sha256": "b5145ee70a4d17777b0a93697a9350267d37d9f755cfa7ce48d4e514c1fe4553"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-866220488.glb": {
+      "size": 2144,
+      "sha256": "11d3ab2b78e70765ec78c130f176cecfae730226e029925ad1b6390133298064"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940237087.glb": {
+      "size": 2140,
+      "sha256": "d7f91fcf15e69dd752218c233375e6f20f478cd1dec5d720fca178ad96048a36"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940237088.glb": {
+      "size": 2144,
+      "sha256": "fa96518058c3cb203647af6233e2f6ea512c89ddc1093949ba4c1629e1d85b00"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940238971.glb": {
+      "size": 2124,
+      "sha256": "83880ae5ce475a3a061a09a211b54dc7fe787e2dac988d019d100fb9c5a6c206"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940238972.glb": {
+      "size": 2596,
+      "sha256": "7f8073462efa02bf0d5db3ac499bae21277221f3d05a825d92e23bbbf89adfb4"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940238973.glb": {
+      "size": 2144,
+      "sha256": "de551ae4ddce429bd4606008dd2e3a1da874d98e37a3e47203bbc8cbf0866f25"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940238974.glb": {
+      "size": 2140,
+      "sha256": "b48884d7c1b749e8bf33c206c9c2512ad38e17e977ed674078017bca2bae8f92"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/buildings/osm-way-940238975.glb": {
+      "size": 2140,
+      "sha256": "813cee7fd2fc5b45bc07a739ea854dbd957c3f9aa7d03f01a09bbd4ad62408d6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/furniture.glb": {
+      "size": 634192,
+      "sha256": "3c8d8fbed9480cb3fb7ef4ec80756f3eca97ef475c2d9af8749dfbae7421422c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/furniture_collider.glb": {
+      "size": 10552,
+      "sha256": "b29da8f7e5220517dbec8c3c6c9a631ca8971ac3bf7b4eb99b8d263a31af309b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/hardscape.glb": {
+      "size": 185048,
+      "sha256": "35066e190cfe7125f3ddafa6b11d83714300d2650a6e9e964d2eee57a7b47029"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/hardscape_collider.glb": {
+      "size": 2704,
+      "sha256": "b03b71fe4510c9970d64b6192bc40774852892d56d1da2145cd4ab8048148768"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/plants.glb": {
+      "size": 3532480,
+      "sha256": "dfef7a4ff1f218f859a4aca799634d6265c156e4daf838ea598976088ff20ba6"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/guney/plants_collider.glb": {
+      "size": 6064,
+      "sha256": "32cba64663550daf4d7ea71ac44c0aa3b4df89a4137a5a5193db2e48340f5fc1"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162767834.glb": {
+      "size": 1804,
+      "sha256": "b501e7c018a271a0f936791f324d9b8cef9b4fdfb0726fde8411fcd561e272a0"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162767842.glb": {
+      "size": 2412,
+      "sha256": "e32f7f9bea12e855c656632b8213b8e56523b659b7901a1d931ac36cef437934"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162767847.glb": {
+      "size": 14284,
+      "sha256": "5ce2a389cd67a37934c7259e23512991551cfee0d77bea7911fcdb62d54e9a10"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162852654.glb": {
+      "size": 4240,
+      "sha256": "485948e033bdb8fceb28b606984953455cc9daaefe2edac45390b97188b07267"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162852665.glb": {
+      "size": 7292,
+      "sha256": "c141944307f3dde214fbcd9c71711a5684b77d349efc5c74669371255624a26c"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162852674.glb": {
+      "size": 6072,
+      "sha256": "af4c69c6c6baa2c7ce37eac0bfb16638327b6c97801a12f958f7f7323248da3e"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162852684.glb": {
+      "size": 5464,
+      "sha256": "47c2ac7701bdb374a33d7370f42b7f0fba42b962f0d5d442787064a2b7a047ba"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-162852687.glb": {
+      "size": 7592,
+      "sha256": "c3d73b80caf7fa0d3deb2f799c5fd4e67ec9559d38b536d6596808adb880730f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167447110.glb": {
+      "size": 12460,
+      "sha256": "2848294f1524d05bca5526b4e61a72b8d4a70afbf3a8adb80b89db25f9f9ef55"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167447113.glb": {
+      "size": 6680,
+      "sha256": "6bed2a51dd17b9521511a2f5654cf6963899ca61a0b8257cd37069a69566fd64"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167447114.glb": {
+      "size": 13052,
+      "sha256": "93c84838133244da07d6d98c477532a765120badb0dc0995528197186bac5a41"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167449848.glb": {
+      "size": 2408,
+      "sha256": "ccbc30712043883ae5473a243474034feae1ebf115f22d48926ad227ce2071ae"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167449852.glb": {
+      "size": 10632,
+      "sha256": "7c5485b270536580d68d8e1d2351cbcac50e6ffe0095a4b78b649745a444c10d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167449855.glb": {
+      "size": 6072,
+      "sha256": "c08e83afa32882c69631f94af294d916a7e06c01f94a9faf8d9ee254afa8f705"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-167449858.glb": {
+      "size": 2112,
+      "sha256": "69607e2ee4af73ba8ee6e743f8d8ba6dfd6e1da8b0a55f29f3952a9c8997a423"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-215083940.glb": {
+      "size": 8196,
+      "sha256": "77cc256b6b32cf26d85727d9bf4d8a3d29a5ba7a91ef25943ad8872cdecc6b4f"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-708770134.glb": {
+      "size": 1804,
+      "sha256": "f240f1d097bb1b44df5681792d3b1ae2b8c8817b9b832e452740bc9746e1b233"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-708770143.glb": {
+      "size": 8200,
+      "sha256": "804408d9cb2bb3d049300e1185ffdbe5d11993f34fc8f2af136a75b5222c33e8"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-710082946.glb": {
+      "size": 2416,
+      "sha256": "4ad0c2d4fd3afd8ec394de8e7487d8a07061d617feea665f864d3f478f37d041"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746783196.glb": {
+      "size": 3024,
+      "sha256": "e35648c900c530f68efb25ce0470ff56ca885557dfde4a4050f2ea1ce5ebf9d3"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746788632.glb": {
+      "size": 11240,
+      "sha256": "34f62360e329c0e8d46b62e5b42e66c6a8af98f22ca333fad962a0f9005d9abd"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746788634.glb": {
+      "size": 7892,
+      "sha256": "7d2b64723e64167b3c6243c2efda47b376a78b3f652bd32d40434515e2d60785"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746788635.glb": {
+      "size": 6072,
+      "sha256": "3d45c2704b889034c1fe2bf55cb47b31cd536d8716ec134e0de0c3970c976a16"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746788636.glb": {
+      "size": 7288,
+      "sha256": "9df9c03070701a997f3c4184097a46fc595f836dddaf03ed82aae40104df6c80"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-746788641.glb": {
+      "size": 5768,
+      "sha256": "59505149aca6846f4305076f7ea730d8ce8df74f0a33f402395e9ea76ddad33d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-748974020.glb": {
+      "size": 7288,
+      "sha256": "aa9d22ff3d80c72cbdb8a333da861f518124db22de3d5a1299da848522e01b3b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-783830284.glb": {
+      "size": 6376,
+      "sha256": "f5f127581808be1203da2b234f16851d6e316964e736801df7f7d3b879b1146b"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/stairs/osm-way-844759891.glb": {
+      "size": 14280,
+      "sha256": "6503a1441d229e41efdde8e0566d6c27138d182bcbaa652cc94c9c4666dd294d"
+    },
+    "content/2f6b852292ebb30b2700/campus/models/terrain/terrain.glb": {
+      "size": 5112520,
+      "sha256": "f04abf230f15a89f336535c060c299401a41e895b8124a9293ca8b6264973f5e"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/asphalt/arm.jpg": {
+      "size": 296770,
+      "sha256": "56bd8e591a3db579846fcb5185f60b0651e0bd4ea85c3529c339e6746243c9cf"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/asphalt/color.jpg": {
+      "size": 731707,
+      "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/asphalt/normal.jpg": {
+      "size": 1240122,
+      "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/cobblestone/arm.jpg": {
+      "size": 169480,
+      "sha256": "bc90fd0bd5cc268501874bcf287314c869512e820085d82be9e994d4788be53d"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/cobblestone/color.jpg": {
+      "size": 459525,
+      "sha256": "7630d6a59501cab4d2295b2be47bad892b8dae49895b4bee6bc26fd45c423e05"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/cobblestone/normal.jpg": {
+      "size": 785399,
+      "sha256": "e8a07bd38fdaeb92a419bc4829631847df7c03fd657dd32b44f19e2550a4fb35"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/concrete/arm.jpg": {
+      "size": 146483,
+      "sha256": "01d80e4cb4eb4605902d1c1362da1c309fdba5907039acddd9226d893bbd8946"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/concrete/color.jpg": {
+      "size": 776097,
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/concrete/normal.jpg": {
+      "size": 192757,
+      "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/grass-macro/arm.jpg": {
+      "size": 216829,
+      "sha256": "95d8f5180bafaab3f76c394cee3dca9b4f8ca6531281c00c4a06e4485d0ab956"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/grass-macro/color.jpg": {
+      "size": 666655,
+      "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/grass-macro/normal.jpg": {
+      "size": 904956,
+      "sha256": "1aa3e23bff453f152e089b9f83aa36b4901651e019f7e2ca01d5331a9bbbda78"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/lawn/Grass004_1K-JPG_AmbientOcclusion.jpg": {
+      "size": 904824,
+      "sha256": "04dde15209751196f5d0fc84507e6e2fbd7876a766ba3ab158e061dd9b756b95"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/lawn/Grass004_1K-JPG_Color.jpg": {
+      "size": 1985561,
+      "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/lawn/Grass004_1K-JPG_NormalGL.jpg": {
+      "size": 2339612,
+      "sha256": "8014a81d896a5c589b60612a769bc39eb1213e48d96f6146f485ea36e9e9610f"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/lawn/Grass004_1K-JPG_Roughness.jpg": {
+      "size": 851664,
+      "sha256": "706580983860f942e141acdd68c4128dd683be50fcc5d85b7c67a9a3a8c7bac0"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/stone/arm.jpg": {
+      "size": 623281,
+      "sha256": "5f19b8f986ec3fcabf29b125e225140066beb8f3bc687d62364968ac540514a9"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/stone/color.jpg": {
+      "size": 817710,
+      "sha256": "687ef4a6cc07fb680352cf26b0a2a6256d4c18d8084dcd59ac739bc509296e18"
+    },
+    "content/2f6b852292ebb30b2700/environment/materials/stone/normal.jpg": {
+      "size": 873564,
+      "sha256": "ab19cc9baacb0bc30a219f841254beb6837412ddad9bfc9c052b5aa805d1c3f0"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/basis/APACHE-2.0.txt": {
+      "size": 11601,
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/basis/basis_transcoder.js": {
+      "size": 57529,
+      "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/basis/basis_transcoder.wasm": {
+      "size": 527333,
+      "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/basis/NOTICE.txt": {
+      "size": 404,
+      "sha256": "73f7f4c9afb549fb404670230094ab2452da6cd070e595835c9b1d92874db367"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/basis/THREE-LICENSE.txt": {
+      "size": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/03ef2ff6acd6e21a28ae76358ab0c08c1a89c2095a4fee38fc0de2d7dccdb273.glb": {
+      "size": 84132,
+      "sha256": "03ef2ff6acd6e21a28ae76358ab0c08c1a89c2095a4fee38fc0de2d7dccdb273"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/0469365f6109ae160c4ff5fc2dd26f3b88566e6ec94ac6bafe1fbd73f0cc0540.ktx2": {
+      "size": 82311,
+      "sha256": "0469365f6109ae160c4ff5fc2dd26f3b88566e6ec94ac6bafe1fbd73f0cc0540"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/0e7b836667db1af66c13b841c32ac8afa8619c6b82266d36daee9489cfc500d7.glb": {
+      "size": 150620,
+      "sha256": "0e7b836667db1af66c13b841c32ac8afa8619c6b82266d36daee9489cfc500d7"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/0f157911b6ab6275bef0a0acb0e8f58e05198c2f7a8cc6bc7f8233132739c692.ktx2": {
+      "size": 85820,
+      "sha256": "0f157911b6ab6275bef0a0acb0e8f58e05198c2f7a8cc6bc7f8233132739c692"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/10c64d0a291ac70283095794ff443833e46b944df1e42c6cd1de5dd06398496d.glb": {
+      "size": 231624,
+      "sha256": "10c64d0a291ac70283095794ff443833e46b944df1e42c6cd1de5dd06398496d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/12f4664088b0fd8afe538d3fb1bc4a469c01945df30077693b0fd4a58533bb3d.ktx2": {
+      "size": 280681,
+      "sha256": "12f4664088b0fd8afe538d3fb1bc4a469c01945df30077693b0fd4a58533bb3d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/176f8fd80d408790f65de97f294997ed4ef50e051ea0c257b89a2558e22d9a4d.glb": {
+      "size": 103636,
+      "sha256": "176f8fd80d408790f65de97f294997ed4ef50e051ea0c257b89a2558e22d9a4d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/17e1e64369b0b752f90659f2bff23a9eb8dd4e89b98ce5c32c96b5c1d9d4f693.ktx2": {
+      "size": 255038,
+      "sha256": "17e1e64369b0b752f90659f2bff23a9eb8dd4e89b98ce5c32c96b5c1d9d4f693"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/1805db483a98302a1f0d3fc8e7513a9be43a20575d24b8dfaa8e3e6ddf72952d.glb": {
+      "size": 125768,
+      "sha256": "1805db483a98302a1f0d3fc8e7513a9be43a20575d24b8dfaa8e3e6ddf72952d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/189ed1f02e5571baceeeb70975d3616028064d13b08b134ae60dc25fc57e4808.ktx2": {
+      "size": 85622,
+      "sha256": "189ed1f02e5571baceeeb70975d3616028064d13b08b134ae60dc25fc57e4808"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/1b674097ac85f1b57bfd6164c815847fae9ca0626ecc166217af87c9d6e8233a.ktx2": {
+      "size": 314666,
+      "sha256": "1b674097ac85f1b57bfd6164c815847fae9ca0626ecc166217af87c9d6e8233a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/1c65a18a78f655a610d02dfc1d699f061405a65bb4b2c3effc67f543ce1e2aa3.ktx2": {
+      "size": 65047,
+      "sha256": "1c65a18a78f655a610d02dfc1d699f061405a65bb4b2c3effc67f543ce1e2aa3"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/1e4b32924fe9d636a15e791f37abc82a0574a38d0b93494327e6654a63b07c04.glb": {
+      "size": 374328,
+      "sha256": "1e4b32924fe9d636a15e791f37abc82a0574a38d0b93494327e6654a63b07c04"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/22f2cce6f9c13a64b05f72ab39d5a3a35317936c82dc4d6e6ffc86e2987da110.ktx2": {
+      "size": 50397,
+      "sha256": "22f2cce6f9c13a64b05f72ab39d5a3a35317936c82dc4d6e6ffc86e2987da110"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/2303ed37241014dc73f1a712531bfa2ad11c3f5281b511fdf7c3286ab03aac3b.ktx2": {
+      "size": 79888,
+      "sha256": "2303ed37241014dc73f1a712531bfa2ad11c3f5281b511fdf7c3286ab03aac3b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/27598951dedc7ad3ecb7456d8934ee83acb4a81f10edd55ac2e1384087c62115.glb": {
+      "size": 1571756,
+      "sha256": "27598951dedc7ad3ecb7456d8934ee83acb4a81f10edd55ac2e1384087c62115"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/292ff691fe03ee94e5fdc435c44af1a869985ada069b3518260eb8bd554b4ea6.ktx2": {
+      "size": 89758,
+      "sha256": "292ff691fe03ee94e5fdc435c44af1a869985ada069b3518260eb8bd554b4ea6"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/2bc3ed95c5447a8b0246620673e139e8da4c12b47329789f17d6d34a8d9d8082.ktx2": {
+      "size": 80911,
+      "sha256": "2bc3ed95c5447a8b0246620673e139e8da4c12b47329789f17d6d34a8d9d8082"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/2bec09e31e8d877c392e21752285da02c767f05059c5d700c54eb1a6e84e9e37.ktx2": {
+      "size": 65151,
+      "sha256": "2bec09e31e8d877c392e21752285da02c767f05059c5d700c54eb1a6e84e9e37"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/2ec596517e0e1de3d4905b0a732ecedcc49fec1c36f28d88623a7151dc816db3.glb": {
+      "size": 81784,
+      "sha256": "2ec596517e0e1de3d4905b0a732ecedcc49fec1c36f28d88623a7151dc816db3"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/3022919ff451fa36d890a9b5d62476a99be844bc591111f46e2ebae1acec08fc.ktx2": {
+      "size": 345102,
+      "sha256": "3022919ff451fa36d890a9b5d62476a99be844bc591111f46e2ebae1acec08fc"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/3200f3159753f9d79aa82f6cf58f5c0ddc08bfdf3357a26263620dd4124af220.ktx2": {
+      "size": 332756,
+      "sha256": "3200f3159753f9d79aa82f6cf58f5c0ddc08bfdf3357a26263620dd4124af220"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/34a546ebe59a0e649e399be3b6c95308f6c9d7573e87d7eab875da134bf8261b.ktx2": {
+      "size": 83539,
+      "sha256": "34a546ebe59a0e649e399be3b6c95308f6c9d7573e87d7eab875da134bf8261b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/3cd6012d00a20a958f0926ccf82712b55670a1b53b65cbbb0c68135e0dd95126.ktx2": {
+      "size": 344864,
+      "sha256": "3cd6012d00a20a958f0926ccf82712b55670a1b53b65cbbb0c68135e0dd95126"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/406d665dca2a84e6b090ec34a99557466d0fe1771cba4fd4ac354724714eec6d.glb": {
+      "size": 226728,
+      "sha256": "406d665dca2a84e6b090ec34a99557466d0fe1771cba4fd4ac354724714eec6d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/42e44bef6c56bb6b6f90812a406398cce20092f637a887c95bb3d9e34d5e6740.ktx2": {
+      "size": 118370,
+      "sha256": "42e44bef6c56bb6b6f90812a406398cce20092f637a887c95bb3d9e34d5e6740"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/493dd482565c4b1ca568a29e73f6f01370efb917f7a5d863d57ffa619117b6ac.ktx2": {
+      "size": 78184,
+      "sha256": "493dd482565c4b1ca568a29e73f6f01370efb917f7a5d863d57ffa619117b6ac"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/4bf550648837888c3fd93ffda9878c1fcf2e8fac76de4ebfefdc286820491285.glb": {
+      "size": 759724,
+      "sha256": "4bf550648837888c3fd93ffda9878c1fcf2e8fac76de4ebfefdc286820491285"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/500ccfd094ba1e6a6b47a1a02f18f2ccb605f16616bc85dd76baeb448356c10e.ktx2": {
+      "size": 234399,
+      "sha256": "500ccfd094ba1e6a6b47a1a02f18f2ccb605f16616bc85dd76baeb448356c10e"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/513aa803749523ef16b9fddd542f9b7243ec1809c5a54fa5aff1261718496eba.glb": {
+      "size": 339432,
+      "sha256": "513aa803749523ef16b9fddd542f9b7243ec1809c5a54fa5aff1261718496eba"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/52561f9699f3dedf568f69ff65b48126758bb0d95835b1330d4a0c8ca83c3ca9.ktx2": {
+      "size": 96383,
+      "sha256": "52561f9699f3dedf568f69ff65b48126758bb0d95835b1330d4a0c8ca83c3ca9"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/5656708575e2f8c3cde275a048cd6c69be5becfc136177bd28fb178ec7298a4a.ktx2": {
+      "size": 84008,
+      "sha256": "5656708575e2f8c3cde275a048cd6c69be5becfc136177bd28fb178ec7298a4a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/5ba83ca6d428a8f9258da4bdadaf93bbc885ce6f38afb3b61d898fccdeb44690.ktx2": {
+      "size": 90181,
+      "sha256": "5ba83ca6d428a8f9258da4bdadaf93bbc885ce6f38afb3b61d898fccdeb44690"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/5c1121b30d3433d1b9d12e4a1ed3dd13152c0949fc80eee2bc55f68ce2cf2207.glb": {
+      "size": 507916,
+      "sha256": "5c1121b30d3433d1b9d12e4a1ed3dd13152c0949fc80eee2bc55f68ce2cf2207"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/5f3fc8350ad1738e1f7fd9e90cee67aca72d2d2edfa7eae4f68c480e9fc2e793.ktx2": {
+      "size": 64655,
+      "sha256": "5f3fc8350ad1738e1f7fd9e90cee67aca72d2d2edfa7eae4f68c480e9fc2e793"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/63ba84b862756b0119e3b91a6c9ed2b10bd7abf6ad07e73d358bc2db824dda5f.glb": {
+      "size": 298084,
+      "sha256": "63ba84b862756b0119e3b91a6c9ed2b10bd7abf6ad07e73d358bc2db824dda5f"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/642c3261826dbca9d7dc88d406862babd390b23e515bc7e8f981f8256ba06525.ktx2": {
+      "size": 821300,
+      "sha256": "642c3261826dbca9d7dc88d406862babd390b23e515bc7e8f981f8256ba06525"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/66b05590fc1e02bc7bd1c439a8767004d42440c75139665d82d9ace438228e44.glb": {
+      "size": 875720,
+      "sha256": "66b05590fc1e02bc7bd1c439a8767004d42440c75139665d82d9ace438228e44"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/6770014aabac0f5d77047ff4cd31940350bf1d3e85e3d553a94bd51041d1205a.glb": {
+      "size": 111184,
+      "sha256": "6770014aabac0f5d77047ff4cd31940350bf1d3e85e3d553a94bd51041d1205a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/6bf861c5d0abaf3298b1e4fa65ad61258a9d9efe47cf02d41fa4006c96026df0.glb": {
+      "size": 51332,
+      "sha256": "6bf861c5d0abaf3298b1e4fa65ad61258a9d9efe47cf02d41fa4006c96026df0"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/6c09db719e575d79eecd9f5fb97a58be875c5c271dfd26da7ab607d28f549ff9.glb": {
+      "size": 81788,
+      "sha256": "6c09db719e575d79eecd9f5fb97a58be875c5c271dfd26da7ab607d28f549ff9"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/6d865986ffe1f0c4b7913464052ecd047eae70a5cdfb181a236c37d030c750cd.ktx2": {
+      "size": 83559,
+      "sha256": "6d865986ffe1f0c4b7913464052ecd047eae70a5cdfb181a236c37d030c750cd"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/6d935cbbb4bfff349f846a8e97f8964fc322fd4a7e94fb1f6abb9b1ccbb03b01.ktx2": {
+      "size": 232641,
+      "sha256": "6d935cbbb4bfff349f846a8e97f8964fc322fd4a7e94fb1f6abb9b1ccbb03b01"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/704eda6154cb38acc798c4145892c5acef46e79fc2ea1681da8a99a9454f5215.ktx2": {
+      "size": 90990,
+      "sha256": "704eda6154cb38acc798c4145892c5acef46e79fc2ea1681da8a99a9454f5215"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/72509ab3c05a4b8f479773116c10ec806cf4fee6d1c79f322e63db873c51de5d.glb": {
+      "size": 54108,
+      "sha256": "72509ab3c05a4b8f479773116c10ec806cf4fee6d1c79f322e63db873c51de5d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/73a466a22943076d13473ed5ac362601bb5ae8d2f77021950f2e30b03b6ea1ee.ktx2": {
+      "size": 134919,
+      "sha256": "73a466a22943076d13473ed5ac362601bb5ae8d2f77021950f2e30b03b6ea1ee"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7635e399f50d21889a3ca2bf78ff345bff8e89808428effec4c93058cc17f90b.glb": {
+      "size": 644812,
+      "sha256": "7635e399f50d21889a3ca2bf78ff345bff8e89808428effec4c93058cc17f90b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/76ff90a0ce94cd8c6aa0d48510673077c03a9a75d6a69747c46535d44e5b446a.ktx2": {
+      "size": 282012,
+      "sha256": "76ff90a0ce94cd8c6aa0d48510673077c03a9a75d6a69747c46535d44e5b446a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/785a151dc47546661015bcb51fe0052387482d6c2c6bebf566ed19c34dbd57da.glb": {
+      "size": 198736,
+      "sha256": "785a151dc47546661015bcb51fe0052387482d6c2c6bebf566ed19c34dbd57da"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7925102510135b4020872fa6c830bc51e4d8dbbe3192dfe69c5264ca1960bfc7.glb": {
+      "size": 100552,
+      "sha256": "7925102510135b4020872fa6c830bc51e4d8dbbe3192dfe69c5264ca1960bfc7"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7b05a8b4f0e3016988ac0ce9a11a38d3ef9f019bea90700be925672cf9875dbd.glb": {
+      "size": 249700,
+      "sha256": "7b05a8b4f0e3016988ac0ce9a11a38d3ef9f019bea90700be925672cf9875dbd"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7cb2d2479046f50dd0e66be222f0020712292c901beffe4f073fe6fd1b648eda.ktx2": {
+      "size": 561620,
+      "sha256": "7cb2d2479046f50dd0e66be222f0020712292c901beffe4f073fe6fd1b648eda"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7e59a1018af63765b93ef8e996f904d7c8d24295a6079cfbf5b5cf522eb2737c.glb": {
+      "size": 319904,
+      "sha256": "7e59a1018af63765b93ef8e996f904d7c8d24295a6079cfbf5b5cf522eb2737c"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/7ff40a3ae15a3cf21b1ef3728704eef2b7b110417b3cba4b2db068225c7869fa.ktx2": {
+      "size": 276714,
+      "sha256": "7ff40a3ae15a3cf21b1ef3728704eef2b7b110417b3cba4b2db068225c7869fa"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/850c1517f024f618cd5ee87e6db8374be901dbd817509ca926ece38c6b06df28.ktx2": {
+      "size": 304150,
+      "sha256": "850c1517f024f618cd5ee87e6db8374be901dbd817509ca926ece38c6b06df28"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/85a5b37b0c699e5f8fc6ec9e88e5ea1597357275535af8467a45b5b9482e65d7.ktx2": {
+      "size": 71617,
+      "sha256": "85a5b37b0c699e5f8fc6ec9e88e5ea1597357275535af8467a45b5b9482e65d7"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/880103cd3016a9c809716e47a738e606285d1a05d7bc924aa7e27df5ecd7d440.glb": {
+      "size": 100060,
+      "sha256": "880103cd3016a9c809716e47a738e606285d1a05d7bc924aa7e27df5ecd7d440"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/893b09c8839a1d1af6926b43c738b49f983c44c24c117f6e42818aa029981a62.glb": {
+      "size": 577816,
+      "sha256": "893b09c8839a1d1af6926b43c738b49f983c44c24c117f6e42818aa029981a62"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/893ecff8afc5abbc76ba1205d310884304087ef06635e6a720bdc74ed07ca35e.glb": {
+      "size": 79476,
+      "sha256": "893ecff8afc5abbc76ba1205d310884304087ef06635e6a720bdc74ed07ca35e"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/89fa72a1f5a08560e4327938d18b2e3d8602f0eab5eeda27762c5043022a302b.glb": {
+      "size": 251436,
+      "sha256": "89fa72a1f5a08560e4327938d18b2e3d8602f0eab5eeda27762c5043022a302b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/8e751a4033029202470a48770115c2238add23ffe741f20d00459f11c26d10e6.ktx2": {
+      "size": 23601,
+      "sha256": "8e751a4033029202470a48770115c2238add23ffe741f20d00459f11c26d10e6"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/8faf0bd4c3257ecf255af24e135dee2dbe1f576ffe67e7af995aa09ba1a6ed5b.ktx2": {
+      "size": 351571,
+      "sha256": "8faf0bd4c3257ecf255af24e135dee2dbe1f576ffe67e7af995aa09ba1a6ed5b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/8fc94f1be2c93fc8e0bbec4e150203fd5411b9add6a15c2f3fc9ac07b66ada66.glb": {
+      "size": 52700,
+      "sha256": "8fc94f1be2c93fc8e0bbec4e150203fd5411b9add6a15c2f3fc9ac07b66ada66"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/90a36f0b1a5110a70dc0d0e40e60586e657d8bf7d20a19ff7e6158c62d111d89.ktx2": {
+      "size": 290767,
+      "sha256": "90a36f0b1a5110a70dc0d0e40e60586e657d8bf7d20a19ff7e6158c62d111d89"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/92ab0d41f8d29b58053b213f9d8f22fe6d555b34cf113c1948d9612bb2c639a6.glb": {
+      "size": 234972,
+      "sha256": "92ab0d41f8d29b58053b213f9d8f22fe6d555b34cf113c1948d9612bb2c639a6"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/93c54df41efc1e4e0a487266ef9ec7943c50156166de89c7a20a2c96d528211d.ktx2": {
+      "size": 82506,
+      "sha256": "93c54df41efc1e4e0a487266ef9ec7943c50156166de89c7a20a2c96d528211d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/97dc30b96583f6cc764c9e832a603260ff07a79d3c03c6892220a86da732b707.glb": {
+      "size": 207732,
+      "sha256": "97dc30b96583f6cc764c9e832a603260ff07a79d3c03c6892220a86da732b707"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/97dd2db6f427b63fb83aa4385a2464945e781e8cd3ac5c5ebafeefadf1f6538f.ktx2": {
+      "size": 67685,
+      "sha256": "97dd2db6f427b63fb83aa4385a2464945e781e8cd3ac5c5ebafeefadf1f6538f"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/9815ce8030858d6bc714f071dabb99d4ade190449764fe5d00cba523794b74b1.ktx2": {
+      "size": 20266,
+      "sha256": "9815ce8030858d6bc714f071dabb99d4ade190449764fe5d00cba523794b74b1"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/9a030e3489b9c091eec424ecfcc479a8221dee6feeb9ae1905be33c4437e555a.ktx2": {
+      "size": 67770,
+      "sha256": "9a030e3489b9c091eec424ecfcc479a8221dee6feeb9ae1905be33c4437e555a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/9e989e0764028ea4da7e7f20b6bee82b12f160adeca9ca196b3ec1bf2f7b73f4.ktx2": {
+      "size": 80386,
+      "sha256": "9e989e0764028ea4da7e7f20b6bee82b12f160adeca9ca196b3ec1bf2f7b73f4"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/a1a8632fb8e07bfaa328d42f2adb6c7b313a2e24998fdaf20e08385ae173809b.glb": {
+      "size": 882556,
+      "sha256": "a1a8632fb8e07bfaa328d42f2adb6c7b313a2e24998fdaf20e08385ae173809b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/a40e58c0affee5c9942f2604b184ed0b4a84cfa9d8b884264dabff6fa610b878.ktx2": {
+      "size": 348634,
+      "sha256": "a40e58c0affee5c9942f2604b184ed0b4a84cfa9d8b884264dabff6fa610b878"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/a580ef2e5cfb26261d4d07ee86a375688d1e3e8535c821b92206cf1aa3518780.glb": {
+      "size": 1087540,
+      "sha256": "a580ef2e5cfb26261d4d07ee86a375688d1e3e8535c821b92206cf1aa3518780"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/a769a017c1b635ffd64869977e55088e0afc04b791a7e224881452d7c0a2e9b0.ktx2": {
+      "size": 161141,
+      "sha256": "a769a017c1b635ffd64869977e55088e0afc04b791a7e224881452d7c0a2e9b0"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/abe72353b08dfb45eeaf83b1da766bc541eb6c36f094b20192cb40257626d69c.ktx2": {
+      "size": 85892,
+      "sha256": "abe72353b08dfb45eeaf83b1da766bc541eb6c36f094b20192cb40257626d69c"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/b274e025c4ad372a43aa55666d6d296563aee51c60c07073287f696c0a71cb22.ktx2": {
+      "size": 53016,
+      "sha256": "b274e025c4ad372a43aa55666d6d296563aee51c60c07073287f696c0a71cb22"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/b8a8267a75044fb6c168929b5a9007cce184474a4aefdf2dd98bd7c203b180e3.ktx2": {
+      "size": 53450,
+      "sha256": "b8a8267a75044fb6c168929b5a9007cce184474a4aefdf2dd98bd7c203b180e3"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/bab440bf0f7865f672b18f91d4618d434e09c9959565f09e95a9884136ae723c.ktx2": {
+      "size": 173501,
+      "sha256": "bab440bf0f7865f672b18f91d4618d434e09c9959565f09e95a9884136ae723c"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/bb91dff783900bcbbcc852e9a60a1c74d76449175e90f9321f9bd220bb6caf93.ktx2": {
+      "size": 605904,
+      "sha256": "bb91dff783900bcbbcc852e9a60a1c74d76449175e90f9321f9bd220bb6caf93"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/bf7505ebef662d5a214eed5606bde80a5a38df6bac5ffbcb6dba938efcbe983b.glb": {
+      "size": 454668,
+      "sha256": "bf7505ebef662d5a214eed5606bde80a5a38df6bac5ffbcb6dba938efcbe983b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/c1a425bfd410aca4df0a90ce1694ac1ffad3fba3eebc97b5ff738f0408c14dc8.ktx2": {
+      "size": 82532,
+      "sha256": "c1a425bfd410aca4df0a90ce1694ac1ffad3fba3eebc97b5ff738f0408c14dc8"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/c1ec1a049389fa14142e0525f3fbb3c7bc5d77fe8eaf85a8b958bf6d427b657b.ktx2": {
+      "size": 72297,
+      "sha256": "c1ec1a049389fa14142e0525f3fbb3c7bc5d77fe8eaf85a8b958bf6d427b657b"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/c305dd9495bccb131a3d3acc84ebe43d7c88d1cbf916048d1a7e64244e94fb3c.ktx2": {
+      "size": 303250,
+      "sha256": "c305dd9495bccb131a3d3acc84ebe43d7c88d1cbf916048d1a7e64244e94fb3c"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/c36c2944cce059007dc1eee0b7db1fb055128af0b4335d5ca541df2f70de9e47.ktx2": {
+      "size": 231523,
+      "sha256": "c36c2944cce059007dc1eee0b7db1fb055128af0b4335d5ca541df2f70de9e47"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/c7121603266ba15e34ae00791306f6b8041f059a8e06a197b7773690f5a3878a.ktx2": {
+      "size": 134001,
+      "sha256": "c7121603266ba15e34ae00791306f6b8041f059a8e06a197b7773690f5a3878a"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/cbc3201b3d3dbaa54c98ad8881c9698192b7eb6865ce0f2b2c433c12f444bc2e.ktx2": {
+      "size": 425075,
+      "sha256": "cbc3201b3d3dbaa54c98ad8881c9698192b7eb6865ce0f2b2c433c12f444bc2e"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/ce0971a6a54bb46b930550058df9834e38c1fa41ed7bcec366e46d2ee1c5b0d0.ktx2": {
+      "size": 23563,
+      "sha256": "ce0971a6a54bb46b930550058df9834e38c1fa41ed7bcec366e46d2ee1c5b0d0"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/d03f40cd76cbf2c70b8e90b35d0fe131ba057b3a99a007f00ca06e209e22b778.ktx2": {
+      "size": 264744,
+      "sha256": "d03f40cd76cbf2c70b8e90b35d0fe131ba057b3a99a007f00ca06e209e22b778"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/d0e3db0d9dfc39cda989dbe8c409e5cded14321ca14a0c084de88e2f43e22032.ktx2": {
+      "size": 297823,
+      "sha256": "d0e3db0d9dfc39cda989dbe8c409e5cded14321ca14a0c084de88e2f43e22032"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/d27882109359ac80ab19e18efb32c0ad51421f840847fd40cb1c17a8d828b4e2.ktx2": {
+      "size": 200678,
+      "sha256": "d27882109359ac80ab19e18efb32c0ad51421f840847fd40cb1c17a8d828b4e2"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/d505e888a4915344e416d9198ef407ae820e7b8eb1edcbc7251c60f2192e4472.glb": {
+      "size": 49312,
+      "sha256": "d505e888a4915344e416d9198ef407ae820e7b8eb1edcbc7251c60f2192e4472"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/d745f150ee4cedbd8c65de10cd83be52796e23f7fc1ea55b5ee1521c4f893d05.ktx2": {
+      "size": 250669,
+      "sha256": "d745f150ee4cedbd8c65de10cd83be52796e23f7fc1ea55b5ee1521c4f893d05"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/dad1957e262197e1a5e245b6ac519d4516181e2dffa8c95050f60cf9c0885a5c.ktx2": {
+      "size": 180889,
+      "sha256": "dad1957e262197e1a5e245b6ac519d4516181e2dffa8c95050f60cf9c0885a5c"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/dc9fc69dac395a4924c387034365edad33f6438656079d158c395fbe93d82605.glb": {
+      "size": 285196,
+      "sha256": "dc9fc69dac395a4924c387034365edad33f6438656079d158c395fbe93d82605"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/e1147c0875f3d044e0144b27cc2380cd7a6b6d22d5ddd3faec4f489453c18b04.ktx2": {
+      "size": 297169,
+      "sha256": "e1147c0875f3d044e0144b27cc2380cd7a6b6d22d5ddd3faec4f489453c18b04"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/e7317b10809a33e803466f4c07682569645834f05686ec484b6c17685c9052ae.ktx2": {
+      "size": 837573,
+      "sha256": "e7317b10809a33e803466f4c07682569645834f05686ec484b6c17685c9052ae"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/e7d8c4b5a6120bfd8c81a66d9d9df628794bd2b75e4383f83297de1353932bef.ktx2": {
+      "size": 299714,
+      "sha256": "e7d8c4b5a6120bfd8c81a66d9d9df628794bd2b75e4383f83297de1353932bef"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/e9aa20b95f17ff54f0fe34676204e7add5bf585f1cd4a4204aa50da641fa0b42.glb": {
+      "size": 318724,
+      "sha256": "e9aa20b95f17ff54f0fe34676204e7add5bf585f1cd4a4204aa50da641fa0b42"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f2070793121a86be33c37897a22d1d5996dfb08916c1d97d31376986c42a8faf.ktx2": {
+      "size": 77564,
+      "sha256": "f2070793121a86be33c37897a22d1d5996dfb08916c1d97d31376986c42a8faf"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f291023384f9bac2d0fc7efaa8942480a0e104b887106a13f2c8e948f2a2f269.glb": {
+      "size": 1312288,
+      "sha256": "f291023384f9bac2d0fc7efaa8942480a0e104b887106a13f2c8e948f2a2f269"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f358e47dc4f6abe33f02ec7ea17490236849fb7c177f8e4a97edf18b7875f28d.glb": {
+      "size": 535036,
+      "sha256": "f358e47dc4f6abe33f02ec7ea17490236849fb7c177f8e4a97edf18b7875f28d"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f6432548bf471a5defb7c14539d08d34df82ed480d309333b0d49d28efcf0186.glb": {
+      "size": 266976,
+      "sha256": "f6432548bf471a5defb7c14539d08d34df82ed480d309333b0d49d28efcf0186"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f69c81a813d99187441876d76f7414e3bb3d0ffdb24225a3c0ae3fb38620f5d7.ktx2": {
+      "size": 23677,
+      "sha256": "f69c81a813d99187441876d76f7414e3bb3d0ffdb24225a3c0ae3fb38620f5d7"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/f6d3869476e92490b38aee30da37af9684bfa46a6ddfa906cc9e51c3a5ddbf08.glb": {
+      "size": 76244,
+      "sha256": "f6d3869476e92490b38aee30da37af9684bfa46a6ddfa906cc9e51c3a5ddbf08"
+    },
+    "content/2f6b852292ebb30b2700/environment/production/trees19/fed0ab3cbb85db215c3a60276299a7ca451dadd66e509dd1102d9ba69b529b18.ktx2": {
+      "size": 367252,
+      "sha256": "fed0ab3cbb85db215c3a60276299a7ca451dadd66e509dd1102d9ba69b529b18"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-041_lod0.glb": {
+      "size": 5523496,
+      "sha256": "069c5ea562d151731a5839ca25e9a7dfc6f67cfb6ee79cbce8aa998093525f84"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-041_lod1.glb": {
+      "size": 3912124,
+      "sha256": "99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-048_lod0.glb": {
+      "size": 1347296,
+      "sha256": "6e2f6509672e404e7ef4c41fb06aa162466c1ef5719017f4171d3140f3d75c5d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-048_lod1.glb": {
+      "size": 1035896,
+      "sha256": "906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-053_lod0.glb": {
+      "size": 5745200,
+      "sha256": "40199b70932c76e2f7829f710a20ee8fb7ae044c65835f1f946255f582849b87"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-053_lod1.glb": {
+      "size": 2090828,
+      "sha256": "2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-057_lod0.glb": {
+      "size": 12025912,
+      "sha256": "db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v17/BSC-057_lod1.glb": {
+      "size": 7003536,
+      "sha256": "91bd19fd3e98968200005705639ab771442160730bb5e683bbbc56726f5af1fb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-008_lod0.glb": {
+      "size": 747568,
+      "sha256": "fd2ff7da4edaaf38875e55f9b4d235d133bc02c9423681a63c461b377d1872bb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-008_lod1.glb": {
+      "size": 747568,
+      "sha256": "b6d4a87fd92b322b5ccd84ce27098ed3eefdae618c2e9421deb4e84ae97cacca"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-010_lod0.glb": {
+      "size": 2651576,
+      "sha256": "f7a508f48ab91144ea926f72f4afb34e7ed2017edfcecb70cb5b8caf763df837"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-010_lod1.glb": {
+      "size": 1769316,
+      "sha256": "7d7f6f3349ef0cd97b121a24d1409181aef04cd27e05d2d1aa77174ee4fe253b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-022_lod0.glb": {
+      "size": 1584848,
+      "sha256": "bb9da859ad589d0d77e28ed94ce48ec5210c78fbbc37ce2d2f0873ef7fe2e461"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-022_lod1.glb": {
+      "size": 1345400,
+      "sha256": "2ddcd74ec80128bcd51edc3d32894274995ad85b21db58eaf36ddd0e7f40d289"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-037_lod0.glb": {
+      "size": 2154184,
+      "sha256": "4f19bf01c0c25e445c4c8fc6658d37870df9dcfbd6f5a366e51d1d7e9e3a4144"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-037_lod1.glb": {
+      "size": 1567568,
+      "sha256": "259c36b7c6c13b73b40d2a2a0538dd717807cd7bb3a179dfa7fc8d81f4ec74c6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-064_lod0.glb": {
+      "size": 1186312,
+      "sha256": "6916b857a7dde3aa22338aaa6abea8084200c08c2cdf14423e4f996b445eea80"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-064_lod1.glb": {
+      "size": 1158284,
+      "sha256": "18d7278c53e17d0a31e54fde5d7593a15bfbbf9f12c6dcf78636ffeab74a7099"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-066_lod0.glb": {
+      "size": 1186420,
+      "sha256": "b9355d380325846270ea818d9a81906a46904feefeb3b074bf15129cd7927fe2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v19/BSC-066_lod1.glb": {
+      "size": 1158396,
+      "sha256": "0954e48e98f31dd0c4b260c489585307dedd31545f9208add471b5548760f6de"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v20/BSC-018_lod0.glb": {
+      "size": 13933960,
+      "sha256": "5415a826ce1d33fa807bfeae81801398b6bf24ed6cbf956d737a7f09fee1fb8d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v20/BSC-018_lod1.glb": {
+      "size": 11387068,
+      "sha256": "72f7f57e45737afc3be148e99b28170981142acb43c82789a87ddb86533c47af"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v20/BSC-050_lod0.glb": {
+      "size": 14306780,
+      "sha256": "394f45bafa479283918c39de2339fdf746ae5c815d8f59fe70bf6ee43b8620db"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v20/BSC-050_lod1.glb": {
+      "size": 11309192,
+      "sha256": "7b8da43a1f51d35cae17a043fc0d9ca400f31fc9e2ce8d424d47e0ea0b549361"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v21/BSC-014_lod0.glb": {
+      "size": 4761500,
+      "sha256": "28083df640fcc0230e61e23c1c446b82883cce5c6f6d16af312dfa3a8bfe15cd"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v21/BSC-014_lod1.glb": {
+      "size": 4176516,
+      "sha256": "7dcd761a837eb42f23bd5bdb274b78a5ba4b9df7e1d2917cc0b566ad0a2e995b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v22/BSC-021_lod0.glb": {
+      "size": 20196020,
+      "sha256": "40f34bf39053786ff25f2bb84c4b23a5c745da668cfc21daf1263654b429b44d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/buildings/v22/BSC-021_lod1.glb": {
+      "size": 12689704,
+      "sha256": "e800fc3c33587373d932453f224a9da799f4df61026f045f53ffbe7738696843"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v22/compressed.json": {
+      "size": 51040,
+      "sha256": "9d95acfa78d3328fe4b1fc4ca48c7cb120bf60457dc41f8669679dcd34da10a1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/guney_decals_lod0.glb": {
+      "size": 1008268,
+      "sha256": "c26faac80828c449546f8e98463dcca7d4f48fb8140bd6e0c2bb28b91d3316e6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/guney_decals_lod1.glb": {
+      "size": 773704,
+      "sha256": "dbe4aa8f973b97b92f380c9d6913266e84b61096831d37d05735e6742afb1b57"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/details/v19/guney_setts_lod0.glb": {
+      "size": 780920,
+      "sha256": "89e414a1e82515a0ff4cc9ce93e2f286b7421ca4fe49b8163889db5e8b572be2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/anderson_banks_lod0.glb": {
+      "size": 1239772,
+      "sha256": "09880db4462040948be66d3779ad623d0516919f16bf0d7d84003e51037c8692"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/anderson_banks_lod1.glb": {
+      "size": 915568,
+      "sha256": "255c656f37d7e878b08f40c8b38452b6318fd814436eea1e6014c4b3a7fdc0d0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/anderson_garden.glb": {
+      "size": 2885828,
+      "sha256": "380fd6bf53b1fa7d8b5d506beaf824492669bf07d3ee8924fc1339733a231656"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/court_fence.glb": {
+      "size": 210560,
+      "sha256": "7853bae6879a690552acaf6b43bdfea221d0e2571dcfb05699a1b252ad2bad3c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/washburn_climber_lod0.glb": {
+      "size": 2956696,
+      "sha256": "2c4a860521ab613a58e2bc9f1e7cfee70cfebf4617b03d0970a9d1599a94d4b3"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/garden/v21/washburn_climber_lod1.glb": {
+      "size": 905808,
+      "sha256": "7bfc5453684b2a3cd8a89fdc996cce0a2485b4b56f2a9c581993d5d8a1a7f74b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/ground/v18/guney_ground_lod0.glb": {
+      "size": 7682296,
+      "sha256": "1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/ground/v18/guney_ground_lod1.glb": {
+      "size": 2721336,
+      "sha256": "b10cce43015f8960005142f9658ebf269b6be11a49a71ec5f36cb847b697de73"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/landscape/v21/landscape21.json": {
+      "size": 128393,
+      "sha256": "ac86ff0a97ff79494f6f8b2db82832ce431df67e5f1e3c4440604b9c6a882b18"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/bench/modular_street_seating_lod0.glb": {
+      "size": 2522324,
+      "sha256": "6e478d8610b29e29220fbed568177785aece20c0793c09a6712db99e278f83aa"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/bench/modular_street_seating_lod1.glb": {
+      "size": 807240,
+      "sha256": "0d88d535fcf736b1e721fe48f621bb1c8fc73b2cf906dcfe556a06bad8be4b22"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/bench/painted_wooden_bench_lod0.glb": {
+      "size": 576648,
+      "sha256": "1a6ce06f4e30390f7f7d7274f40c55eb57b2fb476ff1444e3650a2cee77789dd"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/bench/painted_wooden_bench_lod1.glb": {
+      "size": 164304,
+      "sha256": "9e57e0585b19ced6c2c221c477f8cbf1251e37bf96266c73c59952631a8f08bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/bar_chair_round_01_lod0.glb": {
+      "size": 1356328,
+      "sha256": "355ad5a24ebebbe2b38d59c7cb04b1666e976303057656a39424591041b1fc2a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/bar_chair_round_01_lod1.glb": {
+      "size": 959680,
+      "sha256": "d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/gallinera_chair_lod0.glb": {
+      "size": 889348,
+      "sha256": "a06a8659477fe6eebc0d79ec01db45da8b05f899f2f5f21c66d34d43b85a7117"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/gallinera_chair_lod1.glb": {
+      "size": 465532,
+      "sha256": "800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/gallinera_table_lod0.glb": {
+      "size": 666592,
+      "sha256": "5a52c39d75ec36a43ab9ee83405b1bb81d62cea7039e8811a62551dc8b4aae7c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/gallinera_table_lod1.glb": {
+      "size": 309532,
+      "sha256": "06d7d12a4a94e3b90c66cadccc7bf3a152e6a98d0998c73b5198729bafe22c83"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/outdoor_table_chair_set_01_lod0.glb": {
+      "size": 1133708,
+      "sha256": "c278c553b74e73a436e940c04eb4094ba4c657823cfc83606a42466947ae55e4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/outdoor_table_chair_set_01_lod1.glb": {
+      "size": 615176,
+      "sha256": "12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/round_wooden_table_01_lod0.glb": {
+      "size": 498704,
+      "sha256": "3783f21b348276bf1d084ee44c311e5f05440c749a562b1b5341105ba2822c5e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/cafe/round_wooden_table_01_lod1.glb": {
+      "size": 301236,
+      "sha256": "7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/grass/grass_medium_01_lod0.glb": {
+      "size": 1053820,
+      "sha256": "cc893bf4b5dd43fec94b45e10289a1e1675ef0850aa9bbf7a9b52bf8fab6b76d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/grass/grass_medium_01_lod1.glb": {
+      "size": 464024,
+      "sha256": "89ebc25c6b31f2a92e35d44bd219079c0374ca5b7e94e4fb810d2467dea19bf6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/grass/grass_medium_02_lod0.glb": {
+      "size": 399312,
+      "sha256": "8b5babb8898376f30cd650534a433a89ebe7c5be2b49af7b25c160aad2b6a76e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/grass/grass_medium_02_lod1.glb": {
+      "size": 134976,
+      "sha256": "d878cf1d33161f00d59fe9e76cbdd5a979ca9278df31f27c87cde617bfc8fbc7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/hedge/hedge_procedural_lod0.glb": {
+      "size": 366648,
+      "sha256": "32a2d0fc48b66417d0ca965badcf8ec3f7aabfd98d3d2a2a62550b8a852300b1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/hedge/hedge_procedural_lod1.glb": {
+      "size": 109680,
+      "sha256": "b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/planter/planter_box_01_lod0.glb": {
+      "size": 831652,
+      "sha256": "888680c0db0d1597d48cf10661b57facd630eddb019c7badd17f7459d67cd98c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/planter/planter_box_01_lod1.glb": {
+      "size": 383524,
+      "sha256": "7d5b45de3862dadf5c837dcca0f98ba44df428c212aedc043a7e02c45f077191"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/planter/potted_plant_02_lod0.glb": {
+      "size": 2294568,
+      "sha256": "5e51e92b4e68cb25181be5a839d5e7604d39388620cb92264b1dd97b84b0f58e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/planter/potted_plant_02_lod1.glb": {
+      "size": 1242284,
+      "sha256": "e708644ebf0758acb6c84cc51f11aa75127b7d6aa8b90e60e13b1d15491f257f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/rock/rock_moss_set_01_lod0.glb": {
+      "size": 1232064,
+      "sha256": "dedf487d7b45419ca1fe472f0c7624fbcf7885263be3abf72a3d4837772e1447"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/rock/rock_moss_set_01_lod1.glb": {
+      "size": 412112,
+      "sha256": "cda0d72b7f66838681d061574f2e934b47d80847e8920b9563774940e69d04bd"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_01_lod0.glb": {
+      "size": 1410448,
+      "sha256": "21081cde0560f0c92c27d032f1774444d5144fbb840d9d445ee57f21a2591c87"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_01_lod1.glb": {
+      "size": 408576,
+      "sha256": "d75762de54207447ce869e25050d933663fa7764fc5ce78bcced55f180583a73"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_02_lod0.glb": {
+      "size": 982308,
+      "sha256": "df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_02_lod1.glb": {
+      "size": 287416,
+      "sha256": "d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_03_lod0.glb": {
+      "size": 633396,
+      "sha256": "79547d75dab6346a93420286cea75b2ec453f9ec2133c5d4ed6879468479ba3c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_03_lod1.glb": {
+      "size": 205392,
+      "sha256": "5d22ab9352d2545c97e83e23c52728aa4cd7f9a7ed63e77efafe9cb9bec8fbcc"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_04_lod0.glb": {
+      "size": 969260,
+      "sha256": "ce8bbcbf9e85e0ca81cca6e26d730bb4e29adda6fe253bee886581bddf645a9a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/shrub/shrub_04_lod1.glb": {
+      "size": 302316,
+      "sha256": "df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/metal_trash_can_lod0.glb": {
+      "size": 1752572,
+      "sha256": "c9d7af68144301652549064e37b09a558d0716e22f46715a6dcc0c1a2344b450"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/metal_trash_can_lod1.glb": {
+      "size": 737188,
+      "sha256": "f2d94aef2d77f211813eeeb87b348d1e608ec5a39925ceaa53acdd933ee7956f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/street_lamp_01_lod0.glb": {
+      "size": 1791056,
+      "sha256": "3a492518a1e1a347e4f0c2b1c9089287f5733eb784a06af3814880c56a16791d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/street_lamp_01_lod1.glb": {
+      "size": 949484,
+      "sha256": "74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/street_lamp_02_lod0.glb": {
+      "size": 1610832,
+      "sha256": "186427c20fa64a988a289176e51ff9f47ecea3306a1a9910ccf0960e91fbf86f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/street/street_lamp_02_lod1.glb": {
+      "size": 794188,
+      "sha256": "7fad5df54f68a15468bf6945347b23a1142494b33b1732734ed1c6216743eedf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/island_tree_02_lod0.glb": {
+      "size": 7890732,
+      "sha256": "4ac6dd70ed200582309fe1229ace5c109a179da1386e8826f4dde606f8d8a85b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/island_tree_02_lod1.glb": {
+      "size": 2815724,
+      "sha256": "c3ce3bccda2861d25745153cf198b8de457b08ca1d6a30ca61ba767d19c0266b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/island_tree_02_mature_lod0.glb": {
+      "size": 7890788,
+      "sha256": "f76f59ded7255466949e1de6c17d1c0cf42fe56c4560cd66b921e3e07cf8a61c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/island_tree_02_mature_lod1.glb": {
+      "size": 2815788,
+      "sha256": "8e747f9e4dcf92669a803ae87d155c0e237fcd42a4da14b85d7271e2b1647ca5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/tree_small_02_mature_lod0.glb": {
+      "size": 6131576,
+      "sha256": "86b37bdf8f1167c0ae70153934997ed784d93c5006c4cc1123cd9606d82d2eb4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/tree_small_02_mature_lod1.glb": {
+      "size": 1749532,
+      "sha256": "f0756f1409e9b641877f8b47da2a0c32e387ef5d69d90c50db1fc82bc4285421"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf_small/tree_small_02_lod0.glb": {
+      "size": 6131508,
+      "sha256": "9cfa261f2f2077447a1a7b018e2b51b26d0b48dce18ba37e05531d2994a92b91"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf_small/tree_small_02_lod1.glb": {
+      "size": 1749464,
+      "sha256": "3638f934e1e829e0d72dd13663d02926d2d6e6581ff4a844e05185df8a1b0f47"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-041_lod0.hdr.gz": {
+      "size": 9293577,
+      "sha256": "a241209e5b2b43dbc6907185b3c42c97cc881bb165b5404838796eaa6b5dc7eb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-041_lod1.hdr.gz": {
+      "size": 2510198,
+      "sha256": "3033a6fb369ffb38eeb8651640bff2628ae05d53c17b756ecf895c1b846f6ae2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-048_lod0.hdr.gz": {
+      "size": 8501373,
+      "sha256": "4f465c0646aa144d3e4b14d4d4943c34a94e1df1cf9a7922eb5450df5b4a8ec5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-048_lod1.hdr.gz": {
+      "size": 2227146,
+      "sha256": "c44bac1b204cdb1ab2e59c5257add4411883797984d139feaed972e88d4a7121"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-053_lod0.hdr.gz": {
+      "size": 8585211,
+      "sha256": "bdf170dc995222e8e36ed18ecc443ed2dd3088b681fb437e32d1dd9961e602da"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-053_lod1.hdr.gz": {
+      "size": 2590976,
+      "sha256": "0f9cd207e856a8f386b2e1d4d62897dc00616fbb7a5805bfcb63e8418531b23d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-057_lod0.hdr.gz": {
+      "size": 11509444,
+      "sha256": "7a587af18fccb3af9f0245dbc26260bce19205d667a578568a996e1d9875fe26"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/BSC-057_lod1.hdr.gz": {
+      "size": 2748112,
+      "sha256": "7f168f274dcd538d563196eb892d5fb4845ef823c0134a2c104675f221f7af0e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/guney_ground_lod0.hdr.gz": {
+      "size": 10046052,
+      "sha256": "68cefbc250755555e68ee77ea8a8e14a4ae9c9ad33ef3d276a07b5d80d21ace5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v18/guney_ground_lod1.hdr.gz": {
+      "size": 2671713,
+      "sha256": "3c51bc9a668a2c30984c4f60fd8ace0507a34f26117495341f7ad0c4176c879b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-008_lod0.hdr.gz": {
+      "size": 8285182,
+      "sha256": "6e705af6b1c24c1cbb84063d90bfccee7519a0cc9713b5e1c155ff1550603c96"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-008_lod1.hdr.gz": {
+      "size": 2244777,
+      "sha256": "ea0850bba642146eb7d470653e18f1de0e3d59962af2b8975e640f65d49a1f01"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-010_lod0.hdr.gz": {
+      "size": 9453846,
+      "sha256": "75aa0c9b86e09b6de57815b20de36fa514ec12cc6993e230c1af87168c8eef43"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-010_lod1.hdr.gz": {
+      "size": 2592877,
+      "sha256": "0290486b91dfe89cfee1dd8b2fb237f319a006f88af0881c01c9017ef3ae7fa2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-022_lod0.hdr.gz": {
+      "size": 8249268,
+      "sha256": "9fec040f40265f9881c164aa30e351c936baef10cdb1d911d5e0d7f988d423e3"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-022_lod1.hdr.gz": {
+      "size": 2242863,
+      "sha256": "975f93494528b6b32fb5c7de2ffc55185c3dfc3a763219a96ade280ef0d3a6b0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-037_lod0.hdr.gz": {
+      "size": 8145482,
+      "sha256": "fc291f3570b211b31d317c39081e7ea461013018070761dfded6f29d39151e9b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-037_lod1.hdr.gz": {
+      "size": 2526287,
+      "sha256": "420b47a32a8a09ddaad57a2677d0190c4ec90b5f73db1c5708e5729a403fc8a0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-064_lod0.hdr.gz": {
+      "size": 7614180,
+      "sha256": "e5b5bab1e54e0d3433184edfab9f31d5cf35d97407001e59eacb8bd1a663de19"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-064_lod1.hdr.gz": {
+      "size": 1979778,
+      "sha256": "81a80413250ae6c34a553e33a165ade945e0c83c0931372b1bf793748ca180c4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-066_lod0.hdr.gz": {
+      "size": 8160077,
+      "sha256": "20326c4269b1ab63bf17f959e577c563125779ebdad1b0dd470b08c97181d1ad"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v19/BSC-066_lod1.hdr.gz": {
+      "size": 2165130,
+      "sha256": "168a14dbd7d2b23a2634279b08612f9a2aab6d4486f32b01c8272bd479871ba4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v20/BSC-018_lod0.hdr.gz": {
+      "size": 10818808,
+      "sha256": "eaad19c9c596592731d5b6f7a70895cb76b2405b8a3ee9d9d60f22331a32fb95"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v20/BSC-018_lod1.hdr.gz": {
+      "size": 2836898,
+      "sha256": "db6a562d77eb7a5750d70e6910ad4a854b0d9ad88ab8082ff4ed511453c07c8a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v20/BSC-050_lod0.hdr.gz": {
+      "size": 10795923,
+      "sha256": "6936c8d27e72938695e750710e00be7d4a5311dc989065976787493c627ab7e1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v20/BSC-050_lod1.hdr.gz": {
+      "size": 2701706,
+      "sha256": "205e0e773a0afbd93ff2c5088b65f55cc7d13a3c91987c236e698cee48740cc5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v21/BSC-014_lod0.hdr.gz": {
+      "size": 8369931,
+      "sha256": "1ae1cdaf65899d68c227612c821243c603fd8c49bd1d4ed6cb966dc66350500d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v21/BSC-014_lod1.hdr.gz": {
+      "size": 2427421,
+      "sha256": "f10b1b44b79677fbbaf3d69f8e572562dc28c619a2da9265f4b95e5a57cc8a13"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v22/BSC-021_lod0.hdr.gz": {
+      "size": 11137394,
+      "sha256": "ea54a711b278a426f8e4f658bb458e53e64fde69843e11ae247a813d3e9a202e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v22/BSC-021_lod1.hdr.gz": {
+      "size": 2769350,
+      "sha256": "ffd0005eaee2bdf26ff5eb9ace5e62fcd023683eede6e68e214dd3841918d6dc"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/lightmaps/v22/lightmaps.json": {
+      "size": 61397,
+      "sha256": "fe4afff22f091070657af8a24a0844ada9d83ec515e8c9708d8bb3b036870617"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/brown_mud_03/arm.jpg": {
+      "size": 277655,
+      "sha256": "5ccf63481d1e10893d389a55280c764034e218de173dd6a40610f1b111e06249"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/brown_mud_03/color.jpg": {
+      "size": 526262,
+      "sha256": "6da4fbd6fc5d21044dcbdbd96e098fb464ed544b42c982e72ce8ccd1d53686c5"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/brown_mud_03/normal.jpg": {
+      "size": 1229474,
+      "sha256": "b53758dbc93f1ab3ad2884ca07a217dd90450e6a70d055f34573573668812a2a"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/wood_table_001/arm.jpg": {
+      "size": 214520,
+      "sha256": "29d3f34a7c2c213e21b320365495fad673d3c8a3ce885b879fc0a77a187dd828"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/wood_table_001/color.jpg": {
+      "size": 215573,
+      "sha256": "460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be"
+    },
+    "content/2f6b852292ebb30b2700/environment/nextgen/materials/wood_table_001/normal.jpg": {
+      "size": 51927,
+      "sha256": "9bf7ddf5721e225c20290f1772ae37f9bdfd49658f6d458259eb794e2149d3cf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/guney_decals_lod0.glb": {
+      "size": 1008668,
+      "sha256": "cb9a4fcad1ce7170a70564d5d2f627d7c37f9443e23cbc4c3e1d26ef91668337"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/guney_decals_lod1.glb": {
+      "size": 774108,
+      "sha256": "c38ca4e40b540b638df13f1893d4229be5bec419b190099f06a92f0553f429e8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-041_lod0.ktx2": {
+      "size": 8530386,
+      "sha256": "eda357842f498e7769cd9a3416298e8bd687e83957fefe153ff8d6a7ed9d1eb0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-041_lod1.ktx2": {
+      "size": 2466625,
+      "sha256": "4332d78519fa801c4619d025825ab0bfb20c5d34db34a964b416462da5adb18b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-048_lod0.ktx2": {
+      "size": 6837703,
+      "sha256": "4882b1b8ddbe7d47bdbbe2e66ba4fd00aa6d24c320a6b5982b91b2b23d822247"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-048_lod1.ktx2": {
+      "size": 1884688,
+      "sha256": "a324229abfee15e5cea2e01a20f2fbb7ebfbeb0ff911d7e8cc33c46248bebc06"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-053_lod0.ktx2": {
+      "size": 7501572,
+      "sha256": "b59e78aab9e267b7077ba3fc7316350840489f8c92f3735048241045d44ad7cb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-053_lod1.ktx2": {
+      "size": 2262292,
+      "sha256": "d11a6546235fe9ddf1084e4630fcbf1fe148b2523497ba95b900609cb7eb4178"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-057_lod0.ktx2": {
+      "size": 11478778,
+      "sha256": "d0bce1b344ffaffda11eaecd05a07151fabf6ba8fc45d0b8b0b98f94d4d7d418"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/BSC-057_lod1.ktx2": {
+      "size": 2713837,
+      "sha256": "87fcd557fd8ccdd7b80926caba092b237e08d3f5e0a66da65972631f582c31bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/guney_ground_lod0.ktx2": {
+      "size": 8801804,
+      "sha256": "de685f6edd8c16cb08ca92ea9a5893858127fa9c81dee522b2167b798ac8515a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/lightmaps/guney_ground_lod1.ktx2": {
+      "size": 2409942,
+      "sha256": "987f028bbf0de7d2c456bed93bbdc1cf64c66e88ac4d7423a6a9d640bcfe7718"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v20/lightmaps/BSC-018_lod0.ktx2": {
+      "size": 10395253,
+      "sha256": "5a94dd102f5f365b9d03bb9c22e6b4c6b2e6bde8afdfef82c9e6a15d6c14c36f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v20/lightmaps/BSC-018_lod1.ktx2": {
+      "size": 2706089,
+      "sha256": "4b3c893d0b7a83040affd0b66fdafc75df659eeddf375962796c0d42b65b3dcf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v20/lightmaps/BSC-050_lod0.ktx2": {
+      "size": 9869034,
+      "sha256": "c8e97b44486b1295ea9a02da8be392555b758f1a79beb509897fd05a315dd4d1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v20/lightmaps/BSC-050_lod1.ktx2": {
+      "size": 2480637,
+      "sha256": "57450e494f3ee42220b6576086c6ad5106c734cd966c2a6d698995d7b11b0ed4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/lightmaps/BSC-014_lod0.ktx2": {
+      "size": 7297457,
+      "sha256": "c4a359419ba7ec6ea01654328b2f5ac7d9cb758cc91e559856b7da66ab424552"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/lightmaps/BSC-014_lod1.ktx2": {
+      "size": 2271175,
+      "sha256": "7c255e19bff8aa84b581e7113c481f0c0fa633d87c90d914cd52b9fa399cb677"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v22/lightmaps/BSC-021_lod0.ktx2": {
+      "size": 10229223,
+      "sha256": "a6bd889cd37637e42445ffe4f0c3cca947a38d72882e017e7f6011503197a3b8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v22/lightmaps/BSC-021_lod1.ktx2": {
+      "size": 2640195,
+      "sha256": "fdba9a3f2e7c7ed947b6ce5fcebf73235d55ddb694a0f20f67d1299a5d905491"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/decal_atlas_color.png": {
+      "size": 6372725,
+      "sha256": "be7c6294bb5b677a7fa59077d042f170456008745a28001b3775346c97c3ea78"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/decal_atlas_normal.png": {
+      "size": 5877642,
+      "sha256": "648134c3b44d4aab2de69b4967e6d8a4d6af19098f4f97026578ab149c025af6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/decal_atlas_orm.png": {
+      "size": 2051812,
+      "sha256": "b12e28fd723f55635e9b857719cb445e48cfa71d976b5512fc48a92897c393f2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_grass_edge_color.png": {
+      "size": 668980,
+      "sha256": "1d4a682da532e71aaba1a0d2b49a30b8705068e9f4ca844698005efe3dec19c8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_grass_edge_normal.png": {
+      "size": 642226,
+      "sha256": "023b758537dc35aaa1c37f4bb2b78ae5802d17b55da3277d042bcd0ade1cfd08"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_wall_dirt_color.png": {
+      "size": 489597,
+      "sha256": "c272c463553a372b53b59bc8c438032edbb298b1962b95bd51b52ca37efdfab6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_wall_dirt_normal.png": {
+      "size": 644758,
+      "sha256": "fe122affc1e8b94e978088c1bca99d5a7f7f3427926b702b676f33c3602e436d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_wall_moss_color.png": {
+      "size": 683273,
+      "sha256": "e40d4bce5274459079203cbdb7600420272f17a43a4159940c19a3ac894f0492"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/decals/v18/textures/strip_wall_moss_normal.png": {
+      "size": 647442,
+      "sha256": "a6c578fd024d742fe97355234bd9a0f74e6db6cf5cd0bd16d770960339fa5ecf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/details/v19/chainlink/chainlink.json": {
+      "size": 783,
+      "sha256": "917bf5fd83a937c46e107eb60b6387ed69a10a4285ac1553188c59eb6bcabba0"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/details/v19/chainlink/chainlink_color.png": {
+      "size": 2337014,
+      "sha256": "14b9839a54b6784b7b25381aae39fa87befdf605907c1e558e3cf9a355e90582"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/details/v19/chainlink/chainlink_normal.png": {
+      "size": 658870,
+      "sha256": "de89f2176896c06d854cf3669a0b0f637fcf4824fadeb9fac442908ca09899ad"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/details/v19/chainlink/chainlink_orm.png": {
+      "size": 1163031,
+      "sha256": "1773047bf9291886ffaf4220be15328dddf63f53e20e259ceff54951ee1311cb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/clover_lod0.glb": {
+      "size": 16148,
+      "sha256": "91f7c09e3e2ec93051d00e3afa26891d38ed0c75f928c3ac08f1e72e372e22b4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/clover_lod1.glb": {
+      "size": 7368,
+      "sha256": "2b53e698fda78bdb6e8ad4e12a903480d772474129a7ea8f18e49febc166621e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/grass_dry_lod0.glb": {
+      "size": 37144,
+      "sha256": "838ecc3c9f805e27bf5e724a9f1cfa375f8f558b831b85fd496e9cc05d2b40a4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/grass_dry_lod1.glb": {
+      "size": 8608,
+      "sha256": "7e80c9cfb2bee6a2759d8625d0681a3d88a1e0d178f0772af76dcfcd4a7333fe"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/grass_long_lod0.glb": {
+      "size": 38824,
+      "sha256": "90e4d11cc7585185e2c890f82b5e2debdd4f9fb55201fd041092476414451e52"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/grass_long_lod1.glb": {
+      "size": 8812,
+      "sha256": "1427666ab34e5971db02167d83e5c0b460510b82bf2f9b68464ec3129fc61463"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/ground_cover_lod0.glb": {
+      "size": 34144,
+      "sha256": "3c08956643971bec8e46f00bdca5a1abe12705ca7bb201abb2954bb69024e087"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/ground_cover_lod1.glb": {
+      "size": 14144,
+      "sha256": "94c49ce3a3a4180eec2e7f756357a1598f4a726f702b435bb9264201a3d43511"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/lawn_short_lod0.glb": {
+      "size": 136824,
+      "sha256": "754f046aaac7d4a52640a5e7f754fc2262f14a00d3662859e54dbfd33fda9a76"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/lawn_short_lod1.glb": {
+      "size": 33712,
+      "sha256": "bb2a6ff4ac19abf1787e08d2b5cf958c75d60299e66a72058c71890b9385a857"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_mixed_lod0.glb": {
+      "size": 19848,
+      "sha256": "64e59e79343c5bbb814cf4c59dd124a386f23a7271121fcaeb65eb80b2897683"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_mixed_lod1.glb": {
+      "size": 9236,
+      "sha256": "232e3f211be8c2b6d4b5dd4a6b7befba3e6a77fde6a2f4a6ef26d60b7b923182"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_needles_lod0.glb": {
+      "size": 21896,
+      "sha256": "90bb46c8f6ba47b96176e3a95a3754d3fba1be0a82d10d5ffcdb9e075fd23407"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_needles_lod1.glb": {
+      "size": 9852,
+      "sha256": "8300d269298bdf01f17cc8ab6a3fc2053a862b5fd0a8dd18f8bb331a89352796"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_plane_lod0.glb": {
+      "size": 17804,
+      "sha256": "0bb5f53aa3c1a20ebee0973bd56ce78b2c9992d5b441e1d815e63d96c54ba3a5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/litter_plane_lod1.glb": {
+      "size": 8416,
+      "sha256": "7b1ce0bc85a7a1e3b95c5de8be6eebfc912afc4f7e13c3baa0bac63c10883f9d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/shrub_low_lod0.glb": {
+      "size": 38620,
+      "sha256": "6787a8f1ae71c1e833e172f9ce4ae4ca5ca0abcfb56b6432e6cc766a5bfce4ef"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/shrub_low_lod1.glb": {
+      "size": 15972,
+      "sha256": "37848392f8e5e2d73bc82103792d5d3ce4fcb65a9439c0eadaf11dbec9dd1f82"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/weed_dandelion_lod0.glb": {
+      "size": 7076,
+      "sha256": "a0878df6113b98643b0ce3756b714077320127a273384de7eedef9099c9cc254"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/weed_dandelion_lod1.glb": {
+      "size": 4276,
+      "sha256": "d3af7fbaeffeadc84430b48af763319d4173dd2e9154b93ef784ca6c0108d0ee"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/weed_lanceolate_lod0.glb": {
+      "size": 6156,
+      "sha256": "dcdc03d5d377ce5f93b4c12bc868c559d855110bcff9d3078e5bc434a8aa6d2d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/weed_lanceolate_lod1.glb": {
+      "size": 4280,
+      "sha256": "bcc6c6b266a82be3847d5d6a0bdb435e99166f81f677647dac91dfa0a6b45f45"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_a_lod0.glb": {
+      "size": 4900344,
+      "sha256": "79444117e1c5d8179360374c29f9f38e472a83b4474463eaff3a7ea9423163bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_a_lod1.glb": {
+      "size": 996892,
+      "sha256": "ad0fef91d9509c27a7452c706d1d7d56ebb5c3d1ebf4a39e59240edaaace1058"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_b_lod0.glb": {
+      "size": 4337916,
+      "sha256": "2d130d094f456dce8b9e52ebf7728fd9f75aae157e6558d55989ca9b3f7c9fc4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_b_lod1.glb": {
+      "size": 907692,
+      "sha256": "c6797c0929f5894b5f5307a1822ef17743ba4c825cf49b2b6c6abbf1abaaf86f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_young_lod0.glb": {
+      "size": 3703588,
+      "sha256": "8009a4b7bc6b5ab114c2222206e890c6b93a889b277cd9aa0137534118399c97"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_broadleaf/v19/broadleaf_young_lod1.glb": {
+      "size": 789068,
+      "sha256": "0ef03596c446451e71694b59ad4b11ba5198ecd791b1f16b3aec02cce0f07634"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_a_lod0.glb": {
+      "size": 6859604,
+      "sha256": "064bec69554de4642730ffbabeef372b4166527694ff9ebb2a001ac12dd7939e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_a_lod1.glb": {
+      "size": 1768992,
+      "sha256": "be2c18fda29ee736276055ecf4d90a8182470acb5fe346cc0d1b99ffdbfb19e3"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_b_lod0.glb": {
+      "size": 7422588,
+      "sha256": "e27cf91d87b1a2291ad2a70f4206c0e7b2dfd585de9b1eb4484b905441e1d718"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_b_lod1.glb": {
+      "size": 1892112,
+      "sha256": "ed9c76dd43f591a64ac2988b373781ce99d4d9169b4f9ed3a3a2fa033b2d197a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_c_lod0.glb": {
+      "size": 7448736,
+      "sha256": "f683010bbd1ca3157883ef7673e3a8642c14c76b8d683df91455c70762e96198"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cedar/v19/cedar_c_lod1.glb": {
+      "size": 1910020,
+      "sha256": "ee853037f4ac3dcacc313c852c2ca369bb4aa4f22c65e1b6e021ae93b0720038"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_b_lod0.glb": {
+      "size": 3922052,
+      "sha256": "8eb825fcb575b5455eec13be981c30a3174581ed539d0259ddf37880aa7550d9"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_b_lod1.glb": {
+      "size": 1077596,
+      "sha256": "158ad6ba40ad063d4a5158ef244fe894cd8dd22ebcf7c1b59f854f4e3bf1a69f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_c_lod0.glb": {
+      "size": 4737516,
+      "sha256": "6ba299a936194e87c93259a9ba21d64699498f0b22623b6d0c3a9731302f783d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_c_lod1.glb": {
+      "size": 1281796,
+      "sha256": "d94fa92a0c7e8be86017e8c5a83b2331b8b21abd4be2294c037a89612b6cd82d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_procedural_lod0.glb": {
+      "size": 4327120,
+      "sha256": "f4de549007ce5b265caecc1974098322a1241b5b73d1cccf0bf14dc93ac4678b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_cypress/v19/cypress_procedural_lod1.glb": {
+      "size": 1179840,
+      "sha256": "118dda87f7ef7d1dc488e9a80ee4a1fc9515b3f7fce10339a21aacae987f60c5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_a_lod0.glb": {
+      "size": 9106536,
+      "sha256": "03a8faf101d94add18c1529d8f756300d50af780ef90b8e7b1856ce9d1134402"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_a_lod1.glb": {
+      "size": 1696160,
+      "sha256": "fc3ac705b3e77a6e18206e9bbc7afb6b58a9e2b83e19a44aa006d79a95effdd1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_b_lod0.glb": {
+      "size": 7281712,
+      "sha256": "c2d10727ee166b442b5598494cf8df5ab5dee1da2d16de80c24c55f90c8526e8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_b_lod1.glb": {
+      "size": 1504156,
+      "sha256": "e4c7bc0464725978bc508e4f1d74e0901596e047c7a84b5f93bf913418dd3121"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_old_lod0.glb": {
+      "size": 10771172,
+      "sha256": "89bcf2eb6623150d12a9754a03017d1df33d3e32e19d771e5e2fd03658f618ae"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_old_lod1.glb": {
+      "size": 1935548,
+      "sha256": "5e32bd047ff53ae4e146e8c73a4a8689ffd0be4bf6a83634d38c57f2811845f5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_young_lod0.glb": {
+      "size": 5066268,
+      "sha256": "b28966f852a4f124c05199406c5b46d8351e9de380985d25eac375a744624d75"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_plane/v19/plane_young_lod1.glb": {
+      "size": 1127596,
+      "sha256": "644c0c04f875ced34afcfeb3273d56621fced27973a4c75d33d836505b7737f2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_a_lod0.glb": {
+      "size": 5200264,
+      "sha256": "6af2b3b9d52a4b43881ed9416e7b40f999897c365a28b601d3a71c46c2c34832"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_a_lod1.glb": {
+      "size": 1438316,
+      "sha256": "6b859e7e31b32726d292e0b47b1fe777109a38908067f76a4108ce0a13801826"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_b_lod0.glb": {
+      "size": 4770516,
+      "sha256": "db49992f0b6d0013fff4ec46dfbaafd315455cdc69232bd954f0316e8e075dff"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_b_lod1.glb": {
+      "size": 1319172,
+      "sha256": "0acd4a69bdd34805c3101b2c2cdae258fc3f7762f8a5faa511f8f37ad52c634a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_c_lod0.glb": {
+      "size": 5042772,
+      "sha256": "6428443ce41dad65014d231547ee23a668510d117b52f75a110c3f9d092e196d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_c_lod1.glb": {
+      "size": 1393952,
+      "sha256": "653d72a3f62448b4a4da796c3f8a06b7bda7747a0791256d285a6d52bb681bdb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_young_lod0.glb": {
+      "size": 4587696,
+      "sha256": "5466a170d8d0f668ff61afcece4cc485242f9257167217dc586ab460ffd7f8ac"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_stonepine/v19/stonepine_young_lod1.glb": {
+      "size": 1181680,
+      "sha256": "5d1dd6332f3a21e0fa32c4570fcd1837f6f1099b2f2ae29cb4508d19a63f9ac3"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_a_lod0.glb": {
+      "size": 4375228,
+      "sha256": "686cb1d45dd9cf6769844b4126dc7cad83ac9b975f71a554740201f5ab235130"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_a_lod1.glb": {
+      "size": 858424,
+      "sha256": "fc55dac5dffd7a2e602b204785ae474e6d6d4757fa595681d20f065269d3d545"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_b_lod0.glb": {
+      "size": 4455004,
+      "sha256": "7f33de790a1e45e448a02346d86107c112adaa810d3ff454e0c865d48f953460"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_b_lod1.glb": {
+      "size": 863736,
+      "sha256": "3f831101bf416180816e8600cebf3c6bafb54c3786aee70cbea8f505adc2e105"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_small_lod0.glb": {
+      "size": 3271232,
+      "sha256": "ba1fc669cf0fa306ca830eb7321a8c7ba57ae61d833a9898faee039f552e4551"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/tree_weeping/v19/weeping_small_lod1.glb": {
+      "size": 736984,
+      "sha256": "3a3a102295ea4ef96a375f2b94f4d92edc66e4617b8d5741e31aa7fbcaa045c9"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/climber/ivy_mat21_lod0.glb": {
+      "size": 1857564,
+      "sha256": "d52aceab448ff85d2a5d6256f200af1168cf5077810eadb9e0c581518215ebfe"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/climber/ivy_mat21_lod1.glb": {
+      "size": 644504,
+      "sha256": "212f8beae6e1c963f8cfe64d834dbc11d73547aaf2787e5228e380448ec995d7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/hedge/hedge_box21_lod0.glb": {
+      "size": 2879872,
+      "sha256": "1a602ee947f45dfce9abca3ed4afdd107d7a51a0d4f5bcb2f6f9c97ceb80de3a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/hedge/hedge_box21_lod1.glb": {
+      "size": 985988,
+      "sha256": "b12a058ca26ba199400d20bf6f12acf5c5b31ee53cdae63634aae6526e18445c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub/shrub_bed21_lod0.glb": {
+      "size": 1426584,
+      "sha256": "02ac157c3b9c0a3b722b45f1cb7dc402a2b3958501b706532745ce6c11b05900"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub/shrub_bed21_lod1.glb": {
+      "size": 492864,
+      "sha256": "4398d53fd9c679f0f4d864ab37cf17f4204ef22e64d5b388d708b58dff935d84"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub/shrub_informal21_lod0.glb": {
+      "size": 1410284,
+      "sha256": "5ddafeda78c6773947c12f55237c227fe50aa0ab20694da94f065c0889ba3889"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub/shrub_informal21_lod1.glb": {
+      "size": 488392,
+      "sha256": "79d97a29297dd93fdc0aafc762bf83b9fe56c4f9daa907b35767988e05dd62a5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/clipped_mound21_lod0.glb": {
+      "size": 3020448,
+      "sha256": "8ab71c179485cb83ff646d9bd063445547629fee1473e18881cc02ca78eb1a31"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/clipped_mound21_lod1.glb": {
+      "size": 1014160,
+      "sha256": "dc6bac51ed4a1285fc2d154b9a5d5cb757032874b170ab6086276170ddaefc5a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/topiary_ball21_lod0.glb": {
+      "size": 2889880,
+      "sha256": "b9bf9952f881449e1c39bee0b10ae2f77bf7ec1b65bda4c3156e7ab995ed0195"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/topiary_ball21_lod1.glb": {
+      "size": 987836,
+      "sha256": "0f0885b16d4b9dda1cad883fc4106c6d819b49992041afd5e50005fd06f0e2d6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/topiary_column21_lod0.glb": {
+      "size": 2918656,
+      "sha256": "bb257606f4741be13954e90667574ef187035c00925fe5e45865dd698594daa4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/shrub_clipped/topiary_column21_lod1.glb": {
+      "size": 993556,
+      "sha256": "9cd3e023ec3dcf07a6bb5ca78f994e88fadb5956f18fe3c61742687f6b39f2a6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_multistem/multistem21_a_lod0.glb": {
+      "size": 2527440,
+      "sha256": "d1240e04f64c502a545f43500161a13608040ff8217e814766b8a60f22f04171"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_multistem/multistem21_a_lod1.glb": {
+      "size": 700544,
+      "sha256": "f248ed3a0d2de7a31741a30cb11c1d7852dac912b20e70fb284d4076f3de7ccf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_multistem/multistem21_b_lod0.glb": {
+      "size": 2469612,
+      "sha256": "c2f0225a2c3f70d474fddb8db51c7d0c85ab5f15c1d1f6186b3e77ddcb10090b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_multistem/multistem21_b_lod1.glb": {
+      "size": 682852,
+      "sha256": "6b26b236399723c216728faccfe29905990c88acbc29414da4b9d0ea6eaa583a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_ovoid/ovoid21_a_lod0.glb": {
+      "size": 2821104,
+      "sha256": "ef5f378c713090cd999c35228619c3f43df9c5fe5e30a898c45e666debcbe92f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_ovoid/ovoid21_a_lod1.glb": {
+      "size": 662324,
+      "sha256": "fdb7b0f84da0b7d2ba1fc2b633c64f247dfa19db69b1e54cb8b5a6182bda184d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_ovoid/ovoid21_b_lod0.glb": {
+      "size": 2396660,
+      "sha256": "6ad5e90e795da5223393729974f56be6fd930928e9bab22c283476e468cad4e8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_ovoid/ovoid21_b_lod1.glb": {
+      "size": 622624,
+      "sha256": "f6f25f017833a4b88ef288894a5b0e37d8aa71f209516ff2db7a53052aabd822"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_spreading/spreading21_a_lod0.glb": {
+      "size": 8291376,
+      "sha256": "df9119b977886b35e8d1a01bd032418bf23a57af5c5f3a94603a9fc0b68e963f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_spreading/spreading21_a_lod1.glb": {
+      "size": 1823220,
+      "sha256": "af6bb1dbb21d8fd83ecde92988f3488e10d41f3a8cc89bb3915957ea454ef7f5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_spreading/spreading21_b_lod0.glb": {
+      "size": 7620524,
+      "sha256": "270e95fb954d54f1b3c0333f303dd4487a2efd2f3509c9bfc160efe118bbf109"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_spreading/spreading21_b_lod1.glb": {
+      "size": 1695732,
+      "sha256": "c673b0d6aff4a7c083f346e0554ee6b30b6c14e88098a975b08178c01c14f838"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_a_lod0.glb": {
+      "size": 6797528,
+      "sha256": "d184ebf31019a05522aadf9c181f912983636d7fc3cbb71558c9d112fcc9cca4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_a_lod1.glb": {
+      "size": 1198016,
+      "sha256": "11e5f1ab9ff09b6d96aeb1081fcd7b3541002c2da0c259f5f769c93a1ce7e959"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_b_lod0.glb": {
+      "size": 5815676,
+      "sha256": "d1bd81960f9e6fd4c862c10df82780e31303af19ef28359915503fad25e6c7b5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_b_lod1.glb": {
+      "size": 1377160,
+      "sha256": "b5dc4ec767e9b37bedc4438a0f752631155e0f2285e1d0bffaf68c55c7b4e50c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_c_lod0.glb": {
+      "size": 7848500,
+      "sha256": "b957d4693af9bcdc94fc8bb0a7d45b062a0379769fe625f85b98c212426ba06c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/v21/tree_terrace/terrace21_c_lod1.glb": {
+      "size": 1319872,
+      "sha256": "30d815cf5abdb3bbc5a44e5214dee451216680a563d7bc08de5983fe1bb9bc85"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/decal_atlas_color.ktx2": {
+      "size": 3187330,
+      "sha256": "a207d9e1c62ec02bde777f0102faf07335ab81c721d7a5d5f9aefea3c4439eb5"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/decal_atlas_normal.ktx2": {
+      "size": 2589342,
+      "sha256": "7b370bb4add6e5595e9a6d4a6f8c0e6c962790f196fcb98ce2d7d2ddbff3d8b2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/decal_atlas_orm.ktx2": {
+      "size": 992404,
+      "sha256": "b7792fdbce1e0fe867808e5834a246f52469a58e03bdecd0fcffec75564d1329"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_grass_edge_color.ktx2": {
+      "size": 321723,
+      "sha256": "acd63ffc7e81f0d5fb63ad2bbf0000a306f9961c919a4f7647e20f5bb1997327"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_grass_edge_normal.ktx2": {
+      "size": 324637,
+      "sha256": "fce78e1ae9bbe04355acebe78ac2873c5e5c87bc95740a2d637fc63f0e2af276"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_wall_dirt_color.ktx2": {
+      "size": 264016,
+      "sha256": "9dc04929653ee2cd14201857e2c9e6b5b1cc094c5c3a1b819765e6a79ca23841"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_wall_dirt_normal.ktx2": {
+      "size": 324120,
+      "sha256": "0e43c7b4a4ac6ab9f900838a5d717c0d54f800702c74d9afe6a944da8fa719b6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_wall_moss_color.ktx2": {
+      "size": 301031,
+      "sha256": "de4faf833d948ca9acd871ea71e2228c30adb01ec2c57998a13b6fc46cb1cb29"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/decals/textures/strip_wall_moss_normal.ktx2": {
+      "size": 316978,
+      "sha256": "f787852ef3bfc492e2c3b161c04e20de2d1d3bb28064a51483c0bec39019566b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/clover_lod0.glb": {
+      "size": 16312,
+      "sha256": "ed813d9217aa4390dc383deffe85fe60fcf07bea50a7523680b3bf43d276a229"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/clover_lod1.glb": {
+      "size": 7528,
+      "sha256": "b7cb806b2b42cb51250bfee76c516016c08dea7a63e66cef601684464d9b7723"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/grass_dry_lod0.glb": {
+      "size": 37308,
+      "sha256": "f305442b4e016f59d843da1e148ab2a193c34cbeb4921b18dc9ab21c6350c622"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/grass_dry_lod1.glb": {
+      "size": 8768,
+      "sha256": "b3d70b532808b380769a1b31e0c116a21b68c9cdd6e201225f5b918dfbcbe926"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/grass_long_lod0.glb": {
+      "size": 38984,
+      "sha256": "d8d15fa60ff6653dd9f500a741a8b285d9e0ddb8fad87feb6ea44539974f56bf"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/grass_long_lod1.glb": {
+      "size": 8976,
+      "sha256": "3646781348cda8fac132f026f1d8e1bf7d214799b7b9ad853f1dd438d2f9383d"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/ground_cover_lod0.glb": {
+      "size": 34308,
+      "sha256": "dae94f4cb406e9cd1eaaf83208112c41f0857f75e759ae49c156e17e2dafda72"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/ground_cover_lod1.glb": {
+      "size": 14308,
+      "sha256": "5f57f4051bd46cb38acb7d83ad58d29cd57fc1adc85ebfaa54b73f0e5ec13724"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/lawn_short_lod0.glb": {
+      "size": 136984,
+      "sha256": "c0df3d1e971cd23974d55b88da5e4f54fc529aab2d5c8d3b472f7b7460af6013"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/lawn_short_lod1.glb": {
+      "size": 33872,
+      "sha256": "90cc4aaa08c22443519f13884c95264c0e7d20e2e624c36b3afdfa3036358368"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_mixed_lod0.glb": {
+      "size": 20012,
+      "sha256": "ba9f96248044371aca5936ce7939d7e87e0998c86fd27d8ee3a051d0598c8bb7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_mixed_lod1.glb": {
+      "size": 9396,
+      "sha256": "43e718194ddf23499a664799a791b28f4d60ce526e0beb5538ed6087dfc2843c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_needles_lod0.glb": {
+      "size": 22060,
+      "sha256": "27befc5b825de23a2f02decccc337988ae33582910cf87bf8b7759783de42cc6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_needles_lod1.glb": {
+      "size": 10016,
+      "sha256": "e3a50bd3beb966a1e8807636eb9e8d4af14bf1b8efd1ebaf948f6c22f030fe55"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_plane_lod0.glb": {
+      "size": 17968,
+      "sha256": "6ba65d1a2796c69cb14fe83cf873a2a6dc450a5f3bb609f245add2d5e4a93134"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/litter_plane_lod1.glb": {
+      "size": 8580,
+      "sha256": "c59c93effe6d3cb0afa9107669e1b67f518b929b8cdb9703e1aa55b9e150bc2a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/shrub_low_lod0.glb": {
+      "size": 38784,
+      "sha256": "b3b3fd7d1e7f373b66746a599703055a5d3c85411db9c17a5750afc8d908107f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/shrub_low_lod1.glb": {
+      "size": 16132,
+      "sha256": "07bd2818310c06b0e34ccc3ca40745902ece1d5570af8e58729c6dc72e4aee16"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/weed_dandelion_lod0.glb": {
+      "size": 7236,
+      "sha256": "bb46b91e39c9df9a180dc030d8b7e47c38715c8472d7ed07efe0902d45dcc241"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/weed_dandelion_lod1.glb": {
+      "size": 4440,
+      "sha256": "b4ebb2f78b4a14490678fd16dae7e8ff4541acd0934ca71d0a2e1921c6b028a6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/weed_lanceolate_lod0.glb": {
+      "size": 6320,
+      "sha256": "b894559aef8abf17cd974f942a5fb3e484dd2b78e9d24e66bf34c872f5922768"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/weed_lanceolate_lod1.glb": {
+      "size": 4444,
+      "sha256": "84b1905e7d7e7ddbfb74238619b9c3369ec413382c4dc8a5a49fd039df597690"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/climber/ivy_mat21_lod0_meshopt_ktx2.glb": {
+      "size": 1398332,
+      "sha256": "70441da579c20abc0fcc34fb56fea96f65d9c54d83ce4310c5577d87483e7872"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/climber/ivy_mat21_lod1_meshopt_ktx2.glb": {
+      "size": 473928,
+      "sha256": "31558e548a1aeab2784fdcc40706c67de348bb4561e884ffe111a7e91d87e1f2"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/hedge/hedge_box21_lod0_meshopt_ktx2.glb": {
+      "size": 2065328,
+      "sha256": "af372a7f48ca127c35db4d89e285b3c78deb3ab55da378867adb5b04942849b6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/hedge/hedge_box21_lod1_meshopt_ktx2.glb": {
+      "size": 647252,
+      "sha256": "7be2c7e373e7cd33fb3c9f9f95aa699ea80cd647255eb0e75aed63a59e2f19c1"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub/shrub_bed21_lod0_meshopt_ktx2.glb": {
+      "size": 1132492,
+      "sha256": "01acd60d7f68bce76fe22de4b807b7f53fd3526da26c663cf17476b5133e345e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub/shrub_bed21_lod1_meshopt_ktx2.glb": {
+      "size": 392968,
+      "sha256": "74395b03a5462c53d3de3ff8f6109ea9554e3d9c67771a091ee8bf4ca148cc69"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub/shrub_informal21_lod0_meshopt_ktx2.glb": {
+      "size": 1128212,
+      "sha256": "cea9dc2e0066648bb493d4da8a441ef3f6df5e64de6fd8358fd9d62a70517ece"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub/shrub_informal21_lod1_meshopt_ktx2.glb": {
+      "size": 391768,
+      "sha256": "2fd750a64f253f3842152ccf17b6cbad3911d64be5b27cd3cf3c8f1304d70e3b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/clipped_mound21_lod0_meshopt_ktx2.glb": {
+      "size": 2102436,
+      "sha256": "4ecbd7e822594372daa6a5dbdb50e73a085bbd464241c354ffe14d8461f4d6d8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/clipped_mound21_lod1_meshopt_ktx2.glb": {
+      "size": 654688,
+      "sha256": "8259fe37b6aaefa8de097ebde6f6063d1a0f42e5ad879aca3167cbbd35a2dc89"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/topiary_ball21_lod0_meshopt_ktx2.glb": {
+      "size": 2068188,
+      "sha256": "0d995a48a3b5d9b528ccde8de332457fc1bb24ae46cae24abf9d42b05912b09f"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/topiary_ball21_lod1_meshopt_ktx2.glb": {
+      "size": 647824,
+      "sha256": "f37aa7808c39f2e90f22dc63198d7754190d071ed79c13e30f88663d8c8d42ae"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/topiary_column21_lod0_meshopt_ktx2.glb": {
+      "size": 2075608,
+      "sha256": "33a32056c69442fbfb5cbd707befc288f46061868a742f6f9ac3c486ea910d57"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/shrub_clipped/topiary_column21_lod1_meshopt_ktx2.glb": {
+      "size": 649296,
+      "sha256": "e7591556b233159130c029fcc5f5cde6d0896f07d2f35116f5612984717a8e85"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_multistem/multistem21_a_lod0_meshopt_ktx2.glb": {
+      "size": 2069928,
+      "sha256": "4229f253d5efe40b9aa3d25110357d26d3fb00b2f3fbbc041622f3705bbce480"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_multistem/multistem21_a_lod1_meshopt_ktx2.glb": {
+      "size": 612780,
+      "sha256": "51da5ae0e9815ddf4a2a7140dced6b21a5f89103ab46063d088d82f3f9c1a38b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_multistem/multistem21_b_lod0_meshopt_ktx2.glb": {
+      "size": 2056604,
+      "sha256": "7e7368e3d5d95190a6508901fd724217c10777d07a39bb0c507e3a35c791d0c7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_multistem/multistem21_b_lod1_meshopt_ktx2.glb": {
+      "size": 607924,
+      "sha256": "9b448009073f5184eed3eec5d36dfe24658cc0979a558d9ded33d5df51a37ea7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_ovoid/ovoid21_a_lod0_meshopt_ktx2.glb": {
+      "size": 2027004,
+      "sha256": "e56bbbfe0ecb3a413ce4b027560a24ec977704e7b33aee43fe0c07b3b8add01c"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_ovoid/ovoid21_a_lod1_meshopt_ktx2.glb": {
+      "size": 578512,
+      "sha256": "fa23f2502c319977016eb61113b8790e07b3fc17ab67775839a9c52d6d7ca371"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_ovoid/ovoid21_b_lod0_meshopt_ktx2.glb": {
+      "size": 1931796,
+      "sha256": "96d71263e9285acd9ab4dccd0f13b17fcca900f34546573ec1d25a6cab07525b"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_ovoid/ovoid21_b_lod1_meshopt_ktx2.glb": {
+      "size": 569016,
+      "sha256": "cd424e7f1bba4fd5401d2a0232eb86f618eec3e7d758b4e9187657e3c4a919b9"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_spreading/spreading21_a_lod0_meshopt_ktx2.glb": {
+      "size": 3354380,
+      "sha256": "d03aed96c29af0ed2fb78b692082080a67ab500f7d77a966e0fcb0c5fd243f3a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_spreading/spreading21_a_lod1_meshopt_ktx2.glb": {
+      "size": 896056,
+      "sha256": "779d8313d90e8e74930b40cf8789137599717227c6c6f6d8bebc37603dfd83f8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_spreading/spreading21_b_lod0_meshopt_ktx2.glb": {
+      "size": 3206748,
+      "sha256": "2cd5879df895e7ce4ed45acdabe090ed024f355556604a90aac3afaa094df1bb"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_spreading/spreading21_b_lod1_meshopt_ktx2.glb": {
+      "size": 866168,
+      "sha256": "a9739ae6246d805e5d132ad06c3eaa38ac7b1e884b3fa9afdc6ab7a6f6a605a9"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_a_lod0_meshopt_ktx2.glb": {
+      "size": 2958484,
+      "sha256": "b242d70d8f650e6b0b97e372552ee1ebc664fc03d74358e66b7c52dc59ded13e"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_a_lod1_meshopt_ktx2.glb": {
+      "size": 727552,
+      "sha256": "92b03d8ad403ddc7d17ad187a5ed02fa9554d6d1ed0f6cde035adc4e05fa77b8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_b_lod0_meshopt_ktx2.glb": {
+      "size": 2736860,
+      "sha256": "9c8fc602dd044e758706d9cd0217f11ede09d013122f5e053c059b815dc3db83"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_b_lod1_meshopt_ktx2.glb": {
+      "size": 766700,
+      "sha256": "1c80781f7f4214f8cd31a1679efc323af90786f2d50b5fbdbfa8a653ec509de8"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_c_lod0_meshopt_ktx2.glb": {
+      "size": 3167504,
+      "sha256": "564ce9b52bc49f07fc7c333f67a3f0bdb23a569effc5956cc9047158420ec4c4"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v21/library/tree_terrace/terrace21_c_lod1_meshopt_ktx2.glb": {
+      "size": 753836,
+      "sha256": "f0a91a35ee228adde757221f0dfe43f2937ec7068a9dc35fbd3c3d9bbcad6bc7"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/textures/veg_color.png": {
+      "size": 2389229,
+      "sha256": "1712df0ecfeb55b5938adb99c83a11b03245560817f65be1ebd868e0d1ebc5e6"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/textures/veg_normal.png": {
+      "size": 1133794,
+      "sha256": "38dd70698a521f3c0ecf183d2bead2023f438c0e66645a9044888213b12e9636"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/library/ground_veg/v18/textures/veg_orm.png": {
+      "size": 457419,
+      "sha256": "c45105b8529391f2c789d5da7ad1faaec1e476506942d8849a593737a0aabe9a"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/textures/veg_color.ktx2": {
+      "size": 1927505,
+      "sha256": "b2bc7d2cb7577ff7b5a00876da96070f2ac30daee517fa8e8c0c306d024d7b03"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/textures/veg_normal.ktx2": {
+      "size": 765292,
+      "sha256": "898c2892abbb42a04f5db97b951506f7014248902370ec6a8b3ad41ce36d9956"
+    },
+    "content/2f6b852292ebb30b2700/campus/production/compressed/v18/library/ground_veg/textures/veg_orm.ktx2": {
+      "size": 265000,
+      "sha256": "7ea6ba3e2ff87214d635938921dd02fda13b1d444834f0d29c216514f9220627"
+    }
+  }
+}

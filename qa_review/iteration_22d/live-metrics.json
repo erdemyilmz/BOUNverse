@@ -1,0 +1,2119 @@
+[
+  {
+    "id": "anderson",
+    "camera": {
+      "position": [
+        115,
+        -12.849451904296874,
+        57
+      ],
+      "rotation": [
+        0.1,
+        1.45,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1794,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod0"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod0",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1792,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod0"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod0",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 6.094744140625
+  },
+  {
+    "id": "garden",
+    "camera": {
+      "position": [
+        88,
+        -13.331934814453124,
+        54
+      ],
+      "rotation": [
+        0.16,
+        1.45,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1802,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod0"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod0",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1800,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod0"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod0",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 6.0072744140625
+  },
+  {
+    "id": "hamlin",
+    "camera": {
+      "position": [
+        153,
+        -12.132548217773437,
+        76
+      ],
+      "rotation": [
+        0.19,
+        -2.12,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1812,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1810,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 6.676768880208333
+  },
+  {
+    "id": "washburn",
+    "camera": {
+      "position": [
+        176,
+        -12.154063110351562,
+        76
+      ],
+      "rotation": [
+        0.19,
+        -1.12,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1814,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1812,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 1.6423815104166666
+  },
+  {
+    "id": "passage",
+    "camera": {
+      "position": [
+        163.75,
+        -12.150462036132812,
+        66.06
+      ],
+      "rotation": [
+        0.22,
+        -2.26,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1806,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1804,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod0"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": true
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod0",
+              "pending": true
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 5.2940185546875
+  },
+  {
+    "id": "strait",
+    "camera": {
+      "position": [
+        360,
+        -17.28,
+        87
+      ],
+      "rotation": [
+        -0.155,
+        -1.57,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1771,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod1"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1769,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-162852672",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-162852688",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-746783197",
+            false,
+            null
+          ],
+          [
+            "bldg-osm-way-746788644",
+            false,
+            null
+          ],
+          [
+            "bldg-gis-yapi-108",
+            false,
+            null
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod1",
+              "pending": true
+            },
+            {
+              "id": "anderson-banks",
+              "pending": true
+            }
+          ]
+        },
+        "lightmaps": 0,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 3.001673828125
+  },
+  {
+    "id": "bake",
+    "camera": {
+      "position": [
+        163.75,
+        -12.150462036132812,
+        66.06
+      ],
+      "rotation": [
+        0.22,
+        -2.26,
+        0
+      ],
+      "fov": 62
+    },
+    "settings": {
+      "mode": "production-baked",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "states": [
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1814,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 68,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      },
+      {
+        "lighting": {
+          "quality": "medium",
+          "hdrReady": true,
+          "error": "",
+          "shadows": true,
+          "shadowMap": [
+            2048,
+            2048
+          ],
+          "shadowRadius": 38,
+          "shadowFilter": "PCF with configurable physical footprint",
+          "sunDirection": [
+            0.6541752155533808,
+            0.7388873244606151,
+            0.16155590087372723
+          ],
+          "hdrPeakRadiance": 12564.5312,
+          "environmentIntensity": 1.15,
+          "hemisphereIntensity": 0,
+          "productionProfile": "daylight",
+          "sunSuppressedIbl": true,
+          "sunSuppressionTexels": 7,
+          "ultraSky": {
+            "loaded": false,
+            "loading": false,
+            "error": ""
+          },
+          "toneMapping": "Neutral",
+          "exposure": 1,
+          "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+          "fogDensity": 0.00024
+        },
+        "colliders": 1812,
+        "buildings": [
+          [
+            "arch-BSC-021",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-018",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-057",
+            true,
+            "lod0"
+          ],
+          [
+            "arch-BSC-050",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852672",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852671",
+            true,
+            "lod0"
+          ],
+          [
+            "bldg-osm-way-162852660",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852683",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852688",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-167449861",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-162852658",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746783197",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-osm-way-746788644",
+            true,
+            "lod1"
+          ],
+          [
+            "bldg-gis-yapi-108",
+            true,
+            "lod1"
+          ]
+        ],
+        "landscape": {
+          "error": "",
+          "meshes": [
+            {
+              "id": "anderson-garden",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "court-fence",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "washburn-climber",
+              "lod": "lod0",
+              "pending": false
+            },
+            {
+              "id": "anderson-banks",
+              "lod": "lod1",
+              "pending": false
+            }
+          ]
+        },
+        "lightmaps": 68,
+        "publication": {
+          "step": "22A",
+          "generated": "2026-12-17T17:40:03+00:00"
+        },
+        "wind": true,
+        "structures": 94752
+      }
+    ],
+    "meanAbsoluteRGB": 3.4152483723958333
+  }
+]

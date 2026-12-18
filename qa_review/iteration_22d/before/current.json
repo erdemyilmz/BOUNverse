@@ -1,0 +1,229 @@
+{
+  "transition": {
+    "busy": false,
+    "startup": false,
+    "stage": "Campus ready",
+    "detail": "",
+    "error": "",
+    "target": {
+      "mode": "architectural",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "committed": {
+      "mode": "architectural",
+      "quality": "medium",
+      "compressed": true,
+      "photo": ""
+    },
+    "lastMs": 1226.199999988079
+  },
+  "audio": {
+    "birdCalls": 0,
+    "cafeSounds": 0,
+    "clips": 0,
+    "failed": [],
+    "steps": {
+      "stone": 0,
+      "stairs": 0,
+      "grass": 0,
+      "concrete": 0
+    }
+  },
+  "position": {
+    "x": 142.69000244140625,
+    "y": -13.133699417114258,
+    "z": 111.5999984741211
+  },
+  "grounded": true,
+  "isDemo": false,
+  "colliders": 1776,
+  "source": 1,
+  "origin": {
+    "lat": 41.08413696,
+    "lon": 29.05080132,
+    "elevation": 101.118
+  },
+  "spawn": {
+    "x": 142.69,
+    "y": -13.91,
+    "z": 111.6
+  },
+  "respawnBelow": -132.61841583251953,
+  "reconstruction": {
+    "meshVisible": false,
+    "meshLoadMs": 0
+  },
+  "infrastructure": {
+    "active": true,
+    "binding": "matched",
+    "visualHoleTriangles": 168,
+    "areas": 15,
+    "connections": 38,
+    "structures": 2,
+    "walkableColliders": 53,
+    "boundaryColliders": 375,
+    "waterIsNonWalkable": true,
+    "deferred": []
+  },
+  "collisionDebug": {
+    "enabled": false,
+    "missingGround": 0,
+    "groundSamples": 0,
+    "contacts": [
+      {
+        "point": {
+          "x": 142.6946563720703,
+          "y": -14.008767127990723,
+          "z": 111.59730529785156
+        },
+        "normal": {
+          "x": -0.014305575750768185,
+          "y": 0.9998644590377808,
+          "z": 0.00815772544592619
+        },
+        "collider": 5.30498954446e-313
+      }
+    ]
+  },
+  "navigation": {
+    "inside": true
+  },
+  "minimap": {
+    "draws": 0,
+    "lastDrawMs": 0,
+    "width": 0,
+    "height": 0,
+    "paths": 0,
+    "buildings": 0,
+    "ageMs": 15872.099999964237
+  },
+  "developer": {
+    "enabled": false,
+    "fly": false,
+    "wireframe": false,
+    "buildingDestinations": 233
+  },
+  "environment": {
+    "terrainVisuals": [
+      {
+        "loaded": true,
+        "visible": true
+      }
+    ],
+    "materials": {
+      "lawn": "idle",
+      "textures": 20,
+      "materials": 9,
+      "pending": 0,
+      "failed": [],
+      "contactOcclusion": true
+    },
+    "architecture": {
+      "materials": 108,
+      "textures": 0,
+      "glass": 5,
+      "stone": 29,
+      "recess": 0,
+      "anisotropy": 8,
+      "authoredMapsPreserved": true
+    },
+    "vegetation": {
+      "ready": true,
+      "error": "",
+      "loadMs": 9159.800000011921,
+      "plants": 1264,
+      "appearances": [
+        "broadleaf",
+        "umbrella",
+        "conifer"
+      ],
+      "windAmplitude": 0.12,
+      "windClock": 11.391600000000155,
+      "nearDistance": 42,
+      "farDistance": 130,
+      "batches": 23,
+      "instancesByTier": [
+        8,
+        91,
+        1214
+      ]
+    },
+    "lighting": {
+      "quality": "medium",
+      "hdrReady": true,
+      "error": "",
+      "loadMs": 1477.199999988079,
+      "shadows": true,
+      "shadowMap": [
+        2048,
+        2048
+      ],
+      "shadowRadius": 38,
+      "shadowFilter": "PCF with configurable physical footprint",
+      "sunDirection": [
+        0.6541752155533808,
+        0.7388873244606151,
+        0.16155590087372723
+      ],
+      "hdrPeakRadiance": 12564.5312,
+      "environmentIntensity": 0.95,
+      "hemisphereIntensity": 0.12,
+      "productionProfile": "off",
+      "sunSuppressedIbl": false,
+      "sunSuppressionTexels": 7,
+      "ultraSky": {
+        "loaded": false,
+        "loading": false,
+        "error": ""
+      },
+      "toneMapping": "AgX",
+      "exposure": 1,
+      "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+      "fogDensity": 0.0008
+    },
+    "post": {
+      "requested": true,
+      "active": true,
+      "method": "half-resolution GTAO, 0.65 m radius",
+      "gaussianBypass": true,
+      "bloom": false,
+      "blur": false
+    },
+    "render": {
+      "calls": 117,
+      "triangles": 1817014,
+      "textures": 91,
+      "geometries": 381
+    }
+  },
+  "camera": {
+    "position": [
+      142.69000244140625,
+      -12.413705665588378,
+      111.5999984741211
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "fov": 62
+  },
+  "performance": {
+    "fps": 359.97120230381586,
+    "samples": 300,
+    "frameMs": {
+      "mean": 2.7779999999999987,
+      "p50": 2.7999999999992724,
+      "p95": 2.899999999999636,
+      "p99": 2.900000000001455
+    },
+    "memory": {
+      "textures": 91,
+      "geometries": 381,
+      "jsHeapBytes": 174857045
+    }
+  }
+}

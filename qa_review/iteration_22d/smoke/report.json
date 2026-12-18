@@ -1,0 +1,112 @@
+{
+  "base": "/",
+  "kind": "cdn",
+  "version": "160.0.8195.19",
+  "states": [
+    {
+      "label": "opening",
+      "ms": 2041,
+      "bytes": 11642781,
+      "resources": 24,
+      "transition": {
+        "busy": true,
+        "startup": true,
+        "stage": "Checking walking surfaces",
+        "detail": "1265 colliders initialized",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 0
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.010000228881836,
+        "z": 111.5999984741211
+      },
+      "memory": {
+        "textures": 9,
+        "geometries": 5,
+        "jsHeapBytes": 59558564
+      },
+      "grounded": false,
+      "demo": false,
+      "colliders": 1265,
+      "quality": "high",
+      "status": "BOUNverse\n\nChecking walking surfaces\n\n1265 colliders initialized"
+    },
+    {
+      "label": "failure",
+      "ms": 183209,
+      "bytes": 191215492,
+      "resources": 250,
+      "transition": {
+        "busy": true,
+        "startup": true,
+        "stage": "Preparing the scene",
+        "detail": "7 / 7 nearby buildings � 65 decoded � 555 uploads � 99 prepared",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 0
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133699417114258,
+        "z": 111.5999984741211
+      },
+      "memory": {
+        "textures": 544,
+        "geometries": 437,
+        "jsHeapBytes": 449161105
+      },
+      "grounded": true,
+      "demo": false,
+      "colliders": 1776,
+      "quality": "high",
+      "status": "BOUNverse\n\nPreparing the scene\n\n7 / 7 nearby buildings � 65 decoded � 555 uploads � 99 prepared"
+    }
+  ],
+  "errors": [],
+  "bad": [
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/wood_table_001/color.jpg",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/wood_table_001/normal.jpg",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/wood_table_001/arm.jpg",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/brown_mud_03/color.jpg",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/brown_mud_03/normal.jpg",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/materials/brown_mud_03/arm.jpg",
+    "http://127.0.0.1:62949/environment/nextgen/mesh-zones.json",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/environment/nextgen/bosphorus-context.glb",
+    "http://127.0.0.1:62949/content/051bf1907f9982c69a4a/campus/textures/landcover.png"
+  ],
+  "logs": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
