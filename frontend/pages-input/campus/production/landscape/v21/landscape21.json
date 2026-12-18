@@ -1,0 +1,8893 @@
+{
+ "schema": "bounverse.landscape.v1",
+ "step": "21A",
+ "frame": "campus x/z metres; y from the 20B support surface at xz (y_support given for checking); yaw radians about +Y",
+ "facade_frame": {
+  "origin_xz": [
+   55.76,
+   27.82
+  ],
+  "u_axis": [
+   -0.17326,
+   0.98488
+  ],
+  "v_axis": [
+   0.98488,
+   0.17326
+  ],
+  "note": "Anderson east facade, NE corner origin"
+ },
+ "assets": {
+  "ovoid21_a": {
+   "library": "production/library/v21 entry 'ovoid21_a' (manifest landscape21.library)",
+   "native_height_m": 8.46
+  },
+  "ovoid21_b": {
+   "library": "production/library/v21 entry 'ovoid21_b' (manifest landscape21.library)",
+   "native_height_m": 8.02
+  },
+  "terrace21_a": {
+   "library": "production/library/v21 entry 'terrace21_a' (manifest landscape21.library)",
+   "native_height_m": 14.34
+  },
+  "terrace21_b": {
+   "library": "production/library/v21 entry 'terrace21_b' (manifest landscape21.library)",
+   "native_height_m": 15.61
+  },
+  "terrace21_c": {
+   "library": "production/library/v21 entry 'terrace21_c' (manifest landscape21.library)",
+   "native_height_m": 15.68
+  },
+  "spreading21_a": {
+   "library": "production/library/v21 entry 'spreading21_a' (manifest landscape21.library)",
+   "native_height_m": 11.15
+  },
+  "spreading21_b": {
+   "library": "production/library/v21 entry 'spreading21_b' (manifest landscape21.library)",
+   "native_height_m": 10.43
+  },
+  "multistem21_a": {
+   "library": "production/library/v21 entry 'multistem21_a' (manifest landscape21.library)",
+   "native_height_m": 5.31
+  },
+  "multistem21_b": {
+   "library": "production/library/v21 entry 'multistem21_b' (manifest landscape21.library)",
+   "native_height_m": 4.71
+  },
+  "topiary_ball21": {
+   "library": "production/library/v21 entry 'topiary_ball21' (manifest landscape21.library)",
+   "native_height_m": 1.2
+  },
+  "topiary_column21": {
+   "library": "production/library/v21 entry 'topiary_column21' (manifest landscape21.library)",
+   "native_height_m": 2.49
+  },
+  "clipped_mound21": {
+   "library": "production/library/v21 entry 'clipped_mound21' (manifest landscape21.library)",
+   "native_height_m": 1.86
+  },
+  "hedge_box21": {
+   "library": "production/library/v21 entry 'hedge_box21' (manifest landscape21.library)",
+   "native_height_m": 1.12
+  },
+  "shrub_informal21": {
+   "library": "production/library/v21 entry 'shrub_informal21' (manifest landscape21.library)",
+   "native_height_m": 1.63
+  },
+  "shrub_bed21": {
+   "library": "production/library/v21 entry 'shrub_bed21' (manifest landscape21.library)",
+   "native_height_m": 0.84
+  },
+  "ivy_mat21": {
+   "library": "production/library/v21 entry 'ivy_mat21' (manifest landscape21.library)",
+   "native_height_m": 0.84
+  }
+ },
+ "placements": [
+  {
+   "id": "and-n2",
+   "asset": "terrace21_c",
+   "xz": [
+    66.9,
+    28.2
+   ],
+   "y_support": -10.047,
+   "height_m": 15.0,
+   "yaw": 3.491,
+   "status": "observed",
+   "evidence": "gece far right: large tree beyond the north stair, autumn colour (trunk px 1556, top row 300 -> 14.9 m)",
+   "facade_uv": [
+    -1.56,
+    11.04
+   ]
+  },
+  {
+   "id": "and-behind-lamp",
+   "asset": "ovoid21_b",
+   "xz": [
+    60.9,
+    30.3
+   ],
+   "y_support": -9.635,
+   "height_m": 4.5,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "gece: small tree behind the north lamp (px 1350), base hidden; height >= 3.7 m",
+   "facade_uv": [
+    1.55,
+    5.49
+   ]
+  },
+  {
+   "id": "and-ball-n",
+   "asset": "topiary_ball21",
+   "xz": [
+    70.0,
+    35.9
+   ],
+   "y_support": -11.412,
+   "height_m": 1.6,
+   "yaw": 0.0,
+   "status": "observed",
+   "evidence": "gece: clipped ball on the bank north of the north stair (px 1331-1425)",
+   "facade_uv": [
+    5.49,
+    15.42
+   ]
+  },
+  {
+   "id": "and-bank-n1",
+   "asset": "shrub_informal21",
+   "xz": [
+    72.0,
+    37.4
+   ],
+   "y_support": -11.877,
+   "height_m": 1.4,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "December 2016: loose shrubs on the bank north of the north stair",
+   "facade_uv": [
+    6.62,
+    17.65
+   ]
+  },
+  {
+   "id": "and-n1",
+   "asset": "terrace21_a",
+   "xz": [
+    71.5,
+    43.2
+   ],
+   "y_support": -12.001,
+   "height_m": 11.0,
+   "yaw": 2.793,
+   "status": "observed",
+   "evidence": "gece: leaning tree rooted at the north end of the stepped seating (trunk px 1150, rows 750-880; top row 410 -> 10.1 m), crown leans south over the tiers",
+   "facade_uv": [
+    12.42,
+    18.17
+   ]
+  },
+  {
+   "id": "and-column",
+   "asset": "topiary_column21",
+   "xz": [
+    75.4,
+    43.3
+   ],
+   "y_support": -12.586,
+   "height_m": 2.2,
+   "yaw": 0.0,
+   "status": "observed",
+   "evidence": "gece: clipped column at the north foot of the seating (px 1160-1225, base row 890)",
+   "facade_uv": [
+    11.84,
+    22.03
+   ]
+  },
+  {
+   "id": "and-c2",
+   "asset": "terrace21_b",
+   "xz": [
+    58.7,
+    45.9
+   ],
+   "y_support": -10.112,
+   "height_m": 12.4,
+   "yaw": 2.094,
+   "status": "observed",
+   "evidence": "gece: large dark tree behind the tiers with the green crown floodlight (crown px 730-980, top row 450 -> 12.4 m)",
+   "facade_uv": [
+    17.3,
+    6.03
+   ]
+  },
+  {
+   "id": "and-c1",
+   "asset": "ovoid21_a",
+   "xz": [
+    58.7,
+    51.7
+   ],
+   "y_support": -10.355,
+   "height_m": 7.1,
+   "yaw": 0.0,
+   "status": "observed",
+   "evidence": "gece: dense smaller tree, trunk at the hedge line (px 575-730, trunk px 675, top row 595 -> 7.1 m)",
+   "facade_uv": [
+    23.01,
+    7.03
+   ]
+  },
+  {
+   "id": "and-s1",
+   "asset": "multistem21_a",
+   "xz": [
+    55.2,
+    58.6
+   ],
+   "y_support": -10.678,
+   "height_m": 8.0,
+   "yaw": 0.0,
+   "status": "observed",
+   "evidence": "gece: lit tree behind the south stair top (px 380-515, top row 590 -> 8.0 m)",
+   "facade_uv": [
+    30.41,
+    4.78
+   ]
+  },
+  {
+   "id": "and-cedar-s",
+   "asset": "cedar_b",
+   "xz": [
+    60.0,
+    62.0
+   ],
+   "y_support": -11.037,
+   "height_m": 9.0,
+   "yaw": 0.524,
+   "status": "observed",
+   "evidence": "gece + owner night photo: lit deodar-type cedar beside the south stair top and lamp (lit part from 3.5 m; full height estimated)",
+   "facade_uv": [
+    32.93,
+    10.1
+   ]
+  },
+  {
+   "id": "and-south-mass",
+   "asset": "spreading21_b",
+   "xz": [
+    60.0,
+    66.9
+   ],
+   "y_support": -11.199,
+   "height_m": 15.0,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "gece left edge: dark broad crown south of the south stair (px 0-230, top row 280 -> ~16 m)",
+   "facade_uv": [
+    37.75,
+    10.95
+   ]
+  },
+  {
+   "id": "and-bank-s1",
+   "asset": "shrub_informal21",
+   "xz": [
+    68.5,
+    58.5
+   ],
+   "y_support": -12.654,
+   "height_m": 1.5,
+   "yaw": 0.698,
+   "status": "observed",
+   "evidence": "gece: shrubs on the grass bank between the seating and the south stair (by the bin, px 542,891)",
+   "facade_uv": [
+    28.01,
+    17.86
+   ]
+  },
+  {
+   "id": "and-bank-s2",
+   "asset": "shrub_informal21",
+   "xz": [
+    65.6,
+    58.3
+   ],
+   "y_support": -11.98,
+   "height_m": 1.2,
+   "yaw": 3.491,
+   "status": "estimated",
+   "evidence": "gece: second shrub on the same bank",
+   "facade_uv": [
+    28.31,
+    14.97
+   ]
+  },
+  {
+   "id": "and-bed-sfoot",
+   "asset": "shrub_bed21",
+   "xz": [
+    74.3,
+    66.2
+   ],
+   "y_support": -13.576,
+   "height_m": 0.8,
+   "yaw": 1.309,
+   "status": "observed",
+   "evidence": "gece: low planted bed beside the foot of the south stair (px 100-285, rows 852-935)",
+   "facade_uv": [
+    34.59,
+    24.91
+   ]
+  },
+  {
+   "id": "and-terrace-hedge-00",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    44.26
+   ],
+   "y_support": -10.178,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-01",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    46.17
+   ],
+   "y_support": -10.186,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-02",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    48.09
+   ],
+   "y_support": -10.239,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-03",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    50.0
+   ],
+   "y_support": -10.333,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-04",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    51.91
+   ],
+   "y_support": -10.468,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-05",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    53.83
+   ],
+   "y_support": -10.658,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "and-terrace-hedge-06",
+   "asset": "hedge_box21",
+   "xz": [
+    61.6,
+    55.74
+   ],
+   "y_support": -10.895,
+   "height_m": 1.1,
+   "yaw": -1.5708,
+   "length_scale": 0.995,
+   "status": "observed",
+   "evidence": "gece: clipped hedge band along the top of the stepped seating (rows 720-780, px 500-1100); same line as placements gm-hedge-stepler"
+  },
+  {
+   "id": "gm-036-21-00",
+   "asset": "hedge_box21",
+   "xz": [
+    122.28,
+    50.83
+   ],
+   "y_support": -14.479,
+   "height_m": 1.2,
+   "yaw": -0.8265,
+   "length_scale": 0.895,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-036-21-01",
+   "asset": "hedge_box21",
+   "xz": [
+    123.45,
+    52.1
+   ],
+   "y_support": -14.455,
+   "height_m": 1.2,
+   "yaw": -0.8265,
+   "length_scale": 0.895,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-036-21-02",
+   "asset": "hedge_box21",
+   "xz": [
+    124.62,
+    53.37
+   ],
+   "y_support": -14.403,
+   "height_m": 1.2,
+   "yaw": -0.8265,
+   "length_scale": 0.895,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-037-21-00",
+   "asset": "hedge_box21",
+   "xz": [
+    129.15,
+    45.19
+   ],
+   "y_support": -14.413,
+   "height_m": 1.2,
+   "yaw": -1.053,
+   "length_scale": 0.946,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-037-21-01",
+   "asset": "hedge_box21",
+   "xz": [
+    130.05,
+    46.77
+   ],
+   "y_support": -14.362,
+   "height_m": 1.2,
+   "yaw": -1.053,
+   "length_scale": 0.946,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-037-21-02",
+   "asset": "hedge_box21",
+   "xz": [
+    130.95,
+    48.35
+   ],
+   "y_support": -14.304,
+   "height_m": 1.2,
+   "yaw": -1.053,
+   "length_scale": 0.946,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-037-21-03",
+   "asset": "hedge_box21",
+   "xz": [
+    131.85,
+    49.93
+   ],
+   "y_support": -14.256,
+   "height_m": 1.2,
+   "yaw": -1.053,
+   "length_scale": 0.946,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-037-21-04",
+   "asset": "hedge_box21",
+   "xz": [
+    132.75,
+    51.51
+   ],
+   "y_support": -14.217,
+   "height_m": 1.2,
+   "yaw": -1.053,
+   "length_scale": 0.946,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-038-21-00",
+   "asset": "hedge_box21",
+   "xz": [
+    141.58,
+    49.18
+   ],
+   "y_support": -14.102,
+   "height_m": 1.2,
+   "yaw": -1.1777,
+   "length_scale": 0.769,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-038-21-01",
+   "asset": "hedge_box21",
+   "xz": [
+    142.15,
+    50.55
+   ],
+   "y_support": -14.064,
+   "height_m": 1.2,
+   "yaw": -1.1777,
+   "length_scale": 0.769,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "gm-038-21-02",
+   "asset": "hedge_box21",
+   "xz": [
+    142.72,
+    51.92
+   ],
+   "y_support": -14.042,
+   "height_m": 1.2,
+   "yaw": -1.1777,
+   "length_scale": 0.769,
+   "status": "observed (19A position)",
+   "evidence": "r04_path_hedges_hamlin: clipped hedges along the Hamlin path; 19A placement line, 21A module"
+  },
+  {
+   "id": "court-pine-1",
+   "asset": "stonepine_a",
+   "xz": [
+    249.0,
+    77.0
+   ],
+   "y_support": -25.327,
+   "height_m": 13.0,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "r09_cafe_terrace / r10_cafe_summer: stone-pine crowns beyond the court fence (bearing observed, distance estimated)"
+  },
+  {
+   "id": "court-pine-2",
+   "asset": "stonepine_c",
+   "xz": [
+    242.0,
+    90.0
+   ],
+   "y_support": -23.494,
+   "height_m": 14.0,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "r09_cafe_terrace / r10_cafe_summer: stone-pine crowns beyond the court fence (bearing observed, distance estimated)"
+  },
+  {
+   "id": "court-pine-3",
+   "asset": "stonepine_b",
+   "xz": [
+    234.5,
+    101.0
+   ],
+   "y_support": -20.783,
+   "height_m": 12.0,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "r09_cafe_terrace / r10_cafe_summer: stone-pine crowns beyond the court fence (bearing observed, distance estimated)"
+  },
+  {
+   "id": "court-pine-4",
+   "asset": "stonepine_a",
+   "xz": [
+    252.0,
+    64.0
+   ],
+   "y_support": -27.425,
+   "height_m": 12.5,
+   "yaw": 0.0,
+   "status": "estimated",
+   "evidence": "r09_cafe_terrace / r10_cafe_summer: stone-pine crowns beyond the court fence (bearing observed, distance estimated)"
+  }
+ ],
+ "hides": [
+  "gm-hedge-stepler",
+  "gm-036",
+  "gm-037",
+  "gm-038"
+ ],
+ "codex_inferred_plants_to_retire": [
+  "anderson-crown-i (5 broadleaf_young)",
+  "anderson-hedge-row-k (hedge_procedural rows)"
+ ],
+ "railing": {
+  "id": "and-areaway-railing",
+  "status": "observed (position estimated)",
+  "note": "gece: iron railing in front of the ground storey (row ~705, px 450-1050), set 2.2 m off the facade"
+ },
+ "groundcover": [
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.06,
+    67.44
+   ],
+   "yaw": 3.9,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.69,
+    34.56
+   ],
+   "yaw": 4.03,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.31,
+    37.06
+   ],
+   "yaw": 2.49,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.06,
+    28.44
+   ],
+   "yaw": 2.93,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.44,
+    63.69
+   ],
+   "yaw": 2.12,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.69,
+    72.56
+   ],
+   "yaw": 5.31,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.94,
+    65.31
+   ],
+   "yaw": 4.48,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    52.44,
+    68.56
+   ],
+   "yaw": 5.41,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    57.69,
+    35.19
+   ],
+   "yaw": 4.18,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.31,
+    65.06
+   ],
+   "yaw": 2.64,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.19,
+    30.19
+   ],
+   "yaw": 1.84,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.94,
+    36.31
+   ],
+   "yaw": 2.22,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.44,
+    70.31
+   ],
+   "yaw": 3.65,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    76.31,
+    31.81
+   ],
+   "yaw": 2.37,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    83.56,
+    30.06
+   ],
+   "yaw": 3.1,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.69,
+    25.06
+   ],
+   "yaw": 5.44,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.94,
+    30.69
+   ],
+   "yaw": 1.24,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    78.81,
+    32.56
+   ],
+   "yaw": 5.2,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    72.56,
+    38.06
+   ],
+   "yaw": 2.88,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.19,
+    66.81
+   ],
+   "yaw": 1.27,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.56,
+    27.44
+   ],
+   "yaw": 4.84,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.19,
+    65.69
+   ],
+   "yaw": 5.14,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.81,
+    37.06
+   ],
+   "yaw": 4.29,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.19,
+    27.19
+   ],
+   "yaw": 2.37,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.94,
+    50.69
+   ],
+   "yaw": 2.99,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.19,
+    28.69
+   ],
+   "yaw": 1.28,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.31,
+    35.06
+   ],
+   "yaw": 1.92,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.31,
+    71.81
+   ],
+   "yaw": 2.66,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.69,
+    26.19
+   ],
+   "yaw": 1.23,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    55.06,
+    50.06
+   ],
+   "yaw": 4.83,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    61.31,
+    72.56
+   ],
+   "yaw": 4.12,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    72.69,
+    26.06
+   ],
+   "yaw": 4.71,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.94,
+    37.19
+   ],
+   "yaw": 2.75,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.69,
+    34.06
+   ],
+   "yaw": 2.77,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.56,
+    37.31
+   ],
+   "yaw": 0.87,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.69,
+    73.44
+   ],
+   "yaw": 6.04,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    27.81
+   ],
+   "yaw": 1.04,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.06,
+    73.81
+   ],
+   "yaw": 2.88,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    52.81,
+    64.69
+   ],
+   "yaw": 4.98,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    63.31,
+    72.56
+   ],
+   "yaw": 2.55,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    81.31,
+    36.44
+   ],
+   "yaw": 1.01,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    69.31,
+    36.81
+   ],
+   "yaw": 4.2,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    53.31,
+    64.31
+   ],
+   "yaw": 3.77,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.56,
+    26.69
+   ],
+   "yaw": 5.99,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.69,
+    34.31
+   ],
+   "yaw": 1.98,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.31,
+    35.56
+   ],
+   "yaw": 5.75,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.81,
+    35.44
+   ],
+   "yaw": 4.18,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.56,
+    65.81
+   ],
+   "yaw": 5.98,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.44,
+    75.94
+   ],
+   "yaw": 3.22,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.06,
+    58.19
+   ],
+   "yaw": 4.36,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    68.44,
+    25.31
+   ],
+   "yaw": 4.75,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.81,
+    67.19
+   ],
+   "yaw": 0.83,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.69,
+    64.56
+   ],
+   "yaw": 2.81,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    64.81
+   ],
+   "yaw": 5.65,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    72.56,
+    27.06
+   ],
+   "yaw": 2.53,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    83.56,
+    28.81
+   ],
+   "yaw": 1.54,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    61.81,
+    66.06
+   ],
+   "yaw": 4.31,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.81,
+    36.69
+   ],
+   "yaw": 5.9,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.06,
+    37.06
+   ],
+   "yaw": 0.81,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.69,
+    26.31
+   ],
+   "yaw": 3.24,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.94,
+    30.44
+   ],
+   "yaw": 5.32,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.81,
+    34.44
+   ],
+   "yaw": 4.8,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.81,
+    58.94
+   ],
+   "yaw": 3.95,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    65.94,
+    35.19
+   ],
+   "yaw": 1.84,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.94,
+    32.81
+   ],
+   "yaw": 4.65,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.06,
+    64.19
+   ],
+   "yaw": 4.39,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.56,
+    68.56
+   ],
+   "yaw": 6.05,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.69,
+    30.94
+   ],
+   "yaw": 4.59,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    53.81,
+    62.94
+   ],
+   "yaw": 5.4,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.69,
+    24.44
+   ],
+   "yaw": 1.92,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.94,
+    34.44
+   ],
+   "yaw": 1.7,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.69,
+    30.69
+   ],
+   "yaw": 2.93,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.31,
+    34.69
+   ],
+   "yaw": 5.8,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.44,
+    30.56
+   ],
+   "yaw": 3.18,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.06,
+    73.44
+   ],
+   "yaw": 5.56,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    66.06,
+    67.94
+   ],
+   "yaw": 0.42,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    54.31,
+    56.69
+   ],
+   "yaw": 5.45,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    52.69,
+    67.31
+   ],
+   "yaw": 2.32,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.19,
+    63.56
+   ],
+   "yaw": 1.66,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.56,
+    35.31
+   ],
+   "yaw": 2.85,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.19,
+    67.31
+   ],
+   "yaw": 0.26,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.69,
+    77.19
+   ],
+   "yaw": 0.51,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    71.31,
+    31.81
+   ],
+   "yaw": 3.64,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.81,
+    28.31
+   ],
+   "yaw": 3.59,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    52.31,
+    67.44
+   ],
+   "yaw": 5.04,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.94,
+    34.81
+   ],
+   "yaw": 3.66,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.31,
+    37.56
+   ],
+   "yaw": 3.89,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.94,
+    33.69
+   ],
+   "yaw": 3.42,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    81.56,
+    74.06
+   ],
+   "yaw": 1.7,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.19,
+    29.69
+   ],
+   "yaw": 4.31,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.94,
+    28.06
+   ],
+   "yaw": 5.14,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    82.94,
+    31.69
+   ],
+   "yaw": 1.57,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    77.56,
+    36.31
+   ],
+   "yaw": 5.72,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.31,
+    32.06
+   ],
+   "yaw": 1.21,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    81.81,
+    29.31
+   ],
+   "yaw": 0.44,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.44,
+    38.06
+   ],
+   "yaw": 3.29,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.19,
+    72.81
+   ],
+   "yaw": 0.89,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    66.81,
+    68.94
+   ],
+   "yaw": 4.72,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    78.69,
+    32.69
+   ],
+   "yaw": 1.95,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.06,
+    74.44
+   ],
+   "yaw": 5.47,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    78.06,
+    38.19
+   ],
+   "yaw": 4.16,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.31,
+    68.69
+   ],
+   "yaw": 0.87,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.56,
+    75.94
+   ],
+   "yaw": 1.36,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.06,
+    33.94
+   ],
+   "yaw": 2.24,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.19,
+    29.56
+   ],
+   "yaw": 0.21,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    53.06,
+    66.69
+   ],
+   "yaw": 1.61,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    53.31,
+    65.69
+   ],
+   "yaw": 2.56,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    66.81,
+    27.69
+   ],
+   "yaw": 1.95,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.44,
+    29.56
+   ],
+   "yaw": 0.88,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.56,
+    32.69
+   ],
+   "yaw": 5.88,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.31,
+    32.19
+   ],
+   "yaw": 2.99,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.31,
+    32.94
+   ],
+   "yaw": 4.37,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    53.31,
+    64.94
+   ],
+   "yaw": 0.65,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.69,
+    74.56
+   ],
+   "yaw": 5.89,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    53.56,
+    61.56
+   ],
+   "yaw": 3.84,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    78.06,
+    78.19
+   ],
+   "yaw": 2.88,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.06,
+    69.19
+   ],
+   "yaw": 4.26,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    74.31,
+    32.06
+   ],
+   "yaw": 5.11,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    64.94,
+    63.81
+   ],
+   "yaw": 5.6,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.81,
+    68.56
+   ],
+   "yaw": 2.85,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    61.69,
+    75.69
+   ],
+   "yaw": 2.34,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.56,
+    75.06
+   ],
+   "yaw": 2.35,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.06,
+    68.44
+   ],
+   "yaw": 2.82,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.06,
+    66.94
+   ],
+   "yaw": 0.88,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    64.19,
+    65.81
+   ],
+   "yaw": 3.55,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    65.19,
+    28.31
+   ],
+   "yaw": 1.45,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.56,
+    70.56
+   ],
+   "yaw": 1.91,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.94,
+    69.44
+   ],
+   "yaw": 2.03,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.19,
+    35.44
+   ],
+   "yaw": 0.67,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    61.56,
+    71.94
+   ],
+   "yaw": 1.86,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.19,
+    30.94
+   ],
+   "yaw": 2.54,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.06,
+    36.31
+   ],
+   "yaw": 2.19,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.94,
+    27.19
+   ],
+   "yaw": 0.97,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.31,
+    74.94
+   ],
+   "yaw": 6.09,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.69,
+    38.31
+   ],
+   "yaw": 1.26,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.94,
+    32.94
+   ],
+   "yaw": 3.8,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    76.69,
+    32.44
+   ],
+   "yaw": 0.27,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    60.44,
+    65.94
+   ],
+   "yaw": 4.41,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.94,
+    26.19
+   ],
+   "yaw": 0.03,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    53.06,
+    67.06
+   ],
+   "yaw": 0.48,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    51.31,
+    72.06
+   ],
+   "yaw": 0.44,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    79.06,
+    36.94
+   ],
+   "yaw": 2.73,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.69,
+    36.06
+   ],
+   "yaw": 0.06,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    73.94,
+    34.94
+   ],
+   "yaw": 5.64,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.94,
+    36.19
+   ],
+   "yaw": 2.0,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.69,
+    64.94
+   ],
+   "yaw": 0.16,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.69,
+    30.44
+   ],
+   "yaw": 0.63,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    65.31,
+    68.31
+   ],
+   "yaw": 2.11,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.06,
+    74.44
+   ],
+   "yaw": 5.0,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    53.94,
+    60.69
+   ],
+   "yaw": 3.88,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.56,
+    30.81
+   ],
+   "yaw": 3.67,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    75.81,
+    31.06
+   ],
+   "yaw": 4.03,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.31,
+    73.19
+   ],
+   "yaw": 5.6,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.81,
+    74.19
+   ],
+   "yaw": 4.35,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.94,
+    74.81
+   ],
+   "yaw": 2.84,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.81,
+    36.94
+   ],
+   "yaw": 5.35,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.31,
+    28.56
+   ],
+   "yaw": 5.44,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.81,
+    32.94
+   ],
+   "yaw": 3.17,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    29.06
+   ],
+   "yaw": 1.25,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.06,
+    31.31
+   ],
+   "yaw": 5.46,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.81,
+    29.81
+   ],
+   "yaw": 1.76,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.31,
+    33.81
+   ],
+   "yaw": 0.61,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    60.56,
+    70.31
+   ],
+   "yaw": 3.64,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.69,
+    29.94
+   ],
+   "yaw": 3.17,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    67.31,
+    66.94
+   ],
+   "yaw": 5.96,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.56,
+    73.31
+   ],
+   "yaw": 2.56,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    68.94,
+    34.06
+   ],
+   "yaw": 4.59,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.06,
+    75.56
+   ],
+   "yaw": 5.14,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.19,
+    36.81
+   ],
+   "yaw": 1.22,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    76.06,
+    35.69
+   ],
+   "yaw": 3.39,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    55.06,
+    51.44
+   ],
+   "yaw": 4.15,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.94,
+    63.81
+   ],
+   "yaw": 0.12,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.06,
+    36.44
+   ],
+   "yaw": 3.16,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    62.06,
+    68.31
+   ],
+   "yaw": 1.09,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    77.56,
+    31.81
+   ],
+   "yaw": 3.1,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    60.44,
+    66.56
+   ],
+   "yaw": 1.82,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.06,
+    36.69
+   ],
+   "yaw": 4.52,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.69,
+    31.44
+   ],
+   "yaw": 5.82,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    65.56,
+    31.56
+   ],
+   "yaw": 3.4,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.06,
+    69.56
+   ],
+   "yaw": 0.44,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.94,
+    59.19
+   ],
+   "yaw": 0.61,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    73.69,
+    29.56
+   ],
+   "yaw": 6.16,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.94,
+    29.94
+   ],
+   "yaw": 1.12,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.19,
+    73.31
+   ],
+   "yaw": 5.46,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    68.94,
+    35.81
+   ],
+   "yaw": 3.28,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.94,
+    38.94
+   ],
+   "yaw": 1.83,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.06,
+    69.81
+   ],
+   "yaw": 5.03,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.69,
+    37.44
+   ],
+   "yaw": 0.08,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.44,
+    29.81
+   ],
+   "yaw": 1.19,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    83.06,
+    29.56
+   ],
+   "yaw": 2.7,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.19,
+    28.81
+   ],
+   "yaw": 1.82,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.69,
+    69.06
+   ],
+   "yaw": 5.68,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.81,
+    36.19
+   ],
+   "yaw": 1.94,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.06,
+    75.19
+   ],
+   "yaw": 3.17,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.19,
+    25.94
+   ],
+   "yaw": 0.59,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    81.44,
+    34.56
+   ],
+   "yaw": 0.18,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    71.44,
+    28.81
+   ],
+   "yaw": 0.09,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.56,
+    36.44
+   ],
+   "yaw": 0.54,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.69,
+    30.81
+   ],
+   "yaw": 2.0,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.94,
+    65.31
+   ],
+   "yaw": 5.05,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.19,
+    34.06
+   ],
+   "yaw": 3.4,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.56,
+    78.31
+   ],
+   "yaw": 5.43,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.94,
+    31.19
+   ],
+   "yaw": 0.72,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.44,
+    58.56
+   ],
+   "yaw": 4.59,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    60.69,
+    72.19
+   ],
+   "yaw": 4.52,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    31.31
+   ],
+   "yaw": 4.9,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.06,
+    70.94
+   ],
+   "yaw": 4.52,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    81.06,
+    31.94
+   ],
+   "yaw": 2.94,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.44,
+    75.56
+   ],
+   "yaw": 5.78,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    62.81,
+    73.19
+   ],
+   "yaw": 2.57,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.56,
+    26.81
+   ],
+   "yaw": 0.19,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    52.44,
+    64.81
+   ],
+   "yaw": 0.46,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.69,
+    35.19
+   ],
+   "yaw": 3.45,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.81,
+    31.19
+   ],
+   "yaw": 1.91,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.06,
+    64.44
+   ],
+   "yaw": 5.88,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.69,
+    35.06
+   ],
+   "yaw": 0.04,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    70.69,
+    32.44
+   ],
+   "yaw": 0.75,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.06,
+    33.94
+   ],
+   "yaw": 1.85,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.44,
+    32.44
+   ],
+   "yaw": 5.62,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.44,
+    28.56
+   ],
+   "yaw": 4.71,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.94,
+    25.94
+   ],
+   "yaw": 3.23,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.69,
+    29.31
+   ],
+   "yaw": 4.67,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.06,
+    77.19
+   ],
+   "yaw": 3.72,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.31,
+    31.44
+   ],
+   "yaw": 4.84,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    70.31,
+    27.19
+   ],
+   "yaw": 3.66,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    77.81,
+    29.19
+   ],
+   "yaw": 5.46,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    52.19,
+    66.31
+   ],
+   "yaw": 1.24,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.94,
+    76.19
+   ],
+   "yaw": 3.72,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    76.19,
+    30.56
+   ],
+   "yaw": 0.08,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.31,
+    65.56
+   ],
+   "yaw": 5.14,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    51.69,
+    72.19
+   ],
+   "yaw": 4.78,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.81,
+    35.19
+   ],
+   "yaw": 0.55,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    74.31,
+    30.06
+   ],
+   "yaw": 3.76,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    52.06,
+    69.69
+   ],
+   "yaw": 2.42,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.69,
+    65.56
+   ],
+   "yaw": 5.98,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.19,
+    72.69
+   ],
+   "yaw": 3.85,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.06,
+    35.06
+   ],
+   "yaw": 2.96,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.31,
+    73.69
+   ],
+   "yaw": 6.05,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.81,
+    37.69
+   ],
+   "yaw": 5.22,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    73.19,
+    36.81
+   ],
+   "yaw": 3.83,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.06,
+    29.81
+   ],
+   "yaw": 4.94,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    77.19,
+    29.81
+   ],
+   "yaw": 5.51,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.31,
+    28.69
+   ],
+   "yaw": 5.56,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.19,
+    28.44
+   ],
+   "yaw": 3.13,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.69,
+    75.31
+   ],
+   "yaw": 4.02,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    53.44,
+    61.94
+   ],
+   "yaw": 1.01,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.44,
+    28.06
+   ],
+   "yaw": 6.22,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.94,
+    34.81
+   ],
+   "yaw": 5.74,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.81,
+    28.81
+   ],
+   "yaw": 3.49,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    78.19,
+    31.31
+   ],
+   "yaw": 0.53,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.44,
+    72.44
+   ],
+   "yaw": 4.47,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    67.19,
+    33.69
+   ],
+   "yaw": 5.61,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.81,
+    68.44
+   ],
+   "yaw": 0.0,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    62.69,
+    72.06
+   ],
+   "yaw": 4.8,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.56,
+    64.19
+   ],
+   "yaw": 5.76,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.69,
+    32.94
+   ],
+   "yaw": 5.42,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    83.06,
+    29.19
+   ],
+   "yaw": 0.62,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    83.44,
+    28.81
+   ],
+   "yaw": 2.41,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.56,
+    75.56
+   ],
+   "yaw": 3.28,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.94,
+    72.69
+   ],
+   "yaw": 6.28,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.56,
+    65.94
+   ],
+   "yaw": 2.06,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    73.81,
+    25.81
+   ],
+   "yaw": 1.17,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    72.31,
+    29.06
+   ],
+   "yaw": 3.76,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.56,
+    67.19
+   ],
+   "yaw": 0.27,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.44,
+    33.94
+   ],
+   "yaw": 0.32,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.69,
+    33.44
+   ],
+   "yaw": 4.13,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.94,
+    72.44
+   ],
+   "yaw": 1.49,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.81,
+    31.31
+   ],
+   "yaw": 3.35,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    63.69,
+    68.69
+   ],
+   "yaw": 1.08,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.31,
+    25.94
+   ],
+   "yaw": 4.52,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.81,
+    33.81
+   ],
+   "yaw": 2.18,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.94,
+    66.31
+   ],
+   "yaw": 6.11,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.56,
+    64.56
+   ],
+   "yaw": 1.11,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    25.56
+   ],
+   "yaw": 3.86,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    77.19,
+    37.06
+   ],
+   "yaw": 2.47,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    58.81,
+    74.69
+   ],
+   "yaw": 2.6,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.31,
+    33.94
+   ],
+   "yaw": 1.77,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.44,
+    28.31
+   ],
+   "yaw": 2.77,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    79.31,
+    36.94
+   ],
+   "yaw": 5.33,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.31,
+    34.81
+   ],
+   "yaw": 5.67,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.56,
+    69.31
+   ],
+   "yaw": 2.79,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    67.56,
+    33.06
+   ],
+   "yaw": 0.87,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.56,
+    25.94
+   ],
+   "yaw": 5.0,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    70.44,
+    35.69
+   ],
+   "yaw": 2.05,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.19,
+    34.56
+   ],
+   "yaw": 3.2,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.81,
+    32.94
+   ],
+   "yaw": 0.38,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    79.69,
+    33.69
+   ],
+   "yaw": 4.18,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    80.94,
+    29.19
+   ],
+   "yaw": 0.53,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.69,
+    35.06
+   ],
+   "yaw": 3.88,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    82.19,
+    30.31
+   ],
+   "yaw": 4.56,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.19,
+    64.56
+   ],
+   "yaw": 2.29,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.06,
+    32.69
+   ],
+   "yaw": 3.91,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    60.69,
+    65.94
+   ],
+   "yaw": 0.36,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.81,
+    38.19
+   ],
+   "yaw": 4.38,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.19,
+    65.94
+   ],
+   "yaw": 3.07,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    59.19,
+    70.56
+   ],
+   "yaw": 4.01,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.06,
+    76.19
+   ],
+   "yaw": 4.26,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    78.06,
+    30.19
+   ],
+   "yaw": 2.89,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.19,
+    57.94
+   ],
+   "yaw": 3.13,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.19,
+    32.44
+   ],
+   "yaw": 0.46,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    73.81,
+    34.06
+   ],
+   "yaw": 2.23,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    77.19,
+    38.81
+   ],
+   "yaw": 0.8,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.94,
+    66.69
+   ],
+   "yaw": 2.27,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.69,
+    27.94
+   ],
+   "yaw": 2.0,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    51.94,
+    69.31
+   ],
+   "yaw": 6.2,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    52.06,
+    67.31
+   ],
+   "yaw": 0.88,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.31,
+    73.31
+   ],
+   "yaw": 1.81,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    54.06,
+    56.31
+   ],
+   "yaw": 0.84,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.94,
+    75.94
+   ],
+   "yaw": 6.24,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    67.19,
+    34.31
+   ],
+   "yaw": 6.18,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.94,
+    64.56
+   ],
+   "yaw": 1.39,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    68.19,
+    28.94
+   ],
+   "yaw": 5.82,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.94,
+    58.06
+   ],
+   "yaw": 0.14,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.69,
+    35.19
+   ],
+   "yaw": 5.01,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    60.31,
+    67.56
+   ],
+   "yaw": 4.23,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.06,
+    26.81
+   ],
+   "yaw": 2.53,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.69,
+    29.94
+   ],
+   "yaw": 0.57,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.81,
+    71.19
+   ],
+   "yaw": 5.03,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    75.81,
+    28.81
+   ],
+   "yaw": 5.28,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.44,
+    37.31
+   ],
+   "yaw": 5.17,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    58.69,
+    71.56
+   ],
+   "yaw": 4.38,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.19,
+    57.06
+   ],
+   "yaw": 4.23,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    65.56
+   ],
+   "yaw": 2.05,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.94,
+    30.44
+   ],
+   "yaw": 2.32,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    64.06,
+    36.94
+   ],
+   "yaw": 4.28,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    59.81,
+    65.69
+   ],
+   "yaw": 1.37,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.56,
+    31.56
+   ],
+   "yaw": 2.47,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.31,
+    31.81
+   ],
+   "yaw": 4.76,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    77.44,
+    30.06
+   ],
+   "yaw": 5.01,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.44,
+    68.19
+   ],
+   "yaw": 3.18,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.69,
+    65.94
+   ],
+   "yaw": 1.92,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.69,
+    73.56
+   ],
+   "yaw": 1.44,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.69,
+    36.56
+   ],
+   "yaw": 6.07,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.81,
+    30.81
+   ],
+   "yaw": 2.69,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.56,
+    27.06
+   ],
+   "yaw": 0.65,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.44,
+    64.69
+   ],
+   "yaw": 5.8,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    78.81,
+    33.56
+   ],
+   "yaw": 4.53,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    81.56,
+    32.81
+   ],
+   "yaw": 1.0,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    53.31,
+    61.31
+   ],
+   "yaw": 2.12,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.69,
+    69.56
+   ],
+   "yaw": 4.1,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    68.56
+   ],
+   "yaw": 4.49,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    76.81,
+    36.81
+   ],
+   "yaw": 3.07,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.94,
+    66.69
+   ],
+   "yaw": 4.25,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    68.06,
+    27.31
+   ],
+   "yaw": 0.43,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.44,
+    64.81
+   ],
+   "yaw": 0.64,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.69,
+    59.06
+   ],
+   "yaw": 6.03,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    71.69,
+    28.19
+   ],
+   "yaw": 4.39,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.31,
+    35.19
+   ],
+   "yaw": 2.77,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    52.69,
+    64.31
+   ],
+   "yaw": 4.85,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.81,
+    32.44
+   ],
+   "yaw": 3.01,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.44,
+    33.69
+   ],
+   "yaw": 4.56,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.56,
+    70.31
+   ],
+   "yaw": 1.94,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    78.69,
+    76.81
+   ],
+   "yaw": 6.24,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.94,
+    29.94
+   ],
+   "yaw": 1.87,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    81.94,
+    34.81
+   ],
+   "yaw": 3.74,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.31,
+    25.44
+   ],
+   "yaw": 3.98,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.19,
+    30.06
+   ],
+   "yaw": 1.2,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.56,
+    69.81
+   ],
+   "yaw": 5.35,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    55.69,
+    49.31
+   ],
+   "yaw": 0.44,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    64.31,
+    35.94
+   ],
+   "yaw": 4.15,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.44,
+    68.94
+   ],
+   "yaw": 4.01,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.56,
+    65.81
+   ],
+   "yaw": 1.18,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    78.06,
+    32.31
+   ],
+   "yaw": 4.51,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.19,
+    69.31
+   ],
+   "yaw": 1.49,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.69,
+    31.56
+   ],
+   "yaw": 1.26,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.81,
+    65.06
+   ],
+   "yaw": 2.28,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.56,
+    72.06
+   ],
+   "yaw": 0.65,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.19,
+    65.31
+   ],
+   "yaw": 2.76,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.69,
+    27.69
+   ],
+   "yaw": 1.39,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    66.69,
+    57.94
+   ],
+   "yaw": 2.02,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    72.19,
+    28.94
+   ],
+   "yaw": 1.88,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    61.31,
+    69.44
+   ],
+   "yaw": 5.02,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.69,
+    28.94
+   ],
+   "yaw": 5.29,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.81,
+    36.19
+   ],
+   "yaw": 3.02,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    73.44,
+    28.94
+   ],
+   "yaw": 5.23,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.94,
+    71.94
+   ],
+   "yaw": 2.41,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    65.19,
+    66.19
+   ],
+   "yaw": 5.92,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.31,
+    30.31
+   ],
+   "yaw": 4.26,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.31,
+    27.56
+   ],
+   "yaw": 0.02,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.81,
+    29.56
+   ],
+   "yaw": 0.5,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.81,
+    32.19
+   ],
+   "yaw": 4.55,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.44,
+    70.69
+   ],
+   "yaw": 5.63,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    57.31,
+    37.94
+   ],
+   "yaw": 3.51,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    64.94,
+    66.56
+   ],
+   "yaw": 4.78,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.69,
+    65.81
+   ],
+   "yaw": 1.36,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.56,
+    33.06
+   ],
+   "yaw": 0.38,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.69,
+    27.69
+   ],
+   "yaw": 1.8,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.69,
+    38.44
+   ],
+   "yaw": 2.37,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.31,
+    35.31
+   ],
+   "yaw": 1.24,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.56,
+    69.81
+   ],
+   "yaw": 2.88,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    73.19,
+    32.81
+   ],
+   "yaw": 5.33,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    75.19,
+    30.44
+   ],
+   "yaw": 4.53,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    75.19,
+    31.19
+   ],
+   "yaw": 1.6,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.56,
+    64.31
+   ],
+   "yaw": 2.49,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.44,
+    30.56
+   ],
+   "yaw": 4.7,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.44,
+    32.19
+   ],
+   "yaw": 4.03,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.94,
+    36.94
+   ],
+   "yaw": 1.21,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.56,
+    59.19
+   ],
+   "yaw": 1.08,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    33.69
+   ],
+   "yaw": 4.12,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    78.19,
+    32.31
+   ],
+   "yaw": 1.55,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.06,
+    33.69
+   ],
+   "yaw": 4.54,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.31,
+    78.81
+   ],
+   "yaw": 3.62,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.19,
+    68.94
+   ],
+   "yaw": 3.25,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.06,
+    62.69
+   ],
+   "yaw": 1.66,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    67.81,
+    59.19
+   ],
+   "yaw": 2.75,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.94,
+    77.19
+   ],
+   "yaw": 1.27,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    81.69,
+    28.94
+   ],
+   "yaw": 1.85,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.19,
+    69.44
+   ],
+   "yaw": 0.34,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    73.81,
+    33.81
+   ],
+   "yaw": 1.17,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.06,
+    38.31
+   ],
+   "yaw": 1.05,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.94,
+    28.31
+   ],
+   "yaw": 4.77,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.69,
+    38.44
+   ],
+   "yaw": 1.44,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.94,
+    58.81
+   ],
+   "yaw": 2.43,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    80.19,
+    75.94
+   ],
+   "yaw": 0.15,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.06,
+    35.31
+   ],
+   "yaw": 6.24,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.56,
+    71.06
+   ],
+   "yaw": 2.62,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.81,
+    31.31
+   ],
+   "yaw": 5.28,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.44,
+    29.56
+   ],
+   "yaw": 1.02,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.56,
+    33.81
+   ],
+   "yaw": 4.6,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.94,
+    71.69
+   ],
+   "yaw": 0.58,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.81,
+    73.81
+   ],
+   "yaw": 3.01,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    54.44,
+    56.31
+   ],
+   "yaw": 3.12,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.06,
+    37.56
+   ],
+   "yaw": 2.55,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.06,
+    29.56
+   ],
+   "yaw": 1.66,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    74.19,
+    30.56
+   ],
+   "yaw": 0.72,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    53.81,
+    59.19
+   ],
+   "yaw": 1.96,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.19,
+    58.44
+   ],
+   "yaw": 3.15,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.06,
+    36.06
+   ],
+   "yaw": 5.36,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.06,
+    25.81
+   ],
+   "yaw": 2.61,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    68.94,
+    33.19
+   ],
+   "yaw": 0.43,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.19,
+    29.56
+   ],
+   "yaw": 3.7,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    76.44,
+    29.06
+   ],
+   "yaw": 2.57,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.56,
+    71.56
+   ],
+   "yaw": 5.6,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.06,
+    35.56
+   ],
+   "yaw": 5.56,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    63.19,
+    70.44
+   ],
+   "yaw": 5.2,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.94,
+    32.56
+   ],
+   "yaw": 2.84,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    52.94,
+    64.81
+   ],
+   "yaw": 0.05,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.69,
+    27.81
+   ],
+   "yaw": 0.09,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.19,
+    32.81
+   ],
+   "yaw": 5.65,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.69,
+    33.44
+   ],
+   "yaw": 5.29,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.94,
+    67.81
+   ],
+   "yaw": 5.32,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    61.94,
+    63.19
+   ],
+   "yaw": 2.21,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    61.69,
+    68.69
+   ],
+   "yaw": 2.18,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    60.06,
+    72.44
+   ],
+   "yaw": 4.18,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    54.31,
+    56.19
+   ],
+   "yaw": 1.94,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.19,
+    26.69
+   ],
+   "yaw": 1.23,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.19,
+    59.19
+   ],
+   "yaw": 6.22,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.56,
+    35.31
+   ],
+   "yaw": 6.11,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.19,
+    28.19
+   ],
+   "yaw": 5.16,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    66.31,
+    67.44
+   ],
+   "yaw": 5.24,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    56.56,
+    43.56
+   ],
+   "yaw": 3.49,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.69,
+    31.56
+   ],
+   "yaw": 2.41,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.06,
+    57.94
+   ],
+   "yaw": 1.1,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    73.44,
+    33.94
+   ],
+   "yaw": 2.26,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.06,
+    37.81
+   ],
+   "yaw": 1.76,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.69,
+    38.06
+   ],
+   "yaw": 2.15,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.56,
+    30.19
+   ],
+   "yaw": 1.87,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.31,
+    36.19
+   ],
+   "yaw": 4.61,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    58.94,
+    71.19
+   ],
+   "yaw": 6.13,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    65.81,
+    65.81
+   ],
+   "yaw": 1.75,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.44,
+    66.44
+   ],
+   "yaw": 0.52,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    59.31,
+    68.94
+   ],
+   "yaw": 4.89,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.06,
+    28.94
+   ],
+   "yaw": 1.55,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    77.69,
+    32.31
+   ],
+   "yaw": 5.62,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    52.44,
+    67.69
+   ],
+   "yaw": 2.91,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.69,
+    34.94
+   ],
+   "yaw": 5.06,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.44,
+    70.31
+   ],
+   "yaw": 5.63,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.06,
+    59.31
+   ],
+   "yaw": 4.02,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    32.56
+   ],
+   "yaw": 3.81,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.94,
+    32.31
+   ],
+   "yaw": 6.23,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.44,
+    67.69
+   ],
+   "yaw": 5.93,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.69,
+    28.81
+   ],
+   "yaw": 5.16,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    54.94,
+    54.44
+   ],
+   "yaw": 5.2,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.31,
+    32.31
+   ],
+   "yaw": 5.17,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    76.44,
+    28.56
+   ],
+   "yaw": 1.7,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    83.56,
+    29.31
+   ],
+   "yaw": 2.23,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.19,
+    32.56
+   ],
+   "yaw": 0.04,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.31,
+    69.44
+   ],
+   "yaw": 0.68,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.31,
+    33.06
+   ],
+   "yaw": 3.57,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.31,
+    37.94
+   ],
+   "yaw": 4.73,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.31,
+    26.56
+   ],
+   "yaw": 2.66,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    70.81,
+    25.31
+   ],
+   "yaw": 1.68,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.69,
+    69.94
+   ],
+   "yaw": 0.55,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    62.94,
+    71.94
+   ],
+   "yaw": 1.54,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    64.19,
+    74.56
+   ],
+   "yaw": 3.96,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.56,
+    35.56
+   ],
+   "yaw": 3.31,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    65.06,
+    67.81
+   ],
+   "yaw": 4.03,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.94,
+    31.06
+   ],
+   "yaw": 3.59,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    73.19,
+    26.19
+   ],
+   "yaw": 5.2,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    66.44,
+    33.81
+   ],
+   "yaw": 0.42,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.94,
+    37.81
+   ],
+   "yaw": 4.72,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.31,
+    66.31
+   ],
+   "yaw": 5.18,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    82.56,
+    30.06
+   ],
+   "yaw": 3.07,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.31,
+    31.06
+   ],
+   "yaw": 5.17,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    55.94,
+    45.69
+   ],
+   "yaw": 3.48,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    81.19,
+    30.56
+   ],
+   "yaw": 5.53,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    53.94,
+    59.06
+   ],
+   "yaw": 3.99,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    78.81,
+    34.94
+   ],
+   "yaw": 5.64,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    52.19,
+    68.31
+   ],
+   "yaw": 0.8,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    66.69,
+    58.19
+   ],
+   "yaw": 1.92,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.19,
+    37.06
+   ],
+   "yaw": 0.92,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    59.44,
+    70.19
+   ],
+   "yaw": 0.91,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    60.44,
+    73.69
+   ],
+   "yaw": 5.73,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    77.44,
+    37.69
+   ],
+   "yaw": 2.31,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.06,
+    32.44
+   ],
+   "yaw": 3.12,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.94,
+    35.31
+   ],
+   "yaw": 2.39,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.31,
+    25.56
+   ],
+   "yaw": 4.37,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    70.31,
+    27.94
+   ],
+   "yaw": 5.57,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    60.44,
+    62.81
+   ],
+   "yaw": 2.79,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.56,
+    28.69
+   ],
+   "yaw": 3.31,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.06,
+    29.69
+   ],
+   "yaw": 3.18,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.06,
+    28.56
+   ],
+   "yaw": 5.22,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.56,
+    38.31
+   ],
+   "yaw": 1.11,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    82.19,
+    32.31
+   ],
+   "yaw": 0.15,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.19,
+    26.19
+   ],
+   "yaw": 4.42,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.81,
+    31.19
+   ],
+   "yaw": 1.38,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.44,
+    37.69
+   ],
+   "yaw": 0.41,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    58.69,
+    75.19
+   ],
+   "yaw": 5.92,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.06,
+    30.06
+   ],
+   "yaw": 3.27,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    63.44,
+    74.19
+   ],
+   "yaw": 2.11,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    82.56,
+    31.19
+   ],
+   "yaw": 4.92,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.06,
+    64.31
+   ],
+   "yaw": 0.28,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.06,
+    31.31
+   ],
+   "yaw": 5.82,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.44,
+    31.44
+   ],
+   "yaw": 5.14,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.81,
+    25.56
+   ],
+   "yaw": 0.99,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.94,
+    34.94
+   ],
+   "yaw": 0.47,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.44,
+    25.94
+   ],
+   "yaw": 1.65,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.81,
+    29.69
+   ],
+   "yaw": 0.09,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.94,
+    26.44
+   ],
+   "yaw": 3.2,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.81,
+    32.19
+   ],
+   "yaw": 2.53,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.19,
+    72.69
+   ],
+   "yaw": 5.26,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.06,
+    68.44
+   ],
+   "yaw": 2.26,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.81,
+    36.69
+   ],
+   "yaw": 2.03,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.19,
+    71.56
+   ],
+   "yaw": 4.94,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.19,
+    71.06
+   ],
+   "yaw": 0.44,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.94,
+    65.56
+   ],
+   "yaw": 1.97,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.81,
+    67.94
+   ],
+   "yaw": 2.68,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    61.56,
+    63.81
+   ],
+   "yaw": 0.55,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    64.94,
+    72.56
+   ],
+   "yaw": 3.14,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    63.06,
+    72.81
+   ],
+   "yaw": 3.81,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    78.81,
+    28.56
+   ],
+   "yaw": 0.73,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.56,
+    69.56
+   ],
+   "yaw": 0.72,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    62.06,
+    65.19
+   ],
+   "yaw": 4.66,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.31,
+    71.81
+   ],
+   "yaw": 1.3,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.94,
+    68.44
+   ],
+   "yaw": 5.87,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    62.31,
+    64.06
+   ],
+   "yaw": 6.22,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.31,
+    66.44
+   ],
+   "yaw": 5.18,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.56,
+    24.56
+   ],
+   "yaw": 3.91,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.19,
+    34.44
+   ],
+   "yaw": 3.02,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.19,
+    62.81
+   ],
+   "yaw": 4.89,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.44,
+    27.06
+   ],
+   "yaw": 4.35,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.69,
+    65.31
+   ],
+   "yaw": 4.33,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.94,
+    29.94
+   ],
+   "yaw": 6.13,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.56,
+    28.06
+   ],
+   "yaw": 0.41,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    65.69,
+    57.94
+   ],
+   "yaw": 4.67,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    81.31,
+    34.44
+   ],
+   "yaw": 3.62,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    61.19,
+    55.81
+   ],
+   "yaw": 2.07,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.56,
+    30.94
+   ],
+   "yaw": 4.16,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.94,
+    35.56
+   ],
+   "yaw": 0.56,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    68.19,
+    66.06
+   ],
+   "yaw": 4.5,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.56,
+    74.81
+   ],
+   "yaw": 0.65,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    77.56,
+    28.81
+   ],
+   "yaw": 3.2,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.69,
+    32.44
+   ],
+   "yaw": 0.94,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.81,
+    33.81
+   ],
+   "yaw": 2.17,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    53.94,
+    59.31
+   ],
+   "yaw": 2.0,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.69,
+    35.44
+   ],
+   "yaw": 4.73,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.19,
+    38.69
+   ],
+   "yaw": 5.83,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    68.44,
+    29.81
+   ],
+   "yaw": 2.13,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    77.19,
+    35.81
+   ],
+   "yaw": 6.21,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    63.06,
+    72.44
+   ],
+   "yaw": 5.22,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.56,
+    42.06
+   ],
+   "yaw": 0.78,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    77.69,
+    77.81
+   ],
+   "yaw": 0.89,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.81,
+    28.56
+   ],
+   "yaw": 4.79,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    78.31,
+    38.56
+   ],
+   "yaw": 2.17,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    60.31,
+    69.56
+   ],
+   "yaw": 3.05,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.31,
+    68.44
+   ],
+   "yaw": 0.55,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    58.44,
+    72.81
+   ],
+   "yaw": 5.7,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    65.81,
+    32.31
+   ],
+   "yaw": 1.87,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    73.06,
+    30.56
+   ],
+   "yaw": 0.97,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    67.31,
+    35.69
+   ],
+   "yaw": 4.41,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.94,
+    26.56
+   ],
+   "yaw": 3.18,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    75.31,
+    29.69
+   ],
+   "yaw": 5.66,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    81.44,
+    30.31
+   ],
+   "yaw": 1.73,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    52.81,
+    65.31
+   ],
+   "yaw": 3.6,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.94,
+    34.19
+   ],
+   "yaw": 0.62,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    55.31,
+    52.19
+   ],
+   "yaw": 0.14,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.94,
+    32.94
+   ],
+   "yaw": 0.31,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    81.06,
+    32.19
+   ],
+   "yaw": 6.25,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.81,
+    75.31
+   ],
+   "yaw": 4.8,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.06,
+    73.06
+   ],
+   "yaw": 3.02,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    53.94,
+    56.69
+   ],
+   "yaw": 2.46,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    69.06,
+    29.06
+   ],
+   "yaw": 6.2,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.69,
+    64.69
+   ],
+   "yaw": 3.42,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    78.81,
+    32.44
+   ],
+   "yaw": 2.22,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    52.81,
+    62.94
+   ],
+   "yaw": 0.31,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    63.94,
+    63.06
+   ],
+   "yaw": 0.05,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    61.31,
+    68.19
+   ],
+   "yaw": 2.54,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    52.81,
+    67.44
+   ],
+   "yaw": 4.2,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.31,
+    31.31
+   ],
+   "yaw": 3.09,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    64.31,
+    65.81
+   ],
+   "yaw": 3.6,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.44,
+    74.44
+   ],
+   "yaw": 5.93,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    79.69,
+    37.06
+   ],
+   "yaw": 1.81,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.06,
+    36.69
+   ],
+   "yaw": 3.33,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.31,
+    29.56
+   ],
+   "yaw": 4.8,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    81.19,
+    34.81
+   ],
+   "yaw": 1.2,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.94,
+    31.31
+   ],
+   "yaw": 2.11,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.31,
+    27.31
+   ],
+   "yaw": 4.42,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.94,
+    28.19
+   ],
+   "yaw": 4.18,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    58.94,
+    73.19
+   ],
+   "yaw": 4.49,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.19,
+    64.69
+   ],
+   "yaw": 4.86,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.81,
+    34.56
+   ],
+   "yaw": 0.06,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.06,
+    33.81
+   ],
+   "yaw": 4.7,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.69,
+    71.19
+   ],
+   "yaw": 0.6,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.44,
+    74.19
+   ],
+   "yaw": 4.9,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.81,
+    34.81
+   ],
+   "yaw": 6.05,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.81,
+    78.44
+   ],
+   "yaw": 5.37,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    79.44,
+    38.06
+   ],
+   "yaw": 1.87,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.19,
+    37.94
+   ],
+   "yaw": 4.62,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.06,
+    65.69
+   ],
+   "yaw": 4.0,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.44,
+    66.69
+   ],
+   "yaw": 0.65,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    51.44,
+    72.06
+   ],
+   "yaw": 3.13,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.19,
+    72.06
+   ],
+   "yaw": 5.88,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    76.31,
+    36.69
+   ],
+   "yaw": 4.43,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.94,
+    74.44
+   ],
+   "yaw": 0.49,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.94,
+    36.56
+   ],
+   "yaw": 0.13,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.81,
+    29.44
+   ],
+   "yaw": 2.6,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    81.06,
+    75.69
+   ],
+   "yaw": 3.35,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.44,
+    30.31
+   ],
+   "yaw": 5.97,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    69.94,
+    35.19
+   ],
+   "yaw": 3.34,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.44,
+    30.69
+   ],
+   "yaw": 0.95,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.81,
+    74.56
+   ],
+   "yaw": 0.09,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.19,
+    27.94
+   ],
+   "yaw": 4.38,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    78.69,
+    31.69
+   ],
+   "yaw": 3.87,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    77.94,
+    29.06
+   ],
+   "yaw": 5.83,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.19,
+    33.06
+   ],
+   "yaw": 1.68,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.56,
+    76.19
+   ],
+   "yaw": 1.11,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.69,
+    37.94
+   ],
+   "yaw": 1.14,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.56,
+    70.69
+   ],
+   "yaw": 1.62,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.94,
+    74.31
+   ],
+   "yaw": 2.82,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.06,
+    32.44
+   ],
+   "yaw": 6.16,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    75.44,
+    33.19
+   ],
+   "yaw": 4.44,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    71.31,
+    34.19
+   ],
+   "yaw": 1.86,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.69,
+    29.94
+   ],
+   "yaw": 1.86,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    75.44,
+    28.44
+   ],
+   "yaw": 4.29,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.44,
+    33.56
+   ],
+   "yaw": 2.23,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    58.56,
+    72.69
+   ],
+   "yaw": 2.78,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.94,
+    30.31
+   ],
+   "yaw": 6.26,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.31,
+    30.19
+   ],
+   "yaw": 2.45,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    77.19,
+    30.81
+   ],
+   "yaw": 1.75,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.06,
+    30.94
+   ],
+   "yaw": 4.37,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    53.31,
+    65.19
+   ],
+   "yaw": 1.49,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    69.94,
+    27.94
+   ],
+   "yaw": 2.96,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.31,
+    36.56
+   ],
+   "yaw": 6.02,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    61.06,
+    74.56
+   ],
+   "yaw": 2.58,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    65.56,
+    67.69
+   ],
+   "yaw": 4.95,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    82.19,
+    35.94
+   ],
+   "yaw": 1.8,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    54.44,
+    56.81
+   ],
+   "yaw": 5.78,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    51.44,
+    70.81
+   ],
+   "yaw": 2.4,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    25.31
+   ],
+   "yaw": 1.39,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.94,
+    75.31
+   ],
+   "yaw": 1.63,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    51.94,
+    68.69
+   ],
+   "yaw": 4.9,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.19,
+    69.94
+   ],
+   "yaw": 4.03,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.81,
+    34.69
+   ],
+   "yaw": 3.54,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    63.56,
+    69.94
+   ],
+   "yaw": 4.93,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    76.06,
+    29.06
+   ],
+   "yaw": 3.45,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.81,
+    58.44
+   ],
+   "yaw": 2.97,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    63.44,
+    68.44
+   ],
+   "yaw": 5.06,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.69,
+    65.81
+   ],
+   "yaw": 3.57,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    62.69,
+    66.19
+   ],
+   "yaw": 2.55,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    81.31,
+    37.94
+   ],
+   "yaw": 5.08,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.69,
+    24.69
+   ],
+   "yaw": 1.09,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    74.81,
+    32.44
+   ],
+   "yaw": 1.01,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.44,
+    73.69
+   ],
+   "yaw": 0.23,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    70.19,
+    34.56
+   ],
+   "yaw": 1.69,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    80.94,
+    29.31
+   ],
+   "yaw": 2.12,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.06,
+    78.06
+   ],
+   "yaw": 3.81,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    59.69,
+    72.69
+   ],
+   "yaw": 4.19,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.56,
+    67.56
+   ],
+   "yaw": 0.4,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    61.06,
+    66.69
+   ],
+   "yaw": 4.04,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.06,
+    36.94
+   ],
+   "yaw": 3.81,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.94,
+    36.69
+   ],
+   "yaw": 3.08,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    59.69,
+    72.44
+   ],
+   "yaw": 3.19,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.94,
+    33.44
+   ],
+   "yaw": 1.79,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.31,
+    70.69
+   ],
+   "yaw": 3.86,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.19,
+    63.44
+   ],
+   "yaw": 1.61,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    66.94,
+    31.94
+   ],
+   "yaw": 5.94,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    77.81,
+    38.56
+   ],
+   "yaw": 6.04,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.44,
+    26.94
+   ],
+   "yaw": 5.13,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    72.06,
+    33.19
+   ],
+   "yaw": 1.53,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    61.44,
+    63.44
+   ],
+   "yaw": 1.35,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.81,
+    71.06
+   ],
+   "yaw": 4.46,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    77.44,
+    34.94
+   ],
+   "yaw": 6.22,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    70.19,
+    36.81
+   ],
+   "yaw": 0.13,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.31,
+    27.69
+   ],
+   "yaw": 5.93,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    80.69,
+    34.81
+   ],
+   "yaw": 0.37,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    53.44,
+    65.31
+   ],
+   "yaw": 3.95,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.81,
+    59.44
+   ],
+   "yaw": 1.53,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.94,
+    28.56
+   ],
+   "yaw": 3.39,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    57.94,
+    75.31
+   ],
+   "yaw": 1.23,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.06,
+    34.56
+   ],
+   "yaw": 0.47,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.31,
+    28.81
+   ],
+   "yaw": 3.68,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    65.19,
+    72.56
+   ],
+   "yaw": 6.09,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.31,
+    25.94
+   ],
+   "yaw": 0.89,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.19,
+    68.19
+   ],
+   "yaw": 3.91,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    81.44,
+    33.69
+   ],
+   "yaw": 1.26,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.44,
+    64.94
+   ],
+   "yaw": 5.41,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.56,
+    25.69
+   ],
+   "yaw": 1.98,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    68.19,
+    26.81
+   ],
+   "yaw": 4.8,
+   "scale": 1.13
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    61.44,
+    66.19
+   ],
+   "yaw": 3.52,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.19,
+    35.19
+   ],
+   "yaw": 1.81,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    82.19,
+    32.69
+   ],
+   "yaw": 3.54,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    79.69,
+    35.81
+   ],
+   "yaw": 2.61,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    70.94,
+    37.31
+   ],
+   "yaw": 4.86,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    62.81,
+    66.56
+   ],
+   "yaw": 3.09,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.06,
+    35.69
+   ],
+   "yaw": 4.13,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.56,
+    37.81
+   ],
+   "yaw": 2.53,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.56,
+    71.31
+   ],
+   "yaw": 0.31,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.94,
+    75.44
+   ],
+   "yaw": 2.87,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.44,
+    26.19
+   ],
+   "yaw": 5.09,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    52.56,
+    64.81
+   ],
+   "yaw": 0.42,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.56,
+    31.06
+   ],
+   "yaw": 2.92,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.06,
+    30.56
+   ],
+   "yaw": 0.38,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.81,
+    34.56
+   ],
+   "yaw": 3.19,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.19,
+    76.19
+   ],
+   "yaw": 6.08,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.06,
+    33.81
+   ],
+   "yaw": 1.47,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.31,
+    26.94
+   ],
+   "yaw": 5.57,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.81,
+    37.81
+   ],
+   "yaw": 0.96,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    75.81,
+    38.31
+   ],
+   "yaw": 3.01,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.19,
+    58.44
+   ],
+   "yaw": 0.12,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    60.56,
+    75.44
+   ],
+   "yaw": 2.08,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    58.69,
+    71.69
+   ],
+   "yaw": 1.4,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.06,
+    33.81
+   ],
+   "yaw": 2.02,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.19,
+    29.94
+   ],
+   "yaw": 3.45,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.31,
+    26.56
+   ],
+   "yaw": 1.68,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.19,
+    37.44
+   ],
+   "yaw": 4.61,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    79.94,
+    31.19
+   ],
+   "yaw": 2.09,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.94,
+    73.56
+   ],
+   "yaw": 5.72,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.94,
+    66.19
+   ],
+   "yaw": 0.24,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.19,
+    30.19
+   ],
+   "yaw": 0.75,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    72.69,
+    37.69
+   ],
+   "yaw": 3.77,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.44,
+    29.31
+   ],
+   "yaw": 1.67,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    72.69,
+    31.94
+   ],
+   "yaw": 2.89,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    80.06,
+    37.81
+   ],
+   "yaw": 6.19,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.56,
+    75.06
+   ],
+   "yaw": 1.2,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.19,
+    72.56
+   ],
+   "yaw": 5.52,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    55.81,
+    47.44
+   ],
+   "yaw": 2.15,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    58.81,
+    74.44
+   ],
+   "yaw": 3.26,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.94,
+    35.94
+   ],
+   "yaw": 0.77,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.44,
+    69.94
+   ],
+   "yaw": 4.43,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    59.06,
+    70.06
+   ],
+   "yaw": 4.12,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    81.19,
+    28.94
+   ],
+   "yaw": 4.52,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.06,
+    37.06
+   ],
+   "yaw": 4.66,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    53.44,
+    61.19
+   ],
+   "yaw": 4.66,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    76.44,
+    28.06
+   ],
+   "yaw": 1.64,
+   "scale": 0.99
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    66.06,
+    71.19
+   ],
+   "yaw": 4.15,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    68.06,
+    36.31
+   ],
+   "yaw": 5.06,
+   "scale": 1.1
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.19,
+    32.31
+   ],
+   "yaw": 5.46,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    66.31,
+    25.31
+   ],
+   "yaw": 4.17,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.44,
+    62.81
+   ],
+   "yaw": 4.46,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.19,
+    24.94
+   ],
+   "yaw": 2.98,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.06,
+    30.69
+   ],
+   "yaw": 4.96,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    62.94,
+    74.69
+   ],
+   "yaw": 2.34,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    59.56,
+    75.44
+   ],
+   "yaw": 2.59,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.06,
+    34.44
+   ],
+   "yaw": 2.12,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.44,
+    28.19
+   ],
+   "yaw": 2.71,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    79.69,
+    78.81
+   ],
+   "yaw": 6.12,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    81.94,
+    34.31
+   ],
+   "yaw": 0.02,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.44,
+    26.69
+   ],
+   "yaw": 4.27,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    82.19,
+    31.06
+   ],
+   "yaw": 1.55,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.56,
+    33.44
+   ],
+   "yaw": 5.43,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.44,
+    35.19
+   ],
+   "yaw": 1.31,
+   "scale": 1.09
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    71.31,
+    37.69
+   ],
+   "yaw": 2.0,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    81.94,
+    29.31
+   ],
+   "yaw": 5.72,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    62.56,
+    74.94
+   ],
+   "yaw": 4.03,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.56,
+    63.19
+   ],
+   "yaw": 4.28,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.81,
+    37.31
+   ],
+   "yaw": 1.14,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    66.69,
+    58.31
+   ],
+   "yaw": 2.48,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    81.94,
+    35.19
+   ],
+   "yaw": 3.63,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    55.94,
+    46.81
+   ],
+   "yaw": 4.18,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    82.06,
+    35.06
+   ],
+   "yaw": 3.03,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    78.06,
+    38.69
+   ],
+   "yaw": 1.43,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    70.69,
+    34.19
+   ],
+   "yaw": 0.62,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    64.19,
+    76.06
+   ],
+   "yaw": 2.57,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    75.81,
+    38.06
+   ],
+   "yaw": 5.77,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    69.69,
+    33.94
+   ],
+   "yaw": 0.02,
+   "scale": 0.87
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    78.44,
+    34.31
+   ],
+   "yaw": 6.0,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.56,
+    68.81
+   ],
+   "yaw": 2.49,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    76.31,
+    33.94
+   ],
+   "yaw": 1.7,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.44,
+    29.31
+   ],
+   "yaw": 3.48,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    78.94,
+    30.81
+   ],
+   "yaw": 4.02,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.19,
+    32.81
+   ],
+   "yaw": 5.54,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    77.06,
+    78.69
+   ],
+   "yaw": 5.06,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.94,
+    34.06
+   ],
+   "yaw": 3.97,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    53.69,
+    60.81
+   ],
+   "yaw": 0.6,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.81,
+    26.94
+   ],
+   "yaw": 6.11,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.44,
+    28.56
+   ],
+   "yaw": 0.92,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.81,
+    42.06
+   ],
+   "yaw": 2.38,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.81,
+    58.56
+   ],
+   "yaw": 3.53,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.94,
+    33.56
+   ],
+   "yaw": 4.25,
+   "scale": 1.22
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    60.19,
+    63.81
+   ],
+   "yaw": 6.15,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.81,
+    71.19
+   ],
+   "yaw": 2.84,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.69,
+    52.06
+   ],
+   "yaw": 3.81,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.19,
+    36.56
+   ],
+   "yaw": 2.51,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.19,
+    65.31
+   ],
+   "yaw": 1.45,
+   "scale": 1.19
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    74.94,
+    37.19
+   ],
+   "yaw": 2.39,
+   "scale": 1.16
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.19,
+    31.19
+   ],
+   "yaw": 0.31,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.94,
+    28.06
+   ],
+   "yaw": 1.25,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.44,
+    35.81
+   ],
+   "yaw": 3.11,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.81,
+    65.94
+   ],
+   "yaw": 3.98,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    71.56,
+    26.31
+   ],
+   "yaw": 1.93,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    67.19,
+    58.44
+   ],
+   "yaw": 2.18,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    60.94,
+    64.69
+   ],
+   "yaw": 5.1,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    61.56,
+    70.19
+   ],
+   "yaw": 4.37,
+   "scale": 0.9
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    59.56,
+    74.31
+   ],
+   "yaw": 1.84,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.06,
+    36.56
+   ],
+   "yaw": 2.87,
+   "scale": 1.03
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    75.19,
+    30.06
+   ],
+   "yaw": 5.26,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.56,
+    71.56
+   ],
+   "yaw": 2.7,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    80.56,
+    75.31
+   ],
+   "yaw": 4.28,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.19,
+    31.69
+   ],
+   "yaw": 4.82,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    71.94,
+    37.06
+   ],
+   "yaw": 4.22,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.81,
+    29.44
+   ],
+   "yaw": 2.5,
+   "scale": 0.86
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.19,
+    62.19
+   ],
+   "yaw": 0.32,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    64.94,
+    69.44
+   ],
+   "yaw": 5.18,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    54.44,
+    54.56
+   ],
+   "yaw": 6.15,
+   "scale": 1.17
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    68.19,
+    24.56
+   ],
+   "yaw": 4.24,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    66.69,
+    36.19
+   ],
+   "yaw": 3.78,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.19,
+    33.69
+   ],
+   "yaw": 1.5,
+   "scale": 0.83
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    60.94,
+    65.19
+   ],
+   "yaw": 4.84,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    80.69,
+    30.31
+   ],
+   "yaw": 5.12,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    63.06,
+    71.69
+   ],
+   "yaw": 4.1,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    63.94,
+    64.06
+   ],
+   "yaw": 5.18,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    64.06,
+    75.56
+   ],
+   "yaw": 3.27,
+   "scale": 0.93
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    75.19,
+    30.19
+   ],
+   "yaw": 3.37,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    65.56,
+    28.31
+   ],
+   "yaw": 4.26,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.44,
+    25.19
+   ],
+   "yaw": 3.35,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    80.19,
+    78.06
+   ],
+   "yaw": 6.23,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    70.31,
+    31.31
+   ],
+   "yaw": 3.0,
+   "scale": 0.89
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.06,
+    33.94
+   ],
+   "yaw": 2.29,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.69,
+    36.31
+   ],
+   "yaw": 0.42,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    69.94,
+    31.69
+   ],
+   "yaw": 5.12,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    69.31,
+    36.69
+   ],
+   "yaw": 5.61,
+   "scale": 0.8
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.56,
+    35.19
+   ],
+   "yaw": 0.76,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    70.56,
+    57.94
+   ],
+   "yaw": 5.57,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.56,
+    69.19
+   ],
+   "yaw": 4.11,
+   "scale": 0.94
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.44,
+    73.31
+   ],
+   "yaw": 5.75,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.06,
+    68.56
+   ],
+   "yaw": 2.05,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    73.19,
+    35.69
+   ],
+   "yaw": 0.7,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    62.81,
+    75.69
+   ],
+   "yaw": 4.43,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    72.19,
+    36.69
+   ],
+   "yaw": 0.06,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    74.69,
+    29.19
+   ],
+   "yaw": 2.77,
+   "scale": 1.23
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.44,
+    26.06
+   ],
+   "yaw": 5.12,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    64.69,
+    35.31
+   ],
+   "yaw": 5.81,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    66.69,
+    26.44
+   ],
+   "yaw": 2.53,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    70.06,
+    28.69
+   ],
+   "yaw": 3.74,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    54.69,
+    52.56
+   ],
+   "yaw": 3.75,
+   "scale": 0.91
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    61.69,
+    70.69
+   ],
+   "yaw": 2.37,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    73.81,
+    29.56
+   ],
+   "yaw": 4.55,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.19,
+    70.19
+   ],
+   "yaw": 5.51,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    68.69,
+    30.69
+   ],
+   "yaw": 2.69,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.06,
+    35.69
+   ],
+   "yaw": 2.78,
+   "scale": 1.01
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    80.56,
+    77.69
+   ],
+   "yaw": 4.41,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    69.94,
+    33.19
+   ],
+   "yaw": 2.73,
+   "scale": 0.84
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    54.19,
+    56.56
+   ],
+   "yaw": 3.11,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    62.81,
+    64.44
+   ],
+   "yaw": 2.49,
+   "scale": 1.15
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.44,
+    67.94
+   ],
+   "yaw": 5.25,
+   "scale": 1.12
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.69,
+    68.56
+   ],
+   "yaw": 2.42,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.94,
+    78.44
+   ],
+   "yaw": 4.23,
+   "scale": 1.25
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    75.44,
+    36.56
+   ],
+   "yaw": 3.43,
+   "scale": 1.18
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    67.69,
+    37.56
+   ],
+   "yaw": 0.07,
+   "scale": 0.92
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    74.94,
+    38.44
+   ],
+   "yaw": 5.96,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    79.19,
+    36.44
+   ],
+   "yaw": 6.24,
+   "scale": 0.98
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    73.69,
+    35.94
+   ],
+   "yaw": 3.47,
+   "scale": 0.95
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    66.81,
+    35.31
+   ],
+   "yaw": 4.48,
+   "scale": 1.11
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    79.94,
+    77.94
+   ],
+   "yaw": 0.86,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    74.56,
+    31.44
+   ],
+   "yaw": 1.59,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    60.81,
+    65.19
+   ],
+   "yaw": 1.98,
+   "scale": 0.85
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    70.06,
+    31.94
+   ],
+   "yaw": 1.03,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    72.31,
+    33.19
+   ],
+   "yaw": 5.67,
+   "scale": 1.05
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    68.94,
+    32.44
+   ],
+   "yaw": 6.14,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    66.31,
+    68.94
+   ],
+   "yaw": 1.47,
+   "scale": 1.14
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    80.44,
+    35.69
+   ],
+   "yaw": 5.2,
+   "scale": 1.02
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    83.69,
+    28.69
+   ],
+   "yaw": 3.97,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.19,
+    68.19
+   ],
+   "yaw": 0.13,
+   "scale": 0.88
+  },
+  {
+   "asset": "veg_weed_lanceolate",
+   "xz": [
+    82.81,
+    28.94
+   ],
+   "yaw": 0.04,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.06,
+    69.19
+   ],
+   "yaw": 5.6,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    65.81,
+    36.44
+   ],
+   "yaw": 4.44,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    69.06,
+    24.69
+   ],
+   "yaw": 2.9,
+   "scale": 1.04
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    60.69,
+    73.19
+   ],
+   "yaw": 0.01,
+   "scale": 1.07
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    61.56,
+    71.44
+   ],
+   "yaw": 1.73,
+   "scale": 1.2
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    71.69,
+    32.06
+   ],
+   "yaw": 0.64,
+   "scale": 1.08
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    79.44,
+    32.31
+   ],
+   "yaw": 0.36,
+   "scale": 0.96
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    70.69,
+    26.81
+   ],
+   "yaw": 1.76,
+   "scale": 1.24
+  },
+  {
+   "asset": "veg_litter_mixed",
+   "xz": [
+    80.44,
+    30.81
+   ],
+   "yaw": 3.17,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.31,
+    69.69
+   ],
+   "yaw": 1.41,
+   "scale": 1.21
+  },
+  {
+   "asset": "veg_grass_long",
+   "xz": [
+    65.31,
+    67.31
+   ],
+   "yaw": 1.07,
+   "scale": 1.06
+  },
+  {
+   "asset": "veg_clover",
+   "xz": [
+    72.44,
+    38.31
+   ],
+   "yaw": 3.79,
+   "scale": 0.82
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    65.44,
+    72.44
+   ],
+   "yaw": 2.56,
+   "scale": 0.81
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    63.06,
+    63.81
+   ],
+   "yaw": 4.04,
+   "scale": 1.0
+  },
+  {
+   "asset": "veg_ground_cover",
+   "xz": [
+    53.69,
+    57.94
+   ],
+   "yaw": 5.51,
+   "scale": 0.97
+  },
+  {
+   "asset": "veg_shrub_low",
+   "xz": [
+    59.56,
+    74.69
+   ],
+   "yaw": 3.83,
+   "scale": 1.08
+  }
+ ],
+ "groundcover_status": "inferred density; kinds seen on the banks in the December 2016 photo",
+ "meshes": [
+  {
+   "id": "anderson-garden",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "lods": {
+    "lod0": {
+     "url": "production/garden/v21/anderson_garden.glb",
+     "bytes": 2885828,
+     "sha256": "380fd6bf53b1fa7d8b5d506beaf824492669bf07d3ee8924fc1339733a231656",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/anderson_garden_meshopt_ktx2.glb",
+       "bytes": 6879492,
+       "sha256": "a9f456d64d9b7712c4c1426aa28e4b37dd0a816569e7cabe2442963406a2bb15"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/anderson_garden_meshopt.glb",
+       "bytes": 2815560,
+       "sha256": "22a3fd4b85f87292e49bd80dff22ef68f816f11b4086a67227143905601e3310"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "court-fence",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "lods": {
+    "lod0": {
+     "url": "production/garden/v21/court_fence.glb",
+     "bytes": 210560,
+     "sha256": "7853bae6879a690552acaf6b43bdfea221d0e2571dcfb05699a1b252ad2bad3c",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/court_fence_meshopt_ktx2.glb",
+       "bytes": 85428,
+       "sha256": "5a55d772efd14fd1b8ee3ca4f23e0bd59a9f6ad22ec43f20b42c77e5c853464c"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/court_fence_meshopt.glb",
+       "bytes": 184952,
+       "sha256": "a585231330988ea0385aec5edae379df8bb70eda2165d3b0336b7d647bf12aae"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "washburn-climber",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "lods": {
+    "lod0": {
+     "url": "production/garden/v21/washburn_climber_lod0.glb",
+     "bytes": 2956696,
+     "sha256": "2c4a860521ab613a58e2bc9f1e7cfee70cfebf4617b03d0970a9d1599a94d4b3",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/washburn_climber_lod0_meshopt_ktx2.glb",
+       "bytes": 1613448,
+       "sha256": "bcebf110351da9dc2a6ccc672c081de2169f7e8590e8787d715d45a823442935"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/washburn_climber_lod0_meshopt.glb",
+       "bytes": 2066512,
+       "sha256": "60d0d1ce5bb04d97287f922d5623d285d5c07332fb6d234f6b5f76699ae06fb2"
+      }
+     }
+    },
+    "lod1": {
+     "url": "production/garden/v21/washburn_climber_lod1.glb",
+     "bytes": 905808,
+     "sha256": "7bfc5453684b2a3cd8a89fdc996cce0a2485b4b56f2a9c581993d5d8a1a7f74b",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/washburn_climber_lod1_meshopt_ktx2.glb",
+       "bytes": 526976,
+       "sha256": "b54d464ca890c54d7d7c5dbc7c9e82d9c5e6b771e3ee77c0ce689091200656cf"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/washburn_climber_lod1_meshopt.glb",
+       "bytes": 696408,
+       "sha256": "d3a84fdb5f8d98a1a7fa580c683419ce40eec63025b9ce15e2d799247b248284"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "anderson-banks",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "lods": {
+    "lod0": {
+     "url": "production/garden/v21/anderson_banks_lod0.glb",
+     "bytes": 1239772,
+     "sha256": "09880db4462040948be66d3779ad623d0516919f16bf0d7d84003e51037c8692",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/anderson_banks_lod0_meshopt_ktx2.glb",
+       "bytes": 1678756,
+       "sha256": "60e48a747ecf31fda91ce408ccffd393c6303fd75a4a3ec66cc16de19700a3df"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/anderson_banks_lod0_meshopt.glb",
+       "bytes": 975824,
+       "sha256": "2eeb9d521f257b800f0b894e240e62ba8dfc8e9ef9e5be4f3aea07a5431594e6"
+      }
+     }
+    },
+    "lod1": {
+     "url": "production/garden/v21/anderson_banks_lod1.glb",
+     "bytes": 915568,
+     "sha256": "255c656f37d7e878b08f40c8b38452b6318fd814436eea1e6014c4b3a7fdc0d0",
+     "compressed": {
+      "meshopt_ktx2": {
+       "url": "production/compressed/v21/garden/anderson_banks_lod1_meshopt_ktx2.glb",
+       "bytes": 1601592,
+       "sha256": "ea7bf0be81177ad698f6c4fc5de558fc6b9e5a60aad79cb59438cd9b31261570"
+      },
+      "meshopt": {
+       "url": "production/compressed/v21/garden/anderson_banks_lod1_meshopt.glb",
+       "bytes": 898660,
+       "sha256": "ddf80540962546cf38be3764c238fafeb44538ee212ab8e2baca378054fc08cf"
+      }
+     }
+    }
+   }
+  }
+ ],
+ "assets_note": "assets not listed here (cedar_*, stonepine_*, veg_*) are existing manifest library ids (18A / 19A); scale = height_m / native height"
+}

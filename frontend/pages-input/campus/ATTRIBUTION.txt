@@ -1,0 +1,144 @@
+BOUNverse · South Campus
+Independent student project. BOUNverse is not an official Boğaziçi University application.
+https://github.com/erdemyilmz/BOUNverse
+
+© OpenStreetMap contributors · https://www.openstreetmap.org/copyright
+Campus data including the adapted database and map geometry is available under ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+The start screen links to the machine-readable adapted database and asset inventory.
+Terrain and elevations adapted by resampling and smoothing GEDTM30.
+Ho, Y.-F. & Hengl, T. (2025). Global ensemble digital terrain model 30m.
+Distributed by OpenTopography. https://doi.org/10.5069/G9BV7DT1
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Heights, openings, vegetation and paths include estimates. This is not a navigation aid.
+
+Procedural models and rendering by BOUNverse. Production uses owner-cleared processed facade textures. No footage or splats are included.
+Poly Haven · https://polyhaven.com/license · CC0
+Kloofendal 48d Partly Cloudy PureSky, Aerial Grass Rock, Cobblestone Floor 01,
+Stone Tiles 02, Asphalt 02, Concrete Floor 01 and Bark Brown 02.
+ambientCG · Grass004 · https://ambientcg.com/view?id=Grass004 · CC0
+EZ-Tree · Daniel Greenheck · MIT · models, foliage and derived atlases.
+https://github.com/dgreenheck/ez-tree
+
+Architectural masonry and trim · Albert Long Hall Cultural Center by Jwslubbock
+https://commons.wikimedia.org/wiki/File:Albert_Long_Hall_Cultural_Center.jpg
+BOUNverse adapted the stone and trim patches by cropping, rectifying, removing
+lighting, tiling, adjusting colour and generating PBR maps. These adaptations
+in architectural and Production materials retain the original CC BY-SA 3.0 license.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# Audio and material sources
+
+All audio samples distributed under `frontend/public/environment/audio` use [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). They are environmental approximations. None purports to be recorded on this campus. No music, speech track, external audio service or microphone is used.
+
+| Output | Author and source | Use |
+|---|---|---|
+| wind.ogg | klangfabrik, [windinleaves.wav](https://freesound.org/people/klangfabrik/sounds/159606/) | Filtered normalized excerpt from the high-quality preview. Crossfaded random windows follow wind strength and gusts. |
+| birds.ogg | Thimras, [Park ambiences](https://opengameart.org/content/park-ambiences) | Selected high frequencies of the birds field recording from Adelaide. Short, infrequent excerpts. The first test used the same pack's wind file. Distant speech was audible, so the final wind bed comes from klangfabrik. |
+| city.ogg | Félix Blume, [Botanical Park, Cayenne](https://freesound.org/people/felix.blume/sounds/868991/) | Low-passed traffic ambience from a park surrounded by roads. |
+| grass.ogg | GiocoSound, [Footstep Grass 3](https://freesound.org/people/GiocoSound/sounds/421129/) | Grass contact on top of the softer left/right footfalls. |
+| Fantozzi-Stone and Fantozzi-Sand | Fantozzi via qubodup, [Fantozzi’s Footsteps](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone) | Twelve original Ogg clips. Stone, concrete and steps share hard-surface recordings with different playback rates. The sand clips provide soft movement variation on grass. |
+| cafe1–3.ogg | Vehicle / Jan Schupke, [Fantasy Accessory SFX Library](https://opengameart.org/content/fantasy-accessory-sfx-library) | Three wood-bowl and metal-spoon samples, filtered by distance and panned around the evidenced table row. |
+
+The renderer's lawn directory contains derivatives of the Step 19A working package under `experiments/nextgen/work/v19/lawn`. The original lawn.json is retained as the CC0 layer ledger. Base, dry, lush and thin use ambientCG Grass005, Grass003, Grass001 and Ground037. Soil uses Poly Haven park_dirt. See source URLs and license fields in that ledger. The two control PNGs are packed as raw 512 × 512 RGBA slices in controls.gz. All other source textures, buildings and geography retain their own licenses. The registered video frames are linked locally for QA only.
+
+See `qa_review/iteration_19b/final-provenance.json` for SHA-256 hashes, `pack.py` for the conversion parameters and `calibration.json` for the leaf source hashes and linear means. The calibration table stores numerical factors only. No tree geometry, alpha atlas or source file was replaced.
+
+
+# Production environment assets: licences and provenance
+
+Buildings and ground: generated by the BOUNverse pipeline (Step 16A) from the GIS architectural models, the project's own video frames and the CC0 materials below.
+
+## CC0 sources (Poly Haven, https://polyhaven.com/license)
+
+- modular_street_seating (street seating): https://polyhaven.com/a/modular_street_seating, CC0-1.0, authors: Stuart Attenborrow
+- painted_wooden_bench (painted wooden bench): https://polyhaven.com/a/painted_wooden_bench, CC0-1.0, authors: Kirill Sannikov
+- bar_chair_round_01 (bar chair): https://polyhaven.com/a/bar_chair_round_01, CC0-1.0, authors: Dairon Sanchez
+- gallinera_chair (café chair): https://polyhaven.com/a/gallinera_chair, CC0-1.0, authors: Ulan Cabanilla
+- gallinera_table (café table): https://polyhaven.com/a/gallinera_table, CC0-1.0, authors: Ulan Cabanilla
+- outdoor_table_chair_set_01 (café table and chairs): https://polyhaven.com/a/outdoor_table_chair_set_01, CC0-1.0, authors: James Ray Cock
+- round_wooden_table_01 (round wooden table): https://polyhaven.com/a/round_wooden_table_01, CC0-1.0, authors: Ulan Cabanilla
+- grass_medium_01 (grass clump): https://polyhaven.com/a/grass_medium_01, CC0-1.0, authors: Rob Tuytel, Rico Cilliers
+- grass_medium_02 (grass clump): https://polyhaven.com/a/grass_medium_02, CC0-1.0, authors: Rico Cilliers
+- hedge_procedural (clipped hedge module 4.0 x 0.9 x 1.1 m, card-based (procedural)): https://polyhaven.com/a/tree_small_02, CC0-1.0, authors: Rico Cilliers; derived from tree_small_02 foliage geometry (rendered to an alpha card)
+- planter_box_01 (planter box): https://polyhaven.com/a/planter_box_01, CC0-1.0, authors: James Ray Cock
+- potted_plant_02 (potted plant): https://polyhaven.com/a/potted_plant_02, CC0-1.0, authors: Rico Cilliers
+- rock_moss_set_01 (mossy rocks): https://polyhaven.com/a/rock_moss_set_01, CC0-1.0, authors: Kless Gyzen
+- shrub_01 (dense shrub): https://polyhaven.com/a/shrub_01, CC0-1.0, authors: Rico Cilliers
+- shrub_02 (shrub): https://polyhaven.com/a/shrub_02, CC0-1.0, authors: Rico Cilliers
+- shrub_03 (low shrub): https://polyhaven.com/a/shrub_03, CC0-1.0, authors: Rico Cilliers
+- shrub_04 (shrub): https://polyhaven.com/a/shrub_04, CC0-1.0, authors: Rico Cilliers
+- metal_trash_can (metal bin): https://polyhaven.com/a/metal_trash_can, CC0-1.0, authors: GurJas Studios
+- street_lamp_01 (street lamp): https://polyhaven.com/a/street_lamp_01, CC0-1.0, authors: Josh Dean
+- street_lamp_02 (street lamp): https://polyhaven.com/a/street_lamp_02, CC0-1.0, authors: Josh Dean
+- island_tree_02 (mature broadleaf tree): https://polyhaven.com/a/island_tree_02, CC0-1.0, authors: Rob Tuytel, Rico Cilliers
+- island_tree_02_mature (mature broadleaf tree, 9 m (island_tree_02 x2.6)): https://polyhaven.com/a/island_tree_02, CC0-1.0, authors: Rob Tuytel, Rico Cilliers
+- tree_small_02_mature (mature broadleaf tree, 9 m (tree_small_02 x2.0)): https://polyhaven.com/a/tree_small_02, CC0-1.0, authors: Rico Cilliers
+- tree_small_02 (small broadleaf tree): https://polyhaven.com/a/tree_small_02, CC0-1.0, authors: Rico Cilliers
+- cypress_procedural (Mediterranean cypress, 12 m, card-based (procedural)): https://polyhaven.com/a/fir_tree_01, CC0-1.0, authors: Rob Tuytel, Rico Cilliers; derived from fir_tree_01 foliage geometry (rendered to an alpha card), fir_tree_01 bark texture
+- texture cobblestone_floor_08: https://polyhaven.com/a/cobblestone_floor_08, CC0-1.0, authors: Rob Tuytel
+- texture concrete_pavement: https://polyhaven.com/a/concrete_pavement, CC0-1.0, authors: Charlotte Baglioni
+- texture granite_tile_04: https://polyhaven.com/a/granite_tile_04, CC0-1.0, authors: Amal Kumar
+- texture concrete_floor_02: https://polyhaven.com/a/concrete_floor_02, CC0-1.0, authors: Rob Tuytel
+
+## Step 17A
+
+- trees stonepine_a/b/c, plane_a/b: procedural; needle cards rendered from Poly Haven pine_sapling_small (CC0, https://polyhaven.com/a/pine_sapling_small), leaf cards from tree_small_02 (CC0); bark textures pine_bark and bark_platanus (CC0, https://polyhaven.com/a/pine_bark, https://polyhaven.com/a/bark_platanus)
+- plaster texture of the new Rectorate and Infirmary models: Poly Haven white_plaster_rough_02 (CC0, https://polyhaven.com/a/white_plaster_rough_02)
+- window interiors: procedural (no source imagery)
+- reference photographs used only to read colours and styles (not used as textures, not redistributed): Wikimedia Commons 'South Campus Rectorate Building .jpg' and 'Boğaziçi University South Campus Detail.jpg' (Ks2754, CC BY-SA 4.0); Boğaziçi University GIS POI photos geopoi/51/77, 73/126, 167/167
+- lightmaps: baked from the app's daylight.hdr (sun removed) and the models above
+
+## Step 18A
+
+- trees (library/tree_*/v18): procedural branching; bark textures Poly Haven pine_bark, bark_platanus, metasequoia_bark, chinese_hackberry_bark (CC0, https://polyhaven.com/a/<name>); foliage clusters composed from ambientCG LeafSet019, LeafSet024, LeafSet027 (CC0, https://ambientcg.com/view?id=<id>) and Poly Haven pine_tree_01 twig maps (CC0, https://polyhaven.com/a/pine_tree_01)
+- ground vegetation (library/ground_veg/v18): ambientCG Foliage001-007, LeafSet012/020/024/026/027/028/030, PineNeedles001 (CC0)
+- decals (decals/v18): Poly Haven park_dirt, mud_forest, dry_decay_leaves, forest_leaves_02, cracked_concrete, forest_floor, leafy_grass (CC0); ambientCG Moss002, PineNeedles001, LeafSet027 (CC0)
+- ground v18: textures as 16A/17A (Poly Haven, CC0); heights from the app's own support functions
+- lightmaps v18 and lighting/v18/sky_sunfree.hdr: derived from environment/sky/daylight.hdr (see environment/sources.json for its licence) and the models above
+
+## Step 19A
+- lawn/v19: ambientCG Grass005, Grass001, Grass003, Ground037 (CC0, https://ambientcg.com/view?id=<id>); Poly Haven park_dirt (CC0, https://polyhaven.com/a/park_dirt)
+- library/*/v19: as 18A (Poly Haven bark sets, ambientCG LeafSet019/024/027, Poly Haven pine_tree_01 twig maps; all CC0)
+- buildings/v19: footprints OpenStreetMap (ODbL); photographs used only as visual reference (university GIS POI photo geopoi/54/49; Wikimedia Commons Theodorus Hall, CC BY-SA 4.0); textures from data/architecture/materials
+- details/v19: v18 ground cobblestone set (CC0); chain-link material from ambientCG Fence003 (CC0, https://ambientcg.com/view?id=Fence003)
+
+## Step 20A
+- materials/v20 and buildings/v20 textures: Poly Haven old_stone_wall, castle_wall_slates, sandstone_blocks_08, beige_wall_001, clay_roof_tiles_02, roof_slates_02, wood_peeling_paint_weathered, rusty_painted_metal (CC0, https://polyhaven.com/a/<id>)
+- buildings/v20: photographs used only as visual reference (owner's night photograph; Wikimedia Commons photographs listed in licenses20.json with author and licence; 1922 Robert College photographs, public domain)
+
+## Step 21A
+- library/v21 foliage: ambientCG LeafSet022, LeafSet016 (CC0); bark: Poly Haven bark_platanus, chinese_hackberry_bark (CC0)
+- garden/v21, ground/v21: Poly Haven and ambientCG scans as 18A-20A (CC0)
+- placements and buildings/v21: photographs used only as reference (listed in licenses21.json); 1922 Robert College photograph and catalogue (public domain)
+
+## Step 22A
+- distant/v22 terrain: Copernicus GLO-30 DEM (free, attribution: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA)
+- distant/v22 coastline, land cover, roads, landmarks: (c) OpenStreetMap contributors, ODbL-1.0
+- distant/v22 buildings: Overture Maps Foundation buildings (OSM, ODbL; Microsoft ML footprints, CDLA-Permissive-2.0 / ODbL)
+- comparison photographs (reference only): Wikimedia Commons, CC BY-SA 3.0 (see licenses22.json)
+
+Processed facade textures cleared by the owner. No source video included.
+Basis Universal Apache 2.0 (environment/production/basis/NOTICE.txt)
