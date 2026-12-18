@@ -1,0 +1,136 @@
+{
+ "at": "2026-12-17T16:05:47.143Z",
+ "mode": "baked",
+ "info": {
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "env": {
+   "quality": "medium",
+   "hdrReady": true,
+   "error": "",
+   "loadMs": 1350.800000011921,
+   "shadows": true,
+   "shadowMap": [
+    2048,
+    2048
+   ],
+   "shadowRadius": 38,
+   "shadowFilter": "PCF with configurable physical footprint",
+   "sunDirection": [
+    0.6541752155533808,
+    0.7388873244606151,
+    0.16155590087372723
+   ],
+   "hdrPeakRadiance": 12564.5312,
+   "environmentIntensity": 1.15,
+   "hemisphereIntensity": 0,
+   "productionProfile": "daylight",
+   "sunSuppressedIbl": true,
+   "sunSuppressionTexels": 7,
+   "ultraSky": {
+    "loaded": false,
+    "loading": false,
+    "error": ""
+   },
+   "toneMapping": "Neutral",
+   "exposure": 1,
+   "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+   "fogDensity": 0.00024
+  }
+ },
+ "errors": [],
+ "report": [
+  {
+   "name": "r06_cedars_square",
+   "ok": true,
+   "camera": {
+    "position": [
+     163.751,
+     -12.605999999999998,
+     66.066
+    ],
+    "rotation": [
+     0.2336192861745078,
+     -1.4166152350204615,
+     0
+    ],
+    "fov": 64.9067141901561
+   },
+   "want": {
+    "name": "r06_cedars_square",
+    "position": [
+     163.751,
+     -12.606,
+     66.066
+    ],
+    "rotation": [
+     0.2336192861745078,
+     -1.4166152350204615,
+     0
+    ],
+    "fov": 64.9067141901561
+   }
+  },
+  {
+   "name": "r07_hamlin_approach",
+   "ok": true,
+   "camera": {
+    "position": [
+     178.078,
+     -12.407,
+     64.591
+    ],
+    "rotation": [
+     0.2663376609560302,
+     -1.5868637808011914,
+     0
+    ],
+    "fov": 64.9067141901561
+   },
+   "want": {
+    "name": "r07_hamlin_approach",
+    "position": [
+     178.078,
+     -12.407,
+     64.591
+    ],
+    "rotation": [
+     0.2663376609560302,
+     -1.5868637808011914,
+     0
+    ],
+    "fov": 64.9067141901561
+   }
+  },
+  {
+   "name": "r08_passage",
+   "ok": true,
+   "camera": {
+    "position": [
+     186.08,
+     -14.087,
+     69.213
+    ],
+    "rotation": [
+     0.30574111189544806,
+     -2.255920805678795,
+     0
+    ],
+    "fov": 64.9067141901561
+   },
+   "want": {
+    "name": "r08_passage",
+    "position": [
+     186.08,
+     -14.087,
+     69.213
+    ],
+    "rotation": [
+     0.30574111189544806,
+     -2.255920805678795,
+     0
+    ],
+    "fov": 64.9067141901561
+   }
+  }
+ ]
+}

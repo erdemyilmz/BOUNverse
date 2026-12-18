@@ -27,7 +27,7 @@ const local = path.join(root, "qa_review/.browser-cache/chromium-1259/chrome-win
 const browser = await chromium.launch({ ...(process.env.BOUNVERSE_CHROMIUM ? { executablePath: process.env.BOUNVERSE_CHROMIUM } : fs.existsSync(local) ? { executablePath: local } : { channel: "msedge" }), args: ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"], headless: true });
 const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
 page.on("console", (m) => { if (m.type() === "error" || m.type() === "warning") console.error("[page]", m.text()); });
-await page.goto(`http://127.0.0.1:${port}/campus/atlas_pilot/render.html`);
+await page.goto(`http://127.0.0.1:${port}/campus/atlas_pilot/render.html${job.setup.query ? "?" + job.setup.query : ""}`);
 await page.waitForFunction(() => window.ready === true);
 await page.evaluate((cfg) => window.setup(cfg), job.setup);
 fs.mkdirSync(job.out, { recursive: true });

@@ -1,0 +1,136 @@
+{
+ "at": "2026-12-17T16:39:42.133Z",
+ "mode": "baked",
+ "info": {
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "env": {
+   "quality": "medium",
+   "hdrReady": true,
+   "error": "",
+   "loadMs": 1058.1000000238419,
+   "shadows": true,
+   "shadowMap": [
+    2048,
+    2048
+   ],
+   "shadowRadius": 38,
+   "shadowFilter": "PCF with configurable physical footprint",
+   "sunDirection": [
+    0.6541752155533808,
+    0.7388873244606151,
+    0.16155590087372723
+   ],
+   "hdrPeakRadiance": 12564.5312,
+   "environmentIntensity": 1.15,
+   "hemisphereIntensity": 0,
+   "productionProfile": "daylight",
+   "sunSuppressedIbl": true,
+   "sunSuppressionTexels": 7,
+   "ultraSky": {
+    "loaded": false,
+    "loading": false,
+    "error": ""
+   },
+   "toneMapping": "Neutral",
+   "exposure": 1,
+   "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+   "fogDensity": 0.00024
+  }
+ },
+ "errors": [],
+ "report": [
+  {
+   "name": "w_hamlin_close",
+   "ok": true,
+   "camera": {
+    "position": [
+     171,
+     -14.399999999999999,
+     84
+    ],
+    "rotation": [
+     0.18,
+     -2.29,
+     0
+    ],
+    "fov": 55
+   },
+   "want": {
+    "name": "w_hamlin_close",
+    "position": [
+     171,
+     -14.4,
+     84
+    ],
+    "rotation": [
+     0.18,
+     -2.29,
+     0
+    ],
+    "fov": 55
+   }
+  },
+  {
+   "name": "w_wash_close",
+   "ok": true,
+   "camera": {
+    "position": [
+     196,
+     -14.599999999999998,
+     74
+    ],
+    "rotation": [
+     0.2,
+     -0.85,
+     0
+    ],
+    "fov": 55
+   },
+   "want": {
+    "name": "w_wash_close",
+    "position": [
+     196,
+     -14.6,
+     74
+    ],
+    "rotation": [
+     0.2,
+     -0.85,
+     0
+    ],
+    "fov": 55
+   }
+  },
+  {
+   "name": "w_anderson",
+   "ok": true,
+   "camera": {
+    "position": [
+     43,
+     -8,
+     75
+    ],
+    "rotation": [
+     0.15,
+     0,
+     0
+    ],
+    "fov": 60
+   },
+   "want": {
+    "name": "w_anderson",
+    "position": [
+     43,
+     -8,
+     75
+    ],
+    "rotation": [
+     0.15,
+     0,
+     0
+    ],
+    "fov": 60
+   }
+  }
+ ]
+}

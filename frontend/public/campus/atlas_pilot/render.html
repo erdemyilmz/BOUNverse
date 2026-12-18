@@ -13,7 +13,8 @@ import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { KTX2Loader } from "three/addons/loaders/KTX2Loader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 const W = 1280, H = 720;
-const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+const QS = new URLSearchParams(location.search);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: QS.has("logz") });   // logz: Step 22A distant environment (14 km)
 renderer.setPixelRatio(1); renderer.setSize(W, H); document.body.appendChild(renderer.domElement);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 const scene = new THREE.Scene();
@@ -157,6 +158,12 @@ async function lighting(cfg) {
     scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
     scene.environmentIntensity = 1; scene.background = new THREE.Color(0xb8bcc0); scene.userData.lit = true;
   }
+  if (cfg.evening) {                                   // Step 22A evening preview: low warm sun from the WNW, dimmer sky
+    const e = cfg.evening; const sun = scene.userData.sun;
+    if (sun) { sun.color.set(e.sunColor ?? 0xffb27a); sun.intensity = e.sun ?? 2.2; scene.userData.sunDir = new THREE.Vector3(...(e.dir ?? [-0.93, 0.10, -0.34])).normalize(); }
+    if (scene.userData.hemi) scene.userData.hemi.intensity *= .6;
+    scene.environmentIntensity *= e.env ?? .45; scene.backgroundIntensity = e.bg ?? .62;
+  }
   if (cfg.night) {                                     // Step 20A experimental night: dim sky, no sun, warm facade floodlights
     const n = cfg.night; scene.environmentIntensity *= n.env ?? .02; scene.background = new THREE.Color(n.sky ?? 0x1b2a4a);
     if (scene.userData.sun) scene.userData.sun.intensity = 0; if (scene.userData.hemi) scene.userData.hemi.intensity = n.hemi ?? .03;
@@ -169,6 +176,51 @@ async function lighting(cfg) {
   }
 }
 
+// Step 22A reference loader for the distant Bosphorus environment (bounverse.distant.v1): terrain chunks with a
+// distance-selected LOD and land-cover albedo, flat sea with a reflective water material, instanced buildings,
+// landmark meshes, and exponential-squared aerial haze (the app has no haze yet; see the 22A handoff).
+async function distant(D) {
+  camera.far = D.far ?? 30000;
+  const man = await (await fetch(D.root + "environment22.json", { cache: "no-store" })).json();
+  const c0 = D.centre ?? [150, 80], tl = new THREE.TextureLoader();
+  const lodFor = (d) => man.streaming.lod_distance_m.findIndex((x) => d < x);
+  const tasks = [];
+  for (const c of man.terrain.chunks) {
+    const cx = (c.bounds_xz[0] + c.bounds_xz[2]) / 2, cz = (c.bounds_xz[1] + c.bounds_xz[3]) / 2;
+    let k = lodFor(Math.hypot(cx - c0[0], cz - c0[1])); if (k < 0) k = 3;
+    while (k > 0 && !c.lods["lod" + k]) k--;
+    const L = c.lods["lod" + k] || c.lods.lod0;
+    tasks.push((async () => { const o = await loadGltf(D.root + "terrain/" + L.file);
+      let map = null; if (c.albedo) { map = await tl.loadAsync(D.root + "landcover/" + c.albedo); map.colorSpace = THREE.SRGBColorSpace; map.flipY = false; map.anisotropy = 8; }
+      o.traverse((n) => { if (n.isMesh) { n.geometry.computeVertexNormals(); n.material = new THREE.MeshStandardMaterial({ map, color: map ? 0xffffff : 0x6f7a5a, roughness: .95, metalness: 0, envMapIntensity: .6 }); n.receiveShadow = true; } });
+      meshRoot.add(o); })());
+  }
+  const wm = new THREE.MeshPhysicalMaterial({ color: new THREE.Color(D.waterColor ?? 0x1e3a48), roughness: D.waterRoughness ?? .14, metalness: 0, envMapIntensity: 1.1, ior: 1.333, specularIntensity: 1 });
+  if (D.waterNormal) { const nt = await tl.loadAsync(D.waterNormal); nt.wrapS = nt.wrapT = THREE.RepeatWrapping; nt.repeat.set(4, 4); wm.normalMap = nt; wm.normalScale.set(.35, .35); }
+  for (const t of man.water.tiles) tasks.push(loadGltf(D.root + "water/" + t.file).then((o) => { o.traverse((n) => { if (n.isMesh) { n.geometry.computeVertexNormals(); n.material = wm; } }); meshRoot.add(o); }));
+  if (D.campusWater && man.water.campus_overlap) tasks.push(loadGltf(D.root + "water/" + man.water.campus_overlap.file).then((o) => { o.traverse((n) => { if (n.isMesh) { n.geometry.computeVertexNormals(); n.material = wm; } }); meshRoot.add(o); }));
+  await Promise.all(tasks);
+  const inst = [...(D.buildings !== false ? (man.buildings?.batches ?? []).map((b) => ["buildings/", b]) : []),
+                ...(D.vegetation !== false ? (man.vegetation?.batches ?? []).map((b) => ["vegetation/", b]) : [])];
+  {
+    for (const [dir, b] of inst) {
+      const arr = new Float32Array(await (await fetch(D.root + dir + b.file)).arrayBuffer());
+      const n = arr.length / b.stride, geo = b.geometry === "crown" ? new THREE.IcosahedronGeometry(1, 1) : b.geometry === "hip" ? new THREE.ConeGeometry(Math.SQRT1_2, 1, 4, 1).rotateY(Math.PI / 4).translate(0, .5, 0) : new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0);
+      const mat = new THREE.MeshStandardMaterial({ roughness: b.geometry === "crown" ? 1 : .9, metalness: 0, envMapIntensity: b.geometry === "crown" ? .35 : .5, flatShading: b.geometry !== "box" });
+      const im = new THREE.InstancedMesh(geo, mat, n), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), C = new THREE.Color();
+      for (let i = 0; i < n; i++) { const o = i * b.stride;            // x y z yaw sx sy sz r g b
+        M.compose(new THREE.Vector3(arr[o], arr[o + 1], arr[o + 2]), Q.setFromAxisAngle(Y, arr[o + 3]), new THREE.Vector3(arr[o + 4], arr[o + 5], arr[o + 6]));
+        im.setMatrixAt(i, M); im.setColorAt(i, C.setRGB(arr[o + 7], arr[o + 8], arr[o + 9], THREE.SRGBColorSpace)); }
+      im.instanceMatrix.needsUpdate = true; im.instanceColor.needsUpdate = true; im.computeBoundingSphere(); meshRoot.add(im);
+      if (b.geometry === "crown") { im.userData.crowns = arr; im.userData.stride = b.stride; (scene.userData.crownMeshes ??= []).push(im); }
+    }
+  }
+  for (const l of man.landmarks?.meshes ?? []) {
+    const o = await loadGltf(D.root + "landmarks/" + l.file); meshRoot.add(o);
+  }
+  if (D.haze !== false) scene.fog = new THREE.FogExp2(new THREE.Color(D.hazeColor ?? 0xb7c4d3), D.hazeDensity ?? 1.6e-4);
+}
+
 window.setup = async (cfg) => {
   scene.background = new THREE.Color(cfg.background ?? 0x9fc3e6);
   await lighting(cfg);
@@ -178,13 +230,16 @@ window.setup = async (cfg) => {
       const sun = new THREE.DirectionalLight(0xfff4e0, 2.4); sun.position.set(-200, 300, 250); scene.add(sun);
     }
     const data = await (await fetch("/campus/campus.json", { cache: "no-store" })).json();
-    if (data.terrain.modelUrl) { const terr = await loadGltf("/campus/" + data.terrain.modelUrl); if (cfg.lawn) await lawnPatch(terr, cfg.lawn); meshRoot.add(terr); }
+    if (data.terrain.modelUrl) { const terr = await loadGltf("/campus/" + data.terrain.modelUrl); if (cfg.lawn) await lawnPatch(terr, cfg.lawn);
+      if (cfg.distant) terr.traverse((n) => { if (n.isMesh && /^(sea|water)$/i.test(n.name)) { n.geometry.computeVertexNormals(); n.material = new THREE.MeshPhysicalMaterial({ color: 0x1e3a48, roughness: .14, metalness: 0, envMapIntensity: 1.1, ior: 1.333 }); } });   // 22A: the app's own sea mesh, drawn as water
+      meshRoot.add(terr); }
     const skip = new Set(cfg.skipAssets || []);
     const near = (a) => !cfg.meshRadius || Math.hypot(a.position[0] - cfg.meshCentre[0], a.position[2] - cfg.meshCentre[2]) < cfg.meshRadius;
     await Promise.all(data.assets.filter((a) => !skip.has(a.id) && near(a)).map(async (a) => {
       try { const o = await loadGltf("/campus/" + a.url); o.position.fromArray(a.position); o.rotation.set(...a.rotation); o.scale.fromArray(a.scale); meshRoot.add(o); } catch (e) { console.warn(a.id, e); }
     }));
   }
+  if (cfg.distant) await distant(cfg.distant);
   for (const e of cfg.extraMeshes || []) {           // experimental assets (experiments/nextgen), campus-local GLBs
     if (!cfg.meshes && !e.unlit && !scene.userData.lit) {
       scene.add(new THREE.HemisphereLight(0xdfeaff, 0x7a7060, 1.4));
@@ -251,6 +306,13 @@ function setCam(c) {
 const frame = () => new Promise((r) => requestAnimationFrame(() => r()));
 window.renderCam = async (c, settle = 12) => {
   setCam(c);
+  // 22A contract: distant tree crowns are a far-field stand-in; hide those nearer than minViewDistance (150 m) to the camera
+  for (const im of scene.userData.crownMeshes ?? []) {
+    const a = im.userData.crowns, st = im.userData.stride, M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0);
+    for (let i = 0; i < a.length / st; i++) { const o = i * st, near = Math.hypot(a[o] - camera.position.x, a[o + 2] - camera.position.z) < 150;
+      M.compose(new THREE.Vector3(a[o], a[o + 1], a[o + 2]), Q.setFromAxisAngle(Y, a[o + 3]), near ? new THREE.Vector3(0, 0, 0) : new THREE.Vector3(a[o + 4], a[o + 5], a[o + 6])); im.setMatrixAt(i, M); }
+    im.instanceMatrix.needsUpdate = true;
+  }
   const sun = scene.userData.sun;
   if (sun) { sun.target.position.copy(camera.position); sun.position.copy(camera.position).addScaledVector(scene.userData.sunDir, 175); sun.target.updateMatrixWorld(); }
   for (let i = 0; i < settle; i++) { renderer.render(scene, camera); await frame(); }
