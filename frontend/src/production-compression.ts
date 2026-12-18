@@ -1,3 +1,4 @@
+import {publicSite,siteFetch} from './site';
 import sharedTrees from './shared-trees.json';
 import * as T from 'three';
 import {KTX2Loader} from 'three/addons/loaders/KTX2Loader.js';
@@ -25,7 +26,7 @@ export class ProductionCompression {
      const done=(t:T.Texture)=>{if(!this.active){t.dispose();reject(Error('Compression owner disposed'));return;}this.owned.add(t);resolve(t);};
      const digest=/^\/environment\/production\/trees19\/([a-f0-9]{64})\.ktx2$/.exec(new URL(key).pathname)?.[1];
      if(!digest){original(url,done,onProgress,reject);return;}
-     void fetch(key,{signal:AbortSignal.timeout(30000)}).then(async response=>{
+     void siteFetch(new URL(key).pathname,{signal:AbortSignal.timeout(publicSite?180000:30000)}).then(async response=>{
       if(!response.ok)throw Error('Tree texture HTTP '+response.status);
       const data=await response.arrayBuffer();
       const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
@@ -39,14 +40,19 @@ export class ProductionCompression {
    this.originals.get(key)!.then(t=>{if(!this.active)throw Error('Compression owner disposed');const clone=t.clone();clone.userData.productionCompressed=true;onLoad?.(clone as T.CompressedTexture);}).catch(onError??(()=>{}));
   };
  }
- async publish(url:string,manifest:ProductionManifest){if(!/^production\/[\w./-]+\.json$/.test(url)||url.includes('..'))throw Error('Unsafe compression index');try{const response=await fetch('/campus/'+url);if(!response.ok)throw Error('Compression index HTTP '+response.status);const i=validateCompressedIndex(await response.json());for(const asset of [...manifest.library,...(manifest.decals?[manifest.decals]:[])]){const variants=i.assets[asset.id??asset.assetId!];if(variants)for(const lod of ['lod0','lod1'] as const){
+ async publish(url:string,manifest:ProductionManifest){if(!/^production\/[\w./-]+\.json$/.test(url)||url.includes('..'))throw Error('Unsafe compression index');try{const response=await siteFetch('/campus/'+url);if(!response.ok)throw Error('Compression index HTTP '+response.status);const i=validateCompressedIndex(await response.json());for(const asset of [...manifest.library,...(manifest.decals?[manifest.decals]:[])]){const variants=i.assets[asset.id??asset.assetId!];if(variants)for(const lod of ['lod0','lod1'] as const){
  const master=asset.lods[lod],variant=variants[lod];
  if(variant.masterSha256&&variant.masterSha256!==master.sha256||variant.master&&variant.master!==master.url)continue;
  if(master.url.includes('/v19/')&&!variant.masterSha256)continue;
  this.variants.set(master.sha256,(sharedTrees as Record<string,ProductionFile>)[variant.sha256]??variant);
  }}for(const f of Object.values(i.lightmaps))this.maps.set(f.master,f);this.ready=true;}catch(e){this.error=String(e);throw e;}}
- variant(file:ProductionFile){return this.variants.get(file.sha256);}
- lightmap(url:string,sha256:string){const f=this.maps.get(url);return f?.masterSha256===sha256?f:undefined;}
+ registerPlant(file:ProductionFile&{compressed?:ProductionFile}){
+  const c=file.compressed;
+  if(c&&/^production\/compressed\/v21\/library\/[\w/-]+\.glb$/.test(c.url)&&/^[a-f0-9]{64}$/.test(c.sha256)&&c.bytes>0&&c.bytes<file.bytes)this.variants.set(file.sha256,c);
+ }
+ enabled=true;
+ variant(file:ProductionFile){if(!this.enabled)return;return this.variants.get(file.sha256);}
+ lightmap(url:string,sha256:string){if(!this.enabled)return;const f=this.maps.get(url);return f?.masterSha256===sha256?f:undefined;}
  snapshot(){return {ready:this.ready,error:this.error,variants:this.variants.size,lightmaps:this.maps.size,sharedTreeBytes:this.textureBytes,sharedSources:this.originals.size,textureRequests:this.requests,sharedHits:this.hits,workers:2,policy:'shared decoded texture Sources; owned GLTF clones release GPU references normally'};}
  dispose(){this.active=false;this.loader.dispose();this.owned.forEach(t=>t.dispose());this.owned.clear();this.originals.clear();}
 }
