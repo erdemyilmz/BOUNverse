@@ -1,3 +1,4 @@
+import {siteFetch} from "./site";
 import type { CampusWorld } from './world';
 
 type Surface = 'stone'|'concrete'|'stairs'|'grass';
@@ -76,7 +77,7 @@ export class CampusAudio {
     for(const type of ['Sand','Stone'])for(const side of ['L','R'])for(let i=1;i<=3;i++)names.push('Fantozzi-'+type+side+i);
     void Promise.all(names.map(async name=>{
       try{
-        const response=await fetch('/environment/audio/'+name+'.ogg',{priority:'low'});
+        const response=await siteFetch('/environment/audio/'+name+'.ogg',{priority:'low'});
         if(!response.ok)throw Error(name);
         this.buffers.set(name,await c.decodeAudioData(await response.arrayBuffer()));
       }catch{this.failed.push(name);}

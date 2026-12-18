@@ -1,3 +1,4 @@
+import {siteFetch} from "./site";
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import type {Campus} from './types';
@@ -73,7 +74,7 @@ export class EnvironmentVegetation {
   constructor(private data:Campus){this.group.name='environment-instanced-vegetation';if(data.vegetation.length)void this.load();else this.ready=true;}
   private async load(){
     const start=performance.now();try{
-      const records:Model[]=await (await fetch('/environment/vegetation/models.json')).json();const loader=new T.TextureLoader(),cache=new Map<string,Promise<T.Texture>>();
+      const records:Model[]=await (await siteFetch('/environment/vegetation/models.json')).json();const loader=new T.TextureLoader(),cache=new Map<string,Promise<T.Texture>>();
       const texture=(url:string,color=false)=>{if(!cache.has(url))cache.set(url,(async()=>{const t=await loader.loadAsync('/environment/'+url);if(color)t.colorSpace=T.SRGBColorSpace;t.anisotropy=this.anisotropy;this.textures.push(t);return t;})());return cache.get(url)!;};
       const [bark,normal,arm]=await Promise.all([texture('vegetation/bark-color.jpg',true),texture('vegetation/bark-normal.jpg'),texture('vegetation/bark-arm.jpg')]);
       bark.wrapS=bark.wrapT=normal.wrapS=normal.wrapT=arm.wrapS=arm.wrapT=T.RepeatWrapping;

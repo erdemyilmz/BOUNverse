@@ -1,3 +1,4 @@
+import {siteFetch} from './site';
 import * as T from 'three';
 
 // One sampler for five RGB/normal/ORH triplets and two linear, independent RGBA controls.
@@ -17,7 +18,7 @@ export class PhotographicLawn {
     this.state='loading';
     const size=512,bytes=size*size*4,data=new Uint8Array(bytes*17);
     const read=async(name:string)=>{
-      const r=await fetch('/environment/lawn19/'+name,{priority:'low'});
+      const r=await siteFetch('/environment/lawn19/'+name,{priority:'low'});
       if(!r.ok)throw Error(name);
       return r;
     };

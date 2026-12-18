@@ -1,3 +1,4 @@
+import {siteFetch} from './site';
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {AlignedMeshWorld} from './aligned-meshes';
@@ -31,7 +32,7 @@ export class NextGenWorld {
  private async loadContext(){this.contextLoaded=true;try{
   const gltf=await new GLTFLoader().loadAsync('/environment/nextgen/bosphorus-context.glb');if(!this.active){this.disposeObject(gltf.scene);return;}
   gltf.scene.name='georeferenced-distant-Bosphorus';gltf.scene.traverse(o=>{if(o instanceof T.Mesh){o.castShadow=false;o.receiveShadow=false;o.frustumCulled=true;if(o.name.includes('Bosphorus'))o.material=new T.MeshStandardMaterial({color:0x507f89,roughness:.26,metalness:.12,envMapIntensity:.85});else if(o.material instanceof T.MeshStandardMaterial){o.material.roughness=1;o.material.metalness=0;}}});this.group.add(gltf.scene);this.contextReady=true;
-  const context=await (await fetch('/environment/nextgen/distant-urban-context.json')).json() as {points:number[][]};if(!this.active)return;const mesh=new T.InstancedMesh(new T.BoxGeometry(1,1,1),new T.MeshStandardMaterial({roughness:.93,metalness:0}),context.points.length);context.points.forEach((p,i)=>{const seed=Math.abs(Math.sin(i*91.17)),height=6+seed*18;mesh.setMatrixAt(i,new T.Matrix4().compose(new T.Vector3(p[0],p[1]+height/2-3,p[2]),new T.Quaternion(),new T.Vector3(8+seed*12,height,8+seed*16)));mesh.setColorAt(i,new T.Color().setHSL(.09,.08,.58+seed*.18));});mesh.name='approximate-distant-urban-mass-not-surveyed';mesh.computeBoundingSphere();this.group.add(mesh);
+  const context=await (await siteFetch('/environment/nextgen/distant-urban-context.json')).json() as {points:number[][]};if(!this.active)return;const mesh=new T.InstancedMesh(new T.BoxGeometry(1,1,1),new T.MeshStandardMaterial({roughness:.93,metalness:0}),context.points.length);context.points.forEach((p,i)=>{const seed=Math.abs(Math.sin(i*91.17)),height=6+seed*18;mesh.setMatrixAt(i,new T.Matrix4().compose(new T.Vector3(p[0],p[1]+height/2-3,p[2]),new T.Quaternion(),new T.Vector3(8+seed*12,height,8+seed*16)));mesh.setColorAt(i,new T.Color().setHSL(.09,.08,.58+seed*.18));});mesh.name='approximate-distant-urban-mass-not-surveyed';mesh.computeBoundingSphere();this.group.add(mesh);
  }catch(error){this.contextError=String(error);}}
  register(root:T.Object3D){this.meshes.register(root);this.vegetation.register(root);this.detail.register(root);
   if(this.options.environmentOnly)return;
