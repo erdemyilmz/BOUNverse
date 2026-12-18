@@ -1,0 +1,206 @@
+{
+ "hides": [],
+ "placements": [
+  {
+   "asset": "terrace21_a",
+   "xz": [
+    112,
+    34
+   ],
+   "height_m": 14.34,
+   "yaw": 0
+  },
+  {
+   "asset": "spreading21_a",
+   "xz": [
+    118,
+    34
+   ],
+   "height_m": 11.15,
+   "yaw": 0
+  },
+  {
+   "asset": "ovoid21_a",
+   "xz": [
+    124,
+    34
+   ],
+   "height_m": 8.46,
+   "yaw": 0
+  },
+  {
+   "asset": "multistem21_a",
+   "xz": [
+    130,
+    34
+   ],
+   "height_m": 5.31,
+   "yaw": 0
+  },
+  {
+   "asset": "terrace21_b",
+   "xz": [
+    136,
+    34
+   ],
+   "height_m": 15.61,
+   "yaw": 0
+  },
+  {
+   "asset": "ovoid21_b",
+   "xz": [
+    142,
+    34
+   ],
+   "height_m": 8.02,
+   "yaw": 0
+  },
+  {
+   "asset": "spreading21_b",
+   "xz": [
+    148,
+    34
+   ],
+   "height_m": 10.43,
+   "yaw": 0
+  },
+  {
+   "asset": "multistem21_b",
+   "xz": [
+    154,
+    34
+   ],
+   "height_m": 4.71,
+   "yaw": 0
+  },
+  {
+   "asset": "terrace21_c",
+   "xz": [
+    160,
+    34
+   ],
+   "height_m": 15.68,
+   "yaw": 0
+  },
+  {
+   "asset": "topiary_ball21",
+   "xz": [
+    128.0,
+    47
+   ],
+   "height_m": 1.28,
+   "yaw": 0
+  },
+  {
+   "asset": "topiary_column21",
+   "xz": [
+    131.2,
+    47
+   ],
+   "height_m": 2.43,
+   "yaw": 0
+  },
+  {
+   "asset": "clipped_mound21",
+   "xz": [
+    134.4,
+    47
+   ],
+   "height_m": 1.88,
+   "yaw": 0
+  },
+  {
+   "asset": "hedge_box21",
+   "xz": [
+    137.6,
+    47
+   ],
+   "height_m": 1.13,
+   "yaw": 0
+  },
+  {
+   "asset": "shrub_informal21",
+   "xz": [
+    140.8,
+    47
+   ],
+   "height_m": 1.63,
+   "yaw": 0
+  },
+  {
+   "asset": "shrub_bed21",
+   "xz": [
+    144.0,
+    47
+   ],
+   "height_m": 0.84,
+   "yaw": 0
+  }
+ ],
+ "assets": {
+  "ovoid21_a": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_ovoid/ovoid21_a_lod0.glb",
+   "h": 8.46
+  },
+  "ovoid21_b": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_ovoid/ovoid21_b_lod0.glb",
+   "h": 8.02
+  },
+  "terrace21_a": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_terrace/terrace21_a_lod0.glb",
+   "h": 14.34
+  },
+  "terrace21_b": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_terrace/terrace21_b_lod0.glb",
+   "h": 15.61
+  },
+  "terrace21_c": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_terrace/terrace21_c_lod0.glb",
+   "h": 15.68
+  },
+  "spreading21_a": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_spreading/spreading21_a_lod0.glb",
+   "h": 11.15
+  },
+  "spreading21_b": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_spreading/spreading21_b_lod0.glb",
+   "h": 10.43
+  },
+  "multistem21_a": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_multistem/multistem21_a_lod0.glb",
+   "h": 5.31
+  },
+  "multistem21_b": {
+   "qa_url": "/experiments/nextgen/work/v21/library/tree_multistem/multistem21_b_lod0.glb",
+   "h": 4.71
+  },
+  "topiary_ball21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/shrub_clipped/topiary_ball21_lod0.glb",
+   "h": 1.28
+  },
+  "topiary_column21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/shrub_clipped/topiary_column21_lod0.glb",
+   "h": 2.43
+  },
+  "clipped_mound21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/shrub_clipped/clipped_mound21_lod0.glb",
+   "h": 1.88
+  },
+  "hedge_box21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/hedge/hedge_box21_lod0.glb",
+   "h": 1.13
+  },
+  "shrub_informal21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/shrub/shrub_informal21_lod0.glb",
+   "h": 1.63
+  },
+  "shrub_bed21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/shrub/shrub_bed21_lod0.glb",
+   "h": 0.84
+  },
+  "ivy_mat21": {
+   "qa_url": "/experiments/nextgen/work/v21/library/climber/ivy_mat21_lod0.glb",
+   "h": 0.84
+  }
+ }
+}

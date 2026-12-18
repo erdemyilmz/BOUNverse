@@ -1,0 +1,6 @@
+import {chromium} from '../../../frontend/node_modules/@playwright/test/index.mjs';
+const b=await chromium.launch({executablePath:'C:/Users/serha/Documents/ChatGPT/bogazici openworld/qa_review/.browser-cache/chromium-1259/chrome-win64/chrome.exe',args:['--use-angle=d3d11']});
+const p=await b.newPage(); const errs=[]; p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text().slice(0,300))});
+await p.goto('http://127.0.0.1:5173/?dev&production=baked'); await p.waitForFunction(()=>window.bounverse?.getState().grounded,null,{timeout:300000}); await p.waitForTimeout(30000);
+const s=await p.evaluate(()=>{const w=window.bounverse; const st=w.getState(); return {source:document.getElementById('source')?.textContent, prod: JSON.stringify(st.environment.production ?? Object.keys(st.environment)).slice(0,200), err: JSON.stringify([(st.environment.production?.buildings??[]).filter(b=>b.error), st.environment.production?.ground?.error, st.environment.production?.ground?.supportValidation, st.environment.production?.error, st.environment.production?.lightmaps])}});
+console.log(s.source); console.log(s.prod); console.log(s.err); console.log(errs.slice(0,10).join('\n')); await b.close();

@@ -1,0 +1,118 @@
+{
+ "lod0": {
+  "file": "washburn_climber_lod0.glb",
+  "bytes": 2956696,
+  "triangles": 10864,
+  "walls": [
+   {
+    "wall": [
+     [
+      227.7,
+      56.8
+     ],
+     [
+      222.7,
+      62.5
+     ]
+    ],
+    "length_m": 7.6,
+    "facade_offset_m": 0.42,
+    "glass_triangles": 187,
+    "glass_area_m2": 42.3,
+    "cards": 1451
+   },
+   {
+    "wall": [
+     [
+      219.8,
+      59.8
+     ],
+     [
+      209.6,
+      71.3
+     ]
+    ],
+    "length_m": 15.4,
+    "facade_offset_m": 0.07,
+    "glass_triangles": 326,
+    "glass_area_m2": 91.6,
+    "cards": 2528
+   },
+   {
+    "wall": [
+     [
+      210.7,
+      72.4
+     ],
+     [
+      205.4,
+      78.4
+     ]
+    ],
+    "length_m": 8.0,
+    "facade_offset_m": 0.05,
+    "glass_triangles": 147,
+    "glass_area_m2": 45.8,
+    "cards": 1453
+   }
+  ]
+ },
+ "lod1": {
+  "file": "washburn_climber_lod1.glb",
+  "bytes": 905808,
+  "triangles": 2584,
+  "walls": [
+   {
+    "wall": [
+     [
+      227.7,
+      56.8
+     ],
+     [
+      222.7,
+      62.5
+     ]
+    ],
+    "length_m": 7.6,
+    "facade_offset_m": 0.42,
+    "glass_triangles": 187,
+    "glass_area_m2": 42.3,
+    "cards": 347
+   },
+   {
+    "wall": [
+     [
+      219.8,
+      59.8
+     ],
+     [
+      209.6,
+      71.3
+     ]
+    ],
+    "length_m": 15.4,
+    "facade_offset_m": 0.07,
+    "glass_triangles": 326,
+    "glass_area_m2": 91.6,
+    "cards": 597
+   },
+   {
+    "wall": [
+     [
+      210.7,
+      72.4
+     ],
+     [
+      205.4,
+      78.4
+     ]
+    ],
+    "length_m": 8.0,
+    "facade_offset_m": 0.05,
+    "glass_triangles": 147,
+    "glass_area_m2": 45.8,
+    "cards": 348
+   }
+  ]
+ }
+}
