@@ -1,6 +1,49 @@
 # BOUNverse continuation handoff
 
-## Current state | Step 20B on 20A | 17 December 2026
+## Current state | Step 22D public Production parity | 18 December 2026
+
+[Public site](https://bounverse.github.io/) · [Audit](qa_review/iteration_22d/AUDIT.md) · [Matched screenshots](qa_review/iteration_22d/index.html). The separate organization repository deployed 2388a83 with Production daylight default, original architecture and the Step 22A dependency set. PAGES_RELEASE_ENABLED was reset to false. The development remote was untouched. Use DEPLOYMENT.md and the current review manifest. Do not deploy the legacy preview or the full private dist.
+
+Seven matched Chromium comparisons passed visual inspection after streaming. Verified 801 hosted resources across the two releases, 84 unit tests and hosted movement and day/evening checks. Cold public transition took 60.7 s on High. Near-detail upgrades can lag after camera relocation. The final package has 11.18 MB left inside the decimal 1 GB guard. Plan object storage for expansion. Preserve the masonry attribution, independent physics and current exclusion of the ground bake. No claim of complete terrain alignment or identical cache residency.
+
+## Prior state | Live organization Pages | 18 December 2026
+
+[Public site](https://bounverse.github.io/) · [Site source](https://github.com/bounverse/bounverse.github.io) · [Release evidence](qa_review/iteration_22c/LIVE.md). The owner created the organization and authorized deployment. The architectural preview is live under HTTPS. Both hosted checks and live Chromium passed. All 341 served resources matched the approved committed build. Release flag reset to false. Preserve the development origin. The isolated site repository contains a runner-only smoke adjustment. Keep future releases separate and recheck redistribution rights before adding new content.
+
+## Previous state | Step 22C deployment preparation | 18 December 2026
+
+Read [deployment gates and steps](DEPLOYMENT.md), [readiness and asset audit](qa_review/iteration_22c/QA_REPORT.md) and [static browser evidence](qa_review/iteration_22c/index.html). The development app and the 22A/22B tests below remain separate. Preserve the dirty working tree. The public release is disabled pending explicit approval and redistribution review. No repository or service was activated. GitHub's profile, organization and user endpoints returned 404 for bounverse on 18 December. Availability is provisional.
+
+Use a separate bounverse/bounverse.github.io organization site at / if available. Fallback is erdemyilmz/BOUNverse at /BOUNverse/. The [clean source export](qa_review/iteration_22c/organization-review/) has its own SHA ledger. It avoids copying publisher and QA trees. The existing public repository's local remote-tracking branch contains SPZ paths requiring separate review. Do not transfer the project, rewrite history or push a working-tree snapshot.
+
+Run npm run build:pages under frontend with PAGES_BASE set to the target path. This creates site-root or site-project from hash-locked pages-input. Never deploy ordinary dist (2.74 GB). The 63.82 MB public preview uses procedural architectural geometry without photographic materials, supports daylight and evening, and excludes full Production, reconstruction assets and distant skyline. Keep Step 22B in the normal build. The asset version is d260c55b9348575a3423. The deployment workflow requires manual dispatch, matching digest, default branch and repository enable flag. No real Actions or CDN execution was authorized.
+
+All 84 development tests passed. Plain HTTP Chromium, Edge and Firefox checks covered actual gameplay, project subpaths, settings and lighting. Additional Chromium checks covered throttling, unavailable data, unsupported WebGL and cross-origin assets. Recheck after changes, and never run the local curator in CI. Use new QA directories for future evidence.
+
+## Previous state | Step 22B on 22A | 17 December 2026
+
+Read [22B QA](qa_review/iteration_22b/QA_REPORT.md), [gallery](qa_review/iteration_22b/index.html), [rendering investigation](qa_review/iteration_22b/RENDERING.md), [22A publication](ENVIRONMENT_ASSETS_HANDOFF_22A.md) and the final 22A binding in [renderer coordination](NEXTGEN_RENDERING_HANDOFF.md). Use a new output directory for further tests. The working tree includes concurrent publisher changes. Preserve untracked files.
+
+Open http://127.0.0.1:5173/?production=1 for daylight. The loader in frontend/src/scene-transition.ts gates local readiness, applies settings under cover and restores the last committed configuration on failure. Movement pauses. Compression changes rebuild visual resources independently of Rapier. Rapid requests supersede earlier work. Local startup on the live Chromium run took 29.33 s cold and 17.77 s warm. First evening took 30.78 s, then around 1.1 s. The long first switch and intermittent upload stalls are open issues.
+
+22A Hamlin and its lightmap contract are live. The fragmented reference was Washburn with an obsolete lightmap in an offline comparison. No systemic PBR changes were justified. The candidate ground.step22 remains inactive. Retain v18 correction, bake exclusion and review flag until both candidate LODs and paired bakes are verified. Do not alter pavement, navigation or colliders to conceal a mismatch.
+
+The geographic layer in strait22.ts uses the published distant22 digest to select the derivative under frontend/public/environment/strait22. The verified pack 568cb137 is 19.67 MB, loads after local priority, uses fixed campus-centred terrain bands and excludes nearby crowns. It never supplies collision. Append &legacyHorizon=1 to retain the earlier context. Keep the packet, its index and sources together. The draft snapshot in qa_review/iteration_22b/draft22 is historical. Daylight remains the benchmark. Simplified near slopes, wave repetition, evening darkness and limited window depth remain visible.
+
+All 82 unit tests, the build and the browser, campus and splat suites passed. All 944 walk samples across six legs stayed grounded and in bounds. Worst walking frame improved from 313.9 to 141.6 ms, but p95 increased on all legs. Measured p95 was 19.5 to 30.5 ms, p99 was 33.4 to 58.4 ms and peak sampled JS heap was 1,166 MB. Do not promote higher cache budgets based on the smaller maximum. Dormant LOD budgets total 0/56/88/120 MiB from Low to Ultra. Keep shared texture sources and bounded prefetch. Instrument the first evening and high-latency uploads next.
+
+For rollback compare only affected renderer files with qa_review/iteration_22b/snapshot and start.txt. That snapshot is a selective pre-change copy, not a clean checkout. Do not restore the entire tree or overwrite publisher files. Read the earlier implementation history below.
+
+## Previous state | Step 21B on 21A | 17 December 2026
+
+Read [21B QA](qa_review/iteration_21b/QA_REPORT.md), [matched gallery](qa_review/iteration_21b/index.html), [support analysis](qa_review/iteration_21b/SUPPORT.md), [21A contract](ENVIRONMENT_ASSETS_HANDOFF_21A.md) and the latest [publisher coordination](NEXTGEN_RENDERING_HANDOFF.md). Preserve the independent working tree and start future captures in a new directory.
+
+- [Production daylight](http://127.0.0.1:5173/?production=1) keeps the Step 20B physical world and 62° gameplay camera. The current publication uses v21 compression, Theodorus and lightmaps. Optional landscape21.ts and production-library.ts load 36 plantings, 900 cover records and the four world-space mesh entries. Retain the functional court gate and only show the 21A hoops until the new perimeter has an opening. Existing stairs and tier colliders remain. Garden walls and handrails are visual only.
+- Keep both v21 candidate ground LODs inactive. [Raw samples](qa_review/iteration_21b/support21.json) show 647 and 394 over 2 cm. Runtime priority support and Rapier sometimes disagree. Neither legacy grading nor the passage return runs on the diagnostic masters. Do not suppress the gate or bind the v21 bake to adapted v18 geometry.
+- Canopy shading and profile motion share the existing WebGL2 pipeline. Evening uses the sun shadow slot for a stair lamp. An additional sampler failed on the grass material. Preserve the ground coverage shader's texture budget. Campus binaries revalidate with weak ETags on Vite. Reload gains depended on a disk cache.
+- Final 21A evidence uses landscape, current, hall21, south21 and square21 in iteration_21b. Earlier unnumbered walks used the prior publication. All six directions passed. All p95 values regressed versus 20B. The worst frame was 314 ms. Measure repeated LOD decoding and texture uploads before increasing residency. [North video](qa_review/iteration_21b/hall21/walk.mp4) and [square video](qa_review/iteration_21b/square21/walk.mp4) are separate from timing. 78 unit tests, the production build and all three browser suites passed.
+
+## Previous state | Step 20B on 20A | 17 December 2026
 
 Start with [QA](qa_review/iteration_20b/QA_REPORT.md), [gallery](qa_review/iteration_20b/index.html), [support changes](qa_review/iteration_20b/SUPPORT.md), [camera and architectural findings](qa_review/iteration_20b/PRESENTATION.md), [recorded ascent](qa_review/iteration_20b/hall20/walk.mp4), [20A handoff](ENVIRONMENT_ASSETS_HANDOFF_20A.md), [publisher report](experiments/nextgen/REPORT20.md) and the latest [coordination entry](NEXTGEN_RENDERING_HANDOFF.md). Earlier reports and the preliminary 19A captures in the 20B directory are historical. Use a fresh QA directory for future work.
 
@@ -306,6 +349,20 @@ evidence. Iteration 21B and subsequent concurrent edits are outside this snapsho
 Videos, raw recording frames, tools, research intermediates and the local-only
 Anderson owner reference photo remain excluded. This is a Git publication checkpoint,
 not new visual or geographical acceptance.
+
+The subsequent 24-commit Git publication follows `06d9bca` and records the 21A/22A
+landscape/coast runtime, scene transitions, reviewed Pages inputs and 21B/22B/22C/22D
+evidence. Fresh validation passed 84 frontend unit tests, the development build,
+the Pages build and smoke/streaming, actual-campus and native-splat browser suites.
+The Pages digest reproduced `4c88934257921edab3113fa31d561720606d4becba50fd97fe95060317c06ec2`
+at 988,823,738 bytes. Source preservation assertions passed.
+
+The development repository is currently public. The upload excludes generated build
+and review workspaces, the nested site checkout, the unreviewed web package payload,
+recordings/raw frames and local-only owner reference photographs and photo sheets.
+Reviewed `frontend/pages-input` files remain pinned inputs. Ordinary workflow pushes
+verify only; no manual Pages release is requested by this Git publication. Existing
+release and visual QA records retain their original scope and limitations.
 
 1. Read AGENTS and this handoff, then the final visual review and actual production manifest. Check Git status and the live server without altering them.
 2. Inspect the actual current game at matched quad, passage/stair, grass and tree viewpoints, including rotations. Verify what is visible/loaded rather than relying on the mode label.

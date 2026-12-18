@@ -51,3 +51,27 @@ experiments/nextgen/methodA/
 experiments/nextgen/methodB/
 experiments/nextgen/methodB2/
 experiments/nextgen/methodC/
+
+# Generated release output, separate from reviewed inputs
+/frontend/site-root/
+/frontend/site-project/
+/frontend/site-*.audit.json
+/frontend/site-*-pages-*/
+/frontend/site-*.objects.json
+
+# Local-only owner references and generated distribution/review workspaces.
+data/references/hamlin22/
+# These comparison sheets embed local-only owner reference photographs.
+experiments/nextgen/eval21/sheets/
+experiments/nextgen/eval22/sheets/
+qa_review/iteration_22c/bounverse.github.io/
+qa_review/iteration_22c/candidate1/
+qa_review/iteration_22c/ci-check/
+qa_review/iteration_22c/committed-release/
+qa_review/iteration_22c/organization-review/
+qa_review/iteration_22c/organization-source/
+qa_review/iteration_22c/release-source/
+qa_review/iteration_22c/commit-check.tar
+qa_review/iteration_22d/private-dist/
+experiments/web22d/out/
+web_assets/v22d/web/
