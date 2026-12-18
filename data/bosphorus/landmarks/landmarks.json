@@ -1,0 +1,175 @@
+{
+ "meshes": [
+  {
+   "file": "bridge_15july.glb",
+   "id": "bridge_15july",
+   "triangles": 1164,
+   "bounds": [
+    -1873.9,
+    -98.7,
+    3671.3,
+    -886.7,
+    64.5,
+    4913.2
+   ],
+   "evidence": {
+    "plan": "observed (OSM man_made=bridge outline)",
+    "span_m": 1074.0,
+    "clearance_m": 64.0,
+    "deck_width_m": 32.1,
+    "length_m": 1555,
+    "tower_positions": "inferred (symmetric about the over-water midpoint)",
+    "tower_top_campus_y": 63.882,
+    "tower_top_above_sea_m": 165.0
+   }
+  },
+  {
+   "file": "bridge_fsm.glb",
+   "id": "bridge_fsm",
+   "triangles": 1164,
+   "bounds": [
+    289.6,
+    -49.6,
+    -855.4,
+    1452.7,
+    64.5,
+    -735.9
+   ],
+   "evidence": {
+    "plan": "observed (OSM man_made=bridge outline)",
+    "span_m": 1090.0,
+    "clearance_m": 64.0,
+    "deck_width_m": 44.4,
+    "length_m": 1161,
+    "tower_positions": "inferred (symmetric about the over-water midpoint)",
+    "tower_top_campus_y": 63.882,
+    "tower_top_above_sea_m": 165.0
+   }
+  },
+  {
+   "file": "bridge_yss.glb",
+   "id": "bridge_yss",
+   "triangles": 1092,
+   "bounds": [
+    4248.1,
+    -73.1,
+    -13747.2,
+    5978.3,
+    221.4,
+    -12678.9
+   ],
+   "evidence": {
+    "plan": "observed (OSM man_made=bridge outline)",
+    "span_m": 1408.0,
+    "clearance_m": 64.0,
+    "deck_width_m": 60.4,
+    "length_m": 1980,
+    "tower_positions": "inferred (symmetric about the over-water midpoint)",
+    "tower_top_campus_y": 220.882,
+    "tower_top_above_sea_m": 322.0
+   }
+  },
+  {
+   "file": "rumeli_hisari.glb",
+   "id": "rumeli_hisari",
+   "triangles": 2132,
+   "bounds": [
+    383.2,
+    -100.3,
+    -210.3,
+    506.3,
+    -39.1,
+    37.5
+   ],
+   "evidence": {
+    "walls": "observed (OSM relation 7318154 rings)",
+    "wall_height_m": [
+     12,
+     "estimated"
+    ],
+    "towers": "0 OSM tower footprints (observed), heights estimated 22-28 m, conical caps observed"
+   }
+  },
+  {
+   "file": "anadolu_hisari.glb",
+   "id": "anadolu_hisari",
+   "triangles": 352,
+   "bounds": [
+    1351.0,
+    -97.2,
+    215.7,
+    1374.6,
+    -85.0,
+    238.4
+   ],
+   "evidence": {
+    "walls": "observed (OSM relation 13234926)",
+    "wall_height_m": [
+     8,
+     "estimated"
+    ],
+    "towers": "0 footprints, 25 m estimated"
+   }
+  },
+  {
+   "file": "camlica_tv_tower.glb",
+   "id": "camlica_tv_tower",
+   "triangles": 240,
+   "bounds": [
+    1225.8,
+    124.1,
+    7511.5,
+    1253.8,
+    493.1,
+    7539.5
+   ],
+   "evidence": {
+    "height_m": [
+     369.0,
+     "observed (OSM height)"
+    ],
+    "shape": "estimated proportions"
+   }
+  },
+  {
+   "file": "pylon_vanikoy.glb",
+   "id": "pylon_vanikoy",
+   "triangles": 696,
+   "bounds": [
+    699.8,
+    -18.3,
+    1527.2,
+    721.8,
+    95.0,
+    1544.1
+   ],
+   "evidence": {
+    "position": "observed (OSM node 2262228324)",
+    "height_m": [
+     113,
+     "observed (OSM height)"
+    ],
+    "lattice": "simplified; red / white aviation bands observed in the 2005 campus photograph"
+   }
+  },
+  {
+   "file": "mosques.glb",
+   "id": "mosques",
+   "triangles": 37208,
+   "bounds": [
+    -4424.7,
+    -101.0,
+    -11310.3,
+    10021.6,
+    218.9,
+    7939.7
+   ],
+   "evidence": {
+    "grand_camlica": "observed outline (OSM relation 7534888); 6 minarets, 4 x 107.1 m, dome 72 m (published)",
+    "others": "162 visible OSM building=mosque footprints, proportions inferred"
+   }
+  }
+ ],
+ "colours": "vertex colours (sRGB), no textures",
+ "frame": "campus-local absolute"
+}

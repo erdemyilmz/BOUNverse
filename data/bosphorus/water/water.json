@@ -1,0 +1,345 @@
+{
+ "sea_y": -101.118,
+ "sea_y_source": "0 m above sea level = the campus terrain.glb 'sea' mesh (y -101.118); the heightfield's -102.618 cells are its sea floor",
+ "campus_overlap_note": "not needed in the app: terrain.glb already draws its own sea mesh inside the campus rectangle",
+ "tile_m": 2000.0,
+ "tiles": [
+  {
+   "file": "water_-4500_3500.glb",
+   "bounds_xz": [
+    -4500.0,
+    3500.0,
+    -2500.0,
+    5500.0
+   ],
+   "triangles": 72,
+   "area_km2": 1.488
+  },
+  {
+   "file": "water_-4500_5500.glb",
+   "bounds_xz": [
+    -4500.0,
+    5500.0,
+    -2500.0,
+    7500.0
+   ],
+   "triangles": 134,
+   "area_km2": 2.586
+  },
+  {
+   "file": "water_-4500_7500.glb",
+   "bounds_xz": [
+    -4500.0,
+    7500.0,
+    -2500.0,
+    9500.0
+   ],
+   "triangles": 62,
+   "area_km2": 1.087
+  },
+  {
+   "file": "water_-2500_-8500.glb",
+   "bounds_xz": [
+    -2500.0,
+    -8500.0,
+    -500.0,
+    -6500.0
+   ],
+   "triangles": 88,
+   "area_km2": 0.476
+  },
+  {
+   "file": "water_-2500_-500.glb",
+   "bounds_xz": [
+    -2500.0,
+    -500.0,
+    -500.0,
+    1500.0
+   ],
+   "triangles": 40,
+   "area_km2": 0.019
+  },
+  {
+   "file": "water_-2500_1500.glb",
+   "bounds_xz": [
+    -2500.0,
+    1500.0,
+    -500.0,
+    3500.0
+   ],
+   "triangles": 63,
+   "area_km2": 0.924
+  },
+  {
+   "file": "water_-2500_3500.glb",
+   "bounds_xz": [
+    -2500.0,
+    3500.0,
+    -500.0,
+    5500.0
+   ],
+   "triangles": 165,
+   "area_km2": 2.453
+  },
+  {
+   "file": "water_-2500_5500.glb",
+   "bounds_xz": [
+    -2500.0,
+    5500.0,
+    -500.0,
+    7500.0
+   ],
+   "triangles": 37,
+   "area_km2": 0.072
+  },
+  {
+   "file": "water_-500_-10500.glb",
+   "bounds_xz": [
+    -500.0,
+    -10500.0,
+    1500.0,
+    -8500.0
+   ],
+   "triangles": 107,
+   "area_km2": 1.45
+  },
+  {
+   "file": "water_-500_-8500.glb",
+   "bounds_xz": [
+    -500.0,
+    -8500.0,
+    1500.0,
+    -6500.0
+   ],
+   "triangles": 52,
+   "area_km2": 3.52
+  },
+  {
+   "file": "water_-500_-6500.glb",
+   "bounds_xz": [
+    -500.0,
+    -6500.0,
+    1500.0,
+    -4500.0
+   ],
+   "triangles": 117,
+   "area_km2": 1.098
+  },
+  {
+   "file": "water_-500_-4500.glb",
+   "bounds_xz": [
+    -500.0,
+    -4500.0,
+    1500.0,
+    -2500.0
+   ],
+   "triangles": 170,
+   "area_km2": 0.891
+  },
+  {
+   "file": "water_-500_-2500.glb",
+   "bounds_xz": [
+    -500.0,
+    -2500.0,
+    1500.0,
+    -500.0
+   ],
+   "triangles": 132,
+   "area_km2": 1.782
+  },
+  {
+   "file": "water_-500_-500.glb",
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    1500.0,
+    1500.0
+   ],
+   "triangles": 190,
+   "area_km2": 1.684
+  },
+  {
+   "file": "water_-500_1500.glb",
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    1500.0,
+    3500.0
+   ],
+   "triangles": 107,
+   "area_km2": 1.513
+  },
+  {
+   "file": "water_-500_3500.glb",
+   "bounds_xz": [
+    -500.0,
+    3500.0,
+    1500.0,
+    5500.0
+   ],
+   "triangles": 42,
+   "area_km2": 0.396
+  },
+  {
+   "file": "water_1500_-14500.glb",
+   "bounds_xz": [
+    1500.0,
+    -14500.0,
+    3500.0,
+    -12500.0
+   ],
+   "triangles": 26,
+   "area_km2": 0.091
+  },
+  {
+   "file": "water_1500_-12500.glb",
+   "bounds_xz": [
+    1500.0,
+    -12500.0,
+    3500.0,
+    -10500.0
+   ],
+   "triangles": 152,
+   "area_km2": 1.958
+  },
+  {
+   "file": "water_1500_-10500.glb",
+   "bounds_xz": [
+    1500.0,
+    -10500.0,
+    3500.0,
+    -8500.0
+   ],
+   "triangles": 207,
+   "area_km2": 2.031
+  },
+  {
+   "file": "water_1500_-8500.glb",
+   "bounds_xz": [
+    1500.0,
+    -8500.0,
+    3500.0,
+    -6500.0
+   ],
+   "triangles": 105,
+   "area_km2": 1.129
+  },
+  {
+   "file": "water_1500_-6500.glb",
+   "bounds_xz": [
+    1500.0,
+    -6500.0,
+    3500.0,
+    -4500.0
+   ],
+   "triangles": 158,
+   "area_km2": 2.993
+  },
+  {
+   "file": "water_1500_-4500.glb",
+   "bounds_xz": [
+    1500.0,
+    -4500.0,
+    3500.0,
+    -2500.0
+   ],
+   "triangles": 146,
+   "area_km2": 3.14
+  },
+  {
+   "file": "water_1500_-2500.glb",
+   "bounds_xz": [
+    1500.0,
+    -2500.0,
+    3500.0,
+    -500.0
+   ],
+   "triangles": 17,
+   "area_km2": 0.042
+  },
+  {
+   "file": "water_3500_-14500.glb",
+   "bounds_xz": [
+    3500.0,
+    -14500.0,
+    5500.0,
+    -12500.0
+   ],
+   "triangles": 139,
+   "area_km2": 2.48
+  },
+  {
+   "file": "water_3500_-12500.glb",
+   "bounds_xz": [
+    3500.0,
+    -12500.0,
+    5500.0,
+    -10500.0
+   ],
+   "triangles": 89,
+   "area_km2": 3.217
+  },
+  {
+   "file": "water_3500_-6500.glb",
+   "bounds_xz": [
+    3500.0,
+    -6500.0,
+    5500.0,
+    -4500.0
+   ],
+   "triangles": 60,
+   "area_km2": 0.178
+  },
+  {
+   "file": "water_3500_-4500.glb",
+   "bounds_xz": [
+    3500.0,
+    -4500.0,
+    5500.0,
+    -2500.0
+   ],
+   "triangles": 104,
+   "area_km2": 0.329
+  },
+  {
+   "file": "water_5500_-14500.glb",
+   "bounds_xz": [
+    5500.0,
+    -14500.0,
+    7500.0,
+    -12500.0
+   ],
+   "triangles": 181,
+   "area_km2": 2.238
+  },
+  {
+   "file": "water_5500_-12500.glb",
+   "bounds_xz": [
+    5500.0,
+    -12500.0,
+    7500.0,
+    -10500.0
+   ],
+   "triangles": 35,
+   "area_km2": 0.247
+  },
+  {
+   "file": "water_7500_-14500.glb",
+   "bounds_xz": [
+    7500.0,
+    -14500.0,
+    9500.0,
+    -12500.0
+   ],
+   "triangles": 58,
+   "area_km2": 0.217
+  }
+ ],
+ "campus_overlap": {
+  "file": "water_campus.glb",
+  "triangles": 106
+ },
+ "sea_area_km2": 42.12,
+ "coastline_ways": 51,
+ "classification": "polygonised OSM coastline + extent box; faces voted sea/land by the Copernicus water cells"
+}

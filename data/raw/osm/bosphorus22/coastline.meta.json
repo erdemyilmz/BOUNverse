@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:600][maxsize:1073741824][bbox:41.0075,28.997,41.2147,29.2177];(way[\"natural\"=\"coastline\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-17T16:29:58+00:00",
+ "osm_base_timestamp": "2026-12-17T16:28:16Z",
+ "element_count": 51,
+ "bytes": 217390,
+ "sha256": "f25d475e680898579755b4bfee27d45754a629aa2fda6af581fdc7dc3ac2bde5",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}

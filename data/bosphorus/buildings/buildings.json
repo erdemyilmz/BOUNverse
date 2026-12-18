@@ -1,0 +1,1101 @@
+{
+ "layout": "Float32 x y z yaw sx sy sz r g b (sRGB 0-1); yaw radians about +Y; geometry origin at base centre",
+ "geometries": {
+  "box": "unit cube, base at y=0 (walls, flat roof)",
+  "hip": "unit square pyramid / hip cap, base at y=0"
+ },
+ "height_evidence": {
+  "observed": 1494,
+  "estimated": 293,
+  "inferred": 68130,
+  "skipped_invisible": 59601,
+  "skipped_campus": 243
+ },
+ "batches": [
+  {
+   "file": "walls_-1_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 4,
+   "bounds_xz": [
+    -6500.0,
+    -4500.0,
+    -4500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_-1_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 2,
+   "bounds_xz": [
+    -6500.0,
+    -4500.0,
+    -4500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_0_3.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 4,
+   "bounds_xz": [
+    -4500.0,
+    -8500.0,
+    -2500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "roofs_0_3.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 3,
+   "bounds_xz": [
+    -4500.0,
+    -8500.0,
+    -2500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "walls_0_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 5,
+   "bounds_xz": [
+    -4500.0,
+    -6500.0,
+    -2500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_0_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 3,
+   "bounds_xz": [
+    -4500.0,
+    -6500.0,
+    -2500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_0_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 338,
+   "bounds_xz": [
+    -4500.0,
+    -4500.0,
+    -2500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_0_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 98,
+   "bounds_xz": [
+    -4500.0,
+    -4500.0,
+    -2500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_0_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1468,
+   "bounds_xz": [
+    -4500.0,
+    -2500.0,
+    -2500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_0_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 367,
+   "bounds_xz": [
+    -4500.0,
+    -2500.0,
+    -2500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_0_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1690,
+   "bounds_xz": [
+    -4500.0,
+    -500.0,
+    -2500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_0_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 504,
+   "bounds_xz": [
+    -4500.0,
+    -500.0,
+    -2500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_0_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 733,
+   "bounds_xz": [
+    -4500.0,
+    5500.0,
+    -2500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_0_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 231,
+   "bounds_xz": [
+    -4500.0,
+    5500.0,
+    -2500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "walls_1_3.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 623,
+   "bounds_xz": [
+    -2500.0,
+    -8500.0,
+    -500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "roofs_1_3.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 166,
+   "bounds_xz": [
+    -2500.0,
+    -8500.0,
+    -500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "walls_1_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 588,
+   "bounds_xz": [
+    -2500.0,
+    -6500.0,
+    -500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_1_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 142,
+   "bounds_xz": [
+    -2500.0,
+    -6500.0,
+    -500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_1_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 744,
+   "bounds_xz": [
+    -2500.0,
+    -4500.0,
+    -500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_1_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 284,
+   "bounds_xz": [
+    -2500.0,
+    -4500.0,
+    -500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_1_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 3602,
+   "bounds_xz": [
+    -2500.0,
+    -2500.0,
+    -500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_1_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1460,
+   "bounds_xz": [
+    -2500.0,
+    -2500.0,
+    -500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_1_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2870,
+   "bounds_xz": [
+    -2500.0,
+    -500.0,
+    -500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_1_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 901,
+   "bounds_xz": [
+    -2500.0,
+    -500.0,
+    -500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_1_8.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1654,
+   "bounds_xz": [
+    -2500.0,
+    1500.0,
+    -500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "roofs_1_8.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 633,
+   "bounds_xz": [
+    -2500.0,
+    1500.0,
+    -500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "walls_1_9.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 615,
+   "bounds_xz": [
+    -2500.0,
+    3500.0,
+    -500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "roofs_1_9.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 218,
+   "bounds_xz": [
+    -2500.0,
+    3500.0,
+    -500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "walls_1_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2748,
+   "bounds_xz": [
+    -2500.0,
+    5500.0,
+    -500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_1_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 899,
+   "bounds_xz": [
+    -2500.0,
+    5500.0,
+    -500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "walls_2_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 856,
+   "bounds_xz": [
+    -500.0,
+    -6500.0,
+    1500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_2_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 225,
+   "bounds_xz": [
+    -500.0,
+    -6500.0,
+    1500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_2_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1542,
+   "bounds_xz": [
+    -500.0,
+    -4500.0,
+    1500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_2_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 426,
+   "bounds_xz": [
+    -500.0,
+    -4500.0,
+    1500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_2_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2100,
+   "bounds_xz": [
+    -500.0,
+    -2500.0,
+    1500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_2_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 741,
+   "bounds_xz": [
+    -500.0,
+    -2500.0,
+    1500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_2_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1418,
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_2_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 519,
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_2_8.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1339,
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    1500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "roofs_2_8.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 506,
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    1500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "walls_2_9.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2946,
+   "bounds_xz": [
+    -500.0,
+    3500.0,
+    1500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "roofs_2_9.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1045,
+   "bounds_xz": [
+    -500.0,
+    3500.0,
+    1500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "walls_2_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2062,
+   "bounds_xz": [
+    -500.0,
+    5500.0,
+    1500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_2_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 568,
+   "bounds_xz": [
+    -500.0,
+    5500.0,
+    1500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "walls_3_3.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1823,
+   "bounds_xz": [
+    1500.0,
+    -8500.0,
+    3500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "roofs_3_3.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 787,
+   "bounds_xz": [
+    1500.0,
+    -8500.0,
+    3500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "walls_3_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1616,
+   "bounds_xz": [
+    1500.0,
+    -6500.0,
+    3500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_3_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 741,
+   "bounds_xz": [
+    1500.0,
+    -6500.0,
+    3500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_3_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 683,
+   "bounds_xz": [
+    1500.0,
+    -4500.0,
+    3500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_3_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 298,
+   "bounds_xz": [
+    1500.0,
+    -4500.0,
+    3500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_3_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2500,
+   "bounds_xz": [
+    1500.0,
+    -2500.0,
+    3500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_3_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 810,
+   "bounds_xz": [
+    1500.0,
+    -2500.0,
+    3500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_3_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 3674,
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    3500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_3_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1259,
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    3500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_3_8.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 3554,
+   "bounds_xz": [
+    1500.0,
+    1500.0,
+    3500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "roofs_3_8.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1229,
+   "bounds_xz": [
+    1500.0,
+    1500.0,
+    3500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "walls_3_9.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 3040,
+   "bounds_xz": [
+    1500.0,
+    3500.0,
+    3500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "roofs_3_9.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 994,
+   "bounds_xz": [
+    1500.0,
+    3500.0,
+    3500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "walls_3_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1398,
+   "bounds_xz": [
+    1500.0,
+    5500.0,
+    3500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_3_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 378,
+   "bounds_xz": [
+    1500.0,
+    5500.0,
+    3500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "walls_4_3.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 450,
+   "bounds_xz": [
+    3500.0,
+    -8500.0,
+    5500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "roofs_4_3.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 207,
+   "bounds_xz": [
+    3500.0,
+    -8500.0,
+    5500.0,
+    -6500.0
+   ]
+  },
+  {
+   "file": "walls_4_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 3342,
+   "bounds_xz": [
+    3500.0,
+    -6500.0,
+    5500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_4_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1540,
+   "bounds_xz": [
+    3500.0,
+    -6500.0,
+    5500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_4_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 4681,
+   "bounds_xz": [
+    3500.0,
+    -4500.0,
+    5500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_4_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 2013,
+   "bounds_xz": [
+    3500.0,
+    -4500.0,
+    5500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_4_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1702,
+   "bounds_xz": [
+    3500.0,
+    -2500.0,
+    5500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_4_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 644,
+   "bounds_xz": [
+    3500.0,
+    -2500.0,
+    5500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_4_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 60,
+   "bounds_xz": [
+    3500.0,
+    -500.0,
+    5500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_4_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 27,
+   "bounds_xz": [
+    3500.0,
+    -500.0,
+    5500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_4_8.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 2303,
+   "bounds_xz": [
+    3500.0,
+    1500.0,
+    5500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "roofs_4_8.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 991,
+   "bounds_xz": [
+    3500.0,
+    1500.0,
+    5500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "walls_4_9.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 4726,
+   "bounds_xz": [
+    3500.0,
+    3500.0,
+    5500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "roofs_4_9.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 1747,
+   "bounds_xz": [
+    3500.0,
+    3500.0,
+    5500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "walls_4_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1897,
+   "bounds_xz": [
+    3500.0,
+    5500.0,
+    5500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_4_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 426,
+   "bounds_xz": [
+    3500.0,
+    5500.0,
+    5500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "walls_5_4.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 30,
+   "bounds_xz": [
+    5500.0,
+    -6500.0,
+    7500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "roofs_5_4.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 17,
+   "bounds_xz": [
+    5500.0,
+    -6500.0,
+    7500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "walls_5_5.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 1498,
+   "bounds_xz": [
+    5500.0,
+    -4500.0,
+    7500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "roofs_5_5.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 492,
+   "bounds_xz": [
+    5500.0,
+    -4500.0,
+    7500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "walls_5_6.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 232,
+   "bounds_xz": [
+    5500.0,
+    -2500.0,
+    7500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "roofs_5_6.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 76,
+   "bounds_xz": [
+    5500.0,
+    -2500.0,
+    7500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "walls_5_7.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 8,
+   "bounds_xz": [
+    5500.0,
+    -500.0,
+    7500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "roofs_5_7.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 3,
+   "bounds_xz": [
+    5500.0,
+    -500.0,
+    7500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "walls_5_8.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 9,
+   "bounds_xz": [
+    5500.0,
+    1500.0,
+    7500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "roofs_5_8.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 6,
+   "bounds_xz": [
+    5500.0,
+    1500.0,
+    7500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "walls_5_9.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 250,
+   "bounds_xz": [
+    5500.0,
+    3500.0,
+    7500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "roofs_5_9.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 78,
+   "bounds_xz": [
+    5500.0,
+    3500.0,
+    7500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "walls_5_10.bin",
+   "geometry": "box",
+   "stride": 10,
+   "count": 492,
+   "bounds_xz": [
+    5500.0,
+    5500.0,
+    7500.0,
+    7500.0
+   ]
+  },
+  {
+   "file": "roofs_5_10.bin",
+   "geometry": "hip",
+   "stride": 10,
+   "count": 131,
+   "bounds_xz": [
+    5500.0,
+    5500.0,
+    7500.0,
+    7500.0
+   ]
+  }
+ ],
+ "instances": {
+  "walls": 69917,
+  "roofs": 24835
+ },
+ "source": "OSM building footprints (ODbL) within the campus viewshed"
+}

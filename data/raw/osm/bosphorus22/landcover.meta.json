@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.0075,28.997,41.2147,29.2177];(nwr[\"landuse\"~\"^(forest|residential|commercial|retail|industrial|cemetery|grass|meadow|recreation_ground|military|construction|allotments|farmland|orchard)$\"];nwr[\"natural\"~\"^(wood|scrub|grassland|heath|beach|bare_rock|water)$\"];nwr[\"leisure\"~\"^(park|garden|golf_course|pitch|nature_reserve)$\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-17T16:43:23+00:00",
+ "osm_base_timestamp": "2026-12-17T16:41:35Z",
+ "element_count": 7961,
+ "bytes": 11068261,
+ "sha256": "5bbd948a82c8fbda58b8f29305b1bc82cd248f341d0d7d771d385014ac993d63",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}

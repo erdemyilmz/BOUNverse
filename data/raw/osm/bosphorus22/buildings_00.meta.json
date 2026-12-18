@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.025,29.005,41.065,29.045];(way[\"building\"];relation[\"building\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-17T16:55:55+00:00",
+ "osm_base_timestamp": "2026-12-17T16:53:56Z",
+ "element_count": 5075,
+ "bytes": 3339516,
+ "sha256": "528310b5194083b9311ff5d5b466b6add79a78f1d7743a3a6f696439d1e8aae5",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}
