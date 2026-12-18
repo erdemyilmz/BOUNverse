@@ -1,0 +1,6712 @@
+{
+ "query": "?dev&production=baked",
+ "groundedAt": 9.217,
+ "requests": [
+  {
+   "url": "/?dev&production=baked",
+   "status": 200,
+   "bytes": 744,
+   "t": 0.024,
+   "type": "document"
+  },
+  {
+   "url": "/@vite/client",
+   "status": 200,
+   "bytes": 179008,
+   "t": 0.033,
+   "type": "script"
+  },
+  {
+   "url": "/src/main.ts?t=1797529522291",
+   "status": 200,
+   "bytes": 173941,
+   "t": 0.033,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/vite/dist/client/env.mjs",
+   "status": 200,
+   "bytes": 3478,
+   "t": 0.043,
+   "type": "script"
+  },
+  {
+   "url": "/src/scene-transition.ts?t=1797524232014",
+   "status": 200,
+   "bytes": 15956,
+   "t": 0.043,
+   "type": "script"
+  },
+  {
+   "url": "/src/style.css",
+   "status": 200,
+   "bytes": 13296,
+   "t": 0.044,
+   "type": "script"
+  },
+  {
+   "url": "/src/campus-audio.ts",
+   "status": 200,
+   "bytes": 25112,
+   "t": 0.046,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three.js?v=46084f35",
+   "status": 200,
+   "bytes": 65892,
+   "t": 0.046,
+   "type": "script"
+  },
+  {
+   "url": "/src/environment-lighting.ts",
+   "status": 200,
+   "bytes": 35884,
+   "t": 0.058,
+   "type": "script"
+  },
+  {
+   "url": "/src/fixtures/demo.ts",
+   "status": 200,
+   "bytes": 8907,
+   "t": 0.059,
+   "type": "script"
+  },
+  {
+   "url": "/src/data.ts",
+   "status": 200,
+   "bytes": 12294,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/src/developer-inspection.ts",
+   "status": 200,
+   "bytes": 7270,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/src/collision-debug.ts",
+   "status": 200,
+   "bytes": 21712,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/src/environment-post.ts",
+   "status": 200,
+   "bytes": 9939,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/src/native-splats.ts",
+   "status": 200,
+   "bytes": 58884,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/src/world.ts?t=1797529522291",
+   "status": 200,
+   "bytes": 80912,
+   "t": 0.06,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-PA4NCWBZ.js?v=46084f35",
+   "status": 200,
+   "bytes": 572281,
+   "t": 0.061,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-Q4AC2O6Z.js?v=46084f35",
+   "status": 200,
+   "bytes": 1767,
+   "t": 0.091,
+   "type": "script"
+  },
+  {
+   "url": "/src/evening.ts",
+   "status": 200,
+   "bytes": 10052,
+   "t": 0.094,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_loaders_HDRLoader__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 10668,
+   "t": 0.094,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_objects_Sky__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 6706,
+   "t": 0.094,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_postprocessing_RenderPass__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 3192,
+   "t": 0.1,
+   "type": "script"
+  },
+  {
+   "url": "/src/daylight-analysis.ts",
+   "status": 200,
+   "bytes": 5740,
+   "t": 0.1,
+   "type": "script"
+  },
+  {
+   "url": "/src/pedestrian-geometry.ts",
+   "status": 200,
+   "bytes": 18781,
+   "t": 0.1,
+   "type": "script"
+  },
+  {
+   "url": "/@fs/C:/Users/serha/Documents/ChatGPT/bogazici%20openworld/contracts/campus.schema.json?import",
+   "status": 200,
+   "bytes": 7056,
+   "t": 0.101,
+   "type": "script"
+  },
+  {
+   "url": "/src/reconstructions/hamlin-washburn.json?import",
+   "status": 200,
+   "bytes": 1059,
+   "t": 0.101,
+   "type": "script"
+  },
+  {
+   "url": "/src/reconstructions/hamlin-washburn-region.json?import",
+   "status": 200,
+   "bytes": 2858,
+   "t": 0.101,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_postprocessing_EffectComposer__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 12717,
+   "t": 0.101,
+   "type": "script"
+  },
+  {
+   "url": "/src/photo-surfaces.ts",
+   "status": 200,
+   "bytes": 34006,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_postprocessing_OutputPass__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 5283,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/reconstruction-region.ts",
+   "status": 200,
+   "bytes": 27394,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/representation-policy.ts",
+   "status": 200,
+   "bytes": 1756,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_postprocessing_GTAOPass__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 47414,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/reconstruction-effects.ts",
+   "status": 200,
+   "bytes": 35717,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/architectural-materials.ts",
+   "status": 200,
+   "bytes": 16458,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/environment-materials.ts",
+   "status": 200,
+   "bytes": 41840,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/hedge-detail.ts",
+   "status": 200,
+   "bytes": 15096,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/environment-vegetation.ts",
+   "status": 200,
+   "bytes": 44183,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/photographic-world.ts",
+   "status": 200,
+   "bytes": 57863,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/nextgen-world.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 24345,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/architecture-batching.ts",
+   "status": 200,
+   "bytes": 8708,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/aligned-meshes.ts",
+   "status": 200,
+   "bytes": 32223,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/infrastructure.ts",
+   "status": 200,
+   "bytes": 88230,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 100824,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-world.ts?t=1797529522291",
+   "status": 200,
+   "bytes": 100669,
+   "t": 0.108,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/ajv.js?v=46084f35",
+   "status": 200,
+   "bytes": 263576,
+   "t": 0.11,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/@dimforge_rapier3d-compat.js?v=46084f35",
+   "status": 200,
+   "bytes": 2280861,
+   "t": 0.11,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-LHVUQBBK.js?v=46084f35",
+   "status": 200,
+   "bytes": 1076623,
+   "t": 0.112,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-CD5ZRTEN.js?v=46084f35",
+   "status": 200,
+   "bytes": 2751,
+   "t": 0.112,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-NY4Z4LNU.js?v=46084f35",
+   "status": 200,
+   "bytes": 656,
+   "t": 0.113,
+   "type": "script"
+  },
+  {
+   "url": "/src/photographic-lawn.ts",
+   "status": 200,
+   "bytes": 12080,
+   "t": 0.113,
+   "type": "script"
+  },
+  {
+   "url": "/src/nextgen-masonry.ts",
+   "status": 200,
+   "bytes": 8901,
+   "t": 0.113,
+   "type": "script"
+  },
+  {
+   "url": "/src/nextgen-detail.ts",
+   "status": 200,
+   "bytes": 27292,
+   "t": 0.113,
+   "type": "script"
+  },
+  {
+   "url": "/src/residency.ts",
+   "status": 200,
+   "bytes": 7741,
+   "t": 0.113,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_utils_BufferGeometryUtils__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 3666,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/passage-return.ts",
+   "status": 200,
+   "bytes": 8579,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/nextgen-vegetation.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 79541,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/square-grade.ts",
+   "status": 200,
+   "bytes": 10828,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/landscape21.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 16013,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_libs_meshopt_decoder__module__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 25388,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-ground-v18.ts",
+   "status": 200,
+   "bytes": 15305,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/photographic-preview.ts",
+   "status": 200,
+   "bytes": 26988,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/chunk-OQYESQ65.js?v=46084f35",
+   "status": 200,
+   "bytes": 28467,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/environment-wind.ts",
+   "status": 200,
+   "bytes": 41070,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/facade-review.ts",
+   "status": 200,
+   "bytes": 8403,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/node_modules/.vite/deps/three_addons_loaders_KTX2Loader__js.js?v=46084f35",
+   "status": 200,
+   "bytes": 77829,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-ground.ts",
+   "status": 200,
+   "bytes": 3596,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-assets.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 41828,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-lightmaps.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 23564,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-masks.ts",
+   "status": 200,
+   "bytes": 6201,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-batching.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 21656,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-atmosphere.ts?t=1797529522291",
+   "status": 200,
+   "bytes": 39537,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-library.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 74457,
+   "t": 0.115,
+   "type": "script"
+  },
+  {
+   "url": "/src/hedge-regions.ts",
+   "status": 200,
+   "bytes": 5643,
+   "t": 0.121,
+   "type": "script"
+  },
+  {
+   "url": "/src/ground-cover.ts",
+   "status": 200,
+   "bytes": 5421,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/grass-exclusions.ts",
+   "status": 200,
+   "bytes": 8629,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/court-mesh.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 9627,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-compression.ts",
+   "status": 200,
+   "bytes": 25082,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/leaf-calibration.json?import",
+   "status": 200,
+   "bytes": 3502,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/slat-bench.ts",
+   "status": 200,
+   "bytes": 4742,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/strait22.ts?t=1797529522291",
+   "status": 200,
+   "bytes": 19162,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/production-variants.ts",
+   "status": 200,
+   "bytes": 9138,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/living-meadow.ts?t=1797529522270",
+   "status": 200,
+   "bytes": 68245,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/src/shared-trees.json?import",
+   "status": 200,
+   "bytes": 11674,
+   "t": 0.122,
+   "type": "script"
+  },
+  {
+   "url": "/environment/sky/daylight.hdr",
+   "status": 200,
+   "bytes": 1435119,
+   "t": 0.426,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/campus.json",
+   "status": 200,
+   "bytes": 444999,
+   "t": 0.429,
+   "type": "fetch"
+  },
+  {
+   "url": "/src/photographic-contract.ts",
+   "status": 200,
+   "bytes": 23524,
+   "t": 1.884,
+   "type": "script"
+  },
+  {
+   "url": "/reconstruction-zones.json",
+   "status": 200,
+   "bytes": 588934,
+   "t": 1.885,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/materials/asphalt/arm.jpg",
+   "status": 200,
+   "bytes": 296770,
+   "t": 3.516,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/asphalt/color.jpg",
+   "status": 200,
+   "bytes": 731707,
+   "t": 3.518,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/stone/arm.jpg",
+   "status": 200,
+   "bytes": 623281,
+   "t": 3.518,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/stone/color.jpg",
+   "status": 200,
+   "bytes": 817710,
+   "t": 3.519,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/stone/normal.jpg",
+   "status": 200,
+   "bytes": 873564,
+   "t": 3.519,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/cobblestone/arm.jpg",
+   "status": 200,
+   "bytes": 169480,
+   "t": 3.52,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/cobblestone/color.jpg",
+   "status": 200,
+   "bytes": 459525,
+   "t": 3.52,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/cobblestone/normal.jpg",
+   "status": 200,
+   "bytes": 785399,
+   "t": 3.521,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/oak.png",
+   "status": 200,
+   "bytes": 238115,
+   "t": 3.521,
+   "type": "image"
+  },
+  {
+   "url": "/environment/nextgen/materials/wood_table_001/color.jpg",
+   "status": 200,
+   "bytes": 215573,
+   "t": 3.525,
+   "type": "image"
+  },
+  {
+   "url": "/environment/nextgen/materials/wood_table_001/normal.jpg",
+   "status": 200,
+   "bytes": 51927,
+   "t": 3.525,
+   "type": "image"
+  },
+  {
+   "url": "/environment/nextgen/materials/wood_table_001/arm.jpg",
+   "status": 200,
+   "bytes": 214520,
+   "t": 3.525,
+   "type": "image"
+  },
+  {
+   "url": "/environment/nextgen/materials/brown_mud_03/color.jpg",
+   "status": 200,
+   "bytes": 526262,
+   "t": 3.525,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/asphalt/normal.jpg",
+   "status": 200,
+   "bytes": 1240122,
+   "t": 3.525,
+   "type": "image"
+  },
+  {
+   "url": "/reconstruction-assets/surfaces/colour-atlas.png",
+   "status": 200,
+   "bytes": 5869652,
+   "t": 3.534,
+   "type": "image"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2b75280b-8602-4a34-a51c-6d765ef36184",
+   "status": 200,
+   "bytes": -74,
+   "t": 3.54,
+   "type": "script"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2b75280b-8602-4a34-a51c-6d765ef36184",
+   "status": 200,
+   "bytes": -74,
+   "t": 3.54,
+   "type": "script"
+  },
+  {
+   "url": "/environment/vegetation/models.json",
+   "status": 200,
+   "bytes": 2488,
+   "t": 3.545,
+   "type": "fetch"
+  },
+  {
+   "url": "/reconstruction-assets/mesh-zones.json",
+   "status": 200,
+   "bytes": 133,
+   "t": 3.546,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/nextgen/mesh-zones.json",
+   "status": 200,
+   "bytes": 2406,
+   "t": 3.546,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/nextgen/mesh-zones.json",
+   "status": 200,
+   "bytes": 2406,
+   "t": 3.546,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/nextgen/bosphorus-context.glb",
+   "status": 200,
+   "bytes": 860772,
+   "t": 3.552,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/placements.json",
+   "status": 200,
+   "bytes": 23020,
+   "t": 3.557,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/ATTRIBUTION.txt",
+   "status": 200,
+   "bytes": 318,
+   "t": 3.558,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/manifest.json",
+   "status": 200,
+   "bytes": 239081,
+   "t": 3.559,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162767860.glb",
+   "status": 200,
+   "bytes": 2600,
+   "t": 3.559,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852658.glb",
+   "status": 200,
+   "bytes": 2604,
+   "t": 3.577,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852672.glb",
+   "status": 200,
+   "bytes": 2148,
+   "t": 3.577,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852683.glb",
+   "status": 200,
+   "bytes": 2152,
+   "t": 3.577,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852688.glb",
+   "status": 200,
+   "bytes": 3504,
+   "t": 3.577,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449851.glb",
+   "status": 200,
+   "bytes": 2412,
+   "t": 3.58,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449877.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.58,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-583786069.glb",
+   "status": 200,
+   "bytes": 2376,
+   "t": 3.58,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746783197.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746788640.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746788644.glb",
+   "status": 200,
+   "bytes": 2152,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-783829841.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-1318604580.glb",
+   "status": 200,
+   "bytes": 2152,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-1322132545.glb",
+   "status": 200,
+   "bytes": 2600,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852660.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852671.glb",
+   "status": 200,
+   "bytes": 3056,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449861.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449883.glb",
+   "status": 200,
+   "bytes": 2148,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449862.glb",
+   "status": 200,
+   "bytes": 4624,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-277630503.glb",
+   "status": 200,
+   "bytes": 2148,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-350966143.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.586,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-501596224.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.59,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-738177370.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.59,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-738177372.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.59,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-738177373.glb",
+   "status": 200,
+   "bytes": 2136,
+   "t": 3.59,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-738177377.glb",
+   "status": 200,
+   "bytes": 3608,
+   "t": 3.59,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746788646.glb",
+   "status": 200,
+   "bytes": 2140,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746789615.glb",
+   "status": 200,
+   "bytes": 2148,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746907534.glb",
+   "status": 200,
+   "bytes": 3832,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-746912646.glb",
+   "status": 200,
+   "bytes": 2148,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-1318604578.glb",
+   "status": 200,
+   "bytes": 2156,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-1318604579.glb",
+   "status": 200,
+   "bytes": 2152,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-162852666.glb",
+   "status": 200,
+   "bytes": 3724,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-167449866.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/osm-way-583786068.glb",
+   "status": 200,
+   "bytes": 2144,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/gis-yapi-108.glb",
+   "status": 200,
+   "bytes": 3028,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/buildings/gis-yapi-69.glb",
+   "status": 200,
+   "bytes": 2116,
+   "t": 3.591,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162767842.glb",
+   "status": 200,
+   "bytes": 2412,
+   "t": 3.593,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162767834.glb",
+   "status": 200,
+   "bytes": 1804,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162767847.glb",
+   "status": 200,
+   "bytes": 14284,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162852665.glb",
+   "status": 200,
+   "bytes": 7292,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162852674.glb",
+   "status": 200,
+   "bytes": 6072,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162852687.glb",
+   "status": 200,
+   "bytes": 7592,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167447113.glb",
+   "status": 200,
+   "bytes": 6680,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167447114.glb",
+   "status": 200,
+   "bytes": 13052,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167449848.glb",
+   "status": 200,
+   "bytes": 2408,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167449852.glb",
+   "status": 200,
+   "bytes": 10632,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-708770143.glb",
+   "status": 200,
+   "bytes": 8200,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167449855.glb",
+   "status": 200,
+   "bytes": 6072,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746788634.glb",
+   "status": 200,
+   "bytes": 7892,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746788632.glb",
+   "status": 200,
+   "bytes": 11240,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746788635.glb",
+   "status": 200,
+   "bytes": 6072,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746788636.glb",
+   "status": 200,
+   "bytes": 7288,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162852654.glb",
+   "status": 200,
+   "bytes": 4240,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746788641.glb",
+   "status": 200,
+   "bytes": 5768,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-162852684.glb",
+   "status": 200,
+   "bytes": 5464,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167447110.glb",
+   "status": 200,
+   "bytes": 12460,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-167449858.glb",
+   "status": 200,
+   "bytes": 2112,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-710082946.glb",
+   "status": 200,
+   "bytes": 2416,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-746783196.glb",
+   "status": 200,
+   "bytes": 3024,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-748974020.glb",
+   "status": 200,
+   "bytes": 7288,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/stairs/osm-way-783830284.glb",
+   "status": 200,
+   "bytes": 6376,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/controls.gz",
+   "status": 200,
+   "bytes": 967579,
+   "t": 3.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/opposite-shore.glb",
+   "status": 200,
+   "bytes": 4005340,
+   "t": 3.635,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/terrain/terrain.glb",
+   "status": 200,
+   "bytes": 5112520,
+   "t": 4.527,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s.glb",
+   "status": 200,
+   "bytes": 5607024,
+   "t": 4.538,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/nextgen/materials/brown_mud_03/arm.jpg",
+   "status": 200,
+   "bytes": 277655,
+   "t": 4.688,
+   "type": "image"
+  },
+  {
+   "url": "/environment/production/ground-coverage.png",
+   "status": 200,
+   "bytes": 108633,
+   "t": 4.689,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/bark-color.jpg",
+   "status": 200,
+   "bytes": 659592,
+   "t": 4.689,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/bark-normal.jpg",
+   "status": 200,
+   "bytes": 1015623,
+   "t": 4.691,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/bark-arm.jpg",
+   "status": 200,
+   "bytes": 232742,
+   "t": 4.691,
+   "type": "image"
+  },
+  {
+   "url": "/environment/nextgen/materials/brown_mud_03/normal.jpg",
+   "status": 200,
+   "bytes": 1229474,
+   "t": 4.694,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/broadleaf-0-atlas.png",
+   "status": 200,
+   "bytes": 1096990,
+   "t": 4.694,
+   "type": "image"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-057.glb",
+   "status": 200,
+   "bytes": 6715220,
+   "t": 4.725,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/plants.glb",
+   "status": 200,
+   "bytes": 3532480,
+   "t": 4.771,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/furniture.glb",
+   "status": 200,
+   "bytes": 634192,
+   "t": 4.775,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/hardscape.glb",
+   "status": 200,
+   "bytes": 185048,
+   "t": 4.779,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/nextgen/distant-urban-context.json",
+   "status": 200,
+   "bytes": 170750,
+   "t": 4.782,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v22/lightmaps.json",
+   "status": 200,
+   "bytes": 61397,
+   "t": 4.782,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/distant-woodland.json",
+   "status": 200,
+   "bytes": 69033,
+   "t": 4.782,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/broadleaf-1-atlas.png",
+   "status": 200,
+   "bytes": 971245,
+   "t": 4.787,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/pine.png",
+   "status": 200,
+   "bytes": 303684,
+   "t": 4.787,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/umbrella-0-atlas.png",
+   "status": 200,
+   "bytes": 1032981,
+   "t": 4.789,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/umbrella-1-atlas.png",
+   "status": 200,
+   "bytes": 1030557,
+   "t": 4.79,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/conifer-0-atlas.png",
+   "status": 200,
+   "bytes": 541012,
+   "t": 4.791,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/conifer-1-atlas.png",
+   "status": 200,
+   "bytes": 527730,
+   "t": 4.792,
+   "type": "image"
+  },
+  {
+   "url": "/environment/vegetation/ash.png",
+   "status": 200,
+   "bytes": 181423,
+   "t": 4.792,
+   "type": "image"
+  },
+  {
+   "url": "/environment/lawn19/base_albedo.jpg",
+   "status": 200,
+   "bytes": 81147,
+   "t": 4.792,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/manifest.json",
+   "status": 200,
+   "bytes": 239081,
+   "t": 4.793,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/597d600d-151f-41dd-b496-a421f94f3616",
+   "status": 200,
+   "bytes": -68,
+   "t": 4.793,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/32e77f62-7069-4999-9c38-afad45500597",
+   "status": 200,
+   "bytes": -69,
+   "t": 4.793,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-023.glb",
+   "status": 200,
+   "bytes": 6332176,
+   "t": 4.841,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7b6b61af-c02c-4556-80b3-c65246bd8537",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.053,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d68c1f09-f023-40a9-a5de-ef4082dbd072",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.053,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/71520543-8834-499d-ba17-2a3132f1aea3",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.054,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/02e7cc0a-d16b-47de-86be-41be6c573053",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.054,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c7f7ae54-df14-4ff4-8ddc-c5158f7bea33",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.054,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f18f1381-616b-470a-bfef-b6c64d616380",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2b67266e-5625-4029-bb21-2e77e2c0ed6b",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/56836b89-6e9a-49d8-ba4d-c34f6f211b8a",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0f5cfa5a-4cfa-4e30-8bf8-f7c8ddf3ad7f",
+   "status": 200,
+   "bytes": -64,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/10aa60e6-f9e3-413b-bca1-1316ffedd9a0",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b8af936f-eafa-4449-a778-036ed2fb3c37",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/93a3ff8f-6c9e-499e-8d82-0065e7c35c21",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5cdf2b1f-9054-451d-a7d5-d748fe9084ef",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d7d1b486-4def-417a-8a44-a376e39ba721",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3307f004-f180-4678-85db-fcfa31107750",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5393ba9b-bf59-4956-8000-b1d3b4dc8fc4",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9301ec44-5fbc-4d15-a732-bc80e02502b4",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4720171e-f0a4-4fee-8f96-b3d3046f9580",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e1184d9e-e0c5-47f6-a62e-6ad736591509",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/237a60a4-3b57-402c-b2d7-f72c84985388",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5e78b2a7-6b34-40f3-809b-32cc0636ae5f",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/18c0e4d6-785a-4775-91b8-f21da48b7291",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/broadleaf-0.glb",
+   "status": 200,
+   "bytes": 948196,
+   "t": 5.055,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/broadleaf-1.glb",
+   "status": 200,
+   "bytes": 948200,
+   "t": 5.064,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/umbrella-0.glb",
+   "status": 200,
+   "bytes": 948224,
+   "t": 5.066,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/umbrella-1.glb",
+   "status": 200,
+   "bytes": 948224,
+   "t": 5.069,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/conifer-0.glb",
+   "status": 200,
+   "bytes": 437120,
+   "t": 5.07,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/vegetation/conifer-1.glb",
+   "status": 200,
+   "bytes": 437124,
+   "t": 5.072,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-050.glb",
+   "status": 200,
+   "bytes": 11180180,
+   "t": 5.092,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v22/compressed.json",
+   "status": 200,
+   "bytes": 51040,
+   "t": 5.1,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d664a51f-92f5-4306-bab8-78f05d57f381",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.109,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a43bd29a-0874-4cd3-a36c-c4b5a294783d",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.109,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a1edf57d-78ae-4839-82a9-34877e4ccc27",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.109,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e2ad83cf-504f-4d79-b1ad-72ebe5b6bd19",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.109,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/afdb260f-d573-4d4c-8c02-c5b968ec9a4c",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f15bffb6-5d13-459f-9585-90676f97529d",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c33e0faf-4f16-4bd5-a22d-d80c03b6fa74",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/937dfdab-06c9-41e3-a88e-73b430831b4a",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bf55bd31-454e-458b-ba5b-a49a508c955d",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/beaa4360-b037-429c-9f4b-3c5b0dc6142b",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/53db8493-7279-4a49-bfc2-09556ccaea8a",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9b7f7770-71a9-41f3-9a41-674df6077f4a",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/54b28222-4575-4b20-af8c-183140e4886f",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/01b79a5b-49ae-4e91-9855-cd8a871b6252",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6e76b8b4-3698-42f0-8835-581ad4e65365",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3748c9af-d5d5-40c0-a5e7-fcca2f20811d",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7deabbc1-55e4-4241-b28d-6ad109515e06",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b72061b9-c172-4439-a899-041fee35a5e6",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4ffec863-9f1f-4463-a4ba-e3f81966184a",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cf5d962f-7f02-4322-8b95-5081a061e640",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.11,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8bd395b9-9aa2-4e8c-90d1-faede4d57236",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.111,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f3c223c7-965b-4631-aff8-e2caff1860aa",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.132,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/68a83cdc-020c-4b30-8e81-0a4b83f46880",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.132,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/145cc10e-30b8-4586-b7b5-5be07f08720b",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.132,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/08d08f1d-2946-4d93-a441-b4623852b941",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.132,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ea14c7a3-ac29-49cf-beaf-598b9823ff9a",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9bdeb202-287a-456e-b64d-14a9d6e2027b",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/24f12ec0-b936-43ab-ad2f-518f4ef4ce4a",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/03e21033-368b-4128-8ce7-654ae287532d",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/58900eb0-c268-4467-b4f2-f952e94e14e6",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9c4f533f-61ed-4215-a900-a302468e4861",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/85cfb3d3-7b5f-4600-ac6d-b3440338fbe6",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0b12865b-930e-49e6-a11e-6935659eb54f",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fa0f7540-4f0c-4263-afc5-ce48bc6948dc",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4409980c-e87e-4fa0-a521-0dd5283911fd",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fa22ff6b-80de-47ec-acc6-d996cc2b5073",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0e514df6-de4b-41da-936b-e883b54792d9",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/98f8ca20-a7c6-4b1f-aee1-841740c7e624",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cdcbac2c-ea81-44d4-b636-925ae002c9bf",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ff38233f-fc9d-4430-9968-706138e5a54a",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/067ab011-3a01-4532-a1cc-335e67cb6a74",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6ec66b9f-7859-4714-af42-f60444b9044e",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/17d7c195-837a-4a0f-aac6-6c53d701a084",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4dff7197-c854-4301-83c6-f6b579b88d68",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/109d00a5-ced3-4057-8726-754cb7209f2c",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/97cf042a-2ff4-49b4-a37c-f30e4a75b429",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/56c82f51-f3df-4953-88d2-578fe7067287",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3dee1c33-222f-4309-b6fd-8b2b5b8c14cc",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0694de99-0022-4a6d-9e85-ee19cf63eb27",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0384805d-f0f7-4f6e-9139-bb10f639d3d7",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9a4460d8-344f-4c35-a444-7d640d249803",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4adac879-e567-4a52-94a5-ed3f026aad49",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/60e17f47-7b60-42b9-86c2-7481169893b2",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e4f6a23e-7462-4ead-a5f5-98448dceef4c",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fd1fa326-5a39-483b-be6f-18301c0282c5",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/039003be-9752-40da-a34b-9a9890f5a567",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9462ed45-933f-4afb-8eea-9039fd735572",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5b514acf-a77e-443e-b30a-9b076beb07f6",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0fcd5a0f-7f58-43d9-aee7-275b24cfe006",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d269195f-ed85-47c6-919a-fe1aaa7603a0",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/983d28c5-531c-4d64-9a9c-fb243493cfdd",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d60582cb-4dba-45d3-969f-f7491c8390ab",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8fe0551f-1331-4412-86bb-e2c75ed2ede2",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/607c8d3a-412b-4949-8230-434fea85b78c",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/16e991d7-ad5c-4f0b-8118-5cbaf6b70138",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.135,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-018.glb",
+   "status": 200,
+   "bytes": 8502968,
+   "t": 5.174,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-021.glb",
+   "status": 200,
+   "bytes": 10846228,
+   "t": 5.947,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bfe25811-2f2c-4e73-9564-b6fd20137690",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.957,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/466b7e6b-f735-4d57-9a00-e6bb3d17179c",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.957,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/933f56e3-4acb-41c5-b141-d0725bd28216",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d4c5ae22-75b1-4bde-9a9e-da76441dc7db",
+   "status": 200,
+   "bytes": -64,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e4ee248b-027d-47c5-8a2c-624043d884d6",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c34c6bbf-c11b-4a5c-adb1-5b4a8381e367",
+   "status": 200,
+   "bytes": -67,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e6275fc7-4e54-4c70-88a1-0b2436bc1f78",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0f46d964-d8e0-4291-865d-d419a7c60f63",
+   "status": 200,
+   "bytes": -66,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/834e61f5-3b17-4b2c-89fa-5a62eccdba5c",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.959,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1183f40b-db02-4610-9d91-4ebcc68e2d50",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5b4ca89c-79c6-447d-8ea8-2911fe975871",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8f75d410-c541-4020-9f7c-9b53ab84e20e",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/22960129-cf1b-4d8c-bd21-2f1d9cd3ef9a",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fa6097f3-cd8d-4832-95b4-371ba0f85206",
+   "status": 200,
+   "bytes": -68,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e3154c0d-0749-4946-8885-54185c9685e7",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b4dbf7f3-7610-458b-9b60-f825f41efce7",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ce02e880-489f-4bab-869e-ecf87aac57de",
+   "status": 200,
+   "bytes": -69,
+   "t": 5.96,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/materials/concrete/arm.jpg",
+   "status": 200,
+   "bytes": 146483,
+   "t": 9.02,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/concrete/color.jpg",
+   "status": 200,
+   "bytes": 776097,
+   "t": 9.02,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/concrete/normal.jpg",
+   "status": 200,
+   "bytes": 192757,
+   "t": 9.021,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/lawn/Grass004_1K-JPG_Roughness.jpg",
+   "status": 200,
+   "bytes": 851664,
+   "t": 9.021,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/lawn/Grass004_1K-JPG_AmbientOcclusion.jpg",
+   "status": 200,
+   "bytes": 904824,
+   "t": 9.031,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/grass-macro/arm.jpg",
+   "status": 200,
+   "bytes": 216829,
+   "t": 9.032,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/grass-macro/normal.jpg",
+   "status": 200,
+   "bytes": 904956,
+   "t": 9.032,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/grass-macro/color.jpg",
+   "status": 200,
+   "bytes": 666655,
+   "t": 9.033,
+   "type": "image"
+  },
+  {
+   "url": "/campus/textures/landcover.png",
+   "status": 200,
+   "bytes": 102881,
+   "t": 9.033,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/lawn/Grass004_1K-JPG_Color.jpg",
+   "status": 200,
+   "bytes": 1985561,
+   "t": 9.034,
+   "type": "image"
+  },
+  {
+   "url": "/environment/materials/lawn/Grass004_1K-JPG_NormalGL.jpg",
+   "status": 200,
+   "bytes": 2339612,
+   "t": 9.034,
+   "type": "image"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6cfda575-6597-4303-af68-5d271077d2b7",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d792fbe3-e0b2-4a5f-89a6-01dd396382c5",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b5c00fea-443a-4e76-b4b0-7f2e298d3e26",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/012a7965-827f-4977-85e7-45e1350e3e85",
+   "status": 200,
+   "bytes": -64,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f21898b1-48bd-4d02-b9eb-1dfc749f12ca",
+   "status": 200,
+   "bytes": -67,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/295446c9-8915-4f52-93ca-563a31936d5c",
+   "status": 200,
+   "bytes": -67,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5a6757a8-be83-46bd-8d47-05ef5d5d47d7",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/766cd30f-2d94-40d9-bb51-a6044c29d851",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/25b26f1e-10ff-40ba-93e4-d85d24495cae",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/31ef5658-8ddb-4c3f-9150-85a6d668536c",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b81b789c-4c7f-4135-bed9-98d7e84253bc",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c9ab36e8-9c72-4bf6-a52e-9fd3e79c4872",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/496b8a64-dd01-460c-866d-73007dab10af",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2a047c90-9825-47b3-b7cd-a55ed3cd2513",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3950bb93-2c9e-44e7-a923-dc1baa8707a3",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/04ae8759-5359-400b-a0ce-34956ef79faf",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/090bb5cb-aaa5-4930-80f1-55917ec439ef",
+   "status": 200,
+   "bytes": -70,
+   "t": 9.045,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/landscape/v21/landscape21.json",
+   "status": 200,
+   "bytes": 128393,
+   "t": 9.046,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/base_normal.jpg",
+   "status": 200,
+   "bytes": 62205,
+   "t": 9.05,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2b97fefa-3e43-4d2e-9066-5e6616dd1248",
+   "status": 200,
+   "bytes": -70,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/29ee66f9-6ea4-4f0a-9cc1-71a3ddff44b6",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c5b042c2-bf72-4e4f-b8c2-7d77384a6b7c",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e93e53e9-2a61-4955-8c4e-18daaeb6023d",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8529b275-5533-4315-840d-25c36e613f41",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/62a73026-31bf-42a8-b41f-7b987d90bedd",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3ea63f79-e192-4a5b-9c74-4df2fedbd426",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5379d0ae-788e-4c2c-b528-1c4fb235154e",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/24bd4e71-6767-4bcd-9b4d-96e411ced73a",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e5a255f0-a16b-4ba6-98de-84e56cdff9ef",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/db65a447-dd9f-4500-ac3a-7b7384715e39",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8b8ca750-477f-49b8-ad3a-bddfb92b1f67",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/66600cb2-c009-437b-90ad-10abdd509bf7",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c8045fc1-26b9-45a6-913d-ca38c3096d3a",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/945fd281-1848-4339-999b-a674ee7bc77c",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/adfebf47-0108-433f-89d2-533f48188196",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.689,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f2ed47d2-b102-493d-8c1a-ae13cd6c1b5e",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4eb508f7-82f5-40e2-8b9f-34ae4aa3480b",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/60d0eef5-47e7-4e64-9396-9f5ab3a0dadc",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fe25c039-86c9-4661-b4d0-681d1a8c050b",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/29a62626-6a14-4322-b7fb-09e0fef25061",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/72231c52-0882-4a37-ab0f-7471d3c897ba",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3fedc768-0468-4315-8306-09d4bf74f3af",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/38127a21-4761-4b02-b5b8-2e55ce175df7",
+   "status": 200,
+   "bytes": -68,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9ea6b7d5-80f5-4f93-b4ff-5c573c7749f1",
+   "status": 200,
+   "bytes": -69,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e8af369a-bef1-4ca2-917e-7d16f7edc580",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e9200bfc-398d-4a46-831f-2f37515d2b50",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/925619bd-c2a8-4bb2-8d5b-3c0737e9bddb",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/60cd1ef3-f24c-4f2b-b588-f512d3aa342e",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/21339ac9-cf2e-485d-9c3f-077b5fb96860",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/92dc216a-5162-4c5b-bb3b-9cfc26eb5b98",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6eb4ceda-2a7a-48e6-bf51-ee04894e91ec",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cf07fa16-2890-4937-b3ba-bef6229c979b",
+   "status": 200,
+   "bytes": -66,
+   "t": 9.695,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fd0b62a1-2b4f-41d0-8599-9e0a19bfcaf1",
+   "status": 200,
+   "bytes": -66,
+   "t": 10.137,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e09e71ca-adab-472e-9224-5bb42d023e8f",
+   "status": 200,
+   "bytes": -66,
+   "t": 10.137,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/99ef01ad-1271-488e-a0a2-5a42c5d26e42",
+   "status": 200,
+   "bytes": -66,
+   "t": 10.137,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/plants_collider.glb",
+   "status": 200,
+   "bytes": 6064,
+   "t": 10.139,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-057_collider.glb",
+   "status": 200,
+   "bytes": 5660,
+   "t": 10.139,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v22/lightmaps.json",
+   "status": 200,
+   "bytes": 61397,
+   "t": 10.235,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/lawn_short_lod0.glb?sha256=c0df3d1e971cd23974d55b88da5e4f54fc529aab2d5c8d3b472f7b7460af6013",
+   "status": 200,
+   "bytes": 136984,
+   "t": 10.235,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb",
+   "status": 200,
+   "bytes": 4992,
+   "t": 10.235,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/cafe/gallinera_chair_lod1.glb?sha256=800ffe907fef94d10b33b8f470fe1bc49d99515e4e86c47a9bd8da36ebfcf278",
+   "status": 200,
+   "bytes": 465532,
+   "t": 11.374,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/cafe/bar_chair_round_01_lod1.glb?sha256=d1db50d709c25c8ce9fd45d3974f9adb575cb7637c5adfea1805d850c0e1dcbd",
+   "status": 200,
+   "bytes": 959680,
+   "t": 11.377,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/furniture_collider.glb",
+   "status": 200,
+   "bytes": 10552,
+   "t": 11.395,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/guney/hardscape_collider.glb",
+   "status": 200,
+   "bytes": 2704,
+   "t": 11.462,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/details/v19/chainlink/chainlink_color.png",
+   "status": 200,
+   "bytes": 2337014,
+   "t": 11.466,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/77ec2c4d-d261-4c3c-bdc2-0796321c1c18",
+   "status": 200,
+   "bytes": -69,
+   "t": 11.681,
+   "type": "image"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-023_collider.glb",
+   "status": 200,
+   "bytes": 1748,
+   "t": 12.242,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/base_orh.jpg",
+   "status": 200,
+   "bytes": 81242,
+   "t": 12.264,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-050_collider.glb",
+   "status": 200,
+   "bytes": 4412,
+   "t": 12.264,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/textures/veg_orm.ktx2",
+   "status": 200,
+   "bytes": 265000,
+   "t": 12.265,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/textures/veg_normal.ktx2",
+   "status": 200,
+   "bytes": 765292,
+   "t": 12.266,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/textures/veg_color.ktx2",
+   "status": 200,
+   "bytes": 1927505,
+   "t": 12.27,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-018_collider.glb",
+   "status": 200,
+   "bytes": 2496,
+   "t": 12.27,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/47c540bb-6cf6-4feb-8a02-437e79481ee6",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.279,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c52d9a8e-d124-43d2-9baf-d461b2e709b5",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.279,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9720ec83-8f18-416a-a1d9-970eb0f28442",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.279,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/81a17211-1a19-4f09-b146-a3aba56a274a",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.279,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1b9a2fd0-d457-47cc-a8cb-5b881f6a670b",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.279,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/24f325fc-783d-40fb-8302-35019c1be848",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.294,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/models/architecture/BSC-021_collider.glb",
+   "status": 200,
+   "bytes": 2712,
+   "t": 12.375,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/details/v19/chainlink/chainlink_normal.png",
+   "status": 200,
+   "bytes": 658870,
+   "t": 12.376,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/basis/basis_transcoder.wasm",
+   "status": 200,
+   "bytes": 527333,
+   "t": 12.423,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/33ca57ed-150c-4eab-b2d3-0727174e8340",
+   "status": 200,
+   "bytes": -68,
+   "t": 12.424,
+   "type": "image"
+  },
+  {
+   "url": "/environment/production/basis/basis_transcoder.js",
+   "status": 200,
+   "bytes": 57529,
+   "t": 12.425,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/details/v19/chainlink/chainlink_orm.png",
+   "status": 200,
+   "bytes": 1163031,
+   "t": 13.388,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7e99ae78-fa6a-4629-b3e6-013b84a06cfd",
+   "status": 200,
+   "bytes": -59,
+   "t": 13.39,
+   "type": "script"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7e99ae78-fa6a-4629-b3e6-013b84a06cfd",
+   "status": 200,
+   "bytes": -59,
+   "t": 13.39,
+   "type": "script"
+  },
+  {
+   "url": "/environment/lawn19/dry_albedo.jpg",
+   "status": 200,
+   "bytes": 106600,
+   "t": 13.398,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/719da4a5-11e5-4902-85d3-c6038e2bb725",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.411,
+   "type": "image"
+  },
+  {
+   "url": "/campus/production/ground/v18/guney_ground_lod0.glb?sha256=1ffa828eaa5a94be4d76f9dca489663fa62175432207a42d6b6014fcbd41a0d0",
+   "status": 200,
+   "bytes": 7682296,
+   "t": 13.458,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f72d2ee7-7e5d-4e23-983b-22df778f7671",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.552,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c55cf24c-c02b-473b-b044-1810dc683abd",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/26a3aa21-905a-49fd-99ae-7715f2e26dad",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b969ceb4-b7bd-419e-8aef-6fb410df1736",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2225b4f1-d76e-482a-bd9b-a3f6b30c737a",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c6754e38-a694-481b-8d9e-2cae00a84874",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d4fcc32-a186-4dc9-94c0-4302369c51d0",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7528ffad-8372-4bab-aad6-fa55a7b983e6",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/02de4c26-750b-4f31-8716-81793c2a536d",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f9ce2912-db56-4f75-bd6d-4af8f09ae694",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0ff71afa-d503-4b84-b268-98a200eaea62",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fe52a9ea-4189-4769-88c2-bddeb53837d3",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/329af977-900c-4037-aca2-6e60d274c5fd",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.569,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v17/BSC-057_lod0.glb?sha256=db11c1951f0650632d95f5726916b128e90257dad378bd611c48f8c4b05858a1",
+   "status": 200,
+   "bytes": 12025912,
+   "t": 13.583,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/dry_normal.jpg",
+   "status": 200,
+   "bytes": 101852,
+   "t": 13.608,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/78647517-d7e6-459f-8975-1345c962c605",
+   "status": 200,
+   "bytes": -69,
+   "t": 13.7,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1f4cea61-13fe-4e8d-b794-701032a3b147",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.375,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c1d794f7-1f91-45ce-8f5f-6b4a1061d3bf",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.375,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9ea9d2b1-c183-454b-80bb-e6d21ce67bf8",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.375,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c0b1434a-3905-47a0-a644-025e114b7d3f",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/317330ca-e3f4-4413-a39f-f40ced8d3b40",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3ac44132-d50e-4f01-8ecf-d5f644baa948",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/45ca3639-063b-4c11-af07-9211e16eb533",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/acd644ad-9d4e-49a3-8cb0-58773d80943c",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/09860d4b-b255-43ec-b200-d08d56a9e537",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1c0df081-3ccb-4195-9a2f-4b067f54da7d",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/afc291af-f28d-46d5-80a8-6012b429cb7d",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2ed9022d-68ef-484f-b136-c19c89b6ef86",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7f09619a-3fdf-400d-8c71-e5c3cb74ef5c",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3a7b244c-8d35-4b02-9a24-b30deef8b667",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ed449ab4-0cb4-4dbe-b1fe-9b388da34973",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9822dd03-4aaf-4c02-954f-a57f42e8cd27",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/26bf815d-fecb-4633-b9b9-f761d733fcc0",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6875ed96-7068-42cf-bb37-f933ca7bb46b",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2bb64ca6-79e9-4131-ad5f-ecefe3ab5e3f",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8fcf2ba5-5f1c-43bb-ad10-0db99edd48f0",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c68780fe-ac05-4a61-a949-fff3b182d801",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bc416c74-58a9-4a53-bd5e-3ff402f89728",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/493adf10-b2cb-4b9f-9bb3-bc9f5b4ba212",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e2197ce5-c76f-4e3e-8450-0dade57886a8",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ab16e83f-bd98-4e58-b727-81e03c64ae66",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f7bef97d-8c13-413f-827f-4ba8bb8fe054",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.378,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4fc72d04-1834-4e03-9f69-397a27e02cfe",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.378,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2c25ec9a-ba5b-4087-9ddb-5d3d39803e75",
+   "status": 200,
+   "bytes": -67,
+   "t": 14.378,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-022_lod0.glb?sha256=bb9da859ad589d0d77e28ed94ce48ec5210c78fbbc37ce2d2f0873ef7fe2e461",
+   "status": 200,
+   "bytes": 1584848,
+   "t": 14.501,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/dry_orh.jpg",
+   "status": 200,
+   "bytes": 88598,
+   "t": 14.557,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6742387b-bfb7-462f-a64f-13a71ea83363",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.61,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7065f121-2757-4d4d-b38d-28776b8fd7a6",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.635,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/faf33e56-616b-411e-a991-76211a730e2c",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fb2a3365-0c82-4480-84fc-f3c8d18b27b4",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/327bb4ee-3961-42b7-9606-2843f81d1e95",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4ef0a30e-83be-4a5d-b158-469335fbbf9b",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d6f60d15-44c6-438f-b268-a94bf954a073",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/946875e7-bb13-4e11-91fc-2290b1fbdd39",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c2a2d980-2dce-4657-afbb-1a0b07b1f54c",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7564bd76-a020-401d-abf5-1d23f58d181e",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1663e9ce-04f2-49b8-99a7-f4bb28384889",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/236661e0-7f58-49ac-8625-44a894bbcbb5",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/025e0caf-e1a1-46af-8967-76f5a5eca531",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/aa677765-b17d-49b7-9e47-84ab18a10866",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f7d2dd97-d1d7-4ef1-9974-8e69cb9aa893",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b29d6e94-02c3-4802-973e-a4d13c9d71ca",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/38e949bd-468f-47c7-b810-27af04e02c96",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6f1f29d5-898a-4812-ae98-fd194d731c71",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b31461ad-db50-4400-997d-adf3f044735f",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.637,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-066_lod0.glb?sha256=b9355d380325846270ea818d9a81906a46904feefeb3b074bf15129cd7927fe2",
+   "status": 200,
+   "bytes": 1186420,
+   "t": 14.638,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c0d598d3-cced-48b2-ad2f-551aa84f8039",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.705,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6d9038fa-5ac6-47f6-8867-c7b321b531c6",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/615e6300-9a9e-4b4a-9cd3-e7190f82ab42",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3f919592-528f-4c0e-8a6c-3c7729feca31",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b8479bd8-ecf6-4300-b9ae-da4c35711506",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6f445f64-9242-4d6a-9126-5c9e3791aaee",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/81e1c043-88a0-43dd-b3c1-736b90611d83",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/289faecb-0f2c-41aa-aa22-295e05250651",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0e8cffd2-ab61-484d-8d88-75086e513647",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e913fbe4-16e8-48a8-9267-167766463170",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/31aac31d-f9f1-421c-89cd-dd156f383425",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c3640536-7f3d-4e38-96fa-df895a0cf7bc",
+   "status": 200,
+   "bytes": -68,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e5ff3700-4410-4476-b446-1e646b1f1185",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f3c0f30c-ba12-4651-9619-4d5291142722",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b7cc9bdb-061f-48ce-badb-8832e84832b2",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c719ab9f-8251-4ddb-97f7-80bfe353d822",
+   "status": 200,
+   "bytes": -66,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3135359b-f949-4ca1-931a-afca34b63e37",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/23e66f18-8eb8-48f0-b4fc-9198563b1536",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/06f0d470-0539-43a7-a5d4-913567c5b161",
+   "status": 200,
+   "bytes": -69,
+   "t": 14.735,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/lush_albedo.jpg",
+   "status": 200,
+   "bytes": 76137,
+   "t": 14.759,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/lightmaps/BSC-057_lod0.ktx2",
+   "status": 200,
+   "bytes": 11478778,
+   "t": 14.922,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v22/BSC-021_lod0.glb?sha256=40f34bf39053786ff25f2bb84c4b23a5c745da668cfc21daf1263654b429b44d",
+   "status": 200,
+   "bytes": 20196020,
+   "t": 14.929,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/cafe/outdoor_table_chair_set_01_lod1.glb?sha256=12a11e24d41a4981b53536f94ae4258b85b7b0c3a7b0c7e6e3ccde023779fea0",
+   "status": 200,
+   "bytes": 615176,
+   "t": 14.955,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/42dbd9e5-5d59-4589-884a-8a114d45a85a",
+   "status": 200,
+   "bytes": -67,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f588b736-4049-41d4-a6a9-ce36e0749e74",
+   "status": 200,
+   "bytes": -67,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bd348a7c-6b92-4a6b-8b88-1c983db5aff9",
+   "status": 200,
+   "bytes": -67,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6451ff7a-226a-48a8-9ef9-4b89d120ba0b",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b80d2602-f1df-4f9f-8c03-54e1e1ef2986",
+   "status": 200,
+   "bytes": -67,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ae392ed6-7a13-4306-adc5-7bbb649c29a5",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.061,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4a2a012d-8d49-4e0c-b356-99198192bc70",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.063,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/48a7f8de-38d7-467a-a6c7-c1344c6745c1",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.082,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/128bfcc0-0c53-4fdc-98f3-85ecc0359902",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.082,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/419ee7b0-e964-4946-be15-a5367941a738",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ba11a379-1f01-422e-8c5c-947426eddf5c",
+   "status": 200,
+   "bytes": -66,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/66bc85ba-9cb9-4b9e-ba3b-e48de1a1bfe6",
+   "status": 200,
+   "bytes": -66,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fbd28c9e-11df-45da-a012-ab69b642271e",
+   "status": 200,
+   "bytes": -66,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f15190b2-98ed-4b8d-aea3-c9765954040f",
+   "status": 200,
+   "bytes": -66,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/47e24afe-7e19-4828-868c-a37a07c710a5",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/77a78fd9-ebea-41e0-abcd-a1ef1bfbbdaf",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/abd1a093-69ab-4a24-bba8-39714a966d08",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0309192a-7739-4a4a-9d1e-b2a0422cb8e4",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/82e14871-41cc-4f16-b6e8-223dfb8d3f0a",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fbf01ae2-77e5-4430-9132-620a217cd992",
+   "status": 200,
+   "bytes": -69,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b5339048-733e-4124-b2f4-85078745ca77",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.084,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/25be37fe-0c41-40ec-8d27-73a145f4312e",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.094,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ca1dbf91-bb74-46e1-8250-292ae11f9fcd",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/be153e7b-78c1-45f0-b2cc-ec149e616564",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e37b05d2-458d-4242-962e-6c9953f09ba8",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/647a92f5-f81d-4c7f-bbe1-7235675010a9",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cd2a7ae4-849d-484e-aa69-3cf39d653d42",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/cafe/round_wooden_table_01_lod1.glb?sha256=7fddfeafb79bdc01d7eb4d9d3a4fa4976632a97b60f53a2d01750342f4eb5dbc",
+   "status": 200,
+   "bytes": 301236,
+   "t": 15.095,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b6f7542e-aa5a-40f0-9044-7b44c3f4e716",
+   "status": 200,
+   "bytes": -61,
+   "t": 15.199,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/lush_normal.jpg",
+   "status": 200,
+   "bytes": 101449,
+   "t": 15.217,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-022_lod0.hdr",
+   "status": 200,
+   "bytes": 11109563,
+   "t": 15.255,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4ff967dd-7e63-4b8a-afa1-f75da8839721",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.265,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6b7955b8-c45e-4418-ba8c-574b319af377",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.35,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/249a72ed-8638-476c-bcca-e2aa13ca0610",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.35,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/hedge/hedge_procedural_lod1.glb?sha256=b842fb43855c7eeb2a55b758772140eed0c3574be5bad844429f5f7ecce29059",
+   "status": 200,
+   "bytes": 109680,
+   "t": 15.364,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/shrub/shrub_02_lod1.glb?sha256=d54e2f1813975be441d5ac784fdc3823cfc6dcf414f374e076c09e5b3ec4ce39",
+   "status": 200,
+   "bytes": 287416,
+   "t": 15.369,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-066_lod0.hdr",
+   "status": 200,
+   "bytes": 10695598,
+   "t": 15.518,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/55599922-9b85-4dd2-9370-feef0b365745",
+   "status": 200,
+   "bytes": -61,
+   "t": 15.594,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/lush_orh.jpg",
+   "status": 200,
+   "bytes": 85818,
+   "t": 15.618,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c694ba50-7632-48e5-b133-b4780ac70dc3",
+   "status": 200,
+   "bytes": -67,
+   "t": 15.618,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/04f4912a-04cf-46c1-b0e0-a2d694fc6d25",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.906,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e699601a-1f56-40a5-8639-1a453f5bdecf",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.906,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/febccc36-2170-4e44-9be3-d27e6e8fdc39",
+   "status": 200,
+   "bytes": -68,
+   "t": 15.906,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/shrub/shrub_02_lod0.glb?sha256=df16a007cfd70ba10011e97f392305c5b255f254b86f4e67e8895d17d568d759",
+   "status": 200,
+   "bytes": 982308,
+   "t": 15.94,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v22/lightmaps/BSC-021_lod0.ktx2",
+   "status": 200,
+   "bytes": 10229223,
+   "t": 15.96,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5b5fd88f-da21-4a99-afaa-b532d5f6d4ff",
+   "status": 200,
+   "bytes": -61,
+   "t": 16.039,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d5758995-306d-4e38-90d9-cee2f347a17e",
+   "status": 200,
+   "bytes": -69,
+   "t": 16.4,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/shrub/shrub_04_lod1.glb?sha256=df0ea7f70598638064db657c93d6abe8269a91e80fa7802321801c8236679a08",
+   "status": 200,
+   "bytes": 302316,
+   "t": 16.408,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/library/street/street_lamp_01_lod1.glb?sha256=74174984ea4098611ea403b9a93567f5fe8ad80a9d0a311298849f023cb82f7e",
+   "status": 200,
+   "bytes": 949484,
+   "t": 16.411,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5770b3d3-edf5-4194-ac39-99abef9f7d7a",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.422,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5df2223b-6e74-420c-bcdf-f6b69c2b6e5c",
+   "status": 200,
+   "bytes": -69,
+   "t": 16.422,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/thin_albedo.jpg",
+   "status": 200,
+   "bytes": 83717,
+   "t": 16.422,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a980f476-6059-4ff1-a773-4e65b802e55b",
+   "status": 200,
+   "bytes": -61,
+   "t": 16.517,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cae8f9e1-44a7-46dd-8cd5-799a7dd43cc2",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.707,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f02a0281-18fc-4de4-979e-d43393f18fb1",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b03763c1-4c5f-425f-b012-5bdf8c7f5fdc",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f0c8a6e3-61e8-42bd-825a-6a3ae83d4497",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8c927b79-85de-4fcd-9520-51745ed0ea61",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dd19a36f-8b16-4ab1-857e-9d90400bcaa5",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/55c53526-8065-462a-8728-bf9372e98e42",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5f1586b9-bd15-43bf-86f1-ef1e6bcd3b62",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d59fee55-1808-431e-8310-a6db5bde3b3e",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/054c30bf-39c3-45a3-adde-370b3d411b25",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0d2c7274-92f8-48ab-b27d-13581f7e9fe9",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3b651bce-4d4c-4cd0-8cee-055d70e9abc0",
+   "status": 200,
+   "bytes": -68,
+   "t": 16.726,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/176f8fd80d408790f65de97f294997ed4ef50e051ea0c257b89a2558e22d9a4d.glb?sha256=176f8fd80d408790f65de97f294997ed4ef50e051ea0c257b89a2558e22d9a4d",
+   "status": 200,
+   "bytes": 103636,
+   "t": 16.769,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/thin_normal.jpg",
+   "status": 200,
+   "bytes": 90854,
+   "t": 16.769,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/9815ce8030858d6bc714f071dabb99d4ade190449764fe5d00cba523794b74b1.ktx2",
+   "status": 200,
+   "bytes": 20266,
+   "t": 16.822,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/1c65a18a78f655a610d02dfc1d699f061405a65bb4b2c3effc67f543ce1e2aa3.ktx2",
+   "status": 200,
+   "bytes": 65047,
+   "t": 16.823,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/5f3fc8350ad1738e1f7fd9e90cee67aca72d2d2edfa7eae4f68c480e9fc2e793.ktx2",
+   "status": 200,
+   "bytes": 64655,
+   "t": 16.823,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/b8a8267a75044fb6c168929b5a9007cce184474a4aefdf2dd98bd7c203b180e3.ktx2",
+   "status": 200,
+   "bytes": 53450,
+   "t": 16.823,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/2303ed37241014dc73f1a712531bfa2ad11c3f5281b511fdf7c3286ab03aac3b.ktx2",
+   "status": 200,
+   "bytes": 79888,
+   "t": 16.823,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/d27882109359ac80ab19e18efb32c0ad51421f840847fd40cb1c17a8d828b4e2.ktx2",
+   "status": 200,
+   "bytes": 200678,
+   "t": 16.823,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/2ec596517e0e1de3d4905b0a732ecedcc49fec1c36f28d88623a7151dc816db3.glb?sha256=2ec596517e0e1de3d4905b0a732ecedcc49fec1c36f28d88623a7151dc816db3",
+   "status": 200,
+   "bytes": 81784,
+   "t": 16.835,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/72509ab3c05a4b8f479773116c10ec806cf4fee6d1c79f322e63db873c51de5d.glb?sha256=72509ab3c05a4b8f479773116c10ec806cf4fee6d1c79f322e63db873c51de5d",
+   "status": 200,
+   "bytes": 54108,
+   "t": 16.835,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/thin_orh.jpg",
+   "status": 200,
+   "bytes": 23674,
+   "t": 16.861,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/52561f9699f3dedf568f69ff65b48126758bb0d95835b1330d4a0c8ca83c3ca9.ktx2",
+   "status": 200,
+   "bytes": 96383,
+   "t": 16.892,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/785a151dc47546661015bcb51fe0052387482d6c2c6bebf566ed19c34dbd57da.glb?sha256=785a151dc47546661015bcb51fe0052387482d6c2c6bebf566ed19c34dbd57da",
+   "status": 200,
+   "bytes": 198736,
+   "t": 16.961,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/soil_albedo.jpg",
+   "status": 200,
+   "bytes": 74124,
+   "t": 16.961,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/4bf550648837888c3fd93ffda9878c1fcf2e8fac76de4ebfefdc286820491285.glb?sha256=4bf550648837888c3fd93ffda9878c1fcf2e8fac76de4ebfefdc286820491285",
+   "status": 200,
+   "bytes": 759724,
+   "t": 16.962,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/406d665dca2a84e6b090ec34a99557466d0fe1771cba4fd4ac354724714eec6d.glb?sha256=406d665dca2a84e6b090ec34a99557466d0fe1771cba4fd4ac354724714eec6d",
+   "status": 200,
+   "bytes": 226728,
+   "t": 16.963,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/8e751a4033029202470a48770115c2238add23ffe741f20d00459f11c26d10e6.ktx2",
+   "status": 200,
+   "bytes": 23601,
+   "t": 17.007,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/2bc3ed95c5447a8b0246620673e139e8da4c12b47329789f17d6d34a8d9d8082.ktx2",
+   "status": 200,
+   "bytes": 80911,
+   "t": 17.009,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/189ed1f02e5571baceeeb70975d3616028064d13b08b134ae60dc25fc57e4808.ktx2",
+   "status": 200,
+   "bytes": 85622,
+   "t": 17.01,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/5ba83ca6d428a8f9258da4bdadaf93bbc885ce6f38afb3b61d898fccdeb44690.ktx2",
+   "status": 200,
+   "bytes": 90181,
+   "t": 17.011,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/f2070793121a86be33c37897a22d1d5996dfb08916c1d97d31376986c42a8faf.ktx2",
+   "status": 200,
+   "bytes": 77564,
+   "t": 17.012,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/17e1e64369b0b752f90659f2bff23a9eb8dd4e89b98ce5c32c96b5c1d9d4f693.ktx2",
+   "status": 200,
+   "bytes": 255038,
+   "t": 17.013,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/c1a425bfd410aca4df0a90ce1694ac1ffad3fba3eebc97b5ff738f0408c14dc8.ktx2",
+   "status": 200,
+   "bytes": 82532,
+   "t": 17.013,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/1b674097ac85f1b57bfd6164c815847fae9ca0626ecc166217af87c9d6e8233a.ktx2",
+   "status": 200,
+   "bytes": 314666,
+   "t": 17.014,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/3cd6012d00a20a958f0926ccf82712b55670a1b53b65cbbb0c68135e0dd95126.ktx2",
+   "status": 200,
+   "bytes": 344864,
+   "t": 17.014,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/6d935cbbb4bfff349f846a8e97f8964fc322fd4a7e94fb1f6abb9b1ccbb03b01.ktx2",
+   "status": 200,
+   "bytes": 232641,
+   "t": 17.014,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/c305dd9495bccb131a3d3acc84ebe43d7c88d1cbf916048d1a7e64244e94fb3c.ktx2",
+   "status": 200,
+   "bytes": 303250,
+   "t": 17.015,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/e7317b10809a33e803466f4c07682569645834f05686ec484b6c17685c9052ae.ktx2",
+   "status": 200,
+   "bytes": 837573,
+   "t": 17.015,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/soil_normal.jpg",
+   "status": 200,
+   "bytes": 61782,
+   "t": 17.035,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/2bec09e31e8d877c392e21752285da02c767f05059c5d700c54eb1a6e84e9e37.ktx2",
+   "status": 200,
+   "bytes": 65151,
+   "t": 17.094,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/lawn19/soil_orh.jpg",
+   "status": 200,
+   "bytes": 75048,
+   "t": 17.098,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/campus.json",
+   "status": 200,
+   "bytes": 444999,
+   "t": 17.132,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/10c64d0a291ac70283095794ff443833e46b944df1e42c6cd1de5dd06398496d.glb?sha256=10c64d0a291ac70283095794ff443833e46b944df1e42c6cd1de5dd06398496d",
+   "status": 200,
+   "bytes": 231624,
+   "t": 17.192,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/6bf861c5d0abaf3298b1e4fa65ad61258a9d9efe47cf02d41fa4006c96026df0.glb?sha256=6bf861c5d0abaf3298b1e4fa65ad61258a9d9efe47cf02d41fa4006c96026df0",
+   "status": 200,
+   "bytes": 51332,
+   "t": 17.192,
+   "type": "fetch"
+  },
+  {
+   "url": "/reconstruction-zones.json",
+   "status": 200,
+   "bytes": 588934,
+   "t": 17.192,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/e1147c0875f3d044e0144b27cc2380cd7a6b6d22d5ddd3faec4f489453c18b04.ktx2",
+   "status": 200,
+   "bytes": 297169,
+   "t": 17.199,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/ce0971a6a54bb46b930550058df9834e38c1fa41ed7bcec366e46d2ee1c5b0d0.ktx2",
+   "status": 200,
+   "bytes": 23563,
+   "t": 17.233,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/493dd482565c4b1ca568a29e73f6f01370efb917f7a5d863d57ffa619117b6ac.ktx2",
+   "status": 200,
+   "bytes": 78184,
+   "t": 17.234,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/34a546ebe59a0e649e399be3b6c95308f6c9d7573e87d7eab875da134bf8261b.ktx2",
+   "status": 200,
+   "bytes": 83539,
+   "t": 17.235,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/292ff691fe03ee94e5fdc435c44af1a869985ada069b3518260eb8bd554b4ea6.ktx2",
+   "status": 200,
+   "bytes": 89758,
+   "t": 17.237,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/c1ec1a049389fa14142e0525f3fbb3c7bc5d77fe8eaf85a8b958bf6d427b657b.ktx2",
+   "status": 200,
+   "bytes": 72297,
+   "t": 17.237,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/d745f150ee4cedbd8c65de10cd83be52796e23f7fc1ea55b5ee1521c4f893d05.ktx2",
+   "status": 200,
+   "bytes": 250669,
+   "t": 17.237,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/0e7b836667db1af66c13b841c32ac8afa8619c6b82266d36daee9489cfc500d7.glb?sha256=0e7b836667db1af66c13b841c32ac8afa8619c6b82266d36daee9489cfc500d7",
+   "status": 200,
+   "bytes": 150620,
+   "t": 17.271,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/880103cd3016a9c809716e47a738e606285d1a05d7bc924aa7e27df5ecd7d440.glb?sha256=880103cd3016a9c809716e47a738e606285d1a05d7bc924aa7e27df5ecd7d440",
+   "status": 200,
+   "bytes": 100060,
+   "t": 17.305,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/93c54df41efc1e4e0a487266ef9ec7943c50156166de89c7a20a2c96d528211d.ktx2",
+   "status": 200,
+   "bytes": 82506,
+   "t": 17.327,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/3200f3159753f9d79aa82f6cf58f5c0ddc08bfdf3357a26263620dd4124af220.ktx2",
+   "status": 200,
+   "bytes": 332756,
+   "t": 17.328,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/850c1517f024f618cd5ee87e6db8374be901dbd817509ca926ece38c6b06df28.ktx2",
+   "status": 200,
+   "bytes": 304150,
+   "t": 17.329,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/c36c2944cce059007dc1eee0b7db1fb055128af0b4335d5ca541df2f70de9e47.ktx2",
+   "status": 200,
+   "bytes": 231523,
+   "t": 17.329,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/90a36f0b1a5110a70dc0d0e40e60586e657d8bf7d20a19ff7e6158c62d111d89.ktx2",
+   "status": 200,
+   "bytes": 290767,
+   "t": 17.33,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/642c3261826dbca9d7dc88d406862babd390b23e515bc7e8f981f8256ba06525.ktx2",
+   "status": 200,
+   "bytes": 821300,
+   "t": 17.341,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/abe72353b08dfb45eeaf83b1da766bc541eb6c36f094b20192cb40257626d69c.ktx2",
+   "status": 200,
+   "bytes": 85892,
+   "t": 17.352,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/fed0ab3cbb85db215c3a60276299a7ca451dadd66e509dd1102d9ba69b529b18.ktx2",
+   "status": 200,
+   "bytes": 367252,
+   "t": 17.436,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/f6d3869476e92490b38aee30da37af9684bfa46a6ddfa906cc9e51c3a5ddbf08.glb?sha256=f6d3869476e92490b38aee30da37af9684bfa46a6ddfa906cc9e51c3a5ddbf08",
+   "status": 200,
+   "bytes": 76244,
+   "t": 17.436,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/89fa72a1f5a08560e4327938d18b2e3d8602f0eab5eeda27762c5043022a302b.glb?sha256=89fa72a1f5a08560e4327938d18b2e3d8602f0eab5eeda27762c5043022a302b",
+   "status": 200,
+   "bytes": 251436,
+   "t": 17.436,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/f69c81a813d99187441876d76f7414e3bb3d0ffdb24225a3c0ae3fb38620f5d7.ktx2",
+   "status": 200,
+   "bytes": 23677,
+   "t": 17.462,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/9a030e3489b9c091eec424ecfcc479a8221dee6feeb9ae1905be33c4437e555a.ktx2",
+   "status": 200,
+   "bytes": 67770,
+   "t": 17.467,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/0f157911b6ab6275bef0a0acb0e8f58e05198c2f7a8cc6bc7f8233132739c692.ktx2",
+   "status": 200,
+   "bytes": 85820,
+   "t": 17.468,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/97dd2db6f427b63fb83aa4385a2464945e781e8cd3ac5c5ebafeefadf1f6538f.ktx2",
+   "status": 200,
+   "bytes": 67685,
+   "t": 17.469,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/0469365f6109ae160c4ff5fc2dd26f3b88566e6ec94ac6bafe1fbd73f0cc0540.ktx2",
+   "status": 200,
+   "bytes": 82311,
+   "t": 17.469,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/dad1957e262197e1a5e245b6ac519d4516181e2dffa8c95050f60cf9c0885a5c.ktx2",
+   "status": 200,
+   "bytes": 180889,
+   "t": 17.47,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/97dc30b96583f6cc764c9e832a603260ff07a79d3c03c6892220a86da732b707.glb?sha256=97dc30b96583f6cc764c9e832a603260ff07a79d3c03c6892220a86da732b707",
+   "status": 200,
+   "bytes": 207732,
+   "t": 17.47,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/63ba84b862756b0119e3b91a6c9ed2b10bd7abf6ad07e73d358bc2db824dda5f.glb?sha256=63ba84b862756b0119e3b91a6c9ed2b10bd7abf6ad07e73d358bc2db824dda5f",
+   "status": 200,
+   "bytes": 298084,
+   "t": 17.487,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/5656708575e2f8c3cde275a048cd6c69be5becfc136177bd28fb178ec7298a4a.ktx2",
+   "status": 200,
+   "bytes": 84008,
+   "t": 17.538,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/6770014aabac0f5d77047ff4cd31940350bf1d3e85e3d553a94bd51041d1205a.glb?sha256=6770014aabac0f5d77047ff4cd31940350bf1d3e85e3d553a94bd51041d1205a",
+   "status": 200,
+   "bytes": 111184,
+   "t": 17.597,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/03ef2ff6acd6e21a28ae76358ab0c08c1a89c2095a4fee38fc0de2d7dccdb273.glb?sha256=03ef2ff6acd6e21a28ae76358ab0c08c1a89c2095a4fee38fc0de2d7dccdb273",
+   "status": 200,
+   "bytes": 84132,
+   "t": 17.597,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/7925102510135b4020872fa6c830bc51e4d8dbbe3192dfe69c5264ca1960bfc7.glb?sha256=7925102510135b4020872fa6c830bc51e4d8dbbe3192dfe69c5264ca1960bfc7",
+   "status": 200,
+   "bytes": 100552,
+   "t": 17.597,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/704eda6154cb38acc798c4145892c5acef46e79fc2ea1681da8a99a9454f5215.ktx2",
+   "status": 200,
+   "bytes": 90990,
+   "t": 17.63,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/42e44bef6c56bb6b6f90812a406398cce20092f637a887c95bb3d9e34d5e6740.ktx2",
+   "status": 200,
+   "bytes": 118370,
+   "t": 17.63,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/9e989e0764028ea4da7e7f20b6bee82b12f160adeca9ca196b3ec1bf2f7b73f4.ktx2",
+   "status": 200,
+   "bytes": 80386,
+   "t": 17.67,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/8fc94f1be2c93fc8e0bbec4e150203fd5411b9add6a15c2f3fc9ac07b66ada66.glb?sha256=8fc94f1be2c93fc8e0bbec4e150203fd5411b9add6a15c2f3fc9ac07b66ada66",
+   "status": 200,
+   "bytes": 52700,
+   "t": 17.705,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/893ecff8afc5abbc76ba1205d310884304087ef06635e6a720bdc74ed07ca35e.glb?sha256=893ecff8afc5abbc76ba1205d310884304087ef06635e6a720bdc74ed07ca35e",
+   "status": 200,
+   "bytes": 79476,
+   "t": 17.706,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/f6432548bf471a5defb7c14539d08d34df82ed480d309333b0d49d28efcf0186.glb?sha256=f6432548bf471a5defb7c14539d08d34df82ed480d309333b0d49d28efcf0186",
+   "status": 200,
+   "bytes": 266976,
+   "t": 17.706,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/22f2cce6f9c13a64b05f72ab39d5a3a35317936c82dc4d6e6ffc86e2987da110.ktx2",
+   "status": 200,
+   "bytes": 50397,
+   "t": 17.735,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/b274e025c4ad372a43aa55666d6d296563aee51c60c07073287f696c0a71cb22.ktx2",
+   "status": 200,
+   "bytes": 53016,
+   "t": 17.736,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/85a5b37b0c699e5f8fc6ec9e88e5ea1597357275535af8467a45b5b9482e65d7.ktx2",
+   "status": 200,
+   "bytes": 71617,
+   "t": 17.736,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/d03f40cd76cbf2c70b8e90b35d0fe131ba057b3a99a007f00ca06e209e22b778.ktx2",
+   "status": 200,
+   "bytes": 264744,
+   "t": 17.737,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/12f4664088b0fd8afe538d3fb1bc4a469c01945df30077693b0fd4a58533bb3d.ktx2",
+   "status": 200,
+   "bytes": 280681,
+   "t": 17.737,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/c7121603266ba15e34ae00791306f6b8041f059a8e06a197b7773690f5a3878a.ktx2",
+   "status": 200,
+   "bytes": 134001,
+   "t": 17.741,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/bab440bf0f7865f672b18f91d4618d434e09c9959565f09e95a9884136ae723c.ktx2",
+   "status": 200,
+   "bytes": 173501,
+   "t": 17.741,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/bb91dff783900bcbbcc852e9a60a1c74d76449175e90f9321f9bd220bb6caf93.ktx2",
+   "status": 200,
+   "bytes": 605904,
+   "t": 17.742,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_ovoid/ovoid21_a_lod1_meshopt_ktx2.glb?sha256=fa23f2502c319977016eb61113b8790e07b3fc17ab67775839a9c52d6d7ca371",
+   "status": 200,
+   "bytes": 578512,
+   "t": 17.744,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/915186d3-de1f-4a8c-9b01-cc88d2e7b4ef",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.786,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e67d7a94-73f9-4de5-98d8-ece13c84f251",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.786,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/45afdbc8-663a-4180-ab14-009b90ec0fac",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.787,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/16f720ae-11f3-43fc-b21e-ef783674cd79",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.787,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a990c7c0-7c76-47cb-8d7c-35d04899555b",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.788,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a5910ecc-f71e-428d-9bce-4302ac21fb77",
+   "status": 200,
+   "bytes": -69,
+   "t": 17.788,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_ovoid/ovoid21_b_lod1_meshopt_ktx2.glb?sha256=cd424e7f1bba4fd5401d2a0232eb86f618eec3e7d758b4e9187657e3c4a919b9",
+   "status": 200,
+   "bytes": 569016,
+   "t": 17.797,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/abb442cd-cfd2-4a95-b148-75e5fc2894db",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.821,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/80a5a9f8-3cb4-4644-b713-78a8148b2176",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.821,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3b5540e7-1c6c-4d31-ae3a-5492581cd37f",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.821,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/832deba2-02c4-4196-a2c4-c327e583053c",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.821,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d2369d75-fa3c-4d1a-8645-cd4ca7ed7796",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.821,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/441d7cb9-a191-4997-9107-67b0d6d5fefc",
+   "status": 200,
+   "bytes": -69,
+   "t": 17.822,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/production/trees19/8faf0bd4c3257ecf255af24e135dee2dbe1f576ffe67e7af995aa09ba1a6ed5b.ktx2",
+   "status": 200,
+   "bytes": 351571,
+   "t": 17.852,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0fe038d2-4a35-4eed-9a8b-b3151e09b73a",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.865,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6d139b3a-a5fd-49fe-a043-69ec8358f744",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.885,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_terrace/terrace21_a_lod1_meshopt_ktx2.glb?sha256=92b03d8ad403ddc7d17ad187a5ed02fa9554d6d1ed0f6cde035adc4e05fa77b8",
+   "status": 200,
+   "bytes": 727552,
+   "t": 17.901,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_terrace/terrace21_b_lod1_meshopt_ktx2.glb?sha256=1c80781f7f4214f8cd31a1679efc323af90786f2d50b5fbdbfa8a653ec509de8",
+   "status": 200,
+   "bytes": 766700,
+   "t": 17.903,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_terrace/terrace21_c_lod1_meshopt_ktx2.glb?sha256=f0a91a35ee228adde757221f0dfe43f2937ec7068a9dc35fbd3c3d9bbcad6bc7",
+   "status": 200,
+   "bytes": 753836,
+   "t": 17.937,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/65a90184-0e46-48dc-81c1-9fd76c58e7f8",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.939,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1a9eb50f-1c58-4d80-875e-1af6c1fa26d1",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.94,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d72257e7-e91e-4b09-90fa-afd7b3a71ae0",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.941,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3d6afb54-ded0-47ff-b46a-4e287a265698",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.942,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a0a86b00-3d15-458b-b463-4c51d26e10c6",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.942,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/716ba68f-54c8-43d7-ae49-c3674173ec33",
+   "status": 200,
+   "bytes": -69,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/54fc4600-badd-4c78-8db2-7fb379596fbf",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/036e3f30-6a8c-4e3f-94b5-bee6548d5825",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6f4544f8-d5d6-4e29-bd94-560d8b98d2af",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/80558e78-b305-446d-9109-adebe5851b76",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e080d5d6-2827-4447-a429-74e7bf3545c9",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f55ed6d7-dc9f-42ca-9a05-d936239c74ed",
+   "status": 200,
+   "bytes": -69,
+   "t": 17.943,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/61ccd4f2-cbe8-4780-a8a6-b181e8a44c42",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.964,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/15a15b0b-66d6-44f7-b5fd-59ee859e8003",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.966,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a3259f8f-c1fa-4822-9ca7-a0b19baed877",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.966,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fa56dc5c-8061-482a-8cfa-997550bed003",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.967,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ebb4be85-9484-4b69-a053-bb025f668f62",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.967,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f996497d-08d7-4f9a-a200-d25aec8caaf0",
+   "status": 200,
+   "bytes": -69,
+   "t": 17.967,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1567e22e-d672-4541-a092-8544034ed554",
+   "status": 200,
+   "bytes": -68,
+   "t": 17.996,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/97117635-6194-4e1a-a680-69ae29152d19",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.035,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fc4c21a7-a667-47e3-b4f2-898fffd7fc06",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.059,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_spreading/spreading21_b_lod1_meshopt_ktx2.glb?sha256=a9739ae6246d805e5d132ad06c3eaa38ac7b1e884b3fa9afdc6ab7a6f6a605a9",
+   "status": 200,
+   "bytes": 866168,
+   "t": 18.074,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/tree_multistem/multistem21_a_lod1_meshopt_ktx2.glb?sha256=51da5ae0e9815ddf4a2a7140dced6b21a5f89103ab46063d088d82f3f9c1a38b",
+   "status": 200,
+   "bytes": 612780,
+   "t": 18.082,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/93eb9913-cd7a-4d29-8e6f-baa299720a14",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.113,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b111b63a-d0d2-4ffe-8980-df4bf6ee39c5",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.114,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dd8e6005-a6db-4d83-a132-9eef5528c400",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.114,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9dab7084-7799-4221-8d6f-2036c06ec789",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.114,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2ed48dda-0caa-47c6-9dcc-322931214894",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.115,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5a125ab2-abec-45e4-9508-5c0026bfc966",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.115,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/library/hedge/hedge_box21_lod1_meshopt_ktx2.glb?sha256=7be2c7e373e7cd33fb3c9f9f95aa699ea80cd647255eb0e75aed63a59e2f19c1",
+   "status": 200,
+   "bytes": 647252,
+   "t": 18.116,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/320fc581-cf97-43b8-ae05-9f7c7374cf5a",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.121,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ffa43f2b-6c9f-45e5-b8a3-50244c434ae7",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.122,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4f2e6bd4-d21f-40f4-8ce2-c81fa5937b48",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.123,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/235ec081-ae31-4ebe-acf0-bb2304faba62",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.123,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b18616be-6805-49a7-b8df-af4a24156cd1",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.124,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/76ce5817-1e49-42b7-bea9-50b44d8ab41d",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.124,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8aa25fa7-6854-4265-9150-cafaba0fae83",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.143,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3d9e75da-1478-491b-8d02-79c95e3ce6e7",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.143,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2afca973-d578-4789-b5a8-d77ae9d127e9",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.143,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f8236610-9223-4613-9089-e51abbad0d36",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.167,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/65eed53b-d8ac-40c9-b445-8770aa40ef52",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.193,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d3e948b-879b-4a15-acac-20fee95bb50f",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.265,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/garden/v21/anderson_garden.glb?sha256=380fd6bf53b1fa7d8b5d506beaf824492669bf07d3ee8924fc1339733a231656",
+   "status": 200,
+   "bytes": 2885828,
+   "t": 18.285,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/garden/v21/court_fence.glb?sha256=7853bae6879a690552acaf6b43bdfea221d0e2571dcfb05699a1b252ad2bad3c",
+   "status": 200,
+   "bytes": 210560,
+   "t": 18.312,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/17b1ea63-2cc8-4c26-bb46-17841d262497",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/58f18820-80df-4e22-bf68-b228fece7767",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/67638289-52db-429d-9ad1-55fac87713c2",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f6058237-4bb1-4d29-abd2-ac0c365530ed",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/52303190-90c8-456d-a533-ca9d87a3efed",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/307b286b-de9b-480e-a6ac-269603d7e3eb",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.337,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/garden/v21/washburn_climber_lod1.glb?sha256=7bfc5453684b2a3cd8a89fdc996cce0a2485b4b56f2a9c581993d5d8a1a7f74b",
+   "status": 200,
+   "bytes": 905808,
+   "t": 18.338,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5bb03df1-5e0c-44ee-b9b1-f8f0925f1c8f",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.338,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/333e155e-68db-440d-80ff-e4ef065fc0fc",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.344,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3642547f-57b9-4f56-8493-a2182b904f1b",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.344,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b0f2affa-3064-403b-9ad7-ec1ec78f306d",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.344,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b0e4eaff-6329-4c3e-ad4e-e5f50e1af75c",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.345,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1127b367-7b56-4393-b931-5e6dd0dffb0c",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.371,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ad75471c-5f46-42ce-bf69-b598f3eaf7cc",
+   "status": 200,
+   "bytes": -67,
+   "t": 18.388,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/647857c5-c3f4-45d1-8d31-61456987dcff",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.388,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/garden/v21/anderson_banks_lod1.glb?sha256=255c656f37d7e878b08f40c8b38452b6318fd814436eea1e6014c4b3a7fdc0d0",
+   "status": 200,
+   "bytes": 915568,
+   "t": 18.45,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v17/BSC-041_lod1.glb?sha256=99c8976a3896ef1c73b9369b542a2a26f8e6587b56cbd473e46da2e6ab2a08d7",
+   "status": 200,
+   "bytes": 3912124,
+   "t": 18.496,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5fca07a2-c8e7-47c2-a8f3-6fb9c8bc8d76",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.503,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d584421-2a22-4a6b-9adc-a13177db77cc",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.536,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9ab90ede-1590-4e4c-94d7-52eb4a0076dd",
+   "status": 200,
+   "bytes": -67,
+   "t": 18.536,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5f90133e-6155-4701-820b-34885c6a9283",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.552,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c70918a7-2094-43d7-bba3-34d3e5c8f4bb",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.567,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/487858ab-11ef-4701-ae6b-ccb0f74ece4d",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6cce5f54-0e84-4512-9d25-4e6e6841f736",
+   "status": 200,
+   "bytes": -70,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ace3d872-9baa-4c4d-af17-050eb5347b3b",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/acb9a09c-41f5-4440-a652-89399c1dbdda",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dc1e910a-a8f3-4e92-b73f-3354e41c161b",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2417440c-1390-4a1c-bc1a-d67bbfa44dcc",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0ce225aa-437b-4ece-9f95-20df93069bc5",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.568,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3ecce95e-4b1e-4871-abec-c323856ee0eb",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1cfb797b-05d1-47f8-8bfc-4b8cc1cbb224",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d4d69629-17f8-40e2-924c-8e15d215bf46",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d278b71f-1f02-4247-9e24-61e19a8c0c54",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dcfab10d-d481-4412-8d01-6547916089fa",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/97800e7d-d897-4c42-9904-970566d844e0",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.57,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-008_lod1.glb?sha256=b6d4a87fd92b322b5ccd84ce27098ed3eefdae618c2e9421deb4e84ae97cacca",
+   "status": 200,
+   "bytes": 747568,
+   "t": 18.669,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0baf2eae-d10c-431b-8244-b29d3facf0b0",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.782,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v17/BSC-053_lod1.glb?sha256=2b63f210f12f19c88961ee600727785d73646dfbb7ed1085881f89f7702f085e",
+   "status": 200,
+   "bytes": 2090828,
+   "t": 18.791,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d9bbfb3d-d54a-4150-9a77-da47839c6205",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.816,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c7de9e58-17c2-49d5-8412-7ea98f32a1ea",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.816,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5d6d6318-6e4e-4cee-a1ac-dacdf714e821",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.816,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8b9e541c-30ff-4346-b042-55eb667a03e2",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/61bf146d-68d3-469a-b9c5-fb60f466b318",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2bf4e5f6-7ff0-4764-bb20-d450ec7692b4",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d28877d1-7ffd-4bac-846a-3ff75da52302",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7784a7b2-e149-48fd-93f9-046adae9aafa",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3220499b-3e9f-49b3-b000-05266e12a02a",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0e4ca139-af1a-4c2c-a486-c20b9b982abb",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e4f52040-de23-488e-b121-f758e550e49e",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.817,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/lightmaps/BSC-041_lod1.ktx2",
+   "status": 200,
+   "bytes": 2466625,
+   "t": 18.832,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v20/BSC-018_lod1.glb?sha256=72f7f57e45737afc3be148e99b28170981142acb43c82789a87ddb86533c47af",
+   "status": 200,
+   "bytes": 11387068,
+   "t": 18.867,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/659d6c3d-b45a-47c7-a70f-b181fe7b0fa6",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ada48246-d9d7-41f8-b928-52e06604ad1e",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ba2289fa-7296-424e-b47d-f89355732cf4",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/353c2de0-a384-4486-ac4c-cc2568d20867",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/71d2141b-4359-4a4a-bc5d-c05d0f4eac60",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/eada21fc-aae8-4840-b030-256504d16b2d",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.88,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1b80c936-c27d-4493-b60e-e521b2d0b254",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/197d6866-b677-4031-a27a-be43b1876075",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7c6f6746-fb80-4c66-8489-275b377e60f8",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f86a6a63-ac26-472c-b3fa-a71ace148c72",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/24af27bf-5353-43bb-a0b7-de7a01067e81",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ba32e3dd-1bf9-4b80-bbbf-d0f7019a895a",
+   "status": 200,
+   "bytes": -68,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/48a761c8-c104-4ed8-9d79-bb8b81c52eb5",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/657421be-40cc-4821-8dfb-38b353eac051",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fae8d33e-aac1-420d-864b-82d4ab1ba439",
+   "status": 200,
+   "bytes": -69,
+   "t": 18.881,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b2e50d22-b833-4cc0-82ba-5a0d53bf19b7",
+   "status": 200,
+   "bytes": -60,
+   "t": 18.971,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6bf70320-8109-4251-99b8-7c7179780a08",
+   "status": 200,
+   "bytes": -66,
+   "t": 18.982,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/be3a1d06-d32c-4930-9b5a-49be2193e826",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.047,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/46c84fca-d4ab-4ebd-8caa-12af3e122fad",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b52218e4-0e6c-49e6-8ef1-4a7177b93d13",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6dc63ae8-0428-4fd6-85cd-627fdafe4ded",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/923191de-fbbf-465a-a79d-8abd69072163",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bf865241-82d5-4015-9f89-fea6e4357fb3",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fcdf04af-adc5-440d-953c-1eab82d07478",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/87e07b8d-5736-4c32-88d0-3b5236b7bf61",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ee9915dc-82f7-4ac7-abbe-75904ba5c942",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ce450f2a-c84d-490f-878f-e7bb5045e680",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b68dd331-d36e-4974-b904-10afb3aaab25",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/befb32b4-3627-4440-bd2e-b21479a34660",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.049,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/14dae4bc-6bb2-48ab-b6c1-8c14ac7ddc88",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/86f56698-3d81-455a-98b0-14856c02a107",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d4d667b7-b6e2-4404-8ce4-9072eccb7989",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6d0740a0-4564-4c55-95f0-0bafc7dbe8b6",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/cb75a319-36f1-4c6b-9372-5500588174e7",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9d8000c8-df7c-4494-95db-036b853702a7",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6c709008-fa8b-413f-8ebd-23a8d7eaa2cf",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fab60cbe-58ed-48f1-98c7-9c87172d3a6c",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/603395f3-df0f-4893-aca9-a1e918640429",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/92eb0fbd-3d67-4e6d-a5f5-b7888ed15209",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9a0b56c2-12e8-45ae-9a0f-ad8e4c3b2270",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/741e35a0-c605-4434-9d83-9d6224a1a265",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b39dc8d7-44ea-4edb-a858-d4618b4e994e",
+   "status": 200,
+   "bytes": -70,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a3054905-cc1f-43cc-bede-6d3be9f6435a",
+   "status": 200,
+   "bytes": -70,
+   "t": 19.051,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-064_lod1.glb?sha256=18d7278c53e17d0a31e54fde5d7593a15bfbbf9f12c6dcf78636ffeab74a7099",
+   "status": 200,
+   "bytes": 1158284,
+   "t": 19.103,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v17/BSC-048_lod1.glb?sha256=906592455def0e94ea5ca53a7b9ce4b5342dc2c69873caafdafb9c3bebadc1ea",
+   "status": 200,
+   "bytes": 1035896,
+   "t": 19.14,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-008_lod1.hdr",
+   "status": 200,
+   "bytes": 2830995,
+   "t": 19.176,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/lightmaps/BSC-053_lod1.ktx2",
+   "status": 200,
+   "bytes": 2262292,
+   "t": 19.216,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8ac7fb8e-3059-4544-84b3-cde01d3f85b4",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.294,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5b920bc6-cb5f-4764-86a1-4081eca67883",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.294,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2acf978c-4481-4ea7-9072-c9b6bd9fac8a",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d3dc3aa-bb5a-493c-af3a-a88107216981",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c62e23b0-fb75-4c62-a3fe-c1f525d66d9e",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/43a660bf-ab8d-4f2d-94e6-e9d1315af34c",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a1ab3930-0f08-4efd-87ae-406f65b06703",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b0e68e4a-5569-48d6-936f-5c6daaec36eb",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dc593321-7d2a-43ec-8790-bcb2ae685357",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f143d379-19fc-43b8-8e86-e3ed38e5f84e",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/51403b5e-d827-4d76-b55b-64f60d00e30a",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/44ccbfad-2b66-4d8c-bb73-060609e9b5e2",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/62cfff98-4f4a-4e52-8472-e11de8a37914",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b12871fc-56b2-4155-a3db-1dc98b037d5f",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9b82a4d1-6f2f-4d1f-a037-eff0f74015a5",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.295,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/261fbdee-f16f-4b5d-b4a4-629b361afb31",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f273decf-e621-449e-91c7-744bd720ae5a",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/348a077c-a42f-4574-9655-efc364871c3f",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3a1002d2-d5ad-47b0-abe3-bc6e4ead4b9f",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9b452686-ec60-41c0-96c9-93d03ca27361",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7ad92a32-4d1a-47d3-9f80-7d705beef284",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7c62ee9d-b930-4ec5-b567-67baf1b9b261",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ec1fcecf-6f62-40b4-b222-9f8b57b03fd4",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d37dfb0-0cd7-4a5c-8eb8-3c2c8ec98be4",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a7850ad7-19a7-4ec4-ad11-ca5f82ff1969",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/251a5715-6f12-4339-8b00-a1ed5cfcb806",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ccd282d5-e10a-4370-8652-e748b8da0b6e",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5f8cc96b-c3ec-4003-89eb-5df52446a463",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/10b96044-af27-45ea-a2e8-221d693bde14",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7d5094d9-d2d9-46f0-91f0-a4c8fd5230c1",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.336,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/44c12733-78af-4b17-85ac-deee9ea47057",
+   "status": 200,
+   "bytes": -60,
+   "t": 19.357,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b19c36f6-2a79-470d-bcb2-e5b4929233a9",
+   "status": 200,
+   "bytes": -60,
+   "t": 19.496,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v21/BSC-014_lod1.glb?sha256=7dcd761a837eb42f23bd5bdb274b78a5ba4b9df7e1d2917cc0b566ad0a2e995b",
+   "status": 200,
+   "bytes": 4176516,
+   "t": 19.515,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v20/lightmaps/BSC-018_lod1.ktx2",
+   "status": 200,
+   "bytes": 2706089,
+   "t": 19.525,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/78950428-9688-4ba8-8526-eca5714347c3",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.688,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-064_lod1.hdr",
+   "status": 200,
+   "bytes": 2715328,
+   "t": 19.694,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3e44864a-69bd-41e4-b0be-3e8a27b5d479",
+   "status": 200,
+   "bytes": -60,
+   "t": 19.741,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/fc054afb-5929-4f32-9276-80c902b4651b",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bc2f588e-3ffc-43f3-8e53-b61c7680b4b2",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/2405feb8-4338-4ec5-b944-7710d558d46f",
+   "status": 200,
+   "bytes": -70,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9f376b9b-2455-45af-8459-f7033ce12007",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ffd53272-4242-4ce2-82ff-789163e52c31",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4cc2216f-7eea-4f2c-8a68-ecce529c5ad4",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/42f4568e-5693-4e38-8deb-9202fbe0a511",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8609a584-2e3d-4f43-8956-d8e6afae9a9e",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bcef78f3-9a4b-4145-ae81-e9f3c2945382",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/411085a2-c9cc-4d45-ac82-504be826177b",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d8050642-957a-4bbc-9352-666958983312",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f6ec68bd-6bad-4698-9a23-93b78ee454d9",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f9bac131-b764-48db-a609-fa07500aa4cc",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/69bd6d19-72f8-4bc7-b91e-ebd7666ce6eb",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.742,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-010_lod1.glb?sha256=7d7f6f3349ef0cd97b121a24d1409181aef04cd27e05d2d1aa77174ee4fe253b",
+   "status": 200,
+   "bytes": 1769316,
+   "t": 19.743,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/lightmaps/BSC-048_lod1.ktx2",
+   "status": 200,
+   "bytes": 1884688,
+   "t": 19.746,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a1555195-6f14-4500-9ae0-7d0289d95cc7",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.855,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/32115f81-db89-4b66-9c57-b2b08efcc63f",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.855,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/b020d5c6-86d5-42c4-8d90-8b81c1d20be7",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1a31623c-318e-4b3b-994a-5c7629f41dfd",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6b751293-463a-4f7f-9f2e-5795aac9f3c5",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d75ca0b6-1b35-4d7f-b4c7-0bc857d21b30",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/11e3a816-400d-4e07-9c6d-baaa303783f4",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d74fba7c-ebd7-4c29-87ca-02a123a434f9",
+   "status": 200,
+   "bytes": -66,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c77e55e7-9d9f-44e5-93b1-9664fb95435a",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/33274eec-4212-4a04-8b75-676798e0bff0",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c532b74b-2dda-4443-b417-d06fc3a1ff6d",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.856,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3a79b79c-4d74-4a67-8050-7a3343de3b4d",
+   "status": 200,
+   "bytes": -60,
+   "t": 19.869,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f61eff98-1553-4798-b5f7-2e9beec7eb7b",
+   "status": 200,
+   "bytes": -60,
+   "t": 19.89,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v20/BSC-050_lod1.glb?sha256=7b8da43a1f51d35cae17a043fc0d9ca400f31fc9e2ce8d424d47e0ea0b549361",
+   "status": 200,
+   "bytes": 11309192,
+   "t": 19.917,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d70216d0-701d-4b81-99f5-1e638b467b0a",
+   "status": 200,
+   "bytes": -68,
+   "t": 19.969,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6b4aa0a7-b1b6-4cdd-8b9e-57489e66aeb5",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.969,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/d77c676d-5ba6-4f6a-bdbb-1b93fc3874d3",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.969,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/124b56ac-a019-484e-b082-d97595530d4c",
+   "status": 200,
+   "bytes": -69,
+   "t": 19.969,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/buildings/v19/BSC-037_lod1.glb?sha256=259c36b7c6c13b73b40d2a2a0538dd717807cd7bb3a179dfa7fc8d81f4ec74c6",
+   "status": 200,
+   "bytes": 1567568,
+   "t": 20.265,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/f2aeda56-3ea5-4c32-a226-6ff7e6b294e0",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.267,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v21/lightmaps/BSC-014_lod1.ktx2",
+   "status": 200,
+   "bytes": 2271175,
+   "t": 20.32,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9fd7d6b7-5957-4058-842c-7940dabba661",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.346,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/41070e32-76c8-49c8-bb45-1c5d19385d49",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.346,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0ce81f9b-dc9d-44c8-af95-9aebe4989886",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.346,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/99335351-a385-473f-8267-f9533ae8f2d3",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/7eb424af-5322-42e6-a8d2-256c52a09755",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/8cb0a3da-1b0f-4233-bf07-b5e1871836dc",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/97657de3-4d6a-497f-9323-6111696bebff",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/aea833de-01ce-425a-8a20-c36a51c22cb7",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/1f5134c9-8174-453b-97a6-397756f6082a",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/35eb17af-ff25-4a04-a6df-fd74eda6436b",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/4f9073d1-a9d7-4c77-8019-03c91fb8928a",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e46f95c9-1d3b-480e-bb1f-2cf76a4fe204",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/db359434-9566-43cb-a35d-b806ac5dddeb",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/04753473-358e-44af-b70c-a5263af1119d",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c7237070-ea67-4907-9e5f-3e9a87747978",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/098bc16a-afad-46a9-99f7-a5d3c8dc6dd0",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9e0bf191-cd98-4590-abb6-429a291c6b43",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a3dea14b-007e-4677-936b-a64fa391813d",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.348,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/bd9e9fbc-683a-437e-8c2e-5705541e4296",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/5e7bae9c-8029-4ae8-a019-ee66d601e2a6",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e9ca66bd-3148-4863-94f8-826a1a9f4229",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a6b5c90e-e263-4088-89c5-3d697d47cf6f",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/302e09ec-b798-4ad8-9e99-90505efb9d06",
+   "status": 200,
+   "bytes": -66,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/e3350007-c5b5-4112-bb20-c3847c651c67",
+   "status": 200,
+   "bytes": -66,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/51671f8e-58e8-4818-b386-26487a21c57e",
+   "status": 200,
+   "bytes": -66,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/87f95e19-01fe-4e06-b52d-c65fc51bd3f4",
+   "status": 200,
+   "bytes": -66,
+   "t": 20.368,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a644eed8-5952-410c-8b6c-49fe13b3da28",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.369,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/ee5a2378-07d2-431b-8303-e7eff36dc129",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.369,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/guney_decals_lod0.glb?sha256=cb9a4fcad1ce7170a70564d5d2f627d7c37f9443e23cbc4c3e1d26ef91668337",
+   "status": 200,
+   "bytes": 1008668,
+   "t": 20.369,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/6bdb7dc4-8426-42a1-a526-f6147b68ebbc",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/c48d8685-7993-4b2a-89e6-42733c3990e8",
+   "status": 200,
+   "bytes": -68,
+   "t": 20.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/56dee19f-3072-4bd0-894a-e37faa947fc7",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/dca238ea-7564-4059-9888-49f11f7dfe90",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/a5c5d552-3d2f-4b49-a10d-4b8bcdcddc29",
+   "status": 200,
+   "bytes": -69,
+   "t": 20.377,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/9539018c-fbcf-41d2-90bc-426b9ddc5b93",
+   "status": 200,
+   "bytes": -60,
+   "t": 20.454,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-010_lod1.hdr",
+   "status": 200,
+   "bytes": 3151733,
+   "t": 20.498,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_wall_dirt_color.ktx2",
+   "status": 200,
+   "bytes": 264016,
+   "t": 20.668,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/decal_atlas_orm.ktx2",
+   "status": 200,
+   "bytes": 992404,
+   "t": 20.672,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_wall_dirt_normal.ktx2",
+   "status": 200,
+   "bytes": 324120,
+   "t": 20.673,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_wall_moss_color.ktx2",
+   "status": 200,
+   "bytes": 301031,
+   "t": 20.674,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_wall_moss_normal.ktx2",
+   "status": 200,
+   "bytes": 316978,
+   "t": 20.683,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_grass_edge_color.ktx2",
+   "status": 200,
+   "bytes": 321723,
+   "t": 20.684,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/strip_grass_edge_normal.ktx2",
+   "status": 200,
+   "bytes": 324637,
+   "t": 20.693,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/decal_atlas_normal.ktx2",
+   "status": 200,
+   "bytes": 2589342,
+   "t": 20.721,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/decals/textures/decal_atlas_color.ktx2",
+   "status": 200,
+   "bytes": 3187330,
+   "t": 20.732,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/grass_long_lod0.glb?sha256=d8d15fa60ff6653dd9f500a741a8b285d9e0ddb8fad87feb6ea44539974f56bf",
+   "status": 200,
+   "bytes": 38984,
+   "t": 20.741,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v20/lightmaps/BSC-050_lod1.ktx2",
+   "status": 200,
+   "bytes": 2480637,
+   "t": 20.772,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/996d77be-13a6-4424-9b9c-2ae73f4eb68c",
+   "status": 200,
+   "bytes": -60,
+   "t": 20.787,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/lightmaps/v19/BSC-037_lod1.hdr",
+   "status": 200,
+   "bytes": 3131423,
+   "t": 21.043,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/clover_lod0.glb?sha256=ed813d9217aa4390dc383deffe85fe60fcf07bea50a7523680b3bf43d276a229",
+   "status": 200,
+   "bytes": 16312,
+   "t": 21.058,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/78e4f408-7446-423e-bc0d-d41d16c47dee",
+   "status": 200,
+   "bytes": -60,
+   "t": 21.134,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/weed_dandelion_lod0.glb?sha256=bb46b91e39c9df9a180dc030d8b7e47c38715c8472d7ed07efe0902d45dcc241",
+   "status": 200,
+   "bytes": 7236,
+   "t": 21.155,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/0446a829-f729-493c-b4b5-ed0ab001ac4c",
+   "status": 200,
+   "bytes": -60,
+   "t": 21.209,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/grass_dry_lod0.glb?sha256=f305442b4e016f59d843da1e148ab2a193c34cbeb4921b18dc9ab21c6350c622",
+   "status": 200,
+   "bytes": 37308,
+   "t": 21.331,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/weed_lanceolate_lod0.glb?sha256=b894559aef8abf17cd974f942a5fb3e484dd2b78e9d24e66bf34c872f5922768",
+   "status": 200,
+   "bytes": 6320,
+   "t": 21.36,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/ground_cover_lod0.glb?sha256=dae94f4cb406e9cd1eaaf83208112c41f0857f75e759ae49c156e17e2dafda72",
+   "status": 200,
+   "bytes": 34308,
+   "t": 21.387,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/litter_plane_lod0.glb?sha256=6ba65d1a2796c69cb14fe83cf873a2a6dc450a5f3bb609f245add2d5e4a93134",
+   "status": 200,
+   "bytes": 17968,
+   "t": 21.429,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/litter_mixed_lod0.glb?sha256=ba9f96248044371aca5936ce7939d7e87e0998c86fd27d8ee3a051d0598c8bb7",
+   "status": 200,
+   "bytes": 20012,
+   "t": 21.626,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/compressed/v18/library/ground_veg/litter_needles_lod0.glb?sha256=27befc5b825de23a2f02decccc337988ae33582910cf87bf8b7759783de42cc6",
+   "status": 200,
+   "bytes": 22060,
+   "t": 21.663,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/production/details/v19/guney_setts_lod0.glb?sha256=89e414a1e82515a0ff4cc9ce93e2f286b7421ca4fe49b8163889db5e8b572be2",
+   "status": 200,
+   "bytes": 780920,
+   "t": 27.339,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/3bdfb3ea-a791-4551-a1c2-c17aa439f396",
+   "status": 200,
+   "bytes": -69,
+   "t": 27.37,
+   "type": "fetch"
+  },
+  {
+   "url": "blob:http://127.0.0.1:5173/850c0bfd-cf44-4e98-89ca-c5d29a143d8b",
+   "status": 200,
+   "bytes": -69,
+   "t": 27.378,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/strait22/index.json",
+   "status": 200,
+   "bytes": 10634,
+   "t": 28.178,
+   "type": "fetch"
+  },
+  {
+   "url": "/environment/strait22/568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e.bin",
+   "status": 200,
+   "bytes": 19674564,
+   "t": 28.321,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/campus.json",
+   "status": 200,
+   "bytes": 444999,
+   "t": 32.116,
+   "type": "fetch"
+  },
+  {
+   "url": "/reconstruction-zones.json",
+   "status": 200,
+   "bytes": 588934,
+   "t": 32.134,
+   "type": "fetch"
+  },
+  {
+   "url": "/campus/campus.json",
+   "status": 200,
+   "bytes": 444999,
+   "t": 47.132,
+   "type": "fetch"
+  },
+  {
+   "url": "/reconstruction-zones.json",
+   "status": 200,
+   "bytes": 588934,
+   "t": 47.162,
+   "type": "fetch"
+  }
+ ]
+}

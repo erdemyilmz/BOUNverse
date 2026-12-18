@@ -1,0 +1,170 @@
+{
+ "schema": "bounverse.web.v1",
+ "version": "22D.1",
+ "generated": "2026-12-17T21:28:11+00:00",
+ "source_build": {
+  "production_manifest_step": "22A",
+  "masters": "frontend/public/campus (unchanged, = the 'hq' profile)"
+ },
+ "profiles": {
+  "default": {
+   "mount": {
+    "/campus/": "web_assets/v22d/web/campus/"
+   },
+   "entry": "/campus/production/manifest.json",
+   "description": "optimized copies at the same relative URLs; manifest, lightmap contract and compression index re-hashed to match; the app runs unchanged against it"
+  },
+  "hq": {
+   "mount": {
+    "/campus/": "frontend/public/campus/"
+   },
+   "entry": "/campus/production/manifest.json",
+   "description": "the local production masters: lossless HDR lightmaps and uncompressed building models; optional download for capable devices (per file: packages.json master_bytes / master_sha256)"
+  }
+ },
+ "packages": {
+  "core": {
+   "what": "files the app fetches before and right after the player is grounded (measured)",
+   "streaming": "load first"
+  },
+  "stream": {
+   "what": "other live LODs, lightmaps and library variants the app may request while walking",
+   "streaming": "on demand"
+  },
+  "shared": {
+   "what": "content-addressed textures (file name = sha256) referenced by several GLBs; one download each",
+   "streaming": "with the first GLB that uses it",
+   "cache": "public, max-age=31536000, immutable"
+  },
+  "bosphorus": {
+   "what": "production/distant/v22 (ODbL database files + meshopt terrain + KTX2 land cover)",
+   "streaming": "after campus ground is ready; per chunk by distance (environment22.json streaming.lod_distance_m)"
+  },
+  "hq": {
+   "what": "lossless masters, only in the hq profile",
+   "streaming": "optional"
+  }
+ },
+ "package_totals": {
+  "core": {
+   "files": 235,
+   "MB": 186.1,
+   "master_MB": 416.3
+  },
+  "stream": {
+   "files": 233,
+   "MB": 232.8,
+   "master_MB": 492.2
+  },
+  "hq": {
+   "files": 30,
+   "MB": 0.0,
+   "master_MB": 219.8
+  },
+  "bosphorus": {
+   "files": 1920,
+   "MB": 25.2,
+   "master_MB": 25.2
+  },
+  "shared": {
+   "files": 494,
+   "MB": 89.3,
+   "master_MB": 0.0
+  }
+ },
+ "cache_policy": {
+  "*.glb,*.ktx2,*.hdr,*.bin, shared/tex/*": "immutable when requested with ?sha256= that matches, else revalidate (same rule as the dev server)",
+  "*.json": "no-store or short max-age; manifests are the version switch",
+  "transfer_encoding": "enable gzip/brotli for .json, .bin, .geojson and the uncompressed GLBs (measured: campus session 237 MB raw -> 186 MB gzip)"
+ },
+ "rights_gate": {
+  "status": "NOT cleared for public hosting",
+  "held_files": [
+   "models/architecture/BSC-021.glb",
+   "models/architecture/BSC-057.glb",
+   "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s.glb",
+   "models/reconstructions/seg_TMsyf4WBJ9Q_385-500s_collider_gis.glb",
+   "production/buildings/v17/BSC-057_lod0.glb",
+   "production/buildings/v17/BSC-057_lod1.glb",
+   "production/buildings/v20/BSC-018_lod0.glb",
+   "production/buildings/v20/BSC-018_lod1.glb",
+   "production/buildings/v22/BSC-021_lod0.glb",
+   "production/buildings/v22/BSC-021_lod1.glb"
+  ],
+  "reason": "video-derived (third-party YouTube walk-throughs); see RIGHTS22D.md",
+  "attribution_files": [
+   "web/campus/ATTRIBUTION.txt",
+   "web/campus/production/LICENSES.md",
+   "web/campus/production/distant/v22/LICENSE-ODbL.txt"
+  ]
+ },
+ "measured": {
+  "method": "real app (vite dev, production=baked), cold load + 8 pedestrian cameras, wind frozen, UI hidden; package served by request interception with every missing file returning 404",
+  "local": {
+   "cold_MB": 333.1,
+   "session_unique_MB": 475.2
+  },
+  "web_default": {
+   "cold_MB": 253.9,
+   "session_unique_MB": 309.5,
+   "missing_files": 0,
+   "app_errors": 0,
+   "state": "PRODUCTION · BAKED INDIRECT"
+  },
+  "image_difference_vs_local": {
+   "p_roundabout": {
+    "psnr": 47.36,
+    "ssim": 0.9983,
+    "p99_abs": 7.0
+   },
+   "p_terrace": {
+    "psnr": 42.15,
+    "ssim": 0.9964,
+    "p99_abs": 5.0
+   },
+   "p_lawn_path": {
+    "psnr": 51.69,
+    "ssim": 0.9994,
+    "p99_abs": 4.0
+   },
+   "p_court_washburn": {
+    "psnr": 43.66,
+    "ssim": 0.9957,
+    "p99_abs": 8.0
+   },
+   "p_meydan_hedges": {
+    "psnr": 53.64,
+    "ssim": 0.9993,
+    "p99_abs": 3.0
+   },
+   "p_theodorus": {
+    "psnr": 44.22,
+    "ssim": 0.9931,
+    "p99_abs": 6.0
+   },
+   "p_wash_passage": {
+    "psnr": 41.28,
+    "ssim": 0.9799,
+    "p99_abs": 9.0
+   },
+   "p_hamlin_lawn": {
+    "psnr": 42.13,
+    "ssim": 0.988,
+    "p99_abs": 8.0
+   }
+  },
+  "run_to_run_noise": "identical (PSNR > 68 dB) between two local runs"
+ },
+ "not_in_package": [
+  "campus/atlas_pilot",
+  "campus/local_pilot",
+  "campus/local_multiview",
+  "campus/nextgen",
+  "campus/splats",
+  "campus/review",
+  "campus/models/* not requested by the app",
+  "production/* history versions (v16-v21 files no longer referenced)",
+  "all .hdr lightmaps (hq profile)",
+  "reconstruction-assets/* and environment/* (Codex-owned, served from frontend/public unchanged)"
+ ]
+}
