@@ -17,7 +17,8 @@ export function reviewBuilding(root:T.Group,a:ProductionAsset,lod:ProductionLod)
 export function facadeLighting(m:T.MeshStandardMaterial,night:{value:number},day:{value:number}){
  const glass=/(^|_)(glass|glazing|window_glass)(_|$)/i.test(m.name);
  const stone=/^(wash|ham)_stone_photo(_rt)?$/.test(m.name);
- if(!glass&&!stone)return;
+ const gardenStone=/^BSC-(018|050)_stone(_rt)?$/.test(m.name);
+ if(!glass&&!stone&&!gardenStone)return;
  const previous=m.onBeforeCompile.bind(m);
  m.onBeforeCompile=(s,r)=>{
   previous(s,r);
@@ -32,8 +33,8 @@ export function facadeLighting(m:T.MeshStandardMaterial,night:{value:number},day
     totalEmissiveRadiance+=vec3(.36,.19,.065)*approachNight*pane*step(48.,panePoint.x)*step(panePoint.x,60.)*(1.-smoothstep(2.,3.,abs(panePoint.y-1.)));
    `);
   }else s.fragmentShader=s.fragmentShader.replace('#include <lights_fragment_end>',`#include <lights_fragment_end>
-   reflectedLight.indirectDiffuse*=mix(vec3(1.),vec3(1.30,1.16,1.04),stoneDay);
+   reflectedLight.indirectDiffuse*=mix(vec3(1.),${gardenStone?'vec3(1.11,1.075,1.035)':'vec3(1.30,1.16,1.04)'},stoneDay);
   `);
  };
- m.customProgramCacheKey=()=>glass?'approach-glass-1':'stone-sky-1';
+ m.customProgramCacheKey=()=>glass?'approach-glass-1':gardenStone?'garden-stone-1':'stone-sky-1';
 }

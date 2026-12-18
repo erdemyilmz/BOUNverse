@@ -66,6 +66,8 @@ export class EnvironmentLighting {
     const reference=profile==='reference';if(!reference&&this.quality==='ultra')void this.loadUltraSky();this.scene.environment=(reference?this.pmrem:this.quality==='ultra'&&this.ultraDiffuse?this.ultraDiffuse:this.skyDiffuse)?.texture??this.pmrem?.texture??null;this.renderer.toneMapping=reference?T.AgXToneMapping:T.NeutralToneMapping;this.renderer.toneMappingExposure=1;this.scene.environmentIntensity=reference?.95:1.15;this.hemisphere.color.set(reference?0xd8e6f2:0xe6ebed);this.hemisphere.groundColor.set(reference?0x77705c:0xa49b84);this.hemisphere.intensity=reference?.12:this.ready?0:.35;this.sun.color.set(reference?0xfff6ee:0xfff3df);this.sun.intensity=reference?3:2.8;(this.scene.fog as T.FogExp2).density=.00024;
   }
   update(camera:T.Camera){
+    // Exchange the daylight shadow sampler for the landing lamp on 16-unit GPUs.
+    this.sun.castShadow=!this.evening.active.value;
     this.evening.update(this.sun,this.hemisphere,this.fallback);
     const s=qualitySettings[this.quality],texel=2*s.shadowRadius/s.shadowSize;
     // Stable texel-sized target steps reduce crawling contact shadows.
