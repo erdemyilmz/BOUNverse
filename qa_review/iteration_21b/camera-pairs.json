@@ -1,0 +1,548 @@
+[
+  {
+    "name": "approach",
+    "camera": {
+      "position": [
+        96,
+        -13.292841796874999,
+        55
+      ],
+      "rotation": [
+        0.165,
+        1.386,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 18,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "name": "north",
+    "camera": {
+      "position": [
+        82,
+        -11.870005493164062,
+        42
+      ],
+      "rotation": [
+        0.26,
+        1.68,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod0",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "south",
+    "camera": {
+      "position": [
+        75,
+        -11.910120849609374,
+        63
+      ],
+      "rotation": [
+        0.24,
+        1.24,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod0",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "lawn",
+    "camera": {
+      "position": [
+        112,
+        -13.060847167968749,
+        58
+      ],
+      "rotation": [
+        0.19,
+        1.395,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod0",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "distant",
+    "camera": {
+      "position": [
+        135.47,
+        -12.413294677734374,
+        60.57
+      ],
+      "rotation": [
+        0.069,
+        1.42,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "shade",
+    "camera": {
+      "position": [
+        160.8,
+        -12.034373168945312,
+        74
+      ],
+      "rotation": [
+        0.05,
+        -1.57,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "sun",
+    "camera": {
+      "position": [
+        169,
+        -12.099558715820312,
+        75.4
+      ],
+      "rotation": [
+        0.65,
+        1.33,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "back",
+    "camera": {
+      "position": [
+        157,
+        -12.116587524414062,
+        72.5
+      ],
+      "rotation": [
+        0.65,
+        -1.805,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "square",
+    "camera": {
+      "position": [
+        163.75,
+        -12.150462036132812,
+        66.06
+      ],
+      "rotation": [
+        0.04,
+        -1.416,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "passage",
+    "camera": {
+      "position": [
+        186,
+        -13.576411132812499,
+        69
+      ],
+      "rotation": [
+        0.12,
+        -2.26,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "landing",
+    "camera": {
+      "position": [
+        201,
+        -16.260279541015628,
+        81
+      ],
+      "rotation": [
+        -0.22,
+        0.86,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "terrace",
+    "camera": {
+      "position": [
+        204.5,
+        -16.39298522949219,
+        86.335
+      ],
+      "rotation": [
+        0.24,
+        -2.258,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 0,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "name": "evening",
+    "camera": {
+      "position": [
+        96,
+        -13.292841796874999,
+        55
+      ],
+      "rotation": [
+        0.165,
+        1.386,
+        0
+      ],
+      "fov": 62
+    },
+    "pending": 23,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod0",
+        "pending": true
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod1",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "name": "owner",
+    "camera": {
+      "position": [
+        135.470475,
+        -12.45,
+        60.569167
+      ],
+      "rotation": [
+        0.06874136338612347,
+        1.4201594199695113,
+        0
+      ],
+      "fov": 41.415323
+    },
+    "pending": 21,
+    "landscape": [
+      {
+        "id": "anderson-garden",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "court-fence",
+        "lod": "lod0",
+        "pending": false
+      },
+      {
+        "id": "washburn-climber",
+        "lod": "lod1",
+        "pending": false
+      },
+      {
+        "id": "anderson-banks",
+        "lod": "lod0",
+        "pending": true
+      }
+    ]
+  }
+]

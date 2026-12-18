@@ -1,0 +1,242 @@
+ M NEXTGEN_RENDERING_HANDOFF.md
+ M PROJECT_HANDOFF.md
+ M data/atlas_refined/render_jobs/job_qa_trees.json
+ M data/processed/architecture_assets.json
+ M experiments/nextgen/eval19/qa_trees/r01_lawn_pedestrian.png
+ M experiments/nextgen/eval19/qa_trees/r02_roundabout_weeping.png
+ M experiments/nextgen/eval19/qa_trees/r06_cedars_square.png
+ M experiments/nextgen/scripts/trees19.py
+ M frontend/public/campus/atlas_pilot/render.html
+ M frontend/public/campus/production/LICENSES.md
+ M frontend/public/campus/production/manifest.json
+ M frontend/public/environment/audio/birds.ogg
+ M frontend/public/environment/audio/cafe1.ogg
+ M frontend/public/environment/audio/cafe2.ogg
+ M frontend/public/environment/audio/cafe3.ogg
+ M frontend/public/environment/audio/city.ogg
+ M frontend/public/environment/audio/wind.ogg
+ M frontend/public/environment/lawn19/base_albedo.jpg
+ M frontend/public/environment/lawn19/controls.gz
+ M frontend/public/environment/lawn19/lawn.json
+ M frontend/public/environment/lawn19/lush_albedo.jpg
+ M frontend/src/campus-audio.ts
+ M frontend/src/environment-lighting.ts
+ M frontend/src/environment-wind.ts
+ M frontend/src/infrastructure.ts
+ M frontend/src/living-meadow.ts
+ M frontend/src/main.ts
+ M frontend/src/photographic-lawn.ts
+ M frontend/src/production-assets.ts
+ M frontend/src/production-batching.ts
+ M frontend/src/production-compression.ts
+ M frontend/src/production-library.ts
+ M frontend/src/production-world.ts
+ M frontend/src/world.ts
+ M qa_review/iteration_19b/pack.py
+ M qa_review/iteration_19b/provenance.json
+ M qa_review/iteration_19b/views.mjs
+?? ENVIRONMENT_ASSETS_HANDOFF_19A.md
+?? ENVIRONMENT_ASSETS_HANDOFF_20A.md
+?? data/architecture/BSC-008/
+?? data/architecture/BSC-010/
+?? data/architecture/BSC-014/
+?? data/architecture/BSC-018/v20/
+?? data/architecture/BSC-022/
+?? data/architecture/BSC-037/
+?? data/architecture/BSC-050/v20/
+?? data/architecture/BSC-064/
+?? data/architecture/BSC-066/
+?? data/architecture/materials/a20_ashlar_cream/
+?? data/architecture/materials/a20_iron_paint/
+?? data/architecture/materials/a20_limestone_trim/
+?? data/architecture/materials/a20_roof_clay/
+?? data/architecture/materials/a20_roof_slate/
+?? data/architecture/materials/a20_rubble_coursed/
+?? data/architecture/materials/a20_rubble_grey/
+?? data/architecture/materials/a20_timber_paint/
+?? data/architecture/materials/thd_stone/
+?? data/architecture/materials/thd_trim/
+?? data/atlas_refined/render_jobs/job_a_after.json
+?? data/atlas_refined/render_jobs/job_a_after_night.json
+?? data/atlas_refined/render_jobs/job_a_before.json
+?? data/atlas_refined/render_jobs/job_a_before16.json
+?? data/atlas_refined/render_jobs/job_a_v1.json
+?? data/atlas_refined/render_jobs/job_a_v2.json
+?? data/atlas_refined/render_jobs/job_a_v3.json
+?? data/atlas_refined/render_jobs/job_a_v4.json
+?? data/atlas_refined/render_jobs/job_audit.json
+?? data/atlas_refined/render_jobs/job_bv_0.json
+?? data/atlas_refined/render_jobs/job_bv_a.json
+?? data/atlas_refined/render_jobs/job_qa_all.json
+?? data/atlas_refined/render_jobs/job_tv_a.json
+?? data/atlas_refined/render_jobs/job_w_after.json
+?? data/atlas_refined/render_jobs/job_w_before.json
+?? data/references/
+?? experiments/nextgen/REPORT19.md
+?? experiments/nextgen/REPORT20.md
+?? experiments/nextgen/eval19/app_after/
+?? experiments/nextgen/eval19/app_stairs/
+?? experiments/nextgen/eval19/bv_0/
+?? experiments/nextgen/eval19/bv_a/
+?? experiments/nextgen/eval19/final_a.jpg
+?? experiments/nextgen/eval19/final_b.jpg
+?? experiments/nextgen/eval19/qa_all/
+?? experiments/nextgen/eval19/qa_trees/r03_path_grass_edge.png
+?? experiments/nextgen/eval19/qa_trees/r04_path_hedges_hamlin.png
+?? experiments/nextgen/eval19/qa_trees/r05_cobble_trees.png
+?? experiments/nextgen/eval19/qa_trees/r08_passage.png
+?? experiments/nextgen/eval19/qa_trees/r09_cafe_terrace.png
+?? experiments/nextgen/eval19/qa_trees/r10_cafe_summer.png
+?? experiments/nextgen/eval19/t_all_a.jpg
+?? experiments/nextgen/eval19/t_all_b.jpg
+?? experiments/nextgen/eval19/t_bldg.jpg
+?? experiments/nextgen/eval19/t_trees2.jpg
+?? experiments/nextgen/eval19/t_trees3.jpg
+?? experiments/nextgen/eval19/t_w.jpg
+?? experiments/nextgen/eval19/track_setts.jpg
+?? experiments/nextgen/eval19/tv_a/
+?? experiments/nextgen/eval19/zoom_curb.png
+?? experiments/nextgen/eval20/
+?? experiments/nextgen/scripts/a20/
+?? experiments/nextgen/scripts/compress19.py
+?? experiments/nextgen/scripts/fol19.py
+?? experiments/nextgen/scripts/job19.py
+?? experiments/nextgen/scripts/job20.py
+?? experiments/nextgen/scripts/prod20.py
+?? experiments/nextgen/scripts/prodstate19.mjs
+?? experiments/nextgen/scripts/publish19.py
+?? experiments/nextgen/scripts/publish19c.py
+?? experiments/nextgen/scripts/publish20.py
+?? experiments/nextgen/scripts/render19.py
+?? experiments/nextgen/scripts/render20.py
+?? experiments/nextgen/scripts/setts19.py
+?? experiments/nextgen/scripts/spec19.py
+?? frontend/public/campus/models/architecture/BSC-008.glb
+?? frontend/public/campus/models/architecture/BSC-008_collider.glb
+?? frontend/public/campus/models/architecture/BSC-010.glb
+?? frontend/public/campus/models/architecture/BSC-010_collider.glb
+?? frontend/public/campus/models/architecture/BSC-014.glb
+?? frontend/public/campus/models/architecture/BSC-014_collider.glb
+?? frontend/public/campus/models/architecture/BSC-022.glb
+?? frontend/public/campus/models/architecture/BSC-022_collider.glb
+?? frontend/public/campus/models/architecture/BSC-037.glb
+?? frontend/public/campus/models/architecture/BSC-037_collider.glb
+?? frontend/public/campus/models/architecture/BSC-064.glb
+?? frontend/public/campus/models/architecture/BSC-064_collider.glb
+?? frontend/public/campus/models/architecture/BSC-066.glb
+?? frontend/public/campus/models/architecture/BSC-066_collider.glb
+?? frontend/public/campus/production/buildings/v19/
+?? frontend/public/campus/production/buildings/v20/
+?? frontend/public/campus/production/compressed/v19/
+?? frontend/public/campus/production/compressed/v20/
+?? frontend/public/campus/production/details/
+?? frontend/public/campus/production/lawn/
+?? frontend/public/campus/production/library/tree_broadleaf/v19/
+?? frontend/public/campus/production/library/tree_cedar/
+?? frontend/public/campus/production/library/tree_cypress/v19/
+?? frontend/public/campus/production/library/tree_plane/v19/
+?? frontend/public/campus/production/library/tree_stonepine/v19/
+?? frontend/public/campus/production/library/tree_weeping/
+?? frontend/public/campus/production/licenses19.json
+?? frontend/public/campus/production/licenses20.json
+?? frontend/public/campus/production/lightmaps/v19/
+?? frontend/public/campus/production/lightmaps/v20/
+?? frontend/public/campus/production/manifest.v18.json
+?? frontend/public/campus/production/manifest.v19.json
+?? frontend/public/campus/production/materials/
+?? frontend/public/environment/audio/SOURCES.md
+?? frontend/public/environment/audio/grass.ogg
+?? frontend/public/environment/production/trees19/
+?? frontend/src/court-mesh.ts
+?? frontend/src/evening.ts
+?? frontend/src/facade-review.ts
+?? frontend/src/immersion.test.ts
+?? frontend/src/leaf-calibration.json
+?? frontend/src/passage-return.ts
+?? frontend/src/shared-trees.json
+?? frontend/src/slat-bench.ts
+?? frontend/src/square-grade.ts
+?? pipeline/architecture/anderson20.py
+?? pipeline/architecture/components20.py
+?? pipeline/architecture/washburn20.py
+?? pipeline/config/architecture/BSC-008.json
+?? pipeline/config/architecture/BSC-010.json
+?? pipeline/config/architecture/BSC-014.json
+?? pipeline/config/architecture/BSC-022.json
+?? pipeline/config/architecture/BSC-037.json
+?? pipeline/config/architecture/BSC-064.json
+?? pipeline/config/architecture/BSC-066.json
+?? qa_review/iteration_19b/PUBLISHED_QA.md
+?? qa_review/iteration_19b/PUBLISHED_REVIEW.md
+?? qa_review/iteration_19b/QA_REPORT.md
+?? qa_review/iteration_19b/README.md
+?? qa_review/iteration_19b/SOURCES.md
+?? qa_review/iteration_19b/VISUAL_REVIEW.md
+?? qa_review/iteration_19b/ab-tail.txt
+?? qa_review/iteration_19b/ab.json
+?? qa_review/iteration_19b/ab.mjs
+?? qa_review/iteration_19b/ab/
+?? qa_review/iteration_19b/after.json
+?? qa_review/iteration_19b/after/
+?? qa_review/iteration_19b/benchmark/
+?? qa_review/iteration_19b/binding-proof.json
+?? qa_review/iteration_19b/binding-proof.mjs
+?? qa_review/iteration_19b/calibration.json
+?? qa_review/iteration_19b/calibration.py
+?? qa_review/iteration_19b/check-publication.mjs
+?? qa_review/iteration_19b/city.mp3
+?? qa_review/iteration_19b/comparison.html
+?? qa_review/iteration_19b/edge.json
+?? qa_review/iteration_19b/edge/
+?? qa_review/iteration_19b/encode.py
+?? qa_review/iteration_19b/final-provenance.json
+?? qa_review/iteration_19b/final/
+?? qa_review/iteration_19b/gallery.py
+?? qa_review/iteration_19b/geometry-proof.json
+?? qa_review/iteration_19b/geometry-proof.mjs
+?? qa_review/iteration_19b/grass.mp3
+?? qa_review/iteration_19b/initial-sound.txt
+?? qa_review/iteration_19b/leaves.mp3
+?? qa_review/iteration_19b/leaves.ogg
+?? qa_review/iteration_19b/live-geometry-proof.mjs
+?? qa_review/iteration_19b/live-presets.mjs
+?? qa_review/iteration_19b/live/
+?? qa_review/iteration_19b/metrics.json
+?? qa_review/iteration_19b/metrics.mjs
+?? qa_review/iteration_19b/original-wind.ogg
+?? qa_review/iteration_19b/physical-parity.py
+?? qa_review/iteration_19b/physical-source.json
+?? qa_review/iteration_19b/preset-check.json
+?? qa_review/iteration_19b/preset-check/
+?? qa_review/iteration_19b/presets.mjs
+?? qa_review/iteration_19b/profile.py
+?? qa_review/iteration_19b/publication-proof.json
+?? qa_review/iteration_19b/publication.mjs
+?? qa_review/iteration_19b/published-gallery.py
+?? qa_review/iteration_19b/published-metrics.json
+?? qa_review/iteration_19b/published-metrics.mjs
+?? qa_review/iteration_19b/published-physical-parity.json
+?? qa_review/iteration_19b/published-stats.json
+?? qa_review/iteration_19b/published-stats.py
+?? qa_review/iteration_19b/published-verification.json
+?? qa_review/iteration_19b/published-verify.py
+?? qa_review/iteration_19b/published.html
+?? qa_review/iteration_19b/published/
+?? qa_review/iteration_19b/route-tail.txt
+?? qa_review/iteration_19b/route.mjs
+?? qa_review/iteration_19b/runtime-snapshot.json
+?? qa_review/iteration_19b/share-trees.mjs
+?? qa_review/iteration_19b/shared-details.json
+?? qa_review/iteration_19b/shared-details/
+?? qa_review/iteration_19b/shared/
+?? qa_review/iteration_19b/showcase/
+?? qa_review/iteration_19b/sound-update.txt
+?? qa_review/iteration_19b/startup.mjs
+?? qa_review/iteration_19b/startup/
+?? qa_review/iteration_19b/tree-derivatives.json
+?? qa_review/iteration_19b/verification.json
+?? qa_review/iteration_19b/verify.py
+?? qa_review/iteration_19b/visual-stats.json
+?? qa_review/iteration_19b/visual-stats.py
+?? qa_review/iteration_20b/
+?? qa_review/iteration_21b/

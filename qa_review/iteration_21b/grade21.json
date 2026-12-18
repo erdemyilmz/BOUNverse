@@ -1,0 +1,44 @@
+{
+  "started": "2026-12-17T12:15:08.170Z",
+  "dataset": "Actual current local campus publication; source hashes saved separately. QHD playable application.",
+  "captures": [],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "consoleErrors": [],
+  "ready": 24645.30000001192,
+  "hardscape": [
+    [
+      "setts_granite_0",
+      "setts_granite",
+      true
+    ],
+    [
+      "concrete_light_1",
+      "concrete_light",
+      true
+    ],
+    [
+      "metal_white_2",
+      "metal_white",
+      true
+    ],
+    [
+      "turf_3",
+      "turf",
+      true
+    ],
+    [
+      "stone_steps_4",
+      "stone_steps",
+      true
+    ]
+  ],
+  "lod0": {
+    "error": "Error: Production integrity mismatch: production/ground/v21/guney_ground_lod0.glb"
+  },
+  "lod1": {
+    "error": "Error: Production integrity mismatch: production/ground/v21/guney_ground_lod1.glb"
+  },
+  "pass": false
+}
