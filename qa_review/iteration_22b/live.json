@@ -1,0 +1,2004 @@
+{
+  "started": "2026-12-17T17:47:04.265Z",
+  "dataset": "Actual current local campus publication; source hashes saved separately. QHD playable application.",
+  "captures": [
+    {
+      "name": "opening",
+      "ms": 3620.800000011921,
+      "bytes": 18826869,
+      "transition": {
+        "busy": true,
+        "startup": true,
+        "stage": "Checking walking surfaces",
+        "detail": "1265 colliders initialized",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 0
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.010000228881836,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.290000228881835,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 9,
+        "geometries": 5,
+        "jsHeapBytes": 76312359,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": false,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 711.8000000119209,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 0,
+        "maxUploadMs": 0,
+        "compileMs": 0,
+        "prepared": 0
+      },
+      "atmosphere": {
+        "ready": false,
+        "error": "",
+        "shoreGrid": 1,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1265
+    },
+    {
+      "name": "fresh",
+      "ms": 29331,
+      "bytes": 142895694,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 27200.80000001192
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13373851776123,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413787664413409,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 606,
+        "geometries": 382,
+        "jsHeapBytes": 572073872,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 711.8000000119209,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 20.399999976158142,
+        "compileMs": 4855.499999821186,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "repeat",
+      "ms": 17772.100000023842,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 16743.400000035763
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133699417114258,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.41370856666564,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 606,
+        "geometries": 379,
+        "jsHeapBytes": 513311609,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "spawn",
+      "ms": 20018,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 16743.400000035763
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13373851776123,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413783458709673,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 610,
+        "geometries": 379,
+        "jsHeapBytes": 544234028,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "production-night4",
+      "ms": 52398.5,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production-night",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production-night",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 30782.399999976158
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133798599243164,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413695499420244,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 612,
+        "geometries": 468,
+        "jsHeapBytes": 530841285,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 0.061,
+        "hemisphereIntensity": 0.012,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.0028
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 1,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "production5",
+      "ms": 54499.80000001192,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1098.6000000238419
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13376522064209,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.41365682220469,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 610,
+        "geometries": 468,
+        "jsHeapBytes": 525450937,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "production-night6",
+      "ms": 56928.10000002384,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production-night",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production-night",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1108.800000011921
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133698463439941,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413699205398558,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 612,
+        "geometries": 468,
+        "jsHeapBytes": 516289855,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 0.061,
+        "hemisphereIntensity": 0.012,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.0028
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 1,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "production7",
+      "ms": 59143.69999998808,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1076.3999999761581
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13373851776123,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413755580902055,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 610,
+        "geometries": 468,
+        "jsHeapBytes": 508234264,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "rapid",
+      "ms": 61689.5,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1105.7000000476837
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.41376247406001,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 610,
+        "geometries": 468,
+        "jsHeapBytes": 514543115,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "cancel",
+      "ms": 64407.80000001192,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1105.300000011921
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413751762390087,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 610,
+        "geometries": 468,
+        "jsHeapBytes": 526129529,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2258.4999997615814,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "low",
+      "ms": 72261.80000001192,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "low",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 6350.199999988079
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413764259338329,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 590,
+        "geometries": 447,
+        "jsHeapBytes": 595600066,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "low",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": false,
+        "shadowMap": [
+          1024,
+          1024
+        ],
+        "shadowRadius": 40,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 584,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 2893.9999997615814,
+        "prepared": 96
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "low"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "high",
+      "ms": 80161.40000003576,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "high",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 6373.099999964237
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133687019348145,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413687191009513,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 652,
+        "geometries": 507,
+        "jsHeapBytes": 660376045,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "high",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          4096,
+          4096
+        ],
+        "shadowRadius": 64,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 735,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 3034.199999511242,
+        "prepared": 122
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "high"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "medium",
+      "ms": 83889.5,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 2694.800000011921
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413755882263134,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 623,
+        "geometries": 492,
+        "jsHeapBytes": 536042972,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 762,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 3034.999999463558,
+        "prepared": 124
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "architectural",
+      "ms": 90944.19999998808,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "architectural",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 5873
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133687019348145,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413693790435783,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 631,
+        "geometries": 493,
+        "jsHeapBytes": 530813367,
+        "compressedSplatBytes": 0
+      },
+      "production": false,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 0.95,
+        "hemisphereIntensity": 0.12,
+        "productionProfile": "off",
+        "sunSuppressedIbl": false,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "AgX",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.0008
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 762,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 3034.999999463558,
+        "prepared": 124
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "nextgen",
+      "ms": 95355.90000003576,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "nextgen",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "nextgen",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 3314.800000011921
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133698463439941,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.41369899368286,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 662,
+        "geometries": 508,
+        "jsHeapBytes": 610113486,
+        "compressedSplatBytes": 0
+      },
+      "production": false,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 0.95,
+        "hemisphereIntensity": 1.05,
+        "productionProfile": "off",
+        "sunSuppressedIbl": false,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "AgX",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00018
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 762,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 3034.999999463558,
+        "prepared": 124
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "production",
+      "ms": 98281.5,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 1671.5
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413735694885204,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 659,
+        "geometries": 508,
+        "jsHeapBytes": 642265868,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 762,
+        "maxUploadMs": 23.30000001192093,
+        "compileMs": 3034.999999463558,
+        "prepared": 124
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 2048,
+        "night": 0,
+        "geographic": {
+          "hash": "568cb137215b8701f8b083daca158a3a6a7ae2d9778058d6b348783b02823b5e",
+          "crowns": 54811,
+          "structures": 94752,
+          "pages": 6,
+          "landmarks": 8
+        },
+        "contextError": "",
+        "mappedBuildings": 94752,
+        "forestParkCanopies": 54811,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "compression-false",
+      "ms": 111138.10000002384,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": false,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": false,
+          "photo": ""
+        },
+        "lastMs": 11563.199999988079
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133624076843262,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413656211852974,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 748,
+        "geometries": 416,
+        "jsHeapBytes": 484855794,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 2,
+        "textures": 525,
+        "maxUploadMs": 16,
+        "compileMs": 739.9999999403954,
+        "prepared": 91
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "compression-true",
+      "ms": 120245.69999998808,
+      "bytes": 7455659,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 8195.899999976158
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.13376522064209,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.41372061920176,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 644,
+        "geometries": 414,
+        "jsHeapBytes": 637567221,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 235.80000001192093,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 531,
+        "maxUploadMs": 40.89999997615814,
+        "compileMs": 728.2999998927116,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "contextError": "",
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    }
+  ],
+  "walks": [],
+  "errors": [],
+  "failures": [],
+  "consoleErrors": [],
+  "runs": [],
+  "pass": true
+}

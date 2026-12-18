@@ -1,0 +1,229 @@
+{
+  "started": "2026-12-17T16:01:25.650Z",
+  "dataset": "Actual current local campus publication; source hashes saved separately. QHD playable application.",
+  "captures": [
+    {
+      "name": "failed",
+      "ms": 14656,
+      "bytes": 111073861,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "Error: Error: Production manifest HTTP 503",
+        "target": {
+          "mode": "architectural",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "architectural",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 6560
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133687019348145,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413692684173576,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 170,
+        "geometries": 174,
+        "jsHeapBytes": 371380158,
+        "compressedSplatBytes": 0
+      },
+      "production": false,
+      "ground": false,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 1024.199999988079,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 0.95,
+        "hemisphereIntensity": 0.12,
+        "productionProfile": "off",
+        "sunSuppressedIbl": false,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "AgX",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.0008
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 0,
+        "maxUploadMs": 0,
+        "compileMs": 0,
+        "prepared": 0
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    },
+    {
+      "name": "recovered",
+      "ms": 34859.69999998808,
+      "bytes": 111956410,
+      "transition": {
+        "busy": false,
+        "startup": false,
+        "stage": "Campus ready",
+        "detail": "",
+        "error": "",
+        "target": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "committed": {
+          "mode": "production",
+          "quality": "medium",
+          "compressed": true,
+          "photo": ""
+        },
+        "lastMs": 18286.5
+      },
+      "position": {
+        "x": 142.69000244140625,
+        "y": -13.133696556091309,
+        "z": 111.5999984741211
+      },
+      "camera": {
+        "position": [
+          142.69000244140625,
+          -12.413740089416454,
+          111.5999984741211
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "fov": 62
+      },
+      "memory": {
+        "textures": 620,
+        "geometries": 379,
+        "jsHeapBytes": 524324515,
+        "compressedSplatBytes": 0
+      },
+      "production": true,
+      "ground": true,
+      "lighting": {
+        "quality": "medium",
+        "hdrReady": true,
+        "error": "",
+        "loadMs": 1024.199999988079,
+        "shadows": true,
+        "shadowMap": [
+          2048,
+          2048
+        ],
+        "shadowRadius": 38,
+        "shadowFilter": "PCF with configurable physical footprint",
+        "sunDirection": [
+          0.6541752155533808,
+          0.7388873244606151,
+          0.16155590087372723
+        ],
+        "hdrPeakRadiance": 12564.5312,
+        "environmentIntensity": 1.15,
+        "hemisphereIntensity": 0,
+        "productionProfile": "daylight",
+        "sunSuppressedIbl": true,
+        "sunSuppressionTexels": 7,
+        "ultraSky": {
+          "loaded": false,
+          "loading": false,
+          "error": ""
+        },
+        "toneMapping": "Neutral",
+        "exposure": 1,
+        "ambientOcclusion": "authored AO + foundation contact + optional GTAO",
+        "fogDensity": 0.00024
+      },
+      "loading": {
+        "pending": 0,
+        "textures": 539,
+        "maxUploadMs": 16.900000035762787,
+        "compileMs": 6506.999999940395,
+        "prepared": 93
+      },
+      "atmosphere": {
+        "ready": true,
+        "error": "",
+        "shoreGrid": 141,
+        "night": 0,
+        "mappedBuildings": 4287,
+        "forestParkCanopies": 2526,
+        "water": "dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail",
+        "aerialPerspective": "distance and altitude dependent, distant context only; near campus unmodified",
+        "windLinkedWater": true,
+        "accuracy": "OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry",
+        "quality": "medium"
+      },
+      "colliders": 1778
+    }
+  ],
+  "walks": [],
+  "errors": [],
+  "failures": [
+    {
+      "url": "http://127.0.0.1:5173/campus/production/manifest.json",
+      "status": 503
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ],
+  "runs": [],
+  "pass": true
+}

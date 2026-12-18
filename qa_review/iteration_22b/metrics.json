@@ -1,0 +1,308 @@
+{
+  "hall21": {
+    "records": 156,
+    "duplicateCount": 36,
+    "duplicateMB": 51,
+    "preparation": {
+      "pending": 0,
+      "textures": 1296,
+      "maxUploadMs": 24.899999976158142,
+      "compileMs": 6111.1000000834465,
+      "prepared": 223
+    },
+    "turns": [
+      6.28199999999997,
+      6.282000000000047
+    ],
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        3366,
+        105.3,
+        8.3,
+        16.7,
+        30.5,
+        88.8,
+        10,
+        89,
+        0,
+        974
+      ],
+      [
+        1145,
+        92.9,
+        11,
+        19.4,
+        36.1,
+        80.5,
+        7,
+        89,
+        0,
+        894
+      ]
+    ]
+  },
+  "hall22": {
+    "records": 145,
+    "duplicateCount": 25,
+    "duplicateMB": 45,
+    "building": {
+      "bytes": 79983121,
+      "budget": 83886080,
+      "hits": 1,
+      "evictions": 7,
+      "count": 1
+    },
+    "library": {
+      "bytes": 33611792,
+      "budget": 41943040,
+      "hits": 10,
+      "evictions": 27,
+      "count": 2
+    },
+    "preparation": {
+      "pending": 0,
+      "textures": 1228,
+      "maxUploadMs": 27.5,
+      "compileMs": 7054.499999463558,
+      "prepared": 207
+    },
+    "turns": [
+      6.28199999999997,
+      6.282000000000046
+    ],
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        2786,
+        86.2,
+        11.1,
+        19.4,
+        38.9,
+        149.9,
+        14,
+        83,
+        0,
+        1061
+      ],
+      [
+        945,
+        75.4,
+        11.2,
+        22.2,
+        44.4,
+        80.6,
+        7,
+        84,
+        0,
+        885
+      ]
+    ]
+  },
+  "south21": {
+    "records": 135,
+    "duplicateCount": 16,
+    "duplicateMB": 35,
+    "preparation": {
+      "pending": 0,
+      "textures": 1159,
+      "maxUploadMs": 189.5,
+      "compileMs": 13945.699999213219,
+      "prepared": 192
+    },
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        857,
+        82,
+        10.9,
+        27.6,
+        63.8,
+        152.7,
+        13,
+        70,
+        0,
+        1018
+      ],
+      [
+        923,
+        89.7,
+        11.1,
+        19.4,
+        30.7,
+        66.6,
+        3,
+        72,
+        0,
+        882
+      ]
+    ]
+  },
+  "south22": {
+    "records": 130,
+    "duplicateCount": 11,
+    "duplicateMB": 34,
+    "building": {
+      "bytes": 68898259,
+      "budget": 83886080,
+      "hits": 0,
+      "evictions": 5,
+      "count": 1
+    },
+    "library": {
+      "bytes": 20803868,
+      "budget": 41943040,
+      "hits": 5,
+      "evictions": 11,
+      "count": 9
+    },
+    "preparation": {
+      "pending": 0,
+      "textures": 1124,
+      "maxUploadMs": 33.89999997615814,
+      "compileMs": 7241.200000286102,
+      "prepared": 182
+    },
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        718,
+        68.1,
+        11.2,
+        33.2,
+        52.8,
+        155.6,
+        8,
+        67,
+        0,
+        978
+      ],
+      [
+        780,
+        73.9,
+        13.8,
+        22.2,
+        41.6,
+        75,
+        4,
+        72,
+        0,
+        985
+      ]
+    ]
+  },
+  "square21": {
+    "records": 203,
+    "duplicateCount": 83,
+    "duplicateMB": 172,
+    "preparation": {
+      "pending": 0,
+      "textures": 1744,
+      "maxUploadMs": 32.90000003576279,
+      "compileMs": 8426.600000023842,
+      "prepared": 294
+    },
+    "turns": [
+      6.282,
+      6.283999999999985
+    ],
+    "court": true,
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        6692,
+        113,
+        8.3,
+        16.7,
+        30.6,
+        313.9,
+        21,
+        330,
+        0,
+        1147
+      ],
+      [
+        2990,
+        89.1,
+        11.1,
+        22.2,
+        38.9,
+        116.7,
+        16,
+        329,
+        0,
+        1106
+      ]
+    ]
+  },
+  "square22": {
+    "records": 191,
+    "duplicateCount": 71,
+    "duplicateMB": 165,
+    "building": {
+      "bytes": 78905509,
+      "budget": 83886080,
+      "hits": 1,
+      "evictions": 17,
+      "count": 1
+    },
+    "library": {
+      "bytes": 35911184,
+      "budget": 41943040,
+      "hits": 14,
+      "evictions": 52,
+      "count": 6
+    },
+    "preparation": {
+      "pending": 0,
+      "textures": 1669,
+      "maxUploadMs": 182.60000002384186,
+      "compileMs": 7781.699999570847,
+      "prepared": 274
+    },
+    "turns": [
+      6.279999999999999,
+      6.283999999999985
+    ],
+    "court": true,
+    "errors": [],
+    "console": [],
+    "failures": [],
+    "walks": [
+      [
+        5356,
+        90.8,
+        8.4,
+        19.5,
+        36.1,
+        169.3,
+        33,
+        314,
+        0,
+        1042
+      ],
+      [
+        2396,
+        71.4,
+        13.8,
+        25,
+        49.9,
+        119.4,
+        20,
+        315,
+        0,
+        1042
+      ]
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+// A transition renders the new scene behind its cover. Fence the actual
+// submitted work, so streaming may dispose off-screen materials at any time.
+// compileAsync stays in the individual asset loader, where ownership is stable.
+export function waitForScene(gl:WebGL2RenderingContext){
+ return new Promise<void>((resolve,reject)=>{
+  const fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0);
+  if(!fence){reject(Error('Unable to check GPU readiness'));return;}
+  gl.flush();
+  const until=performance.now()+30000;
+  function poll(){
+   const status=gl.clientWaitSync(fence!,0,0);
+   if(status===gl.TIMEOUT_EXPIRED&&performance.now()<until){setTimeout(poll,20);return;}
+   gl.deleteSync(fence);
+   if(status===gl.CONDITION_SATISFIED||status===gl.ALREADY_SIGNALED)resolve();
+   else reject(Error('The graphics device did not finish the scene'));
+  }
+  poll();
+ });
+}

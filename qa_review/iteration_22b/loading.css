@@ -1,0 +1,16 @@
+#loading {
+ position:fixed; margin:0; width:100%;height:100%; border:0; padding:0;
+ color:#f0f3e8;background:radial-gradient(ellipse at 50% 105%,#245550,transparent 70%),#0d2129;
+ z-index:1000;transition:opacity .28s ease;overflow:hidden;
+}
+#loading.clear{opacity:0}
+#loading svg{width:min(75vw,470px);color:#acd1bf;margin-bottom:22px}
+#loading strong{font:650 clamp(28px,5vw,44px)/1 system-ui;letter-spacing:-.055em}
+#loading strong span{font-weight:300}
+#loading p{font:500 15px/1.4 system-ui;letter-spacing:.015em;margin:30px 0 6px}
+#loading small{font:13px/1.6 system-ui;color:#b6cac6;max-width:90%;font-variant-numeric:tabular-nums}
+#loading button{margin-top:22px;padding:8px 18px;color:#cce1da;border:1px solid #ffffff40;border-radius:30px;background:transparent}
+#loading button:focus-visible,#loading button:hover{background:#ffffff20}
+#loading .ripple{stroke-dasharray:12 15;animation:tide 4s linear infinite}
+@keyframes tide{to{stroke-dashoffset:-54}}
+@media(prefers-reduced-motion:reduce){#loading{transition:none}#loading .ripple{animation:none}}
