@@ -1,0 +1,83 @@
+name: BOUNverse Pages
+on:
+  push:
+    branches: [main, codex/initial-import]
+    paths: ['frontend/**', 'contracts/campus.schema.json', '.github/workflows/pages.yml']
+  pull_request:
+    paths: ['frontend/**', 'contracts/campus.schema.json', '.github/workflows/pages.yml']
+  workflow_dispatch:
+    inputs:
+      release_sha256:
+        description: 'Leave empty to verify only. Enter the reviewed build digest to request publication.'
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      digest: ${{ steps.inspect.outputs.digest }}
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /.github/workflows/pages.yml
+            /contracts/campus.schema.json
+            /frontend/
+            !/frontend/public/
+            !/frontend/dist/
+            !/frontend/node_modules/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Select site from repository
+        run: |
+          case "${GITHUB_REPOSITORY,,}" in
+            bounverse/bounverse.github.io) echo "PAGES_BASE=/" >> "$GITHUB_ENV"; echo "SITE=site-root" >> "$GITHUB_ENV" ;;
+            erdemyilmz/bounverse) echo "PAGES_BASE=/BOUNverse/" >> "$GITHUB_ENV"; echo "SITE=site-project" >> "$GITHUB_ENV" ;;
+            *) echo 'Unknown deployment repository'; exit 1 ;;
+          esac
+      - run: npm ci
+      - run: node_modules/.bin/tsx --test src/site.test.ts src/scene-transition.test.ts src/strait22.test.ts
+      - run: npm run build:pages
+        env:
+          VITE_ASSET_BASE: ${{ vars.VITE_ASSET_BASE }}
+      - run: node_modules/.bin/playwright install --with-deps chromium
+      - run: node deploy/smoke.mjs ci "$SITE" normal
+      - id: stage
+        run: node deploy/stage.mjs "$SITE"
+      - id: inspect
+        run: |
+          node -e 'const a=require("./"+process.env.SITE+".audit.json");console.log("digest="+a.digest)' >> "$GITHUB_OUTPUT"
+          node -e 'const a=require("./"+process.env.SITE+".audit.json");console.log("Verified "+a.total+" bytes at "+a.base+" with SHA-256 "+a.digest)' >> "$GITHUB_STEP_SUMMARY"
+      - name: Stage the exact authorized artifact
+        if: github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch && vars.PAGES_RELEASE_ENABLED == 'true' && inputs.release_sha256 == steps.inspect.outputs.digest
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ steps.stage.outputs.directory }}
+
+  publish:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && github.ref_name == github.event.repository.default_branch && vars.PAGES_RELEASE_ENABLED == 'true' && inputs.release_sha256 != '' && inputs.release_sha256 == needs.verify.outputs.digest
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
