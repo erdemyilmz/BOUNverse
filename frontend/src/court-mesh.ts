@@ -1,3 +1,4 @@
+import {publicSite,siteFetch} from './site';
 import * as T from 'three';
 import {productionPath,type ProductionFile} from './production-assets';
 
@@ -26,7 +27,7 @@ export async function courtMaterial(files:Record<string,ProductionFile>){
   for(const channel of ['color','normal','orm']){
    const name='chainlink_'+channel+'.png',file=files[name];
    if(!file||!productionPath(file.url)||file.url!=='production/details/v19/chainlink/'+name)throw Error('Invalid court material');
-   const response=await fetch('/campus/'+file.url,{priority:'low',signal:AbortSignal.timeout(30000)});
+   const response=await siteFetch('/campus/'+file.url,{priority:'low',signal:AbortSignal.timeout(publicSite?180000:30000)});
    if(!response.ok)throw Error('Court material HTTP '+response.status);
    const data=await response.arrayBuffer();
    const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('');
