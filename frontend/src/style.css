@@ -555,3 +555,46 @@ dialog {
 @media(max-width:850px){#source{display:none}#visual-mode,#preview-visit{font-size:9px;padding:8px}}
 
 #visual-mode,#comparison-candidate{width:auto;max-width:280px;margin:0;padding:10px 12px;border-radius:8px;background:#203f3be6;color:#fff;border:1px solid #ffffff35;font-family:inherit;font-size:11px;}
+
+#loading {
+ position:fixed; margin:0; width:100%;height:100%; border:0; padding:0;
+ color:#f0f3e8;background:radial-gradient(ellipse at 50% 105%,#245550,transparent 70%),#0d2129;
+ z-index:1000;transition:opacity .28s ease;overflow:hidden;
+}
+#loading.clear{opacity:0}
+#loading svg{width:min(75vw,470px);color:#acd1bf;margin-bottom:22px}
+#loading strong{font:650 clamp(28px,5vw,44px)/1 system-ui;letter-spacing:-.055em}
+#loading strong span{font-weight:300}
+#loading p{font:500 15px/1.4 system-ui;letter-spacing:.015em;margin:30px 0 6px}
+#loading small{font:13px/1.6 system-ui;color:#b6cac6;max-width:90%;font-variant-numeric:tabular-nums}
+#loading button{margin-top:22px;padding:8px 18px;color:#cce1da;border:1px solid #ffffff40;border-radius:30px;background:transparent}
+#loading button:focus-visible,#loading button:hover{background:#ffffff20}
+#loading .ripple{stroke-dasharray:12 15;animation:tide 4s linear infinite}
+@keyframes tide{to{stroke-dashoffset:-54}}
+@media(prefers-reduced-motion:reduce){#loading{transition:none}#loading .ripple{animation:none}}
+
+.public-campus #welcome {
+  top:50%;transform:translateY(-50%);left:7vw;
+  max-width:min(520px,86vw);max-height:76vh;overflow:auto;
+  padding:clamp(22px,3vw,46px);border-radius:22px;
+  background:linear-gradient(130deg,#082831f7,#102d34da);
+  border:1px solid #e0ffed42;box-shadow:0 18px 70px #07212d50;
+  backdrop-filter:blur(14px);text-shadow:none;
+}
+.public-campus #welcome h1 {font:normal clamp(36px,4vw,58px)/1.04 Georgia,serif;margin:18px 0}
+.public-campus #welcome #intro {font-size:16px;line-height:1.45}
+.public-campus .public-links {border-top:1px solid #f0faf72b;margin-top:22px;padding-top:18px;color:#c6d9d6;font-size:13px;line-height:1.55}
+.public-campus #welcome .public-links p {font-size:13px;line-height:1.55;margin:10px 0}
+.public-campus a:not(.brand) {color:#d1f4e1;text-underline-offset:3px}
+.public-campus .public-links a {display:inline-block;margin-right:13px}
+.public-campus:has(.unsupported) {min-height:100vh;background:#0d232b;overflow:auto}
+.public-campus .unsupported {max-width:42rem;padding:12vh 8vw;line-height:1.6;color:#f3f6ec}
+.public-campus #credits {background:#082831da;padding:6px 10px;border-radius:6px;font-size:11px}
+@media(max-width:920px),(max-height:740px){
+ .public-campus:has(#welcome:not([hidden])) :is(.bottom-left,.bottom-right,#source){display:none}
+ .public-campus #welcome {max-height:70vh;left:5vw}
+}
+
+.public-campus:has(#welcome:not([hidden])) :is(.bottom-left,.bottom-right) {display:none}
+.public-campus #welcome {z-index:2}
+.public-campus .public-links b {font-weight:600;color:#e4f3dc}

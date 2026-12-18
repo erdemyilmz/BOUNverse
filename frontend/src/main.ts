@@ -1,3 +1,5 @@
+import {publicSite,siteAsset,recommend,siteFetch} from "./site";
+import {SceneTransition,waitForScene,type Progress} from './scene-transition';
 import {CampusAudio} from './campus-audio';
 import "./style.css";
 import * as T from "three";
@@ -16,7 +18,11 @@ import {EnvironmentPost} from './environment-post';
 document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
  <canvas id="world" aria-label="First-person 3D campus"></canvas>
  <header><a class="brand" href="/" aria-label="BOUNverse home"><span class="brand-icon">B<span>↗</span></span><span>BOUN<span class="light">verse</span><small>CAMPUS EXPLORER</small></span></a><div class="top-right"><span id="source" class="pill">INITIALIZING</span><select id="visual-mode" aria-label="Visual mode" hidden><option value="architectural">Architectural</option><option value="nextgen">NextGen · Step 16B</option><option value="production" selected>Production · daylight</option><option value="production-reference">Production · reference light</option><option value="production-night">Production · Anderson evening (experimental)</option><option value="production-baked">Production · baked indirect (experimental)</option><option value="preview">Photorealistic Preview · experimental</option><option value="comparison">Reconstruction Comparison</option></select><select id="comparison-candidate" aria-label="Comparison candidate" hidden><option value="brush-local-compact">Local Brush compact</option><option value="atlas-final-hybrid_conformed">Atlas hybrid · conformed</option><option value="atlas-final-hybrid">Atlas hybrid · original geometry</option></select><button id="preview-visit" hidden>Visit photographic walk ↗</button><button id="settings-open" aria-label="Open settings">⚙</button></div></header>
- <div id="loading"><div class="loader"></div><p>Opening the campus</p><small>Preparing the world & physics</small></div>
+ <div id="loading" popover="manual" role="status" aria-live="polite">
+ <svg viewBox="0 0 420 116" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+ <path d="M8 88Q54 70 86 78V53l12-3 10-19 11 19 13 3v22h22V45l14-4 8-18h68l8 18 14 4v30h22V53l13-3 11-19 10 19 12 3v25Q370 69 412 88M86 53h46m22-8h112m22 8h46M90 83h240M194 83V64a16 16 0 0132 0v19M176 57v14m68-14v14M101 61v11m14-11v11m190-11v11m14-11v11"/>
+ <path class="ripple" d="M49 94h322m-292 7h262m-219 7h176"/>
+ </svg><strong>BOUN<span>verse</span></strong><p>Opening the campus</p><small>Initializing physics</small><button hidden>Cancel</button></div>
  <main id="welcome" hidden><div class="eyebrow"><span></span> A WORLD TO WANDER</div><h1>A little curiosity.<br>A whole campus.</h1><p id="intro">Explore a synthetic campus built for BOUNverse.<br>Walk the paths. Find your own way.</p><button id="explore" class="primary">Start exploring <span>↗</span></button><button id="explore-preview" hidden>Visit photographic preview · experimental ↗</button><div class="intro-controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move</span><span><kbd>↔</kbd> Look around</span></div><div class="demo-note" id="demo-note">SYNTHETIC DEMONSTRATION · NOT THE REAL UNIVERSITY</div></main>
  <div id="crosshair" hidden></div>
  <div class="bottom-left"><div class="map-card"><div class="map-title"><span>AREA MAP</span><span>N ↑</span></div><canvas id="minimap" width="220" height="180" aria-label="Campus minimap showing player position"></canvas><div class="map-footer"><i></i><span id="location">Demonstration quadrangle</span></div></div><div class="coordinates" id="coordinates">LOCAL COORDINATES · METERS</div></div>
@@ -51,7 +57,20 @@ function notify(message: string) {
   noticeTimer = window.setTimeout(() => ($("notice").hidden = true), 6000);
 }
 async function start() {
+  if(publicSite){
+    document.body.classList.add('public-campus');
+    T.DefaultLoadingManager.setURLModifier(siteAsset);
+    const context=canvas.getContext('webgl2',{antialias:true,powerPreference:'high-performance'});
+    if(!context||!('showPopover' in HTMLElement.prototype)||!canvas.requestPointerLock||!window.isSecureContext){
+      const app=$('app');
+      app.innerHTML='<main class="unsupported"><h1>BOUNverse</h1><p>To explore this campus, use a desktop browser with a mouse and keyboard. Open the HTTPS site, enable hardware acceleration and update your browser for WebGL 2, pointer lock and popover support.</p><a href="https://github.com/erdemyilmz/BOUNverse">Project on GitHub</a></main>';
+      return;
+    }
+    document.querySelector<HTMLAnchorElement>('.brand')!.href=import.meta.env.BASE_URL;
+  }
+  $('loading').showPopover();
   await R.init();
+  $('loading').querySelector('small')!.textContent='Reading campus and terrain';
   const renderer = new T.WebGLRenderer({
     canvas,
     antialias: true,
@@ -76,9 +95,26 @@ async function start() {
   const lighting=new EnvironmentLighting(renderer,scene);
   const post=new EnvironmentPost(renderer,scene,camera);
   const campusAudio=new CampusAudio(dialog);
-  dialog.insertAdjacentHTML('beforeend','<section><h3>Rendering effects</h3><label class="check">Screen-space contact occlusion<input id="contact-ao" type="checkbox"/></label><label class="check">Subtle foliage wind<input id="foliage-wind" type="checkbox" checked/></label><p class="settings-help">Contact occlusion defaults on for Balanced/High. Native reconstruction comparisons bypass it.</p></section>');
+  dialog.insertAdjacentHTML('beforeend','<section><h3>Rendering effects</h3><label class="check">Compressed production assets<input id="compression" type="checkbox" checked/></label><label class="check">Screen-space contact occlusion<input id="contact-ao" type="checkbox"/></label><label class="check">Subtle foliage wind<input id="foliage-wind" type="checkbox" checked/></label><p class="settings-help">Contact occlusion defaults on for Balanced/High. Native reconstruction comparisons bypass it.</p></section>');
   const sun=lighting.sun;
-  let currentQuality:Quality='medium';
+  let currentQuality:Quality=publicSite?recommend((navigator as Navigator&{deviceMemory?:number}).deviceMemory??6,navigator.hardwareConcurrency||4,renderer.capabilities.maxTextureSize):'medium';
+  if(publicSite){
+    lighting.setQuality(currentQuality);
+    const quality=$<HTMLSelectElement>('quality');
+    quality.value=currentQuality;
+    $('preview-variant').closest('label')!.hidden=true;
+    $('visual-mode').innerHTML='<option value="production" selected>Production · daylight</option><option value="production-night">Production · evening</option><option value="production-baked">Production · baked indirect</option><option value="production-reference">Production · reference</option><option value="architectural">Architectural fallback</option>';
+    const root=new URL('.',siteAsset('/campus/campus.json'));
+    $('welcome').insertAdjacentHTML('beforeend',`<aside class="public-links">
+     <div>Recommended graphics · <b>${quality.selectedOptions[0].text}</b> · Change in settings</div>
+     <p>BOUNverse is an independent student project. It is not an official Boğaziçi University application.</p>
+     <a target="_blank" rel="noopener" href="${root}ATTRIBUTION.txt">Credits</a>
+     <a target="_blank" rel="noopener" href="${root}campus.json">Map data</a>
+     <a target="_blank" rel="noopener" href="${root}../inventory.json">Assets</a>
+     <a target="_blank" rel="noopener" href="${import.meta.env.BASE_URL}licenses.txt">Licences</a>
+     <a target="_blank" rel="noopener" href="https://github.com/erdemyilmz/BOUNverse">GitHub ↗</a></aside>`);
+    document.querySelector<HTMLAnchorElement>('#credits a:last-child')!.href=siteAsset('/campus/ATTRIBUTION.txt');
+  }
   const physics = new R.World({ x: 0, y: -20, z: 0 });
   physics.timestep = 1 / 60;
   let campus: Campus = demo,
@@ -168,7 +204,7 @@ async function start() {
       renderer,
     );
     world.setQuality(currentQuality);
-    if(['nextgen','production','production-reference','production-night','production-baked'].includes($<HTMLSelectElement>('visual-mode').value))setVisualMode($<HTMLSelectElement>('visual-mode').value);
+    if(['nextgen','production','production-reference','production-night','production-baked'].includes($<HTMLSelectElement>('visual-mode').value))applyVisual($<HTMLSelectElement>('visual-mode').value);
     post.setQuality(currentQuality);
     $<HTMLInputElement>('contact-ao').checked=post.enabled;world.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);world.production?.setWind($<HTMLInputElement>('foliage-wind').checked);world.nextgen?.vegetation.setWind($<HTMLInputElement>('foliage-wind').checked);
     $<HTMLSelectElement>('reconstruction-mode').value=world.native?.mode??'architecture';
@@ -185,7 +221,7 @@ async function start() {
     $("demo-note").hidden = !isDemo;
     $("credits").hidden = true;
     if (!synthetic) {
-      fetch("/campus/ATTRIBUTION.txt", {
+      siteFetch("/campus/ATTRIBUTION.txt", {
         cache: "no-store",
         signal: AbortSignal.timeout(8000),
       })
@@ -211,6 +247,17 @@ async function start() {
       : "Explore the connected campus environment.<br>Walk the paths. Find your own way.";
   }
   install(campus, isDemo);
+  if(publicSite){
+    $('visual-mode').hidden=false;
+    $('welcome').querySelector('.eyebrow')!.textContent=isDemo?'OFFLINE DEMONSTRATION':'İSTANBUL  /  SOUTH CAMPUS';
+    if(!isDemo){
+      $('welcome').querySelector('h1')!.innerHTML='Explore Boğaziçi';
+      $('intro').textContent='Walk the paths of Güney Kampüs.';
+      $('credits').hidden=$('osm-credit').hidden=false;
+    }else{
+      $('intro').innerHTML='Campus data was unavailable. Explore a synthetic demo or <a href="">retry loading the campus</a>.';
+    }
+  }
   const collisionDebug=new CollisionDebug(scene,physics,()=>world);
   const playerContacts:PlayerContact[]=[];
   function placePlayer(p:T.Vector3){comparisonHeld=false;horizontal.set(0,0,0);velocityY=0;jumpBuffer=0;accumulator=0;body.setTranslation(p,true);body.setNextKinematicTranslation(p);current.copy(p);previous.copy(p);grounded=false;}
@@ -259,7 +306,7 @@ async function start() {
   const refreshCameras=()=>{$<HTMLSelectElement>('camera-saved').replaceChildren(...savedCameras.map(p=>new Option(p.name,p.name)));};refreshCameras();
   function saveCamera(name:string){if(!developerMode||!name.trim())return false;name=name.trim().slice(0,80);const p={name,position:camera.position.toArray(),rotation:[pitch,yaw,0],fov:camera.fov};savedCameras=savedCameras.filter(p=>p.name!==name).concat(p).slice(-100);try{localStorage.setItem(cameraStorage,JSON.stringify(savedCameras));}catch{notify('Camera saved for this session; browser storage unavailable.');}refreshCameras();return true;}
   function restoreCamera(name:string){if(!developerMode)return false;const p=savedCameras.find(p=>p.name===name);if(!p)return false;if(fly)setFly(false);placePlayer(new T.Vector3(p.position[0],p.position[1]-eyeHeight+.9,p.position[2]));yaw=p.rotation[1];pitch=p.rotation[0];lens.value=String(p.fov);camera.fov=p.fov;camera.updateProjectionMatrix();holdComparison(true);return true;}
-  function setPhotoMode(mode:string){lighting.evening.set(false);world.setProduction(false);lighting.setProduction('off');world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
+  function applyPhoto(mode:string){lighting.evening.set(false);world.setProduction(false);lighting.setProduction('off');world.setNextGen(false);lighting.setNextGen(false);camera.far=1600;camera.updateProjectionMatrix();if(mode==='architectural'||mode==='photorealistic'||mode==='comparison'||mode==='preview')world.native?.setViewMode(mode);else if(['architecture','splat','mesh','hybrid'].includes(mode))world.native?.setMode(mode as RepresentationMode);$<HTMLSelectElement>('reconstruction-mode').value=['photorealistic','preview'].includes(world.native?.viewMode??'')?world.native!.viewMode:world.native?.mode??'architecture';}
   function refreshCandidates(){const zones=world.native?.snapshot().zones??[];$<HTMLSelectElement>('photo-candidate').replaceChildren(...zones.map(c=>new Option(`${c.zoneId} · ${c.label}${c.validated?' · validated':' · experimental'}`,JSON.stringify([c.zoneId,c.id]))));const previews=world.native?.entries.filter(e=>e.candidate.experimentalPreview?.enabled&&!e.candidate.surfacePatches)??[];for(const id of ['preview-variant','comparison-candidate']){const select=$<HTMLSelectElement>(id),previous=select.value;select.replaceChildren(...(id==='preview-variant'?[new Option('Recommended photographic candidate','auto')]:[]),...previews.map(e=>new Option(e.candidate.label,e.candidate.id)));select.value=Array.from(select.options).some(o=>o.value===previous)?previous:id==='preview-variant'?'auto':world.native?.recommendedPreviewId()??'';}}
   refreshCandidates();
   $<HTMLSelectElement>('photo-candidate').onchange=e=>{const [zone,id]=JSON.parse((e.target as HTMLSelectElement).value);world.native?.selectCandidate(zone,id);};
@@ -278,30 +325,34 @@ async function start() {
   $('anderson-view').onclick=andersonView;
   $('camera-save').onclick=()=>saveCamera($<HTMLInputElement>('camera-name').value);
   $('camera-restore').onclick=()=>restoreCamera($<HTMLSelectElement>('camera-saved').value);
-  function setPreview(enabled:boolean){if(enabled){const e=world.native?.entries.find(e=>e.candidate.id===($<HTMLSelectElement>('preview-variant').value==='auto'?world.native?.recommendedPreviewId():$<HTMLSelectElement>('preview-variant').value));if(!e)return false;world.native?.selectCandidate(e.zone.id,e.candidate.id);}setPhotoMode(enabled?'preview':'architectural');$<HTMLSelectElement>('visual-mode').value=enabled?'preview':'architectural';$('comparison-candidate').hidden=true;$('preview-visit').hidden=!enabled;return true;}
+  function setPreview(enabled:boolean){if(enabled){const e=world.native?.entries.find(e=>e.candidate.id===($<HTMLSelectElement>('preview-variant').value==='auto'?world.native?.recommendedPreviewId():$<HTMLSelectElement>('preview-variant').value));if(!e)return false;world.native?.selectCandidate(e.zone.id,e.candidate.id);}applyPhoto(enabled?'preview':'architectural');$<HTMLSelectElement>('visual-mode').value=enabled?'preview':'architectural';$('comparison-candidate').hidden=true;$('preview-visit').hidden=!enabled;return true;}
   async function visitPhotographicWalk(){
     const comparisonMode=world.native?.viewMode==='comparison';
-    if(!comparisonMode&&!setPreview(true))return false;
+    if(!comparisonMode&&!world.native?.previewCandidate())return false;
+    const preparing=setVisualMode(comparisonMode?'comparison':'preview');
     // This is an explicit visit action, never a side effect of changing representation.
     notify('Preparing experimental photographic walk. Existing physics remains active.');
     const start=performance.now();while(!world.infrastructure.active&&performance.now()-start<15000)await new Promise(r=>setTimeout(r,100));
-    if(!comparisonMode&&$<HTMLSelectElement>('preview-variant').value==='auto')setPreview(true);const e=world.native?.previewCandidate();if(!e)return false;
+    const e=world.native?.previewCandidate();if(!e)return false;
     const p=[...e.candidate.region.validViews.path].sort((a,b)=>Math.abs(a[0]-133)-Math.abs(b[0]-133)).find(p=>world.infrastructure.allows(p[0],p[2])&&world.sampleWalkableHeight(p[0],p[2])!==undefined);
     if(!p){notify('Mapped walking surface not ready; architectural fallback retained.');return false;}
     if(fly)setFly(false);placePlayer(new T.Vector3(p[0],world.sampleWalkableHeight(p[0],p[2])!+.9,p[2]));const h=e.candidate.experimentalPreview!.observedHeadings.reduce((a,b)=>Math.hypot(a.x-p[0],a.z-p[2])<Math.hypot(b.x-p[0],b.z-p[2])?a:b);yaw=-h.yaw_deg*Math.PI/180;pitch=0;camera.position.copy(current).add(new T.Vector3(0,.72,0));
-    lock();void world.native?.preload();return true;
+    lock();void world.native?.preload();return preparing;
   }
-  function setVisualMode(mode:string){lighting.evening.set(mode==='production-night'&&!isDemo);if(mode.startsWith('production')){if(isDemo){$<HTMLSelectElement>('visual-mode').value=mode;return;}world.setNextGen(false);world.native?.setViewMode('architectural');world.setProduction(true);world.production?.setCalibrated(mode!=='production-reference');world.production?.lightmaps.setEnabled(mode==='production-baked');if(mode==='production-baked')void world.production?.refreshLightmaps().catch(console.warn);lighting.setNextGen(false);lighting.setProduction(mode==='production-reference'?'reference':'daylight');camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value=mode;$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}world.setProduction(false);lighting.setProduction('off');if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);setPhotoMode('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
+  function paramsForHorizon(){return !new URLSearchParams(location.search).has('legacyHorizon');}
+  function applyVisual(mode:string){
+
+    lighting.evening.set(mode==='production-night'&&!isDemo);if(mode.startsWith('production')){if(isDemo){$<HTMLSelectElement>('visual-mode').value=mode;return;}world.setNextGen(false);world.native?.setViewMode('architectural');world.setProduction(true);world.production?.setCalibrated(mode!=='production-reference');world.production?.lightmaps.setEnabled(mode==='production-baked');if(mode==='production-baked')void world.production?.refreshLightmaps().catch(console.warn);lighting.setNextGen(false);lighting.setProduction(mode==='production-reference'?'reference':'daylight');camera.far=paramsForHorizon()?18000:8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value=mode;$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}world.setProduction(false);lighting.setProduction('off');if(mode==='nextgen'){world.native?.setViewMode('architectural');world.setNextGen(true);lighting.setNextGen(true);camera.far=8000;camera.updateProjectionMatrix();$<HTMLSelectElement>('visual-mode').value='nextgen';$('comparison-candidate').hidden=true;$('preview-visit').hidden=true;return;}if(mode==='comparison'){const id=$<HTMLSelectElement>('comparison-candidate').value;const e=world.native?.entries.find(e=>e.candidate.id===id);if(e)world.native?.selectCandidate(e.zone.id,id);applyPhoto('comparison');$<HTMLSelectElement>('visual-mode').value='comparison';$('comparison-candidate').hidden=false;$('preview-visit').hidden=false;}else setPreview(mode==='preview');}
   $<HTMLSelectElement>('visual-mode').onchange=e=>setVisualMode((e.target as HTMLSelectElement).value);
   $<HTMLSelectElement>('comparison-candidate').onchange=()=>setVisualMode('comparison');
   $('preview-visit').onclick=()=>void visitPhotographicWalk();
   $('explore-preview').onclick=()=>void visitPhotographicWalk();
-  $<HTMLSelectElement>('preview-variant').onchange=()=>{if(world.native?.viewMode==='preview')setPreview(true);};
+  $<HTMLSelectElement>('preview-variant').onchange=()=>{if(world.native?.viewMode==='preview')void setVisualMode('preview');};
   if(new URLSearchParams(location.search).has('preview')){$('explore').textContent='Start photographic walk · experimental ↗';}
   // Poll without touching the pipeline-owned directory. Validate fully before replacing the scene.
   let polling = false,
     lastData = isDemo ? "" : JSON.stringify(campus,(key,value)=>key==='photographicRegistry'?undefined:value);
-  window.setInterval(async () => {
+  if(!publicSite)window.setInterval(async () => {
     if (polling) return;
     polling = true;
     try {
@@ -345,7 +396,7 @@ async function start() {
     notify("Mouse capture unavailable. Try clicking Start exploring again."),
   );
   document.addEventListener("mousemove", (e) => {
-    if (locked() && !comparisonHeld) {
+    if (locked() && !comparisonHeld && !transition.busy) {
       yaw -= e.movementX * 0.002 * sensitivity;
       pitch = T.MathUtils.clamp(
         pitch - e.movementY * 0.002 * sensitivity,
@@ -355,6 +406,7 @@ async function start() {
     }
   });
   document.addEventListener("keydown", (e) => {
+    if(transition.busy){if(e.code==="Escape")transition.cancel();return;}
     if ((e.target as HTMLElement).matches("input,select")) return;
     if (
       ["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(
@@ -381,7 +433,7 @@ async function start() {
       holdComparison(false);
     keys.add(e.code);
     if (e.code === "Space" && !e.repeat) jumpBuffer = 0.15;
-    if(e.code==='KeyP'&&!e.repeat)setPreview(world.native?.viewMode!=='preview');
+    if(!publicSite&&e.code==='KeyP'&&!e.repeat)void setVisualMode(world.native?.viewMode==='preview'?'architectural':'preview');
     if (e.code === "KeyR") respawn();
     if(developerMode&&e.code==='F8'&&!e.repeat){collisionDebug.set(!collisionDebug.enabled);$<HTMLInputElement>('developer-collisions').checked=collisionDebug.enabled;}
     if (e.code === "KeyF" && !e.repeat) {
@@ -422,13 +474,15 @@ async function start() {
     (showFps = (e.target as HTMLInputElement).checked);
   $<HTMLInputElement>("debug").onchange = (e) =>
     (debug = (e.target as HTMLInputElement).checked);
-  $<HTMLSelectElement>("quality").onchange = (e) => {
-    currentQuality=(e.target as HTMLSelectElement).value as Quality;
+  $<HTMLSelectElement>("quality").onchange=e=>void transition.request({quality:(e.target as HTMLSelectElement).value as Quality});
+  $<HTMLInputElement>('compression').onchange=e=>void transition.request({compressed:(e.target as HTMLInputElement).checked});
+  function applyQuality(value:Quality){
+    currentQuality=value;
     lighting.setQuality(currentQuality);
     world.setQuality(currentQuality);
     post.setQuality(currentQuality);$<HTMLInputElement>('contact-ao').checked=post.enabled;
   };
-  $<HTMLInputElement>('contact-ao').onchange=e=>post.enabled=(e.target as HTMLInputElement).checked;
+  $<HTMLInputElement>('contact-ao').onchange=e=>{const input=e.target as HTMLInputElement;input.dataset.custom='1';post.enabled=input.checked;};
   $<HTMLInputElement>('foliage-wind').onchange=e=>{const value=(e.target as HTMLInputElement).checked;world.vegetation.setWind(value);world.nextgen?.vegetation.setWind(value);world.production?.setWind(value);};
   window.addEventListener("resize", () => {
     camera.aspect = innerWidth / innerHeight;
@@ -538,7 +592,7 @@ async function start() {
         accumulator -= 1 / 60;
         continue;
       }
-      if (comparisonHeld) {
+      if (comparisonHeld || (transition.busy&&!transition.startup)) {
         accumulator -= 1 / 60;
         continue;
       }
@@ -608,6 +662,12 @@ async function start() {
     campusAudio.update(world,camera.position.x,camera.position.z,yaw,grounded&&!fly&&!comparisonHeld,dt);
     wireframe.update(world.group);
     collisionDebug.update(current,dt);
+    // A covered Production scene still streams and prepares textures every frame.
+    // Draw once in the warm callback, then resume as the cover fades.
+    if(publicSite&&world.production?.enabled&&transition.busy&&!$('loading').classList.contains('clear')){
+      camera.updateMatrixWorld();
+      return;
+    }
     if(world.native?.renderPreview(renderer,camera)){post.active=false;const stats=world.native.snapshot().preview.compositor!;post.sceneCalls=stats.calls;post.sceneTriangles=stats.triangles;}else post.render(!!world.production?.enabled||!!world.native&&(world.native.visuallyActive||world.native.mode==='mesh'),[world.vegetation.group,...(world.nextgen?[world.nextgen.vegetation.group]:[]),collisionDebug.group]);
     elapsed += realDt;
     frames++;
@@ -636,14 +696,80 @@ async function start() {
       frames = 0;
     }
   }
-  $("loading").hidden = true;
-  welcome.hidden = false;
-  if(new URLSearchParams(location.search).has('production'))setVisualMode(new URLSearchParams(location.search).get('production')==='baked'?'production-baked':new URLSearchParams(location.search).get('production')==='night'?'production-night':'production');else if(new URLSearchParams(location.search).has('nextgen'))setVisualMode('nextgen');
+  type Config={mode:string;quality:Quality;compressed:boolean;photo:string};
+  const modeSelect=$<HTMLSelectElement>('visual-mode');
+  const params=new URLSearchParams(location.search);
+  const mode=isDemo?'architectural':!publicSite&&params.has('nextgen')?'nextgen':params.get('production')==='baked'?'production-baked':params.get('production')==='night'?'production-night':modeSelect.value;
+  let compressed=true;
+  const fallback:Config={mode:'architectural',quality:currentQuality,compressed:true,photo:''};
+  const apply=(config:Config)=>{
+    const failed=config.mode.startsWith('production')&&world.production?.readiness(current).error;
+    if(compressed!==config.compressed||failed){
+      compressed=config.compressed;
+      world.rebuildProduction(renderer,compressed,config.quality);
+      world.production?.setWind($<HTMLInputElement>('foliage-wind').checked);
+    }
+    $<HTMLInputElement>('compression').checked=compressed;
+    $<HTMLSelectElement>('quality').value=config.quality;
+    if(currentQuality!==config.quality){
+     const ao=post.enabled;
+     applyQuality(config.quality);
+     if($<HTMLInputElement>('contact-ao').dataset.custom){post.enabled=ao;$<HTMLInputElement>('contact-ao').checked=ao;}
+    }
+    if(config.photo){applyPhoto(config.photo);modeSelect.value=config.mode;}
+    else {
+     if(config.mode==='preview'&&!world.native?.previewCandidate())throw Error('No photographic preview registered');
+     applyVisual(config.mode);
+    }
+  };
+  const probe=(config:Config):Progress=>{
+    if(!world.ready||transition.startup&&!grounded&&!comparisonHeld)return {ready:false,stage:'Checking walking surfaces',detail:physics.colliders.len()+' colliders initialized'};
+    if(publicSite&&!config.mode.startsWith('production')){
+      const local=world.localProgress(current);
+      const waiting=local.pending+world.environment.pending;
+      const ready=!waiting&&(world.vegetation.ready||!!world.vegetation.error)&&(lighting.ready||!!lighting.error);
+      if(ready&&(local.failed||world.vegetation.error||lighting.error||world.environment.failed.length)){
+        $('intro').innerHTML='Some scenery could not load. Continue with limited detail or <a href="">retry the download</a>.';
+      }
+      return {ready,stage:ready?'Checking the scene':'Preparing campus models',detail:(local.total-local.pending-local.failed)+' of '+local.total+' nearby models loaded · '+world.environment.pending+' textures pending'+(local.failed?' · retrying missing assets':'')};
+    }
+    if(config.mode.startsWith('production')&&!isDemo&&world.production){
+      const progress=world.production.readiness(current);
+      if(!progress.ready||progress.error)return progress;
+      const b=world.production.lightmaps.snapshot();
+      if(config.mode==='production-baked'&&(b.state!=='ready'||b.pending))return {...progress,ready:false,error:b.error,stage:'Preparing indirect lighting'};
+      const light=lighting.snapshot();
+      if(!light.hdrReady&&!light.error)return {...progress,ready:false,stage:'Preparing sky lighting'};
+      if(config.quality==='ultra'&&light.ultraSky.loading)return {...progress,ready:false,stage:'Preparing high resolution sky'};
+      return progress;
+    }
+    if(config.mode==='nextgen'&&world.nextgen){
+     const n=world.nextgen.snapshot();
+     return {ready:n.vegetation.ready&&n.context.loaded,stage:'Preparing terrain',detail:'Loading distant context',error:n.context.error};
+    }
+    const r=world.native?.snapshot();
+    if(config.mode==='preview'&&!world.native?.previewCandidate())return {ready:false,stage:'Preparing preview',detail:'No registered view',error:'Photographic preview unavailable'};
+    return {ready:!r||!['loading','fetching','decoding'].includes(r.state),stage:'Checking scene',detail:physics.colliders.len()+' colliders initialized'};
+  };
+  const transition:SceneTransition<Config>=new SceneTransition(fallback,$('loading'),apply,probe,
+   async()=>{
+    if(publicSite&&world.production?.enabled)post.render(true,[world.vegetation.group,collisionDebug.group]);
+    // Precompile remaining variants without polling disposed material handles.
+    renderer.compile(scene,camera);
+    await waitForScene(renderer.getContext() as WebGL2RenderingContext);
+   },()=>{keys.clear();horizontal.set(0,0,0);jumpBuffer=0;previous.copy(current);},
+   e=>notify('Scene unavailable. '+e));
+  function setVisualMode(mode:string){return transition.request({mode,photo:''});}
+  function setPhotoMode(photo:string){return transition.request({photo,mode:['comparison','preview'].includes(photo)?photo:'architectural'});}
+  if(!isDemo||publicSite)applyVisual(mode);
+  welcome.hidden=false;
+  void transition.request({mode});
   requestAnimationFrame(frame);
   // Small read-only diagnostics surface for integration checks and browser smoke tests.
   Object.assign(window, {
     bounverse: {
       getState: () => ({
+        transition:transition.snapshot(),
         audio:campusAudio.snapshot(),
         position: { ...body.translation() },
         grounded,
@@ -673,7 +799,7 @@ async function start() {
           memory:{textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries,jsHeapBytes:(performance as Performance&{memory?:{usedJSHeapSize:number}}).memory?.usedJSHeapSize,compressedSplatBytes:world.native?.snapshot().residentBytes},
         },
       }),
-      samplePhotographicCoverage:()=>world.native?.sampleCoverage(renderer),setPreview,setVisualMode,releaseUnusedPhotography:()=>world.native?.releaseUnusedCandidates(),visitPhotographicWalk,selectPreviewVariant:(id:string)=>{$<HTMLSelectElement>('preview-variant').value=id;return setPreview(true);},
+      samplePhotographicCoverage:()=>world.native?.sampleCoverage(renderer),setPreview:(value:boolean)=>setVisualMode(value?"preview":"architectural"),setVisualMode,releaseUnusedPhotography:()=>world.native?.releaseUnusedCandidates(),visitPhotographicWalk,selectPreviewVariant:(id:string)=>{$<HTMLSelectElement>('preview-variant').value=id;return setPreview(true);},
       saveCamera,restoreCamera,listSavedCameras:()=>savedCameras.map(p=>({...p})),
       setPhotographicMode:(mode:string)=>{if(developerMode)setPhotoMode(mode);},
       setEnvironmentalWind:configureWind,loadProductionLightmaps:(url:string)=>world.production?.lightmaps.publish(url),setProductionWind:(enabled:boolean)=>world.production?.setWind(enabled),
@@ -685,8 +811,7 @@ async function start() {
       visitPassage,
       holdComparison,
       setReconstructionMode: (mode: RepresentationMode) => {
-        world.native?.setMode(mode);
-        $<HTMLSelectElement>("reconstruction-mode").value = mode;
+        return setPhotoMode(mode);
       },
       resetPerformance: () => {
         frameTimes.length = 0;
@@ -701,6 +826,8 @@ async function start() {
 }
 start().catch((error) => {
   console.error(error);
+  $("loading").removeAttribute("popover");
+  $("loading").hidden=false;
   $("loading").innerHTML =
     "<p>Unable to initialize the 3D engine.</p><small>Check WebGL support and reload the page.</small>";
 });

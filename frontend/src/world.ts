@@ -1,3 +1,4 @@
+import {publicSite,siteAsset,siteFetch} from "./site";
 import * as T from "three";
 import R from "@dimforge/rapier3d-compat";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
@@ -29,7 +30,7 @@ export class CampusWorld implements WorldRenderer {
   active = true;
   ready = true;
   respawnBelow: number;
-  native?: PhotographicWorld;private alignedMeshes?:AlignedMeshWorld;private hedgeDetail?:HedgeDetail;readonly nextgen?:NextGenWorld;readonly production?:ProductionWorld;
+  native?: PhotographicWorld;private alignedMeshes?:AlignedMeshWorld;private hedgeDetail?:HedgeDetail;readonly nextgen?:NextGenWorld;production?:ProductionWorld;
   readonly infrastructure:PedestrianInfrastructure;
   readonly collisionRecords:CollisionRecord[]=[];
   readonly environment:EnvironmentMaterials;
@@ -65,6 +66,7 @@ export class CampusWorld implements WorldRenderer {
     const revision = Date.now().toString(36);
     this.manager.setURLModifier((url) => {
       if (url.startsWith("data:") || url.startsWith("blob:")) return url;
+      if(publicSite)return siteAsset(url);
       const resolved = new URL(url, location.href);
       if (
         resolved.origin === location.origin &&
@@ -84,8 +86,8 @@ export class CampusWorld implements WorldRenderer {
     if(!data.terrain.modelUrl)this.infrastructure.activate(undefined,undefined,(x,z)=>this.height(x,z));
     this.vegetation=new EnvironmentVegetation(data);
     this.group.add(this.vegetation.group);
-    if (renderer){this.native=new PhotographicWorld(data,scene,renderer,warn);this.alignedMeshes=new AlignedMeshWorld(scene,renderer,data.origin);if(!new URLSearchParams(location.search).has('legacyPhoto'))this.hedgeDetail=new HedgeDetail();}
-    if(renderer){this.nextgen=new NextGenWorld(data,scene,renderer,(x,z)=>this.sampleWalkableHeight(x,z));this.nextgen.register(this.group);this.production=new ProductionWorld(data,scene,renderer,(x,z)=>this.infrastructure.supportHeight(x,z),()=>this.vegetation.invalidateVisuals());this.production.register(this.group);}
+    if (renderer&&!publicSite){this.native=new PhotographicWorld(data,scene,renderer,warn);this.alignedMeshes=new AlignedMeshWorld(scene,renderer,data.origin);}if(renderer&&!new URLSearchParams(location.search).has('legacyPhoto')){this.hedgeDetail=new HedgeDetail();}
+    if(renderer&&!publicSite){this.nextgen=new NextGenWorld(data,scene,renderer,(x,z)=>this.sampleWalkableHeight(x,z));this.nextgen.register(this.group);}if(renderer&&!this.synthetic){this.production=new ProductionWorld(data,scene,renderer,(x,z)=>this.infrastructure.supportHeight(x,z),()=>this.vegetation.invalidateVisuals());this.production.register(this.group);}
     this.native?.registerGround(this.group);
     this.native?.registerVisuals(this.group);
   }
@@ -140,9 +142,9 @@ export class CampusWorld implements WorldRenderer {
   }
   private async glb(url: string) {
     const path = assetUrl(url);
-    const response = await fetch(path, {
-      cache: "no-store",
-      signal: AbortSignal.timeout(12000),
+    const response = await siteFetch(path, {
+      cache: "no-cache",
+      signal: AbortSignal.timeout(publicSite?75000:12000),
     });
     if (!response.ok) throw new Error(`Missing asset: ${url}`);
     const bytes=await response.arrayBuffer();
@@ -363,6 +365,11 @@ export class CampusWorld implements WorldRenderer {
       (this.water.material as T.MeshStandardMaterial).roughness = 0.28;
     }
   }
+  localProgress(position:T.Vector3){
+    const near=this.streamed.filter(item=>item.persistent||item.position.distanceTo(position)<105);
+    const pending=near.filter(item=>!item.root&&!item.retry).length;
+    return {pending,total:near.length,failed:near.filter(item=>!item.root&&item.retry).length};
+  }
   update(position: T.Vector3, dt: number) {
     const now = performance.now();
     this.vegetation.update(position,dt);
@@ -485,6 +492,18 @@ export class CampusWorld implements WorldRenderer {
   guardMovement(from:{x:number;y:number;z:number},move:{x:number;y:number;z:number}){return this.infrastructure.guard(from,move);}
   collisionDebugRecords(){return [...this.collisionRecords,...this.infrastructure.records].filter(r=>r.collider.isValid());}
   setNextGen(enabled:boolean){this.native?.setSurfacePaletteEnabled(!enabled);this.nextgen?.setEnabled(enabled);this.environment.nextGen.value=Number(enabled);if(!enabled)this.vegetation.group.visible=true;}
+  // Keep Rapier, navigation, streamed base models and the player alive during a format change.
+  rebuildProduction(renderer:T.WebGLRenderer,compressed:boolean,quality:Quality){
+    this.production?.setEnabled(false);
+    this.production?.dispose();
+    const p=new ProductionWorld(this.data,this.scene,renderer,(x,z)=>this.infrastructure.supportHeight(x,z),()=>this.vegetation.invalidateVisuals());
+    this.production=p;
+    p.store.compression!.enabled=compressed;
+    p.register(this.group);
+    if(this.infrastructure.active)p.register(this.infrastructure.group);
+    for(const item of this.streamed)if(item.root)p.register(item.root);
+    p.setQuality(quality);
+  }
   setProduction(enabled:boolean){this.environment.lawn.setEnabled(enabled&&!this.synthetic);if(this.production)this.production.wind.lawn=this.environment.lawn;this.native?.setSurfacePaletteEnabled(!enabled);this.production?.setEnabled(enabled);this.alignedMeshes?.setEnabled(!enabled);this.environment.nextGen.value=Number(enabled);this.vegetation.setVisualReplacement(enabled?(position)=>!!this.production?.library.replacesPosition(position):undefined);}
   setQuality(q:Quality){this.production?.setQuality(q);this.nextgen?.setQuality(q);this.hedgeDetail?.setQuality(q);const s=qualitySettings[q];this.environment.setQuality(s.anisotropy,s.contact);this.architecture.setQuality(s.anisotropy);this.vegetation.setQuality(s.nearTrees,s.farTrees,s.shadows,s.anisotropy);}
   environmentState(){return {production:this.production?.snapshot(),nextgen:this.nextgen?.snapshot(),hedgeDetail:this.hedgeDetail?.snapshot(),photogrammetry:this.alignedMeshes?.snapshot(),terrainVisuals:this.streamed.filter(i=>i.persistent&&!i.root?.userData.assetId).map(i=>({loaded:!!i.root,visible:i.root?.visible??false})),materials:this.environment.snapshot(),architecture:this.architecture.snapshot(),vegetation:this.vegetation.snapshot()};}
