@@ -1,0 +1,2343 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-18T12:35:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 12985053245,
+  "lat": 41.0329339,
+  "lon": 28.9928351,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "BUDO",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12985053246,
+  "lat": 41.0329746,
+  "lon": 28.9930052,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "BUDO",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12941347146,
+  "lat": 41.0211674,
+  "lon": 29.0044732,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2456974746,
+  "lat": 41.0280444,
+  "lon": 29.0157836,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "operator": "Dentur Avrasya",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2473741074,
+  "lat": 41.0276035,
+  "lon": 29.0147920,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "public_transport": "station",
+    "source": "GPS"
+  }
+},
+{
+  "type": "node",
+  "id": 4161740644,
+  "lat": 41.0274852,
+  "lon": 29.0146967,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "public_transport": "station",
+    "source": "GPS;PGS"
+  }
+},
+{
+  "type": "node",
+  "id": 6356616321,
+  "lat": 41.0281402,
+  "lon": 29.0152875,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar İskelesi",
+    "name:en": "Üsküdar Pier",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7813094317,
+  "lat": 41.0281629,
+  "lon": 29.0159251,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "operator": "Dentur Avrasya",
+    "public_transport": "station",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14155798493,
+  "lat": 41.0274338,
+  "lon": 29.0146572,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12966301758,
+  "lat": 41.0328673,
+  "lon": 28.9940042,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kabataş",
+    "name:ru": "Кабаташ",
+    "name:tr": "Kabataş",
+    "public_transport": "stop_position",
+    "source": "PGS"
+  }
+},
+{
+  "type": "node",
+  "id": 12966301759,
+  "lat": 41.0330330,
+  "lon": 28.9941545,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kabataş",
+    "name:ru": "Кабаташ",
+    "name:tr": "Kabataş",
+    "public_transport": "stop_position",
+    "source": "PGS"
+  }
+},
+{
+  "type": "node",
+  "id": 12985066037,
+  "lat": 41.0338703,
+  "lon": 28.9942017,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kabataş",
+    "name:ru": "Кабаташ",
+    "note": "FIXME: precise location",
+    "operator": "Dentur Avrasya",
+    "public_transport": "stop_position",
+    "waterway:sign": "ferry"
+  }
+},
+{
+  "type": "node",
+  "id": 12985086870,
+  "lat": 41.0332322,
+  "lon": 28.9933481,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12985086871,
+  "lat": 41.0333658,
+  "lon": 28.9934693,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12985329527,
+  "lat": 41.0338353,
+  "lon": 28.9936531,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12985329528,
+  "lat": 41.0337274,
+  "lon": 28.9936618,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4162041569,
+  "lat": 41.0354562,
+  "lon": 28.9942453,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kabataş",
+    "name:ru": "Кабаташ",
+    "operator": "Dentur Avrasya",
+    "public_transport": "stop_position",
+    "waterway:sign": "ferry"
+  }
+},
+{
+  "type": "node",
+  "id": 277447220,
+  "lat": 41.0399916,
+  "lon": 29.0057053,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Beşiktaş",
+    "name:ru": "Бешикташ",
+    "operator": "Şehir Hatları",
+    "public_transport": "stop_position",
+    "waterway:sign": "ferry"
+  }
+},
+{
+  "type": "node",
+  "id": 4161740638,
+  "lat": 41.0288624,
+  "lon": 29.0164034,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Üsküdar",
+    "operator": "Turyol",
+    "public_transport": "station",
+    "website": "https://www.turyol.com/Home/Tarifeler"
+  }
+},
+{
+  "type": "node",
+  "id": 277162338,
+  "lat": 41.0413118,
+  "lon": 29.0077801,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Beşiktaş Dentur İskelesi",
+    "name:en": "Besiktas",
+    "name:ru": "Бешикташ",
+    "public_transport": "station",
+    "source": "PGS",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2474577295,
+  "lat": 41.0408253,
+  "lon": 29.0074193,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Beşiktaş",
+    "operator": "Şehir Hatları",
+    "public_transport": "stop_position"
+  }
+},
+{
+  "type": "node",
+  "id": 3012496423,
+  "lat": 41.0418297,
+  "lon": 29.0107267,
+  "tags": {
+    "name": "BAU Port",
+    "waterway": "dock"
+  }
+},
+{
+  "type": "node",
+  "id": 4173452696,
+  "lat": 41.0370419,
+  "lon": 29.0296138,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Kuzguncuk",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6919989286,
+  "lat": 41.0472063,
+  "lon": 29.0256609,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Ortaköy",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 551453949,
+  "lat": 41.0450559,
+  "lon": 29.0445612,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Beylerbeyi İskelesi",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 513655728,
+  "lat": 41.0667815,
+  "lon": 29.0433754,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Arnavutköy",
+    "public_transport": "station",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 513655717,
+  "lat": 41.0763149,
+  "lon": 29.0445551,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Bebek",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5111529904,
+  "lat": 41.0509857,
+  "lon": 29.0514125,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Çengelköy İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2383689265,
+  "lat": 41.0746277,
+  "lon": 29.0581631,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kandilli",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10139241929,
+  "lat": 41.0811404,
+  "lon": 29.0548617,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Aşiyan",
+    "network": "Şehir Hatları",
+    "operator": "İBB",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4035806226,
+  "lat": 41.0796845,
+  "lon": 29.0648717,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Küçüksu",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7537163042,
+  "lat": 41.0881215,
+  "lon": 29.0569240,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Rumeli Hisarı İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6502486384,
+  "lat": 41.1030233,
+  "lon": 29.0562522,
+  "tags": {
+    "addr:neighbourhood": "Emirgan",
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Emirgan",
+    "network": "Boğaz Ring Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3473426240,
+  "lat": 41.1002818,
+  "lon": 29.0652240,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kanlıca",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5966230857,
+  "lat": 41.1134305,
+  "lon": 29.0575649,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "İstinye",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6502486594,
+  "lat": 41.1132509,
+  "lon": 29.0611679,
+  "tags": {
+    "addr:neighbourhood": "İstinye",
+    "addr:street": "İstinye Caddesi",
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "İstinye",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4902903372,
+  "lat": 41.1085186,
+  "lon": 29.0818948,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "motor_vehicle": "yes",
+    "motorcar": "yes",
+    "name": "Çubuklu",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5111529918,
+  "lat": 41.1075633,
+  "lon": 29.0804463,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Çubuklu",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 10289640443,
+  "lat": 41.1168588,
+  "lon": 29.0932064,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 27611418,
+  "lat": 41.1217127,
+  "lon": 29.0711950,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "designation": "İskele",
+    "ferry": "yes",
+    "name": "Yeniköy Şehir Hatları İskelesi",
+    "operator": "İBB",
+    "public_transport": "station",
+    "source": "http://www.sehirhatlari.com.tr"
+  }
+},
+{
+  "type": "node",
+  "id": 1746346192,
+  "lat": 41.1217445,
+  "lon": 29.0710261,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "designation": "Motor İskelesi",
+    "ferry": "yes",
+    "name": "Yeniköy-Beykoz Motor İskelesi",
+    "operator": "DENKOP",
+    "public_transport": "station",
+    "source": "http://www.denkop.net/Iskelelerimiz.html"
+  }
+},
+{
+  "type": "node",
+  "id": 481331395,
+  "lat": 41.1343422,
+  "lon": 29.0902440,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Beykoz",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6920331645,
+  "lat": 41.1345750,
+  "lon": 29.0910982,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "operator": "Beyden Deniz Ulaşım Hizmetleri Turizm ve Ticaret Ltd. Şti.",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2201648932,
+  "lat": 41.1662756,
+  "lon": 29.0575868,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Sarıyer",
+    "operator": "Şehir Hatları",
+    "public_transport": "station",
+    "source": "PGS"
+  }
+},
+{
+  "type": "node",
+  "id": 2201649420,
+  "lat": 41.1671600,
+  "lon": 29.0576841,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "İDO Sarıyer İskelesi",
+    "name:tr": "seyit",
+    "operator": "İDO",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 27607896,
+  "lat": 41.1816433,
+  "lon": 29.0751990,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Rumeli Kavağı",
+    "name:ar": "محطة روملي كافاغي للنقل البحري",
+    "public_transport": "station",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1200223872,
+  "lat": 41.1734279,
+  "lon": 29.0878695,
+  "tags": {
+    "addr:postcode": "34825",
+    "amenity": "ferry_terminal",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Anadolu Kavağı",
+    "public_transport": "station",
+    "website": "https://www.sehirhatlari.istanbul/en/timetables/domestic-trips/bogaz-hatlari/rumeli-kavagi-eminonu-174"
+  }
+},
+{
+  "type": "node",
+  "id": 1817156501,
+  "lat": 41.2058986,
+  "lon": 29.1292946,
+  "tags": {
+    "leisure": "marina",
+    "name": "Poyrazköy Limanı",
+    "seamark:harbour:category": "marina",
+    "seamark:type": "harbour"
+  }
+},
+{
+  "type": "way",
+  "id": 1411418217,
+  "bounds": {
+    "minlat": 41.0318290,
+    "minlon": 28.9925478,
+    "maxlat": 41.0329106,
+    "maxlon": 28.9931912
+  },
+  "nodes": [
+    12969242907,
+    12971774763,
+    12969242906,
+    12969242905,
+    12969242904,
+    12969242903,
+    12969242902,
+    13429355562,
+    12969242901,
+    12969216500,
+    12969216499,
+    12966352554,
+    12969216498,
+    12978180100,
+    12978180099,
+    12969242907
+  ],
+  "geometry": [
+    { "lat": 41.0327661, "lon": 28.9925478 },
+    { "lat": 41.0327335, "lon": 28.9925614 },
+    { "lat": 41.0326734, "lon": 28.9925865 },
+    { "lat": 41.0327008, "lon": 28.9927010 },
+    { "lat": 41.0318290, "lon": 28.9927717 },
+    { "lat": 41.0318356, "lon": 28.9929141 },
+    { "lat": 41.0323299, "lon": 28.9928741 },
+    { "lat": 41.0323336, "lon": 28.9929531 },
+    { "lat": 41.0323371, "lon": 28.9930288 },
+    { "lat": 41.0327346, "lon": 28.9928428 },
+    { "lat": 41.0328179, "lon": 28.9931912 },
+    { "lat": 41.0328780, "lon": 28.9931661 },
+    { "lat": 41.0329106, "lon": 28.9931525 },
+    { "lat": 41.0328844, "lon": 28.9930428 },
+    { "lat": 41.0328437, "lon": 28.9928727 },
+    { "lat": 41.0327661, "lon": 28.9925478 }
+  ],
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "ferry": "yes",
+    "lit": "yes",
+    "man_made": "pier",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1383311663,
+  "bounds": {
+    "minlat": 41.0326149,
+    "minlon": 28.9934156,
+    "maxlat": 41.0333805,
+    "maxlon": 28.9946008
+  },
+  "nodes": [
+    10289640435,
+    12969242908,
+    12966352550,
+    12969242915,
+    12978226602,
+    12978226601,
+    12969242914,
+    12966352547,
+    12969242913,
+    10289640437,
+    12966301758,
+    27608612,
+    562826070,
+    12966301759,
+    10289640435
+  ],
+  "geometry": [
+    { "lat": 41.0332088, "lon": 28.9937081 },
+    { "lat": 41.0333255, "lon": 28.9938140 },
+    { "lat": 41.0333612, "lon": 28.9937454 },
+    { "lat": 41.0333805, "lon": 28.9937081 },
+    { "lat": 41.0332861, "lon": 28.9936224 },
+    { "lat": 41.0331525, "lon": 28.9935012 },
+    { "lat": 41.0330581, "lon": 28.9934156 },
+    { "lat": 41.0330387, "lon": 28.9934528 },
+    { "lat": 41.0330030, "lon": 28.9935214 },
+    { "lat": 41.0331197, "lon": 28.9936273 },
+    { "lat": 41.0328673, "lon": 28.9940042 },
+    { "lat": 41.0326149, "lon": 28.9943811 },
+    { "lat": 41.0328571, "lon": 28.9946008 },
+    { "lat": 41.0330330, "lon": 28.9941545 },
+    { "lat": 41.0332088, "lon": 28.9937081 }
+  ],
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "ferry": "yes",
+    "lit": "yes",
+    "man_made": "pier",
+    "name": "Kabataş İskelesi",
+    "public_transport": "platform",
+    "shelter": "no",
+    "wikidata": "Q108132621",
+    "wikimedia_commons": "File:Kabataş Pier in August 2026 01.jpg",
+    "wikipedia": "tr:Kabataş İskelesi"
+  }
+},
+{
+  "type": "way",
+  "id": 1411418216,
+  "bounds": {
+    "minlat": 41.0336205,
+    "minlon": 28.9936545,
+    "maxlat": 41.0346060,
+    "maxlon": 28.9945071
+  },
+  "nodes": [
+    12969216497,
+    12969242957,
+    12969216496,
+    12966352586,
+    12969216495,
+    12969216494,
+    12985066035,
+    12969216493,
+    12969216492,
+    12969216491,
+    12969216490,
+    12969216489,
+    12969216488,
+    12969216487,
+    12969216497
+  ],
+  "geometry": [
+    { "lat": 41.0344827, "lon": 28.9936545 },
+    { "lat": 41.0341660, "lon": 28.9937512 },
+    { "lat": 41.0336205, "lon": 28.9937954 },
+    { "lat": 41.0336226, "lon": 28.9938405 },
+    { "lat": 41.0336264, "lon": 28.9939236 },
+    { "lat": 41.0337487, "lon": 28.9939137 },
+    { "lat": 41.0337620, "lon": 28.9941996 },
+    { "lat": 41.0337763, "lon": 28.9945071 },
+    { "lat": 41.0338841, "lon": 28.9944984 },
+    { "lat": 41.0338565, "lon": 28.9939049 },
+    { "lat": 41.0341801, "lon": 28.9938787 },
+    { "lat": 41.0343994, "lon": 28.9938118 },
+    { "lat": 41.0345007, "lon": 28.9943910 },
+    { "lat": 41.0346060, "lon": 28.9943589 },
+    { "lat": 41.0344827, "lon": 28.9936545 }
+  ],
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "ferry": "yes",
+    "lit": "yes",
+    "man_made": "pier",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 225470894,
+  "bounds": {
+    "minlat": 41.0354185,
+    "minlon": 28.9940440,
+    "maxlat": 41.0356033,
+    "maxlon": 28.9942812
+  },
+  "nodes": [
+    2342422553,
+    6974667602,
+    2342422544,
+    2342422549,
+    7812219576,
+    2342422557,
+    2342422553
+  ],
+  "geometry": [
+    { "lat": 41.0355342, "lon": 28.9942812 },
+    { "lat": 41.0354716, "lon": 28.9942194 },
+    { "lat": 41.0354185, "lon": 28.9941670 },
+    { "lat": 41.0354875, "lon": 28.9940440 },
+    { "lat": 41.0355421, "lon": 28.9940978 },
+    { "lat": 41.0356033, "lon": 28.9941581 },
+    { "lat": 41.0355342, "lon": 28.9942812 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "ferry": "yes",
+    "name": "Kabataş - Kadıköy Motor İskelesi",
+    "name:en": "Kabatas - Kadıkoy Boat Port",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 415337536,
+  "bounds": {
+    "minlat": 41.0398899,
+    "minlon": 29.0053810,
+    "maxlat": 41.0401876,
+    "maxlon": 29.0057803
+  },
+  "nodes": [
+    4163792580,
+    6461556555,
+    6461556556,
+    4163792581,
+    6461556558,
+    4163792582,
+    4163792583,
+    4163792584,
+    269479950,
+    277447220,
+    269479951,
+    4163792587,
+    4163792588,
+    4163798389,
+    6461556553,
+    4163792580
+  ],
+  "geometry": [
+    { "lat": 41.0400641, "lon": 29.0053994 },
+    { "lat": 41.0400508, "lon": 29.0054173 },
+    { "lat": 41.0400412, "lon": 29.0054048 },
+    { "lat": 41.0400305, "lon": 29.0054192 },
+    { "lat": 41.0400185, "lon": 29.0054036 },
+    { "lat": 41.0400011, "lon": 29.0053810 },
+    { "lat": 41.0399271, "lon": 29.0054808 },
+    { "lat": 41.0399427, "lon": 29.0055010 },
+    { "lat": 41.0398899, "lon": 29.0055722 },
+    { "lat": 41.0399916, "lon": 29.0057053 },
+    { "lat": 41.0400496, "lon": 29.0057803 },
+    { "lat": 41.0401876, "lon": 29.0055941 },
+    { "lat": 41.0401465, "lon": 29.0055405 },
+    { "lat": 41.0401592, "lon": 29.0055234 },
+    { "lat": 41.0401257, "lon": 29.0054807 },
+    { "lat": 41.0400641, "lon": 29.0053994 }
+  ],
+  "tags": {
+    "alt_name": "Barbaros Hayrettin Paşa İskelesi",
+    "building": "yes",
+    "ferry": "yes",
+    "man_made": "pier",
+    "name": "Beşiktaş - Kadıköy İskelesi",
+    "name:fa": "اسکله بشیکتاش",
+    "network": "Kadıköy",
+    "operator": "Şehir Hatları",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wikidata": "Q6049093",
+    "wikimedia_commons": "Category:Barbaros Hayrettin Paşa Pier",
+    "wikipedia": "tr:Barbaros Hayrettin Paşa İskelesi"
+  }
+},
+{
+  "type": "way",
+  "id": 225470887,
+  "bounds": {
+    "minlat": 41.0407981,
+    "minlon": 29.0071515,
+    "maxlat": 41.0413014,
+    "maxlon": 29.0075844
+  },
+  "nodes": [
+    2342422918,
+    2342422919,
+    2342422909,
+    6461556581,
+    6461556582,
+    2342422910,
+    2342422920,
+    6461556584,
+    6461556577,
+    6461556578,
+    6461556576,
+    27609737,
+    27610513,
+    2474577295,
+    583523046,
+    27609073,
+    6461556583,
+    2342422918
+  ],
+  "geometry": [
+    { "lat": 41.0412521, "lon": 29.0071515 },
+    { "lat": 41.0412663, "lon": 29.0072411 },
+    { "lat": 41.0411784, "lon": 29.0072656 },
+    { "lat": 41.0411831, "lon": 29.0072951 },
+    { "lat": 41.0411877, "lon": 29.0073239 },
+    { "lat": 41.0412888, "lon": 29.0072958 },
+    { "lat": 41.0413014, "lon": 29.0073750 },
+    { "lat": 41.0412721, "lon": 29.0073831 },
+    { "lat": 41.0412807, "lon": 29.0074375 },
+    { "lat": 41.0412427, "lon": 29.0074481 },
+    { "lat": 41.0412451, "lon": 29.0074616 },
+    { "lat": 41.0412477, "lon": 29.0074739 },
+    { "lat": 41.0408515, "lon": 29.0075844 },
+    { "lat": 41.0408253, "lon": 29.0074193 },
+    { "lat": 41.0407981, "lon": 29.0072475 },
+    { "lat": 41.0409690, "lon": 29.0071999 },
+    { "lat": 41.0409736, "lon": 29.0072291 },
+    { "lat": 41.0412521, "lon": 29.0071515 }
+  ],
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "building": "transportation",
+    "internet_access": "wlan",
+    "lit": "yes",
+    "man_made": "pier",
+    "name": "Beşiktaş - Adalar Şehir Hatları İskelesi",
+    "name:ar": "محطة بيشكتاش للنقل البحري",
+    "name:fa": "اسکله بشیکتاش",
+    "name:ru": "Бешикташ",
+    "network": "Üsküdar, Boğaz",
+    "operator": "Şehir Hatları",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "source": "PGS",
+    "wheelchair": "limited",
+    "wikidata": "Q108057220",
+    "wikimedia_commons": "Category:Beşiktaş Pier",
+    "wikipedia": "tr:Beşiktaş İskelesi"
+  }
+},
+{
+  "type": "way",
+  "id": 416118854,
+  "bounds": {
+    "minlat": 41.0412285,
+    "minlon": 29.0074491,
+    "maxlat": 41.0413962,
+    "maxlon": 29.0081243
+  },
+  "nodes": [
+    27609737,
+    6461556576,
+    583523047,
+    6461556579,
+    4169594782,
+    4169594783,
+    4169594784,
+    4169594785,
+    544480552,
+    27608169,
+    277162338,
+    27609737
+  ],
+  "geometry": [
+    { "lat": 41.0412477, "lon": 29.0074739 },
+    { "lat": 41.0412451, "lon": 29.0074616 },
+    { "lat": 41.0412790, "lon": 29.0074491 },
+    { "lat": 41.0413461, "lon": 29.0077701 },
+    { "lat": 41.0413962, "lon": 29.0080144 },
+    { "lat": 41.0413229, "lon": 29.0080414 },
+    { "lat": 41.0413348, "lon": 29.0080916 },
+    { "lat": 41.0412458, "lon": 29.0081243 },
+    { "lat": 41.0412285, "lon": 29.0080414 },
+    { "lat": 41.0413569, "lon": 29.0079942 },
+    { "lat": 41.0413118, "lon": 29.0077801 },
+    { "lat": 41.0412477, "lon": 29.0074739 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "transportation",
+    "ferry": "yes",
+    "name": "Beşiktaş Motor İskelesi",
+    "operator": "Turyol, Avrasya Dentur",
+    "public_transport": "station",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 439336805,
+  "bounds": {
+    "minlat": 41.0321597,
+    "minlon": 29.0222621,
+    "maxlat": 41.0321778,
+    "maxlon": 29.0223056
+  },
+  "nodes": [
+    4369530361,
+    4369530362,
+    4369530363
+  ],
+  "geometry": [
+    { "lat": 41.0321597, "lon": 29.0223056 },
+    { "lat": 41.0321778, "lon": 29.0222876 },
+    { "lat": 41.0321768, "lon": 29.0222621 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 401120302,
+  "bounds": {
+    "minlat": 41.0366595,
+    "minlon": 29.0295550,
+    "maxlat": 41.0370784,
+    "maxlon": 29.0299812
+  },
+  "nodes": [
+    4365276444,
+    4035773902,
+    27610738,
+    4365276443,
+    4035773903,
+    4035773904,
+    4035773900,
+    4365276445,
+    4365276444
+  ],
+  "geometry": [
+    { "lat": 41.0370124, "lon": 29.0295550 },
+    { "lat": 41.0369131, "lon": 29.0296450 },
+    { "lat": 41.0368892, "lon": 29.0295988 },
+    { "lat": 41.0368648, "lon": 29.0296210 },
+    { "lat": 41.0366595, "lon": 29.0298070 },
+    { "lat": 41.0367493, "lon": 29.0299812 },
+    { "lat": 41.0369713, "lon": 29.0297807 },
+    { "lat": 41.0370784, "lon": 29.0296830 },
+    { "lat": 41.0370124, "lon": 29.0295550 }
+  ],
+  "tags": {
+    "addr:housenumber": "9-11",
+    "addr:postcode": "34674",
+    "addr:street": "Kuzguncuk Çarşısı Caddesi",
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kuzguncuk İskelesi",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 244145656,
+  "bounds": {
+    "minlat": 41.0471781,
+    "minlon": 29.0255375,
+    "maxlat": 41.0473709,
+    "maxlon": 29.0257298
+  },
+  "nodes": [
+    27610218,
+    27609431,
+    2514946394,
+    6919989286,
+    2514946391,
+    27610218
+  ],
+  "geometry": [
+    { "lat": 41.0473154, "lon": 29.0255375 },
+    { "lat": 41.0473709, "lon": 29.0256169 },
+    { "lat": 41.0472353, "lon": 29.0257298 },
+    { "lat": 41.0472063, "lon": 29.0256609 },
+    { "lat": 41.0471781, "lon": 29.0255917 },
+    { "lat": 41.0473154, "lon": 29.0255375 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier",
+    "name": "Ortaköy İskelesi",
+    "name:en": "Ortaköy Pier",
+    "source": "Bing",
+    "website": "https://sehirhatlari.istanbul/tr/iskeleler/ortakoy-156"
+  }
+},
+{
+  "type": "way",
+  "id": 401123337,
+  "bounds": {
+    "minlat": 41.0448551,
+    "minlon": 29.0444872,
+    "maxlat": 41.0450838,
+    "maxlon": 29.0447492
+  },
+  "nodes": [
+    4035806219,
+    4035806220,
+    27607473,
+    4035806221,
+    2387378522,
+    4035806222,
+    4035806223,
+    551453949,
+    4035806219
+  ],
+  "geometry": [
+    { "lat": 41.0450263, "lon": 29.0444872 },
+    { "lat": 41.0449233, "lon": 29.0445546 },
+    { "lat": 41.0449164, "lon": 29.0445361 },
+    { "lat": 41.0448551, "lon": 29.0445762 },
+    { "lat": 41.0448754, "lon": 29.0446308 },
+    { "lat": 41.0449195, "lon": 29.0447492 },
+    { "lat": 41.0450838, "lon": 29.0446417 },
+    { "lat": 41.0450559, "lon": 29.0445612 },
+    { "lat": 41.0450263, "lon": 29.0444872 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Beylerbeyi İskelesi",
+    "name:ar": "محطة بيلربيه اسكسلسي للنقل البحري",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 498879785,
+  "bounds": {
+    "minlat": 41.0591943,
+    "minlon": 29.0388876,
+    "maxlat": 41.0604897,
+    "maxlon": 29.0402521
+  },
+  "nodes": [
+    4902214150,
+    4902213854,
+    4902205015,
+    4902213853,
+    4902205014,
+    4902214149,
+    4902214150
+  ],
+  "geometry": [
+    { "lat": 41.0604897, "lon": 29.0398358 },
+    { "lat": 41.0593460, "lon": 29.0388876 },
+    { "lat": 41.0591943, "lon": 29.0392095 },
+    { "lat": 41.0593272, "lon": 29.0393198 },
+    { "lat": 41.0592827, "lon": 29.0394142 },
+    { "lat": 41.0602934, "lon": 29.0402521 },
+    { "lat": 41.0604897, "lon": 29.0398358 }
+  ],
+  "tags": {
+    "area": "yes",
+    "floating": "yes",
+    "lit": "yes",
+    "man_made": "pier",
+    "name": "Galatasaray Adası",
+    "source": "bing",
+    "wikidata": "Q4811146",
+    "wikimedia_commons": "Category:Galatasaray Islet",
+    "wikipedia": "en:Galatasaray Islet"
+  }
+},
+{
+  "type": "way",
+  "id": 1370661359,
+  "bounds": {
+    "minlat": 41.0762492,
+    "minlon": 29.0442891,
+    "maxlat": 41.0763877,
+    "maxlon": 29.0445886
+  },
+  "nodes": [
+    12694633072,
+    12694633073,
+    2514946402,
+    513655717,
+    2514946405,
+    2514946407,
+    12694633072
+  ],
+  "geometry": [
+    { "lat": 41.0763872, "lon": 29.0442905 },
+    { "lat": 41.0762492, "lon": 29.0442891 },
+    { "lat": 41.0762573, "lon": 29.0445444 },
+    { "lat": 41.0763149, "lon": 29.0445551 },
+    { "lat": 41.0763839, "lon": 29.0445886 },
+    { "lat": 41.0763877, "lon": 29.0444195 },
+    { "lat": 41.0763872, "lon": 29.0442905 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "ferry": "yes",
+    "layer": "-1",
+    "name": "Bebek İskelesi",
+    "public_transport": "station",
+    "wikidata": "Q116303780",
+    "wikimedia_commons": "Category:Bebek Pier",
+    "wikipedia": "tr:Bebek İskelesi"
+  }
+},
+{
+  "type": "way",
+  "id": 484764548,
+  "bounds": {
+    "minlat": 41.0496201,
+    "minlon": 29.0519482,
+    "maxlat": 41.0498607,
+    "maxlon": 29.0523794
+  },
+  "nodes": [
+    4775154979,
+    4775154982,
+    4775154980,
+    4775154981
+  ],
+  "geometry": [
+    { "lat": 41.0496201, "lon": 29.0523794 },
+    { "lat": 41.0497923, "lon": 29.0521440 },
+    { "lat": 41.0498607, "lon": 29.0520504 },
+    { "lat": 41.0498419, "lon": 29.0519482 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "man_made": "pier",
+    "mooring": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 229826483,
+  "bounds": {
+    "minlat": 41.0509261,
+    "minlon": 29.0513632,
+    "maxlat": 41.0511116,
+    "maxlon": 29.0516001
+  },
+  "nodes": [
+    2383704080,
+    5111529904,
+    2383704081,
+    2383704082,
+    27608551,
+    2383704080
+  ],
+  "geometry": [
+    { "lat": 41.0510513, "lon": 29.0513632 },
+    { "lat": 41.0509857, "lon": 29.0514125 },
+    { "lat": 41.0509261, "lon": 29.0514572 },
+    { "lat": 41.0509872, "lon": 29.0516001 },
+    { "lat": 41.0511116, "lon": 29.0515054 },
+    { "lat": 41.0510513, "lon": 29.0513632 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "cargo": "passengers",
+    "ferry": "yes",
+    "name": "Çengelköy İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 484764550,
+  "bounds": {
+    "minlat": 41.0497923,
+    "minlon": 29.0521440,
+    "maxlat": 41.0498629,
+    "maxlon": 29.0523099
+  },
+  "nodes": [
+    4775154982,
+    4775154985,
+    4775154983
+  ],
+  "geometry": [
+    { "lat": 41.0497923, "lon": 29.0521440 },
+    { "lat": 41.0498464, "lon": 29.0522195 },
+    { "lat": 41.0498629, "lon": 29.0523099 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 1128458331,
+  "bounds": {
+    "minlat": 41.0744400,
+    "minlon": 29.0581447,
+    "maxlat": 41.0745707,
+    "maxlon": 29.0583155
+  },
+  "nodes": [
+    10316886183,
+    10316886184,
+    10316886185,
+    10316886186,
+    10316886183
+  ],
+  "geometry": [
+    { "lat": 41.0745707, "lon": 29.0582713 },
+    { "lat": 41.0745384, "lon": 29.0581447 },
+    { "lat": 41.0744400, "lon": 29.0581888 },
+    { "lat": 41.0744722, "lon": 29.0583155 },
+    { "lat": 41.0745707, "lon": 29.0582713 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "ferry": "yes",
+    "layer": "1",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 984265511,
+  "bounds": {
+    "minlat": 41.0793439,
+    "minlon": 29.0648622,
+    "maxlat": 41.0793883,
+    "maxlon": 29.0652318
+  },
+  "nodes": [
+    9100667306,
+    9100667309,
+    9100667308,
+    9100667307,
+    9100667306
+  ],
+  "geometry": [
+    { "lat": 41.0793842, "lon": 29.0652318 },
+    { "lat": 41.0793439, "lon": 29.0652129 },
+    { "lat": 41.0793478, "lon": 29.0648622 },
+    { "lat": 41.0793883, "lon": 29.0648630 },
+    { "lat": 41.0793842, "lon": 29.0652318 }
+  ],
+  "tags": {
+    "area": "yes",
+    "floating": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 984258522,
+  "bounds": {
+    "minlat": 41.0796604,
+    "minlon": 29.0648716,
+    "maxlat": 41.0797128,
+    "maxlon": 29.0649625
+  },
+  "nodes": [
+    4035806226,
+    9100667289,
+    9100667277,
+    14484596968,
+    9100667287,
+    9100667288,
+    4035806226
+  ],
+  "geometry": [
+    { "lat": 41.0796845, "lon": 29.0648717 },
+    { "lat": 41.0797127, "lon": 29.0648716 },
+    { "lat": 41.0797128, "lon": 29.0649511 },
+    { "lat": 41.0797128, "lon": 29.0649624 },
+    { "lat": 41.0796605, "lon": 29.0649625 },
+    { "lat": 41.0796604, "lon": 29.0648717 },
+    { "lat": 41.0796845, "lon": 29.0648717 }
+  ],
+  "tags": {
+    "area": "yes",
+    "floating": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 984258520,
+  "bounds": {
+    "minlat": 41.0795555,
+    "minlon": 29.0653063,
+    "maxlat": 41.0796640,
+    "maxlon": 29.0654220
+  },
+  "nodes": [
+    9100667262,
+    9100667269,
+    9100667270,
+    9100667271,
+    14484596966,
+    9100667272,
+    14484596961,
+    14484596960,
+    14484596979,
+    9100667259,
+    14484596967,
+    9100667262
+  ],
+  "geometry": [
+    { "lat": 41.0796625, "lon": 29.0654220 },
+    { "lat": 41.0796640, "lon": 29.0653748 },
+    { "lat": 41.0796455, "lon": 29.0653738 },
+    { "lat": 41.0796475, "lon": 29.0653098 },
+    { "lat": 41.0796164, "lon": 29.0653081 },
+    { "lat": 41.0795819, "lon": 29.0653063 },
+    { "lat": 41.0795799, "lon": 29.0653731 },
+    { "lat": 41.0795569, "lon": 29.0653718 },
+    { "lat": 41.0795565, "lon": 29.0653841 },
+    { "lat": 41.0795555, "lon": 29.0654163 },
+    { "lat": 41.0796132, "lon": 29.0654194 },
+    { "lat": 41.0796625, "lon": 29.0654220 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "building:levels": "1",
+    "ferry": "yes",
+    "name": "Küçüksu İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 525436004,
+  "bounds": {
+    "minlat": 41.0831201,
+    "minlon": 29.0664864,
+    "maxlat": 41.0833692,
+    "maxlon": 29.0668098
+  },
+  "nodes": [
+    5111529910,
+    10139241942,
+    5111529911,
+    415068999,
+    5111529912,
+    27608079,
+    5111529913,
+    5111529910
+  ],
+  "geometry": [
+    { "lat": 41.0831201, "lon": 29.0667115 },
+    { "lat": 41.0831567, "lon": 29.0665942 },
+    { "lat": 41.0831904, "lon": 29.0664864 },
+    { "lat": 41.0832739, "lon": 29.0665323 },
+    { "lat": 41.0833692, "lon": 29.0665847 },
+    { "lat": 41.0833370, "lon": 29.0666879 },
+    { "lat": 41.0832989, "lon": 29.0668098 },
+    { "lat": 41.0831201, "lon": 29.0667115 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Anadolu Hisarı İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 985147024,
+  "bounds": {
+    "minlat": 41.0822941,
+    "minlon": 29.0661218,
+    "maxlat": 41.0823475,
+    "maxlon": 29.0662117
+  },
+  "nodes": [
+    9107956305,
+    9107956306,
+    9107956307,
+    9107956308,
+    9107956305
+  ],
+  "geometry": [
+    { "lat": 41.0823280, "lon": 29.0661218 },
+    { "lat": 41.0823475, "lon": 29.0661416 },
+    { "lat": 41.0823127, "lon": 29.0662117 },
+    { "lat": 41.0822941, "lon": 29.0661926 },
+    { "lat": 41.0823280, "lon": 29.0661218 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 692626936,
+  "bounds": {
+    "minlat": 41.1029646,
+    "minlon": 29.0559999,
+    "maxlat": 41.1031322,
+    "maxlon": 29.0561706
+  },
+  "nodes": [
+    6502486380,
+    6502486381,
+    14429764702,
+    6502486382,
+    6502486383,
+    14429764703,
+    6502486380
+  ],
+  "geometry": [
+    { "lat": 41.1029941, "lon": 29.0559999 },
+    { "lat": 41.1029646, "lon": 29.0560748 },
+    { "lat": 41.1030660, "lon": 29.0561451 },
+    { "lat": 41.1031027, "lon": 29.0561706 },
+    { "lat": 41.1031322, "lon": 29.0560958 },
+    { "lat": 41.1030958, "lon": 29.0560705 },
+    { "lat": 41.1029941, "lon": 29.0559999 }
+  ],
+  "tags": {
+    "addr:neighbourhood": "Emirgan",
+    "addr:street": "İstinye Caddesi",
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "ferry": "yes",
+    "name": "Emirgan Vapur İskelesi",
+    "network": "Boğaz Hattı",
+    "operator": "Şehir Hatları",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 525436005,
+  "bounds": {
+    "minlat": 41.1001540,
+    "minlon": 29.0651866,
+    "maxlat": 41.1003648,
+    "maxlon": 29.0654684
+  },
+  "nodes": [
+    5111529914,
+    5111529915,
+    3473426240,
+    5111529916,
+    5111529917,
+    6782400009,
+    5111529914
+  ],
+  "geometry": [
+    { "lat": 41.1001540, "lon": 29.0653774 },
+    { "lat": 41.1002239, "lon": 29.0651866 },
+    { "lat": 41.1002818, "lon": 29.0652240 },
+    { "lat": 41.1003648, "lon": 29.0652776 },
+    { "lat": 41.1002949, "lon": 29.0654684 },
+    { "lat": 41.1002084, "lon": 29.0654125 },
+    { "lat": 41.1001540, "lon": 29.0653774 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Kanlıca İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 449964572,
+  "bounds": {
+    "minlat": 41.1136336,
+    "minlon": 29.0544686,
+    "maxlat": 41.1139338,
+    "maxlon": 29.0550064
+  },
+  "nodes": [
+    5220630700,
+    4468823843
+  ],
+  "geometry": [
+    { "lat": 41.1139338, "lon": 29.0544686 },
+    { "lat": 41.1136336, "lon": 29.0550064 }
+  ],
+  "tags": {
+    "floating": "yes",
+    "layer": "1",
+    "man_made": "pier",
+    "mooring": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 307333614,
+  "bounds": {
+    "minlat": 41.1124822,
+    "minlon": 29.0543234,
+    "maxlat": 41.1149259,
+    "maxlon": 29.0597936
+  },
+  "nodes": [
+    3124392808,
+    3124392809,
+    5220630703,
+    3124392810,
+    5220630702,
+    5220630701,
+    3124392811,
+    3124392812,
+    3124392813,
+    5966230853,
+    5966230855,
+    5966230856,
+    6502486593,
+    5966230854,
+    3124392814,
+    3124392815,
+    3124392816,
+    7357218268,
+    3124392817,
+    3124392818,
+    3124392819,
+    3124392820,
+    3124392821,
+    27611330,
+    3124392808
+  ],
+  "geometry": [
+    { "lat": 41.1143783, "lon": 29.0550567 },
+    { "lat": 41.1140990, "lon": 29.0545392 },
+    { "lat": 41.1137696, "lon": 29.0543234 },
+    { "lat": 41.1134989, "lon": 29.0543533 },
+    { "lat": 41.1134858, "lon": 29.0546313 },
+    { "lat": 41.1133093, "lon": 29.0550553 },
+    { "lat": 41.1132132, "lon": 29.0554120 },
+    { "lat": 41.1134700, "lon": 29.0562370 },
+    { "lat": 41.1135550, "lon": 29.0567790 },
+    { "lat": 41.1134866, "lon": 29.0572777 },
+    { "lat": 41.1136255, "lon": 29.0574429 },
+    { "lat": 41.1134788, "lon": 29.0576910 },
+    { "lat": 41.1134204, "lon": 29.0576199 },
+    { "lat": 41.1133321, "lon": 29.0575124 },
+    { "lat": 41.1124822, "lon": 29.0587520 },
+    { "lat": 41.1137410, "lon": 29.0597936 },
+    { "lat": 41.1145652, "lon": 29.0580780 },
+    { "lat": 41.1146395, "lon": 29.0579734 },
+    { "lat": 41.1147609, "lon": 29.0578025 },
+    { "lat": 41.1148971, "lon": 29.0574287 },
+    { "lat": 41.1149259, "lon": 29.0567469 },
+    { "lat": 41.1148094, "lon": 29.0562007 },
+    { "lat": 41.1146159, "lon": 29.0557522 },
+    { "lat": 41.1145132, "lon": 29.0554516 },
+    { "lat": 41.1143783, "lon": 29.0550567 }
+  ],
+  "tags": {
+    "addr:city": "İstanbul",
+    "addr:district": "Sarıyer",
+    "addr:neighbourhood": "İstinye",
+    "capacity": "180",
+    "fee": "yes",
+    "leisure": "marina",
+    "name": "İstinye Marina",
+    "operator": "İspark A.Ş.",
+    "seamark:harbour:category": "marina",
+    "seamark:type": "harbour"
+  }
+},
+{
+  "type": "way",
+  "id": 539522442,
+  "bounds": {
+    "minlat": 41.1135579,
+    "minlon": 29.0550759,
+    "maxlat": 41.1142466,
+    "maxlon": 29.0555389
+  },
+  "nodes": [
+    5220630675,
+    5220630673
+  ],
+  "geometry": [
+    { "lat": 41.1142466, "lon": 29.0550759 },
+    { "lat": 41.1135579, "lon": 29.0555389 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522443,
+  "bounds": {
+    "minlat": 41.1137286,
+    "minlon": 29.0555980,
+    "maxlat": 41.1144150,
+    "maxlon": 29.0559825
+  },
+  "nodes": [
+    5220630677,
+    5220630674
+  ],
+  "geometry": [
+    { "lat": 41.1144150, "lon": 29.0555980 },
+    { "lat": 41.1137286, "lon": 29.0559825 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522445,
+  "bounds": {
+    "minlat": 41.1140000,
+    "minlon": 29.0563334,
+    "maxlat": 41.1146313,
+    "maxlon": 29.0566390
+  },
+  "nodes": [
+    5220630696,
+    5220630678
+  ],
+  "geometry": [
+    { "lat": 41.1146313, "lon": 29.0563334 },
+    { "lat": 41.1140000, "lon": 29.0566390 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522446,
+  "bounds": {
+    "minlat": 41.1140157,
+    "minlon": 29.0573426,
+    "maxlat": 41.1145452,
+    "maxlon": 29.0576497
+  },
+  "nodes": [
+    5220630689,
+    5220630679
+  ],
+  "geometry": [
+    { "lat": 41.1145452, "lon": 29.0576497 },
+    { "lat": 41.1140157, "lon": 29.0573426 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522448,
+  "bounds": {
+    "minlat": 41.1136267,
+    "minlon": 29.0582518,
+    "maxlat": 41.1141208,
+    "maxlon": 29.0586501
+  },
+  "nodes": [
+    5220630684,
+    5220630681
+  ],
+  "geometry": [
+    { "lat": 41.1141208, "lon": 29.0586501 },
+    { "lat": 41.1136267, "lon": 29.0582518 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522449,
+  "bounds": {
+    "minlat": 41.1131882,
+    "minlon": 29.0555980,
+    "maxlat": 41.1146694,
+    "maxlon": 29.0596184
+  },
+  "nodes": [
+    5220630677,
+    5220630662,
+    5220630697,
+    5220630696,
+    5220630695,
+    5220630694,
+    5220630693,
+    5220630692,
+    5220630691,
+    5220630690,
+    5220630689,
+    5220630688,
+    5220630687,
+    5220630686,
+    5220630685,
+    5220630684,
+    5220630683,
+    5220630682
+  ],
+  "geometry": [
+    { "lat": 41.1144150, "lon": 29.0555980 },
+    { "lat": 41.1144843, "lon": 29.0557956 },
+    { "lat": 41.1145571, "lon": 29.0560319 },
+    { "lat": 41.1146313, "lon": 29.0563334 },
+    { "lat": 41.1146553, "lon": 29.0564936 },
+    { "lat": 41.1146694, "lon": 29.0566948 },
+    { "lat": 41.1146654, "lon": 29.0569389 },
+    { "lat": 41.1146442, "lon": 29.0571669 },
+    { "lat": 41.1146149, "lon": 29.0573707 },
+    { "lat": 41.1145906, "lon": 29.0574847 },
+    { "lat": 41.1145452, "lon": 29.0576497 },
+    { "lat": 41.1144987, "lon": 29.0577905 },
+    { "lat": 41.1144442, "lon": 29.0579327 },
+    { "lat": 41.1143471, "lon": 29.0581526 },
+    { "lat": 41.1142380, "lon": 29.0584034 },
+    { "lat": 41.1141208, "lon": 29.0586501 },
+    { "lat": 41.1136793, "lon": 29.0596184 },
+    { "lat": 41.1131882, "lon": 29.0592214 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 539522444,
+  "bounds": {
+    "minlat": 41.1142466,
+    "minlon": 29.0550759,
+    "maxlat": 41.1144150,
+    "maxlon": 29.0555980
+  },
+  "nodes": [
+    5220630677,
+    5220630675
+  ],
+  "geometry": [
+    { "lat": 41.1144150, "lon": 29.0555980 },
+    { "lat": 41.1142466, "lon": 29.0550759 }
+  ],
+  "tags": {
+    "access": "private",
+    "floating": "yes",
+    "highway": "path",
+    "man_made": "pier",
+    "source": "DigitalGlobal Standard Image 09-11-17"
+  }
+},
+{
+  "type": "way",
+  "id": 525436006,
+  "bounds": {
+    "minlat": 41.1073078,
+    "minlon": 29.0803433,
+    "maxlat": 41.1075663,
+    "maxlon": 29.0805632
+  },
+  "nodes": [
+    5111529919,
+    5111529920,
+    5111529918,
+    5111530121,
+    5111530122,
+    5111529919
+  ],
+  "geometry": [
+    { "lat": 41.1073553, "lon": 29.0803433 },
+    { "lat": 41.1075663, "lon": 29.0803985 },
+    { "lat": 41.1075633, "lon": 29.0804463 },
+    { "lat": 41.1075663, "lon": 29.0805632 },
+    { "lat": 41.1073078, "lon": 29.0805080 },
+    { "lat": 41.1073553, "lon": 29.0803433 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Çubuklu İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 525436007,
+  "bounds": {
+    "minlat": 41.1164738,
+    "minlon": 29.0930680,
+    "maxlat": 41.1168762,
+    "maxlon": 29.0934233
+  },
+  "nodes": [
+    27610357,
+    27608516,
+    10289640443,
+    27609957,
+    6259777869,
+    6259777868,
+    27610357
+  ],
+  "geometry": [
+    { "lat": 41.1164738, "lon": 29.0931538 },
+    { "lat": 41.1168404, "lon": 29.0930680 },
+    { "lat": 41.1168588, "lon": 29.0932064 },
+    { "lat": 41.1168762, "lon": 29.0933375 },
+    { "lat": 41.1165096, "lon": 29.0934233 },
+    { "lat": 41.1164936, "lon": 29.0933030 },
+    { "lat": 41.1164738, "lon": 29.0931538 }
+  ],
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Paşabahçe İskelesi",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 283414492,
+  "bounds": {
+    "minlat": 41.1595463,
+    "minlon": 29.0436254,
+    "maxlat": 41.1601714,
+    "maxlon": 29.0441863
+  },
+  "nodes": [
+    11350657100,
+    2872768867,
+    11350657088,
+    2872768868,
+    2872768869,
+    2872768870,
+    2872768871,
+    27607625,
+    2872768872,
+    14295870117,
+    11350657100
+  ],
+  "geometry": [
+    { "lat": 41.1601426, "lon": 29.0436254 },
+    { "lat": 41.1600246, "lon": 29.0438727 },
+    { "lat": 41.1598409, "lon": 29.0439935 },
+    { "lat": 41.1596524, "lon": 29.0441175 },
+    { "lat": 41.1595794, "lon": 29.0439216 },
+    { "lat": 41.1595463, "lon": 29.0439434 },
+    { "lat": 41.1596369, "lon": 29.0441863 },
+    { "lat": 41.1598616, "lon": 29.0440385 },
+    { "lat": 41.1600426, "lon": 29.0439194 },
+    { "lat": 41.1601714, "lon": 29.0436495 },
+    { "lat": 41.1601426, "lon": 29.0436254 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 283414494,
+  "bounds": {
+    "minlat": 41.1578862,
+    "minlon": 29.0387780,
+    "maxlat": 41.1588052,
+    "maxlon": 29.0390668
+  },
+  "nodes": [
+    11350657093,
+    27611328,
+    27610084,
+    2872593551,
+    2872593555,
+    2872768878,
+    27610000,
+    11350657096,
+    11350657092,
+    11350657093
+  ],
+  "geometry": [
+    { "lat": 41.1587967, "lon": 29.0387780 },
+    { "lat": 41.1582987, "lon": 29.0388819 },
+    { "lat": 41.1582598, "lon": 29.0388901 },
+    { "lat": 41.1582568, "lon": 29.0388650 },
+    { "lat": 41.1578862, "lon": 29.0389423 },
+    { "lat": 41.1579009, "lon": 29.0390668 },
+    { "lat": 41.1582696, "lon": 29.0389900 },
+    { "lat": 41.1582663, "lon": 29.0389620 },
+    { "lat": 41.1588052, "lon": 29.0388495 },
+    { "lat": 41.1587967, "lon": 29.0387780 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 307333538,
+  "bounds": {
+    "minlat": 41.1373141,
+    "minlon": 29.0542353,
+    "maxlat": 41.1391149,
+    "maxlon": 29.0577763
+  },
+  "nodes": [
+    3124389566,
+    3124389567,
+    3124389568,
+    3124389569,
+    3124389570,
+    3124389571,
+    3124389572,
+    3124389573,
+    3124389574,
+    3124389575,
+    3124389576,
+    3124389577,
+    3124389578,
+    3124389566
+  ],
+  "geometry": [
+    { "lat": 41.1391149, "lon": 29.0550292 },
+    { "lat": 41.1390445, "lon": 29.0545155 },
+    { "lat": 41.1388124, "lon": 29.0542353 },
+    { "lat": 41.1384325, "lon": 29.0544408 },
+    { "lat": 41.1380386, "lon": 29.0554028 },
+    { "lat": 41.1380808, "lon": 29.0555896 },
+    { "lat": 41.1373141, "lon": 29.0574202 },
+    { "lat": 41.1380454, "lon": 29.0577763 },
+    { "lat": 41.1384185, "lon": 29.0575883 },
+    { "lat": 41.1388265, "lon": 29.0577098 },
+    { "lat": 41.1389742, "lon": 29.0575510 },
+    { "lat": 41.1390023, "lon": 29.0565516 },
+    { "lat": 41.1391149, "lon": 29.0557017 },
+    { "lat": 41.1391149, "lon": 29.0550292 }
+  ],
+  "tags": {
+    "capacity": "265",
+    "fee": "yes",
+    "leisure": "marina",
+    "name": "Tarabya Marina",
+    "operator": "İspark A.Ş.",
+    "phone": "+90 216 635 00 46",
+    "seamark:harbour:category": "marina",
+    "seamark:type": "harbour"
+  }
+},
+{
+  "type": "way",
+  "id": 449964573,
+  "bounds": {
+    "minlat": 41.1385376,
+    "minlon": 29.0543351,
+    "maxlat": 41.1390424,
+    "maxlon": 29.0575536
+  },
+  "nodes": [
+    4468823850,
+    4468823849,
+    4468823848,
+    9754372698,
+    9754372699,
+    269373958,
+    4468823850
+  ],
+  "geometry": [
+    { "lat": 41.1390424, "lon": 29.0543928 },
+    { "lat": 41.1389458, "lon": 29.0546112 },
+    { "lat": 41.1385902, "lon": 29.0575536 },
+    { "lat": 41.1385376, "lon": 29.0575410 },
+    { "lat": 41.1389052, "lon": 29.0545771 },
+    { "lat": 41.1390105, "lon": 29.0543351 },
+    { "lat": 41.1390424, "lon": 29.0543928 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 449964574,
+  "bounds": {
+    "minlat": 41.1380568,
+    "minlon": 29.0543081,
+    "maxlat": 41.1385296,
+    "maxlon": 29.0570279
+  },
+  "nodes": [
+    4468823846,
+    4468823847,
+    4468823845,
+    9754372700,
+    9754372701,
+    27608840,
+    4468823846
+  ],
+  "geometry": [
+    { "lat": 41.1384973, "lon": 29.0543081 },
+    { "lat": 41.1385296, "lon": 29.0545495 },
+    { "lat": 41.1380994, "lon": 29.0570279 },
+    { "lat": 41.1380568, "lon": 29.0570072 },
+    { "lat": 41.1384891, "lon": 29.0545423 },
+    { "lat": 41.1384664, "lon": 29.0543365 },
+    { "lat": 41.1384973, "lon": 29.0543081 }
+  ],
+  "tags": {
+    "area": "yes",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 1474274180,
+  "bounds": {
+    "minlat": 41.1372678,
+    "minlon": 29.0573518,
+    "maxlat": 41.1380334,
+    "maxlon": 29.0576899
+  },
+  "nodes": [
+    13525128586,
+    13525128587
+  ],
+  "geometry": [
+    { "lat": 41.1372678, "lon": 29.0573518 },
+    { "lat": 41.1380334, "lon": 29.0576899 }
+  ],
+  "tags": {
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 739105702,
+  "bounds": {
+    "minlat": 41.1345637,
+    "minlon": 29.0902224,
+    "maxlat": 41.1347265,
+    "maxlon": 29.0905267
+  },
+  "nodes": [
+    6920331651,
+    6920331647,
+    6920331648,
+    6920331649,
+    6920331646,
+    6920331650,
+    6920331651
+  ],
+  "geometry": [
+    { "lat": 41.1347265, "lon": 29.0902640 },
+    { "lat": 41.1346966, "lon": 29.0903933 },
+    { "lat": 41.1346658, "lon": 29.0905267 },
+    { "lat": 41.1345637, "lon": 29.0904851 },
+    { "lat": 41.1345952, "lon": 29.0903491 },
+    { "lat": 41.1346245, "lon": 29.0902224 },
+    { "lat": 41.1347265, "lon": 29.0902640 }
+  ],
+  "tags": {
+    "addr:city": "İstanbul",
+    "addr:country": "TR",
+    "addr:district": "Beykoz",
+    "addr:housenumber": "1C",
+    "addr:neighbourhood": "Merkez Mahallesi",
+    "addr:postcode": "34820",
+    "addr:street": "Fevzi Paşa Caddesi",
+    "amenity": "ferry_terminal",
+    "building": "yes",
+    "building:levels": "1",
+    "ferry": "yes",
+    "name": "Beykoz",
+    "name:ar": "محطة بيه كوز للنقل البحري",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 280656170,
+  "bounds": {
+    "minlat": 41.1666592,
+    "minlon": 29.0575666,
+    "maxlat": 41.1670770,
+    "maxlon": 29.0577035
+  },
+  "nodes": [
+    2847290698,
+    2847297911,
+    2847297908,
+    2847290697,
+    2847290692,
+    2847297917,
+    2847297914,
+    27610525,
+    8671932527,
+    2847297920,
+    2847297913,
+    2847297905,
+    2847297910,
+    2847297909,
+    2847290698
+  ],
+  "geometry": [
+    { "lat": 41.1666592, "lon": 29.0576201 },
+    { "lat": 41.1666774, "lon": 29.0576872 },
+    { "lat": 41.1667258, "lon": 29.0576845 },
+    { "lat": 41.1667985, "lon": 29.0577035 },
+    { "lat": 41.1668490, "lon": 29.0577035 },
+    { "lat": 41.1669318, "lon": 29.0576764 },
+    { "lat": 41.1669701, "lon": 29.0576550 },
+    { "lat": 41.1670770, "lon": 29.0575666 },
+    { "lat": 41.1669392, "lon": 29.0575961 },
+    { "lat": 41.1669278, "lon": 29.0575985 },
+    { "lat": 41.1668550, "lon": 29.0576308 },
+    { "lat": 41.1668046, "lon": 29.0576282 },
+    { "lat": 41.1667400, "lon": 29.0576094 },
+    { "lat": 41.1667097, "lon": 29.0576094 },
+    { "lat": 41.1666592, "lon": 29.0576201 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "man_made": "pier",
+    "source": "gps, personal survey"
+  }
+},
+{
+  "type": "way",
+  "id": 280656172,
+  "bounds": {
+    "minlat": 41.1683185,
+    "minlon": 29.0583970,
+    "maxlat": 41.1687849,
+    "maxlon": 29.0586486
+  },
+  "nodes": [
+    2847297916,
+    27609881,
+    8671932529,
+    2396952091
+  ],
+  "geometry": [
+    { "lat": 41.1683185, "lon": 29.0583970 },
+    { "lat": 41.1686876, "lon": 29.0586486 },
+    { "lat": 41.1687156, "lon": 29.0586025 },
+    { "lat": 41.1687849, "lon": 29.0584882 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "man_made": "pier"
+  }
+},
+{
+  "type": "way",
+  "id": 23719374,
+  "bounds": {
+    "minlat": 41.2035094,
+    "minlon": 29.0977962,
+    "maxlat": 41.2040007,
+    "maxlon": 29.0990354
+  },
+  "nodes": [
+    5527119341,
+    5527119340,
+    5527119339
+  ],
+  "geometry": [
+    { "lat": 41.2040007, "lon": 29.0990354 },
+    { "lat": 41.2035428, "lon": 29.0986122 },
+    { "lat": 41.2035094, "lon": 29.0977962 }
+  ],
+  "tags": {
+    "man_made": "breakwater"
+  }
+}
+
+  ]
+}

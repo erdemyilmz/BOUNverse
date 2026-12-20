@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.02,28.98,41.21,29.13];(nwr[\"man_made\"~\"^(pier|quay|breakwater|groyne|jetty)$\"];nwr[\"amenity\"=\"ferry_terminal\"];nwr[\"leisure\"=\"marina\"];nwr[\"waterway\"=\"dock\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-18T12:36:47+00:00",
+ "osm_base_timestamp": "2026-12-18T12:35:35Z",
+ "element_count": 93,
+ "bytes": 52503,
+ "sha256": "18ee7251acfb875f571c54c81880268826447448535a4f09a4124be2f0fcd2e8",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}

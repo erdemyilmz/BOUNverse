@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.02,28.98,41.21,29.13];(way[\"highway\"~\"^(primary|secondary|tertiary|trunk)$\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-18T13:07:13+00:00",
+ "osm_base_timestamp": "2026-12-18T13:06:17Z",
+ "element_count": 4168,
+ "bytes": 3745464,
+ "sha256": "6ee1d023a6c253f3ac6d5ab9fa24cf10403ffa8a565ffc2059072c89a0229195",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}

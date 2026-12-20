@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.02,28.98,41.21,29.13];(nwr[\"building\"][\"name\"~\"[Yy]al[\u0131i]|[Kk][\u00f6o][\u015fs]k|[Kk]asr|[Ss]aray\"];nwr[\"building\"][\"historic\"];nwr[\"building\"][\"heritage\"];);out body geom qt;",
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "retrieved_at": "2026-12-18T12:56:03+00:00",
+ "osm_base_timestamp": "2026-12-18T12:54:56Z",
+ "element_count": 144,
+ "bytes": 211175,
+ "sha256": "ea197ac170078fb38164b0e4d05875abd77b4a2648d2164e0a4996eff8c3a6a2",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}

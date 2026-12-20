@@ -1,0 +1,11 @@
+{
+ "query": "[out:json][timeout:300][maxsize:1073741824][bbox:41.02,28.98,41.21,29.13];(relation[\"route\"=\"ferry\"];way[\"route\"=\"ferry\"];);out body geom qt;",
+ "endpoint": "https://overpass.kumi.systems/api/interpreter",
+ "retrieved_at": "2026-12-18T12:53:36+00:00",
+ "osm_base_timestamp": "2026-06-01T08:52:28Z",
+ "element_count": 68,
+ "bytes": 135544,
+ "sha256": "65dbc14832afd9fcc45bdc65f0aefd8e4adb52ef8156925e057a5b7c5abbf2ea",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors"
+}
