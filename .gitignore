@@ -75,3 +75,7 @@ qa_review/iteration_22c/commit-check.tar
 qa_review/iteration_22d/private-dist/
 experiments/web22d/out/
 web_assets/v22d/web/
+
+# Internal handoffs, reports and agent notes stay local (not published in the public repo).
+/*.md
+!/README.md

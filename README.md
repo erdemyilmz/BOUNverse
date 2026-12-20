@@ -56,8 +56,6 @@ Other scripts:
 | `npm run test:browser` | browser smoke and streaming tests |
 | `npm run build` | production build |
 
-Publishing is described in [DEPLOYMENT.md](DEPLOYMENT.md).
-
 ## Repository layout
 
 | Path | Contents |
@@ -68,7 +66,6 @@ Publishing is described in [DEPLOYMENT.md](DEPLOYMENT.md).
 | `contracts/` | Integration contracts and schemas between the pipelines and the runtime |
 | `experiments/` | Rendering experiments and matched-camera evaluations |
 | `qa_review/` | Archived QA iterations: screenshots, measurements, reports |
-| `*_HANDOFF_*.md`, `*_EVIDENCE_*.md`, `PERFORMANCE_ASSETS_*.md` | Step-by-step technical handoffs. Start with [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md). |
 
 ## Current development
 
