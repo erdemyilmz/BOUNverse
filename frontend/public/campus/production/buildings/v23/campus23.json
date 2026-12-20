@@ -1,0 +1,43 @@
+{
+ "schema": "bounverse.campus-materials.v1",
+ "step": "23A",
+ "buildings": {
+  "BSC-014": {
+   "why": "rubble scan at 0.08-0.10 m courses -> CC0 ashlar, 0.40 m courses (photograph: coursed ashlar)",
+   "materials": [
+    "BSC-014_stone",
+    "BSC-014_stone_rt"
+   ],
+   "previous": "buildings/v21",
+   "lod0": {
+    "url": "production/buildings/v23/BSC-014_lod0.glb",
+    "bytes": 6593740,
+    "sha256": "642d271c99dc657da76344f140914b31cc142ce4f880173623bf308578fd7c63"
+   },
+   "lod1": {
+    "url": "production/buildings/v23/BSC-014_lod1.glb",
+    "bytes": 4514340,
+    "sha256": "81388b33dc1571b54d3c3d5ea1c1cab42c63a1562be429e82aed506eeee9ec8a"
+   }
+  },
+  "BSC-050": {
+   "why": "clay tile rows 0.12-0.13 m -> ~0.33 m",
+   "materials": [
+    "BSC-050_roof"
+   ],
+   "previous": "buildings/v20",
+   "lod0": {
+    "url": "production/buildings/v23/BSC-050_lod0.glb",
+    "bytes": 14307108,
+    "sha256": "b78289f0be88024df58f8368f161877cf140758edb338b38c46725414141e46c"
+   },
+   "lod1": {
+    "url": "production/buildings/v23/BSC-050_lod1.glb",
+    "bytes": 11309520,
+    "sha256": "b21dc239817a2332230683dd0fedaa966c7752b8197be3b5ae74c3f1b8981917"
+   }
+  }
+ },
+ "rights": "CC0 scans (Poly Haven, see materials/v20/*/material.json) and the buildings' existing CC0 / procedural textures; no photo- or video-derived pixels",
+ "not_changed": "Hamlin, Washburn, Albert Long (22D rights hold); all geometry, UV0/UV2, COLOR_0, colliders and lightmaps"
+}

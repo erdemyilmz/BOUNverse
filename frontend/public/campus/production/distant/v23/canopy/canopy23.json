@@ -1,0 +1,4618 @@
+{
+ "schema": "bounverse.canopy.v1",
+ "step": "23A",
+ "frame": "campus-local metres, absolute positions",
+ "lod_rule": "as terrain: lodK for chunk distance < lod_distance_m[K]; only LODs selectable from the playable campus are published",
+ "lod_distance_m": [
+  2500,
+  5000,
+  9000,
+  1000000000.0
+ ],
+ "grid_m": [
+  6.0,
+  15.0,
+  40.0
+ ],
+ "chunks": [
+  {
+   "id": "c_-8_4",
+   "bounds_xz": [
+    -8000.0,
+    4000.0,
+    -7000.0,
+    5000.0
+   ],
+   "area_m2": 141800,
+   "lods": {
+    "lod2": {
+     "file": "c_-8_4_lod2.glb",
+     "bytes": 4340,
+     "triangles": 304
+    }
+   }
+  },
+  {
+   "id": "c_-8_5",
+   "bounds_xz": [
+    -8000.0,
+    5000.0,
+    -7000.0,
+    6000.0
+   ],
+   "area_m2": 19300,
+   "lods": {
+    "lod2": {
+     "file": "c_-8_5_lod2.glb",
+     "bytes": 2632,
+     "triangles": 44
+    }
+   }
+  },
+  {
+   "id": "c_-7_-7",
+   "bounds_xz": [
+    -7000.0,
+    -7000.0,
+    -6000.0,
+    -6000.0
+   ],
+   "area_m2": 78700,
+   "lods": {
+    "lod2": {
+     "file": "c_-7_-7_lod2.glb",
+     "bytes": 3008,
+     "triangles": 114
+    }
+   }
+  },
+  {
+   "id": "c_-7_-6",
+   "bounds_xz": [
+    -7000.0,
+    -6000.0,
+    -6000.0,
+    -5000.0
+   ],
+   "area_m2": 169200,
+   "lods": {
+    "lod2": {
+     "file": "c_-7_-6_lod2.glb",
+     "bytes": 3840,
+     "triangles": 266
+    }
+   }
+  },
+  {
+   "id": "c_-7_4",
+   "bounds_xz": [
+    -7000.0,
+    4000.0,
+    -6000.0,
+    5000.0
+   ],
+   "area_m2": 186300,
+   "lods": {
+    "lod2": {
+     "file": "c_-7_4_lod2.glb",
+     "bytes": 5384,
+     "triangles": 466
+    }
+   }
+  },
+  {
+   "id": "c_-7_5",
+   "bounds_xz": [
+    -7000.0,
+    5000.0,
+    -6000.0,
+    6000.0
+   ],
+   "area_m2": 42000,
+   "lods": {
+    "lod2": {
+     "file": "c_-7_5_lod2.glb",
+     "bytes": 2760,
+     "triangles": 62
+    }
+   }
+  },
+  {
+   "id": "c_-6_-8",
+   "bounds_xz": [
+    -6000.0,
+    -8000.0,
+    -5000.0,
+    -7000.0
+   ],
+   "area_m2": 33800,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_-8_lod2.glb",
+     "bytes": 2784,
+     "triangles": 68
+    }
+   }
+  },
+  {
+   "id": "c_-6_-7",
+   "bounds_xz": [
+    -6000.0,
+    -7000.0,
+    -5000.0,
+    -6000.0
+   ],
+   "area_m2": 682900,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_-7_lod2.glb",
+     "bytes": 7668,
+     "triangles": 976
+    }
+   }
+  },
+  {
+   "id": "c_-6_-6",
+   "bounds_xz": [
+    -6000.0,
+    -6000.0,
+    -5000.0,
+    -5000.0
+   ],
+   "area_m2": 827000,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_-6_lod2.glb",
+     "bytes": 7796,
+     "triangles": 1098
+    }
+   }
+  },
+  {
+   "id": "c_-6_-5",
+   "bounds_xz": [
+    -6000.0,
+    -5000.0,
+    -5000.0,
+    -4000.0
+   ],
+   "area_m2": 71400,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_-5_lod2.glb",
+     "bytes": 2940,
+     "triangles": 106
+    }
+   }
+  },
+  {
+   "id": "c_-6_4",
+   "bounds_xz": [
+    -6000.0,
+    4000.0,
+    -5000.0,
+    5000.0
+   ],
+   "area_m2": 163300,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_4_lod2.glb",
+     "bytes": 4924,
+     "triangles": 382
+    }
+   }
+  },
+  {
+   "id": "c_-6_5",
+   "bounds_xz": [
+    -6000.0,
+    5000.0,
+    -5000.0,
+    6000.0
+   ],
+   "area_m2": 32000,
+   "lods": {
+    "lod2": {
+     "file": "c_-6_5_lod2.glb",
+     "bytes": 2796,
+     "triangles": 66
+    }
+   }
+  },
+  {
+   "id": "c_-5_-8",
+   "bounds_xz": [
+    -5000.0,
+    -8000.0,
+    -4000.0,
+    -7000.0
+   ],
+   "area_m2": 500800,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_-8_lod2.glb",
+     "bytes": 6324,
+     "triangles": 734
+    }
+   }
+  },
+  {
+   "id": "c_-5_-7",
+   "bounds_xz": [
+    -5000.0,
+    -7000.0,
+    -4000.0,
+    -6000.0
+   ],
+   "area_m2": 739900,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_-7_lod2.glb",
+     "bytes": 7624,
+     "triangles": 1018
+    }
+   }
+  },
+  {
+   "id": "c_-5_-6",
+   "bounds_xz": [
+    -5000.0,
+    -6000.0,
+    -4000.0,
+    -5000.0
+   ],
+   "area_m2": 702300,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_-6_lod2.glb",
+     "bytes": 7152,
+     "triangles": 948
+    }
+   }
+  },
+  {
+   "id": "c_-5_-5",
+   "bounds_xz": [
+    -5000.0,
+    -5000.0,
+    -4000.0,
+    -4000.0
+   ],
+   "area_m2": 628900,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_-5_lod2.glb",
+     "bytes": 6396,
+     "triangles": 840
+    }
+   }
+  },
+  {
+   "id": "c_-5_-4",
+   "bounds_xz": [
+    -5000.0,
+    -4000.0,
+    -4000.0,
+    -3000.0
+   ],
+   "area_m2": 127200,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_-4_lod1.glb",
+     "bytes": 8536,
+     "triangles": 1182
+    },
+    "lod2": {
+     "file": "c_-5_-4_lod2.glb",
+     "bytes": 3560,
+     "triangles": 200
+    }
+   }
+  },
+  {
+   "id": "c_-5_-3",
+   "bounds_xz": [
+    -5000.0,
+    -3000.0,
+    -4000.0,
+    -2000.0
+   ],
+   "area_m2": 196400,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_-3_lod1.glb",
+     "bytes": 10928,
+     "triangles": 1774
+    },
+    "lod2": {
+     "file": "c_-5_-3_lod2.glb",
+     "bytes": 3968,
+     "triangles": 292
+    }
+   }
+  },
+  {
+   "id": "c_-5_-2",
+   "bounds_xz": [
+    -5000.0,
+    -2000.0,
+    -4000.0,
+    -1000.0
+   ],
+   "area_m2": 6000,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_-2_lod1.glb",
+     "bytes": 2612,
+     "triangles": 52
+    },
+    "lod2": {
+     "file": "c_-5_-2_lod2.glb",
+     "bytes": 2384,
+     "triangles": 12
+    }
+   }
+  },
+  {
+   "id": "c_-5_-1",
+   "bounds_xz": [
+    -5000.0,
+    -1000.0,
+    -4000.0,
+    0.0
+   ],
+   "area_m2": 35100,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_-1_lod1.glb",
+     "bytes": 5032,
+     "triangles": 424
+    },
+    "lod2": {
+     "file": "c_-5_-1_lod2.glb",
+     "bytes": 2840,
+     "triangles": 78
+    }
+   }
+  },
+  {
+   "id": "c_-5_1",
+   "bounds_xz": [
+    -5000.0,
+    1000.0,
+    -4000.0,
+    2000.0
+   ],
+   "area_m2": 26400,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_1_lod1.glb",
+     "bytes": 3956,
+     "triangles": 270
+    },
+    "lod2": {
+     "file": "c_-5_1_lod2.glb",
+     "bytes": 2616,
+     "triangles": 54
+    }
+   }
+  },
+  {
+   "id": "c_-5_3",
+   "bounds_xz": [
+    -5000.0,
+    3000.0,
+    -4000.0,
+    4000.0
+   ],
+   "area_m2": 15800,
+   "lods": {
+    "lod1": {
+     "file": "c_-5_3_lod1.glb",
+     "bytes": 3696,
+     "triangles": 204
+    },
+    "lod2": {
+     "file": "c_-5_3_lod2.glb",
+     "bytes": 2524,
+     "triangles": 26
+    }
+   }
+  },
+  {
+   "id": "c_-5_4",
+   "bounds_xz": [
+    -5000.0,
+    4000.0,
+    -4000.0,
+    5000.0
+   ],
+   "area_m2": 113000,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_4_lod2.glb",
+     "bytes": 4288,
+     "triangles": 270
+    }
+   }
+  },
+  {
+   "id": "c_-5_5",
+   "bounds_xz": [
+    -5000.0,
+    5000.0,
+    -4000.0,
+    6000.0
+   ],
+   "area_m2": 26100,
+   "lods": {
+    "lod2": {
+     "file": "c_-5_5_lod2.glb",
+     "bytes": 2716,
+     "triangles": 50
+    }
+   }
+  },
+  {
+   "id": "c_-4_-9",
+   "bounds_xz": [
+    -4000.0,
+    -9000.0,
+    -3000.0,
+    -8000.0
+   ],
+   "area_m2": 137700,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_-9_lod2.glb",
+     "bytes": 3556,
+     "triangles": 200
+    }
+   }
+  },
+  {
+   "id": "c_-4_-8",
+   "bounds_xz": [
+    -4000.0,
+    -8000.0,
+    -3000.0,
+    -7000.0
+   ],
+   "area_m2": 894100,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_-8_lod2.glb",
+     "bytes": 8132,
+     "triangles": 1172
+    }
+   }
+  },
+  {
+   "id": "c_-4_-7",
+   "bounds_xz": [
+    -4000.0,
+    -7000.0,
+    -3000.0,
+    -6000.0
+   ],
+   "area_m2": 968800,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_-7_lod2.glb",
+     "bytes": 8012,
+     "triangles": 1242
+    }
+   }
+  },
+  {
+   "id": "c_-4_-6",
+   "bounds_xz": [
+    -4000.0,
+    -6000.0,
+    -3000.0,
+    -5000.0
+   ],
+   "area_m2": 888300,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_-6_lod2.glb",
+     "bytes": 8360,
+     "triangles": 1210
+    }
+   }
+  },
+  {
+   "id": "c_-4_-5",
+   "bounds_xz": [
+    -4000.0,
+    -5000.0,
+    -3000.0,
+    -4000.0
+   ],
+   "area_m2": 766100,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_-5_lod1.glb",
+     "bytes": 33632,
+     "triangles": 6958
+    },
+    "lod2": {
+     "file": "c_-4_-5_lod2.glb",
+     "bytes": 7692,
+     "triangles": 1050
+    }
+   }
+  },
+  {
+   "id": "c_-4_-4",
+   "bounds_xz": [
+    -4000.0,
+    -4000.0,
+    -3000.0,
+    -3000.0
+   ],
+   "area_m2": 388100,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_-4_lod1.glb",
+     "bytes": 19368,
+     "triangles": 3634
+    },
+    "lod2": {
+     "file": "c_-4_-4_lod2.glb",
+     "bytes": 5700,
+     "triangles": 578
+    }
+   }
+  },
+  {
+   "id": "c_-4_-3",
+   "bounds_xz": [
+    -4000.0,
+    -3000.0,
+    -3000.0,
+    -2000.0
+   ],
+   "area_m2": 464100,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_-3_lod1.glb",
+     "bytes": 22800,
+     "triangles": 4374
+    },
+    "lod2": {
+     "file": "c_-4_-3_lod2.glb",
+     "bytes": 5992,
+     "triangles": 676
+    }
+   }
+  },
+  {
+   "id": "c_-4_-2",
+   "bounds_xz": [
+    -4000.0,
+    -2000.0,
+    -3000.0,
+    -1000.0
+   ],
+   "area_m2": 214600,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_-2_lod1.glb",
+     "bytes": 12856,
+     "triangles": 2184
+    },
+    "lod2": {
+     "file": "c_-4_-2_lod2.glb",
+     "bytes": 4532,
+     "triangles": 368
+    }
+   }
+  },
+  {
+   "id": "c_-4_-1",
+   "bounds_xz": [
+    -4000.0,
+    -1000.0,
+    -3000.0,
+    0.0
+   ],
+   "area_m2": 14500,
+   "lods": {
+    "lod0": {
+     "file": "c_-4_-1_lod0.glb",
+     "bytes": 7588,
+     "triangles": 950
+    },
+    "lod1": {
+     "file": "c_-4_-1_lod1.glb",
+     "bytes": 3520,
+     "triangles": 176
+    },
+    "lod2": {
+     "file": "c_-4_-1_lod2.glb",
+     "bytes": 2532,
+     "triangles": 30
+    }
+   }
+  },
+  {
+   "id": "c_-4_0",
+   "bounds_xz": [
+    -4000.0,
+    0.0,
+    -3000.0,
+    1000.0
+   ],
+   "area_m2": 30200,
+   "lods": {
+    "lod0": {
+     "file": "c_-4_0_lod0.glb",
+     "bytes": 12300,
+     "triangles": 1826
+    },
+    "lod1": {
+     "file": "c_-4_0_lod1.glb",
+     "bytes": 4540,
+     "triangles": 310
+    },
+    "lod2": {
+     "file": "c_-4_0_lod2.glb",
+     "bytes": 3096,
+     "triangles": 98
+    }
+   }
+  },
+  {
+   "id": "c_-4_1",
+   "bounds_xz": [
+    -4000.0,
+    1000.0,
+    -3000.0,
+    2000.0
+   ],
+   "area_m2": 126400,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_1_lod1.glb",
+     "bytes": 11688,
+     "triangles": 1550
+    },
+    "lod2": {
+     "file": "c_-4_1_lod2.glb",
+     "bytes": 4224,
+     "triangles": 276
+    }
+   }
+  },
+  {
+   "id": "c_-4_2",
+   "bounds_xz": [
+    -4000.0,
+    2000.0,
+    -3000.0,
+    3000.0
+   ],
+   "area_m2": 16300,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_2_lod1.glb",
+     "bytes": 3576,
+     "triangles": 186
+    },
+    "lod2": {
+     "file": "c_-4_2_lod2.glb",
+     "bytes": 2748,
+     "triangles": 52
+    }
+   }
+  },
+  {
+   "id": "c_-4_3",
+   "bounds_xz": [
+    -4000.0,
+    3000.0,
+    -3000.0,
+    4000.0
+   ],
+   "area_m2": 174600,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_3_lod1.glb",
+     "bytes": 13396,
+     "triangles": 1884
+    },
+    "lod2": {
+     "file": "c_-4_3_lod2.glb",
+     "bytes": 4888,
+     "triangles": 382
+    }
+   }
+  },
+  {
+   "id": "c_-4_4",
+   "bounds_xz": [
+    -4000.0,
+    4000.0,
+    -3000.0,
+    5000.0
+   ],
+   "area_m2": 148900,
+   "lods": {
+    "lod1": {
+     "file": "c_-4_4_lod1.glb",
+     "bytes": 13324,
+     "triangles": 1764
+    },
+    "lod2": {
+     "file": "c_-4_4_lod2.glb",
+     "bytes": 4432,
+     "triangles": 296
+    }
+   }
+  },
+  {
+   "id": "c_-4_6",
+   "bounds_xz": [
+    -4000.0,
+    6000.0,
+    -3000.0,
+    7000.0
+   ],
+   "area_m2": 26300,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_6_lod2.glb",
+     "bytes": 2740,
+     "triangles": 46
+    }
+   }
+  },
+  {
+   "id": "c_-4_7",
+   "bounds_xz": [
+    -4000.0,
+    7000.0,
+    -3000.0,
+    8000.0
+   ],
+   "area_m2": 155300,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_7_lod2.glb",
+     "bytes": 4792,
+     "triangles": 364
+    }
+   }
+  },
+  {
+   "id": "c_-4_8",
+   "bounds_xz": [
+    -4000.0,
+    8000.0,
+    -3000.0,
+    9000.0
+   ],
+   "area_m2": 67300,
+   "lods": {
+    "lod2": {
+     "file": "c_-4_8_lod2.glb",
+     "bytes": 3300,
+     "triangles": 140
+    }
+   }
+  },
+  {
+   "id": "c_-3_-9",
+   "bounds_xz": [
+    -3000.0,
+    -9000.0,
+    -2000.0,
+    -8000.0
+   ],
+   "area_m2": 175000,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_-9_lod2.glb",
+     "bytes": 4028,
+     "triangles": 280
+    }
+   }
+  },
+  {
+   "id": "c_-3_-8",
+   "bounds_xz": [
+    -3000.0,
+    -8000.0,
+    -2000.0,
+    -7000.0
+   ],
+   "area_m2": 892200,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_-8_lod2.glb",
+     "bytes": 7844,
+     "triangles": 1152
+    }
+   }
+  },
+  {
+   "id": "c_-3_-7",
+   "bounds_xz": [
+    -3000.0,
+    -7000.0,
+    -2000.0,
+    -6000.0
+   ],
+   "area_m2": 937700,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_-7_lod2.glb",
+     "bytes": 7904,
+     "triangles": 1220
+    }
+   }
+  },
+  {
+   "id": "c_-3_-6",
+   "bounds_xz": [
+    -3000.0,
+    -6000.0,
+    -2000.0,
+    -5000.0
+   ],
+   "area_m2": 770300,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_-6_lod1.glb",
+     "bytes": 33524,
+     "triangles": 7032
+    },
+    "lod2": {
+     "file": "c_-3_-6_lod2.glb",
+     "bytes": 7804,
+     "triangles": 1066
+    }
+   }
+  },
+  {
+   "id": "c_-3_-5",
+   "bounds_xz": [
+    -3000.0,
+    -5000.0,
+    -2000.0,
+    -4000.0
+   ],
+   "area_m2": 852900,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_-5_lod1.glb",
+     "bytes": 36804,
+     "triangles": 7764
+    },
+    "lod2": {
+     "file": "c_-3_-5_lod2.glb",
+     "bytes": 7868,
+     "triangles": 1152
+    }
+   }
+  },
+  {
+   "id": "c_-3_-4",
+   "bounds_xz": [
+    -3000.0,
+    -4000.0,
+    -2000.0,
+    -3000.0
+   ],
+   "area_m2": 52600,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_-4_lod1.glb",
+     "bytes": 5532,
+     "triangles": 546
+    },
+    "lod2": {
+     "file": "c_-3_-4_lod2.glb",
+     "bytes": 3180,
+     "triangles": 114
+    }
+   }
+  },
+  {
+   "id": "c_-3_-3",
+   "bounds_xz": [
+    -3000.0,
+    -3000.0,
+    -2000.0,
+    -2000.0
+   ],
+   "area_m2": 130300,
+   "lods": {
+    "lod0": {
+     "file": "c_-3_-3_lod0.glb",
+     "bytes": 44664,
+     "triangles": 8244
+    },
+    "lod1": {
+     "file": "c_-3_-3_lod1.glb",
+     "bytes": 11632,
+     "triangles": 1536
+    },
+    "lod2": {
+     "file": "c_-3_-3_lod2.glb",
+     "bytes": 4448,
+     "triangles": 300
+    }
+   }
+  },
+  {
+   "id": "c_-3_-2",
+   "bounds_xz": [
+    -3000.0,
+    -2000.0,
+    -2000.0,
+    -1000.0
+   ],
+   "area_m2": 57000,
+   "lods": {
+    "lod0": {
+     "file": "c_-3_-2_lod0.glb",
+     "bytes": 20216,
+     "triangles": 3532
+    },
+    "lod1": {
+     "file": "c_-3_-2_lod1.glb",
+     "bytes": 5984,
+     "triangles": 630
+    },
+    "lod2": {
+     "file": "c_-3_-2_lod2.glb",
+     "bytes": 3192,
+     "triangles": 124
+    }
+   }
+  },
+  {
+   "id": "c_-3_-1",
+   "bounds_xz": [
+    -3000.0,
+    -1000.0,
+    -2000.0,
+    0.0
+   ],
+   "area_m2": 21900,
+   "lods": {
+    "lod0": {
+     "file": "c_-3_-1_lod0.glb",
+     "bytes": 11028,
+     "triangles": 1550
+    },
+    "lod1": {
+     "file": "c_-3_-1_lod1.glb",
+     "bytes": 4496,
+     "triangles": 314
+    },
+    "lod2": {
+     "file": "c_-3_-1_lod2.glb",
+     "bytes": 2812,
+     "triangles": 68
+    }
+   }
+  },
+  {
+   "id": "c_-3_1",
+   "bounds_xz": [
+    -3000.0,
+    1000.0,
+    -2000.0,
+    2000.0
+   ],
+   "area_m2": 58200,
+   "lods": {
+    "lod0": {
+     "file": "c_-3_1_lod0.glb",
+     "bytes": 22048,
+     "triangles": 3714
+    },
+    "lod1": {
+     "file": "c_-3_1_lod1.glb",
+     "bytes": 6920,
+     "triangles": 702
+    },
+    "lod2": {
+     "file": "c_-3_1_lod2.glb",
+     "bytes": 3408,
+     "triangles": 142
+    }
+   }
+  },
+  {
+   "id": "c_-3_2",
+   "bounds_xz": [
+    -3000.0,
+    2000.0,
+    -2000.0,
+    3000.0
+   ],
+   "area_m2": 113200,
+   "lods": {
+    "lod0": {
+     "file": "c_-3_2_lod0.glb",
+     "bytes": 39944,
+     "triangles": 7256
+    },
+    "lod1": {
+     "file": "c_-3_2_lod1.glb",
+     "bytes": 10780,
+     "triangles": 1370
+    },
+    "lod2": {
+     "file": "c_-3_2_lod2.glb",
+     "bytes": 4136,
+     "triangles": 250
+    }
+   }
+  },
+  {
+   "id": "c_-3_3",
+   "bounds_xz": [
+    -3000.0,
+    3000.0,
+    -2000.0,
+    4000.0
+   ],
+   "area_m2": 211600,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_3_lod1.glb",
+     "bytes": 15212,
+     "triangles": 2284
+    },
+    "lod2": {
+     "file": "c_-3_3_lod2.glb",
+     "bytes": 4888,
+     "triangles": 404
+    }
+   }
+  },
+  {
+   "id": "c_-3_4",
+   "bounds_xz": [
+    -3000.0,
+    4000.0,
+    -2000.0,
+    5000.0
+   ],
+   "area_m2": 149000,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_4_lod1.glb",
+     "bytes": 11048,
+     "triangles": 1606
+    },
+    "lod2": {
+     "file": "c_-3_4_lod2.glb",
+     "bytes": 4120,
+     "triangles": 278
+    }
+   }
+  },
+  {
+   "id": "c_-3_5",
+   "bounds_xz": [
+    -3000.0,
+    5000.0,
+    -2000.0,
+    6000.0
+   ],
+   "area_m2": 111800,
+   "lods": {
+    "lod1": {
+     "file": "c_-3_5_lod1.glb",
+     "bytes": 8652,
+     "triangles": 1092
+    },
+    "lod2": {
+     "file": "c_-3_5_lod2.glb",
+     "bytes": 3588,
+     "triangles": 208
+    }
+   }
+  },
+  {
+   "id": "c_-3_6",
+   "bounds_xz": [
+    -3000.0,
+    6000.0,
+    -2000.0,
+    7000.0
+   ],
+   "area_m2": 162300,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_6_lod2.glb",
+     "bytes": 4976,
+     "triangles": 354
+    }
+   }
+  },
+  {
+   "id": "c_-3_7",
+   "bounds_xz": [
+    -3000.0,
+    7000.0,
+    -2000.0,
+    8000.0
+   ],
+   "area_m2": 174700,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_7_lod2.glb",
+     "bytes": 4812,
+     "triangles": 368
+    }
+   }
+  },
+  {
+   "id": "c_-3_8",
+   "bounds_xz": [
+    -3000.0,
+    8000.0,
+    -2000.0,
+    9000.0
+   ],
+   "area_m2": 164400,
+   "lods": {
+    "lod2": {
+     "file": "c_-3_8_lod2.glb",
+     "bytes": 4884,
+     "triangles": 380
+    }
+   }
+  },
+  {
+   "id": "c_-2_-9",
+   "bounds_xz": [
+    -2000.0,
+    -9000.0,
+    -1000.0,
+    -8000.0
+   ],
+   "area_m2": 185400,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_-9_lod2.glb",
+     "bytes": 5072,
+     "triangles": 418
+    }
+   }
+  },
+  {
+   "id": "c_-2_-8",
+   "bounds_xz": [
+    -2000.0,
+    -8000.0,
+    -1000.0,
+    -7000.0
+   ],
+   "area_m2": 485500,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_-8_lod2.glb",
+     "bytes": 7444,
+     "triangles": 864
+    }
+   }
+  },
+  {
+   "id": "c_-2_-7",
+   "bounds_xz": [
+    -2000.0,
+    -7000.0,
+    -1000.0,
+    -6000.0
+   ],
+   "area_m2": 308200,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_-7_lod2.glb",
+     "bytes": 5848,
+     "triangles": 532
+    }
+   }
+  },
+  {
+   "id": "c_-2_-6",
+   "bounds_xz": [
+    -2000.0,
+    -6000.0,
+    -1000.0,
+    -5000.0
+   ],
+   "area_m2": 846500,
+   "lods": {
+    "lod1": {
+     "file": "c_-2_-6_lod1.glb",
+     "bytes": 35652,
+     "triangles": 7700
+    },
+    "lod2": {
+     "file": "c_-2_-6_lod2.glb",
+     "bytes": 7800,
+     "triangles": 1128
+    }
+   }
+  },
+  {
+   "id": "c_-2_-5",
+   "bounds_xz": [
+    -2000.0,
+    -5000.0,
+    -1000.0,
+    -4000.0
+   ],
+   "area_m2": 323800,
+   "lods": {
+    "lod1": {
+     "file": "c_-2_-5_lod1.glb",
+     "bytes": 19316,
+     "triangles": 3278
+    },
+    "lod2": {
+     "file": "c_-2_-5_lod2.glb",
+     "bytes": 5936,
+     "triangles": 584
+    }
+   }
+  },
+  {
+   "id": "c_-2_-4",
+   "bounds_xz": [
+    -2000.0,
+    -4000.0,
+    -1000.0,
+    -3000.0
+   ],
+   "area_m2": 240600,
+   "lods": {
+    "lod1": {
+     "file": "c_-2_-4_lod1.glb",
+     "bytes": 15208,
+     "triangles": 2456
+    },
+    "lod2": {
+     "file": "c_-2_-4_lod2.glb",
+     "bytes": 5096,
+     "triangles": 434
+    }
+   }
+  },
+  {
+   "id": "c_-2_-3",
+   "bounds_xz": [
+    -2000.0,
+    -3000.0,
+    -1000.0,
+    -2000.0
+   ],
+   "area_m2": 297500,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_-3_lod0.glb",
+     "bytes": 86308,
+     "triangles": 17796
+    },
+    "lod1": {
+     "file": "c_-2_-3_lod1.glb",
+     "bytes": 18336,
+     "triangles": 3082
+    },
+    "lod2": {
+     "file": "c_-2_-3_lod2.glb",
+     "bytes": 5484,
+     "triangles": 536
+    }
+   }
+  },
+  {
+   "id": "c_-2_-2",
+   "bounds_xz": [
+    -2000.0,
+    -2000.0,
+    -1000.0,
+    -1000.0
+   ],
+   "area_m2": 164400,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_-2_lod0.glb",
+     "bytes": 48420,
+     "triangles": 9734
+    },
+    "lod1": {
+     "file": "c_-2_-2_lod1.glb",
+     "bytes": 11132,
+     "triangles": 1678
+    },
+    "lod2": {
+     "file": "c_-2_-2_lod2.glb",
+     "bytes": 4204,
+     "triangles": 300
+    }
+   }
+  },
+  {
+   "id": "c_-2_-1",
+   "bounds_xz": [
+    -2000.0,
+    -1000.0,
+    -1000.0,
+    0.0
+   ],
+   "area_m2": 71400,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_-1_lod0.glb",
+     "bytes": 25016,
+     "triangles": 4516
+    },
+    "lod1": {
+     "file": "c_-2_-1_lod1.glb",
+     "bytes": 7256,
+     "triangles": 830
+    },
+    "lod2": {
+     "file": "c_-2_-1_lod2.glb",
+     "bytes": 3396,
+     "triangles": 162
+    }
+   }
+  },
+  {
+   "id": "c_-2_0",
+   "bounds_xz": [
+    -2000.0,
+    0.0,
+    -1000.0,
+    1000.0
+   ],
+   "area_m2": 80100,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_0_lod0.glb",
+     "bytes": 27168,
+     "triangles": 4944
+    },
+    "lod1": {
+     "file": "c_-2_0_lod1.glb",
+     "bytes": 7320,
+     "triangles": 878
+    },
+    "lod2": {
+     "file": "c_-2_0_lod2.glb",
+     "bytes": 3384,
+     "triangles": 156
+    }
+   }
+  },
+  {
+   "id": "c_-2_1",
+   "bounds_xz": [
+    -2000.0,
+    1000.0,
+    -1000.0,
+    2000.0
+   ],
+   "area_m2": 90300,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_1_lod0.glb",
+     "bytes": 35580,
+     "triangles": 6008
+    },
+    "lod1": {
+     "file": "c_-2_1_lod1.glb",
+     "bytes": 10420,
+     "triangles": 1178
+    },
+    "lod2": {
+     "file": "c_-2_1_lod2.glb",
+     "bytes": 4280,
+     "triangles": 242
+    }
+   }
+  },
+  {
+   "id": "c_-2_2",
+   "bounds_xz": [
+    -2000.0,
+    2000.0,
+    -1000.0,
+    3000.0
+   ],
+   "area_m2": 176300,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_2_lod0.glb",
+     "bytes": 62264,
+     "triangles": 11252
+    },
+    "lod1": {
+     "file": "c_-2_2_lod1.glb",
+     "bytes": 16260,
+     "triangles": 2146
+    },
+    "lod2": {
+     "file": "c_-2_2_lod2.glb",
+     "bytes": 4956,
+     "triangles": 374
+    }
+   }
+  },
+  {
+   "id": "c_-2_3",
+   "bounds_xz": [
+    -2000.0,
+    3000.0,
+    -1000.0,
+    4000.0
+   ],
+   "area_m2": 177100,
+   "lods": {
+    "lod0": {
+     "file": "c_-2_3_lod0.glb",
+     "bytes": 61924,
+     "triangles": 11348
+    },
+    "lod1": {
+     "file": "c_-2_3_lod1.glb",
+     "bytes": 15604,
+     "triangles": 2160
+    },
+    "lod2": {
+     "file": "c_-2_3_lod2.glb",
+     "bytes": 4704,
+     "triangles": 354
+    }
+   }
+  },
+  {
+   "id": "c_-2_4",
+   "bounds_xz": [
+    -2000.0,
+    4000.0,
+    -1000.0,
+    5000.0
+   ],
+   "area_m2": 19600,
+   "lods": {
+    "lod1": {
+     "file": "c_-2_4_lod1.glb",
+     "bytes": 3952,
+     "triangles": 230
+    },
+    "lod2": {
+     "file": "c_-2_4_lod2.glb",
+     "bytes": 2656,
+     "triangles": 42
+    }
+   }
+  },
+  {
+   "id": "c_-2_5",
+   "bounds_xz": [
+    -2000.0,
+    5000.0,
+    -1000.0,
+    6000.0
+   ],
+   "area_m2": 339800,
+   "lods": {
+    "lod1": {
+     "file": "c_-2_5_lod1.glb",
+     "bytes": 19740,
+     "triangles": 3402
+    },
+    "lod2": {
+     "file": "c_-2_5_lod2.glb",
+     "bytes": 5584,
+     "triangles": 564
+    }
+   }
+  },
+  {
+   "id": "c_-2_6",
+   "bounds_xz": [
+    -2000.0,
+    6000.0,
+    -1000.0,
+    7000.0
+   ],
+   "area_m2": 15900,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_6_lod2.glb",
+     "bytes": 2600,
+     "triangles": 30
+    }
+   }
+  },
+  {
+   "id": "c_-2_7",
+   "bounds_xz": [
+    -2000.0,
+    7000.0,
+    -1000.0,
+    8000.0
+   ],
+   "area_m2": 22300,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_7_lod2.glb",
+     "bytes": 2948,
+     "triangles": 82
+    }
+   }
+  },
+  {
+   "id": "c_-2_8",
+   "bounds_xz": [
+    -2000.0,
+    8000.0,
+    -1000.0,
+    9000.0
+   ],
+   "area_m2": 137800,
+   "lods": {
+    "lod2": {
+     "file": "c_-2_8_lod2.glb",
+     "bytes": 4420,
+     "triangles": 304
+    }
+   }
+  },
+  {
+   "id": "c_-1_-9",
+   "bounds_xz": [
+    -1000.0,
+    -9000.0,
+    0.0,
+    -8000.0
+   ],
+   "area_m2": 196200,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_-9_lod2.glb",
+     "bytes": 4844,
+     "triangles": 406
+    }
+   }
+  },
+  {
+   "id": "c_-1_-8",
+   "bounds_xz": [
+    -1000.0,
+    -8000.0,
+    0.0,
+    -7000.0
+   ],
+   "area_m2": 192900,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_-8_lod2.glb",
+     "bytes": 4328,
+     "triangles": 326
+    }
+   }
+  },
+  {
+   "id": "c_-1_-7",
+   "bounds_xz": [
+    -1000.0,
+    -7000.0,
+    0.0,
+    -6000.0
+   ],
+   "area_m2": 224400,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_-7_lod2.glb",
+     "bytes": 6260,
+     "triangles": 532
+    }
+   }
+  },
+  {
+   "id": "c_-1_-6",
+   "bounds_xz": [
+    -1000.0,
+    -6000.0,
+    0.0,
+    -5000.0
+   ],
+   "area_m2": 133000,
+   "lods": {
+    "lod1": {
+     "file": "c_-1_-6_lod1.glb",
+     "bytes": 12644,
+     "triangles": 1610
+    },
+    "lod2": {
+     "file": "c_-1_-6_lod2.glb",
+     "bytes": 4652,
+     "triangles": 304
+    }
+   }
+  },
+  {
+   "id": "c_-1_-5",
+   "bounds_xz": [
+    -1000.0,
+    -5000.0,
+    0.0,
+    -4000.0
+   ],
+   "area_m2": 28700,
+   "lods": {
+    "lod1": {
+     "file": "c_-1_-5_lod1.glb",
+     "bytes": 4568,
+     "triangles": 352
+    },
+    "lod2": {
+     "file": "c_-1_-5_lod2.glb",
+     "bytes": 2936,
+     "triangles": 74
+    }
+   }
+  },
+  {
+   "id": "c_-1_-4",
+   "bounds_xz": [
+    -1000.0,
+    -4000.0,
+    0.0,
+    -3000.0
+   ],
+   "area_m2": 151100,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_-4_lod0.glb",
+     "bytes": 49968,
+     "triangles": 9448
+    },
+    "lod1": {
+     "file": "c_-1_-4_lod1.glb",
+     "bytes": 12668,
+     "triangles": 1746
+    },
+    "lod2": {
+     "file": "c_-1_-4_lod2.glb",
+     "bytes": 4748,
+     "triangles": 336
+    }
+   }
+  },
+  {
+   "id": "c_-1_-3",
+   "bounds_xz": [
+    -1000.0,
+    -3000.0,
+    0.0,
+    -2000.0
+   ],
+   "area_m2": 165300,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_-3_lod0.glb",
+     "bytes": 47720,
+     "triangles": 9634
+    },
+    "lod1": {
+     "file": "c_-1_-3_lod1.glb",
+     "bytes": 10920,
+     "triangles": 1630
+    },
+    "lod2": {
+     "file": "c_-1_-3_lod2.glb",
+     "bytes": 4248,
+     "triangles": 308
+    }
+   }
+  },
+  {
+   "id": "c_-1_-2",
+   "bounds_xz": [
+    -1000.0,
+    -2000.0,
+    0.0,
+    -1000.0
+   ],
+   "area_m2": 107600,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_-2_lod0.glb",
+     "bytes": 40932,
+     "triangles": 7114
+    },
+    "lod1": {
+     "file": "c_-1_-2_lod1.glb",
+     "bytes": 11472,
+     "triangles": 1382
+    },
+    "lod2": {
+     "file": "c_-1_-2_lod2.glb",
+     "bytes": 4392,
+     "triangles": 284
+    }
+   }
+  },
+  {
+   "id": "c_-1_-1",
+   "bounds_xz": [
+    -1000.0,
+    -1000.0,
+    0.0,
+    0.0
+   ],
+   "area_m2": 118900,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_-1_lod0.glb",
+     "bytes": 42228,
+     "triangles": 7708
+    },
+    "lod1": {
+     "file": "c_-1_-1_lod1.glb",
+     "bytes": 9460,
+     "triangles": 1464
+    },
+    "lod2": {
+     "file": "c_-1_-1_lod2.glb",
+     "bytes": 4424,
+     "triangles": 288
+    }
+   }
+  },
+  {
+   "id": "c_-1_0",
+   "bounds_xz": [
+    -1000.0,
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "area_m2": 108700,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_0_lod0.glb",
+     "bytes": 40160,
+     "triangles": 7046
+    },
+    "lod1": {
+     "file": "c_-1_0_lod1.glb",
+     "bytes": 11316,
+     "triangles": 1360
+    },
+    "lod2": {
+     "file": "c_-1_0_lod2.glb",
+     "bytes": 4100,
+     "triangles": 228
+    }
+   }
+  },
+  {
+   "id": "c_-1_1",
+   "bounds_xz": [
+    -1000.0,
+    1000.0,
+    0.0,
+    2000.0
+   ],
+   "area_m2": 156800,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_1_lod0.glb",
+     "bytes": 51484,
+     "triangles": 9816
+    },
+    "lod1": {
+     "file": "c_-1_1_lod1.glb",
+     "bytes": 13040,
+     "triangles": 1814
+    },
+    "lod2": {
+     "file": "c_-1_1_lod2.glb",
+     "bytes": 4556,
+     "triangles": 328
+    }
+   }
+  },
+  {
+   "id": "c_-1_2",
+   "bounds_xz": [
+    -1000.0,
+    2000.0,
+    0.0,
+    3000.0
+   ],
+   "area_m2": 31500,
+   "lods": {
+    "lod0": {
+     "file": "c_-1_2_lod0.glb",
+     "bytes": 14364,
+     "triangles": 2142
+    },
+    "lod1": {
+     "file": "c_-1_2_lod1.glb",
+     "bytes": 5436,
+     "triangles": 436
+    },
+    "lod2": {
+     "file": "c_-1_2_lod2.glb",
+     "bytes": 2976,
+     "triangles": 84
+    }
+   }
+  },
+  {
+   "id": "c_-1_4",
+   "bounds_xz": [
+    -1000.0,
+    4000.0,
+    0.0,
+    5000.0
+   ],
+   "area_m2": 172800,
+   "lods": {
+    "lod1": {
+     "file": "c_-1_4_lod1.glb",
+     "bytes": 15372,
+     "triangles": 2072
+    },
+    "lod2": {
+     "file": "c_-1_4_lod2.glb",
+     "bytes": 4892,
+     "triangles": 372
+    }
+   }
+  },
+  {
+   "id": "c_-1_5",
+   "bounds_xz": [
+    -1000.0,
+    5000.0,
+    0.0,
+    6000.0
+   ],
+   "area_m2": 359700,
+   "lods": {
+    "lod1": {
+     "file": "c_-1_5_lod1.glb",
+     "bytes": 23236,
+     "triangles": 3904
+    },
+    "lod2": {
+     "file": "c_-1_5_lod2.glb",
+     "bytes": 6256,
+     "triangles": 654
+    }
+   }
+  },
+  {
+   "id": "c_-1_6",
+   "bounds_xz": [
+    -1000.0,
+    6000.0,
+    0.0,
+    7000.0
+   ],
+   "area_m2": 152200,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_6_lod2.glb",
+     "bytes": 4288,
+     "triangles": 300
+    }
+   }
+  },
+  {
+   "id": "c_-1_7",
+   "bounds_xz": [
+    -1000.0,
+    7000.0,
+    0.0,
+    8000.0
+   ],
+   "area_m2": 347700,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_7_lod2.glb",
+     "bytes": 5512,
+     "triangles": 562
+    }
+   }
+  },
+  {
+   "id": "c_-1_8",
+   "bounds_xz": [
+    -1000.0,
+    8000.0,
+    0.0,
+    9000.0
+   ],
+   "area_m2": 20300,
+   "lods": {
+    "lod2": {
+     "file": "c_-1_8_lod2.glb",
+     "bytes": 2692,
+     "triangles": 58
+    }
+   }
+  },
+  {
+   "id": "c_0_-9",
+   "bounds_xz": [
+    0.0,
+    -9000.0,
+    1000.0,
+    -8000.0
+   ],
+   "area_m2": 5600,
+   "lods": {
+    "lod2": {
+     "file": "c_0_-9_lod2.glb",
+     "bytes": 2456,
+     "triangles": 24
+    }
+   }
+  },
+  {
+   "id": "c_0_-7",
+   "bounds_xz": [
+    0.0,
+    -7000.0,
+    1000.0,
+    -6000.0
+   ],
+   "area_m2": 156800,
+   "lods": {
+    "lod2": {
+     "file": "c_0_-7_lod2.glb",
+     "bytes": 4400,
+     "triangles": 322
+    }
+   }
+  },
+  {
+   "id": "c_0_-6",
+   "bounds_xz": [
+    0.0,
+    -6000.0,
+    1000.0,
+    -5000.0
+   ],
+   "area_m2": 510500,
+   "lods": {
+    "lod1": {
+     "file": "c_0_-6_lod1.glb",
+     "bytes": 31108,
+     "triangles": 5412
+    },
+    "lod2": {
+     "file": "c_0_-6_lod2.glb",
+     "bytes": 7376,
+     "triangles": 888
+    }
+   }
+  },
+  {
+   "id": "c_0_-5",
+   "bounds_xz": [
+    0.0,
+    -5000.0,
+    1000.0,
+    -4000.0
+   ],
+   "area_m2": 176400,
+   "lods": {
+    "lod1": {
+     "file": "c_0_-5_lod1.glb",
+     "bytes": 12460,
+     "triangles": 1830
+    },
+    "lod2": {
+     "file": "c_0_-5_lod2.glb",
+     "bytes": 4416,
+     "triangles": 322
+    }
+   }
+  },
+  {
+   "id": "c_0_-4",
+   "bounds_xz": [
+    0.0,
+    -4000.0,
+    1000.0,
+    -3000.0
+   ],
+   "area_m2": 162500,
+   "lods": {
+    "lod0": {
+     "file": "c_0_-4_lod0.glb",
+     "bytes": 59224,
+     "triangles": 10584
+    },
+    "lod1": {
+     "file": "c_0_-4_lod1.glb",
+     "bytes": 15944,
+     "triangles": 2052
+    },
+    "lod2": {
+     "file": "c_0_-4_lod2.glb",
+     "bytes": 4928,
+     "triangles": 358
+    }
+   }
+  },
+  {
+   "id": "c_0_-3",
+   "bounds_xz": [
+    0.0,
+    -3000.0,
+    1000.0,
+    -2000.0
+   ],
+   "area_m2": 308100,
+   "lods": {
+    "lod0": {
+     "file": "c_0_-3_lod0.glb",
+     "bytes": 85780,
+     "triangles": 18200
+    },
+    "lod1": {
+     "file": "c_0_-3_lod1.glb",
+     "bytes": 18536,
+     "triangles": 3144
+    },
+    "lod2": {
+     "file": "c_0_-3_lod2.glb",
+     "bytes": 5016,
+     "triangles": 472
+    }
+   }
+  },
+  {
+   "id": "c_0_-2",
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    1000.0,
+    -1000.0
+   ],
+   "area_m2": 90600,
+   "lods": {
+    "lod0": {
+     "file": "c_0_-2_lod0.glb",
+     "bytes": 30820,
+     "triangles": 5566
+    },
+    "lod1": {
+     "file": "c_0_-2_lod1.glb",
+     "bytes": 8444,
+     "triangles": 1016
+    },
+    "lod2": {
+     "file": "c_0_-2_lod2.glb",
+     "bytes": 3496,
+     "triangles": 168
+    }
+   }
+  },
+  {
+   "id": "c_0_-1",
+   "bounds_xz": [
+    0.0,
+    -1000.0,
+    1000.0,
+    0.0
+   ],
+   "area_m2": 112800,
+   "lods": {
+    "lod0": {
+     "file": "c_0_-1_lod0.glb",
+     "bytes": 37776,
+     "triangles": 7096
+    },
+    "lod1": {
+     "file": "c_0_-1_lod1.glb",
+     "bytes": 10060,
+     "triangles": 1310
+    },
+    "lod2": {
+     "file": "c_0_-1_lod2.glb",
+     "bytes": 3700,
+     "triangles": 206
+    }
+   }
+  },
+  {
+   "id": "c_0_0",
+   "bounds_xz": [
+    0.0,
+    0.0,
+    1000.0,
+    1000.0
+   ],
+   "area_m2": 6500,
+   "lods": {
+    "lod0": {
+     "file": "c_0_0_lod0.glb",
+     "bytes": 4740,
+     "triangles": 412
+    },
+    "lod1": {
+     "file": "c_0_0_lod1.glb",
+     "bytes": 2932,
+     "triangles": 80
+    },
+    "lod2": {
+     "file": "c_0_0_lod2.glb",
+     "bytes": 2388,
+     "triangles": 12
+    }
+   }
+  },
+  {
+   "id": "c_0_1",
+   "bounds_xz": [
+    0.0,
+    1000.0,
+    1000.0,
+    2000.0
+   ],
+   "area_m2": 155200,
+   "lods": {
+    "lod0": {
+     "file": "c_0_1_lod0.glb",
+     "bytes": 53244,
+     "triangles": 9830
+    },
+    "lod1": {
+     "file": "c_0_1_lod1.glb",
+     "bytes": 13420,
+     "triangles": 1836
+    },
+    "lod2": {
+     "file": "c_0_1_lod2.glb",
+     "bytes": 4544,
+     "triangles": 320
+    }
+   }
+  },
+  {
+   "id": "c_0_2",
+   "bounds_xz": [
+    0.0,
+    2000.0,
+    1000.0,
+    3000.0
+   ],
+   "area_m2": 364700,
+   "lods": {
+    "lod0": {
+     "file": "c_0_2_lod0.glb",
+     "bytes": 108536,
+     "triangles": 21842
+    },
+    "lod1": {
+     "file": "c_0_2_lod1.glb",
+     "bytes": 22568,
+     "triangles": 3772
+    },
+    "lod2": {
+     "file": "c_0_2_lod2.glb",
+     "bytes": 6064,
+     "triangles": 624
+    }
+   }
+  },
+  {
+   "id": "c_0_3",
+   "bounds_xz": [
+    0.0,
+    3000.0,
+    1000.0,
+    4000.0
+   ],
+   "area_m2": 207900,
+   "lods": {
+    "lod0": {
+     "file": "c_0_3_lod0.glb",
+     "bytes": 72504,
+     "triangles": 13392
+    },
+    "lod1": {
+     "file": "c_0_3_lod1.glb",
+     "bytes": 18004,
+     "triangles": 2536
+    },
+    "lod2": {
+     "file": "c_0_3_lod2.glb",
+     "bytes": 5368,
+     "triangles": 438
+    }
+   }
+  },
+  {
+   "id": "c_0_4",
+   "bounds_xz": [
+    0.0,
+    4000.0,
+    1000.0,
+    5000.0
+   ],
+   "area_m2": 223200,
+   "lods": {
+    "lod1": {
+     "file": "c_0_4_lod1.glb",
+     "bytes": 17280,
+     "triangles": 2522
+    },
+    "lod2": {
+     "file": "c_0_4_lod2.glb",
+     "bytes": 5504,
+     "triangles": 480
+    }
+   }
+  },
+  {
+   "id": "c_0_5",
+   "bounds_xz": [
+    0.0,
+    5000.0,
+    1000.0,
+    6000.0
+   ],
+   "area_m2": 63400,
+   "lods": {
+    "lod1": {
+     "file": "c_0_5_lod1.glb",
+     "bytes": 7296,
+     "triangles": 808
+    },
+    "lod2": {
+     "file": "c_0_5_lod2.glb",
+     "bytes": 3516,
+     "triangles": 166
+    }
+   }
+  },
+  {
+   "id": "c_0_6",
+   "bounds_xz": [
+    0.0,
+    6000.0,
+    1000.0,
+    7000.0
+   ],
+   "area_m2": 56700,
+   "lods": {
+    "lod2": {
+     "file": "c_0_6_lod2.glb",
+     "bytes": 3196,
+     "triangles": 122
+    }
+   }
+  },
+  {
+   "id": "c_0_7",
+   "bounds_xz": [
+    0.0,
+    7000.0,
+    1000.0,
+    8000.0
+   ],
+   "area_m2": 108400,
+   "lods": {
+    "lod2": {
+     "file": "c_0_7_lod2.glb",
+     "bytes": 4064,
+     "triangles": 242
+    }
+   }
+  },
+  {
+   "id": "c_0_8",
+   "bounds_xz": [
+    0.0,
+    8000.0,
+    1000.0,
+    9000.0
+   ],
+   "area_m2": 62900,
+   "lods": {
+    "lod2": {
+     "file": "c_0_8_lod2.glb",
+     "bytes": 3092,
+     "triangles": 132
+    }
+   }
+  },
+  {
+   "id": "c_1_-9",
+   "bounds_xz": [
+    1000.0,
+    -9000.0,
+    2000.0,
+    -8000.0
+   ],
+   "area_m2": 30200,
+   "lods": {
+    "lod2": {
+     "file": "c_1_-9_lod2.glb",
+     "bytes": 2704,
+     "triangles": 64
+    }
+   }
+  },
+  {
+   "id": "c_1_-7",
+   "bounds_xz": [
+    1000.0,
+    -7000.0,
+    2000.0,
+    -6000.0
+   ],
+   "area_m2": 49500,
+   "lods": {
+    "lod2": {
+     "file": "c_1_-7_lod2.glb",
+     "bytes": 3044,
+     "triangles": 108
+    }
+   }
+  },
+  {
+   "id": "c_1_-6",
+   "bounds_xz": [
+    1000.0,
+    -6000.0,
+    2000.0,
+    -5000.0
+   ],
+   "area_m2": 33000,
+   "lods": {
+    "lod1": {
+     "file": "c_1_-6_lod1.glb",
+     "bytes": 4128,
+     "triangles": 334
+    },
+    "lod2": {
+     "file": "c_1_-6_lod2.glb",
+     "bytes": 2652,
+     "triangles": 52
+    }
+   }
+  },
+  {
+   "id": "c_1_-5",
+   "bounds_xz": [
+    1000.0,
+    -5000.0,
+    2000.0,
+    -4000.0
+   ],
+   "area_m2": 299600,
+   "lods": {
+    "lod1": {
+     "file": "c_1_-5_lod1.glb",
+     "bytes": 21332,
+     "triangles": 3350
+    },
+    "lod2": {
+     "file": "c_1_-5_lod2.glb",
+     "bytes": 5912,
+     "triangles": 578
+    }
+   }
+  },
+  {
+   "id": "c_1_-4",
+   "bounds_xz": [
+    1000.0,
+    -4000.0,
+    2000.0,
+    -3000.0
+   ],
+   "area_m2": 46400,
+   "lods": {
+    "lod1": {
+     "file": "c_1_-4_lod1.glb",
+     "bytes": 6624,
+     "triangles": 624
+    },
+    "lod2": {
+     "file": "c_1_-4_lod2.glb",
+     "bytes": 3320,
+     "triangles": 124
+    }
+   }
+  },
+  {
+   "id": "c_1_-3",
+   "bounds_xz": [
+    1000.0,
+    -3000.0,
+    2000.0,
+    -2000.0
+   ],
+   "area_m2": 73900,
+   "lods": {
+    "lod0": {
+     "file": "c_1_-3_lod0.glb",
+     "bytes": 25392,
+     "triangles": 4450
+    },
+    "lod1": {
+     "file": "c_1_-3_lod1.glb",
+     "bytes": 7240,
+     "triangles": 784
+    },
+    "lod2": {
+     "file": "c_1_-3_lod2.glb",
+     "bytes": 3216,
+     "triangles": 134
+    }
+   }
+  },
+  {
+   "id": "c_1_-2",
+   "bounds_xz": [
+    1000.0,
+    -2000.0,
+    2000.0,
+    -1000.0
+   ],
+   "area_m2": 186100,
+   "lods": {
+    "lod0": {
+     "file": "c_1_-2_lod0.glb",
+     "bytes": 69416,
+     "triangles": 12356
+    },
+    "lod1": {
+     "file": "c_1_-2_lod1.glb",
+     "bytes": 17860,
+     "triangles": 2422
+    },
+    "lod2": {
+     "file": "c_1_-2_lod2.glb",
+     "bytes": 5400,
+     "triangles": 426
+    }
+   }
+  },
+  {
+   "id": "c_1_-1",
+   "bounds_xz": [
+    1000.0,
+    -1000.0,
+    2000.0,
+    0.0
+   ],
+   "area_m2": 329100,
+   "lods": {
+    "lod0": {
+     "file": "c_1_-1_lod0.glb",
+     "bytes": 98080,
+     "triangles": 19788
+    },
+    "lod1": {
+     "file": "c_1_-1_lod1.glb",
+     "bytes": 20684,
+     "triangles": 3456
+    },
+    "lod2": {
+     "file": "c_1_-1_lod2.glb",
+     "bytes": 5684,
+     "triangles": 564
+    }
+   }
+  },
+  {
+   "id": "c_1_0",
+   "bounds_xz": [
+    1000.0,
+    0.0,
+    2000.0,
+    1000.0
+   ],
+   "area_m2": 140600,
+   "lods": {
+    "lod0": {
+     "file": "c_1_0_lod0.glb",
+     "bytes": 54820,
+     "triangles": 9478
+    },
+    "lod1": {
+     "file": "c_1_0_lod1.glb",
+     "bytes": 14992,
+     "triangles": 1898
+    },
+    "lod2": {
+     "file": "c_1_0_lod2.glb",
+     "bytes": 4756,
+     "triangles": 340
+    }
+   }
+  },
+  {
+   "id": "c_1_1",
+   "bounds_xz": [
+    1000.0,
+    1000.0,
+    2000.0,
+    2000.0
+   ],
+   "area_m2": 139600,
+   "lods": {
+    "lod0": {
+     "file": "c_1_1_lod0.glb",
+     "bytes": 45820,
+     "triangles": 8662
+    },
+    "lod1": {
+     "file": "c_1_1_lod1.glb",
+     "bytes": 11676,
+     "triangles": 1582
+    },
+    "lod2": {
+     "file": "c_1_1_lod2.glb",
+     "bytes": 4144,
+     "triangles": 262
+    }
+   }
+  },
+  {
+   "id": "c_1_2",
+   "bounds_xz": [
+    1000.0,
+    2000.0,
+    2000.0,
+    3000.0
+   ],
+   "area_m2": 67900,
+   "lods": {
+    "lod0": {
+     "file": "c_1_2_lod0.glb",
+     "bytes": 23632,
+     "triangles": 4240
+    },
+    "lod1": {
+     "file": "c_1_2_lod1.glb",
+     "bytes": 7068,
+     "triangles": 778
+    },
+    "lod2": {
+     "file": "c_1_2_lod2.glb",
+     "bytes": 3468,
+     "triangles": 146
+    }
+   }
+  },
+  {
+   "id": "c_1_3",
+   "bounds_xz": [
+    1000.0,
+    3000.0,
+    2000.0,
+    4000.0
+   ],
+   "area_m2": 60700,
+   "lods": {
+    "lod0": {
+     "file": "c_1_3_lod0.glb",
+     "bytes": 24680,
+     "triangles": 4062
+    },
+    "lod1": {
+     "file": "c_1_3_lod1.glb",
+     "bytes": 7816,
+     "triangles": 808
+    },
+    "lod2": {
+     "file": "c_1_3_lod2.glb",
+     "bytes": 3684,
+     "triangles": 172
+    }
+   }
+  },
+  {
+   "id": "c_1_4",
+   "bounds_xz": [
+    1000.0,
+    4000.0,
+    2000.0,
+    5000.0
+   ],
+   "area_m2": 54000,
+   "lods": {
+    "lod1": {
+     "file": "c_1_4_lod1.glb",
+     "bytes": 7280,
+     "triangles": 748
+    },
+    "lod2": {
+     "file": "c_1_4_lod2.glb",
+     "bytes": 3380,
+     "triangles": 134
+    }
+   }
+  },
+  {
+   "id": "c_1_5",
+   "bounds_xz": [
+    1000.0,
+    5000.0,
+    2000.0,
+    6000.0
+   ],
+   "area_m2": 126000,
+   "lods": {
+    "lod1": {
+     "file": "c_1_5_lod1.glb",
+     "bytes": 7804,
+     "triangles": 1284
+    },
+    "lod2": {
+     "file": "c_1_5_lod2.glb",
+     "bytes": 3676,
+     "triangles": 222
+    }
+   }
+  },
+  {
+   "id": "c_1_6",
+   "bounds_xz": [
+    1000.0,
+    6000.0,
+    2000.0,
+    7000.0
+   ],
+   "area_m2": 215200,
+   "lods": {
+    "lod2": {
+     "file": "c_1_6_lod2.glb",
+     "bytes": 4916,
+     "triangles": 396
+    }
+   }
+  },
+  {
+   "id": "c_1_7",
+   "bounds_xz": [
+    1000.0,
+    7000.0,
+    2000.0,
+    8000.0
+   ],
+   "area_m2": 274300,
+   "lods": {
+    "lod2": {
+     "file": "c_1_7_lod2.glb",
+     "bytes": 4688,
+     "triangles": 414
+    }
+   }
+  },
+  {
+   "id": "c_1_8",
+   "bounds_xz": [
+    1000.0,
+    8000.0,
+    2000.0,
+    9000.0
+   ],
+   "area_m2": 66300,
+   "lods": {
+    "lod2": {
+     "file": "c_1_8_lod2.glb",
+     "bytes": 3384,
+     "triangles": 154
+    }
+   }
+  },
+  {
+   "id": "c_2_-9",
+   "bounds_xz": [
+    2000.0,
+    -9000.0,
+    3000.0,
+    -8000.0
+   ],
+   "area_m2": 446800,
+   "lods": {
+    "lod2": {
+     "file": "c_2_-9_lod2.glb",
+     "bytes": 5860,
+     "triangles": 662
+    }
+   }
+  },
+  {
+   "id": "c_2_-8",
+   "bounds_xz": [
+    2000.0,
+    -8000.0,
+    3000.0,
+    -7000.0
+   ],
+   "area_m2": 581200,
+   "lods": {
+    "lod2": {
+     "file": "c_2_-8_lod2.glb",
+     "bytes": 6568,
+     "triangles": 818
+    }
+   }
+  },
+  {
+   "id": "c_2_-7",
+   "bounds_xz": [
+    2000.0,
+    -7000.0,
+    3000.0,
+    -6000.0
+   ],
+   "area_m2": 344300,
+   "lods": {
+    "lod2": {
+     "file": "c_2_-7_lod2.glb",
+     "bytes": 6236,
+     "triangles": 632
+    }
+   }
+  },
+  {
+   "id": "c_2_-6",
+   "bounds_xz": [
+    2000.0,
+    -6000.0,
+    3000.0,
+    -5000.0
+   ],
+   "area_m2": 59600,
+   "lods": {
+    "lod1": {
+     "file": "c_2_-6_lod1.glb",
+     "bytes": 5972,
+     "triangles": 638
+    },
+    "lod2": {
+     "file": "c_2_-6_lod2.glb",
+     "bytes": 2964,
+     "triangles": 102
+    }
+   }
+  },
+  {
+   "id": "c_2_-3",
+   "bounds_xz": [
+    2000.0,
+    -3000.0,
+    3000.0,
+    -2000.0
+   ],
+   "area_m2": 199200,
+   "lods": {
+    "lod0": {
+     "file": "c_2_-3_lod0.glb",
+     "bytes": 61620,
+     "triangles": 12152
+    },
+    "lod1": {
+     "file": "c_2_-3_lod1.glb",
+     "bytes": 14800,
+     "triangles": 2170
+    },
+    "lod2": {
+     "file": "c_2_-3_lod2.glb",
+     "bytes": 4620,
+     "triangles": 348
+    }
+   }
+  },
+  {
+   "id": "c_2_-2",
+   "bounds_xz": [
+    2000.0,
+    -2000.0,
+    3000.0,
+    -1000.0
+   ],
+   "area_m2": 93500,
+   "lods": {
+    "lod0": {
+     "file": "c_2_-2_lod0.glb",
+     "bytes": 32744,
+     "triangles": 5878
+    },
+    "lod1": {
+     "file": "c_2_-2_lod1.glb",
+     "bytes": 8944,
+     "triangles": 1068
+    },
+    "lod2": {
+     "file": "c_2_-2_lod2.glb",
+     "bytes": 3828,
+     "triangles": 210
+    }
+   }
+  },
+  {
+   "id": "c_2_-1",
+   "bounds_xz": [
+    2000.0,
+    -1000.0,
+    3000.0,
+    0.0
+   ],
+   "area_m2": 120200,
+   "lods": {
+    "lod0": {
+     "file": "c_2_-1_lod0.glb",
+     "bytes": 37696,
+     "triangles": 7294
+    },
+    "lod1": {
+     "file": "c_2_-1_lod1.glb",
+     "bytes": 9492,
+     "triangles": 1298
+    },
+    "lod2": {
+     "file": "c_2_-1_lod2.glb",
+     "bytes": 3696,
+     "triangles": 218
+    }
+   }
+  },
+  {
+   "id": "c_2_0",
+   "bounds_xz": [
+    2000.0,
+    0.0,
+    3000.0,
+    1000.0
+   ],
+   "area_m2": 222700,
+   "lods": {
+    "lod0": {
+     "file": "c_2_0_lod0.glb",
+     "bytes": 62372,
+     "triangles": 12848
+    },
+    "lod1": {
+     "file": "c_2_0_lod1.glb",
+     "bytes": 13448,
+     "triangles": 2156
+    },
+    "lod2": {
+     "file": "c_2_0_lod2.glb",
+     "bytes": 4588,
+     "triangles": 374
+    }
+   }
+  },
+  {
+   "id": "c_2_1",
+   "bounds_xz": [
+    2000.0,
+    1000.0,
+    3000.0,
+    2000.0
+   ],
+   "area_m2": 69900,
+   "lods": {
+    "lod0": {
+     "file": "c_2_1_lod0.glb",
+     "bytes": 23912,
+     "triangles": 4260
+    },
+    "lod1": {
+     "file": "c_2_1_lod1.glb",
+     "bytes": 6664,
+     "triangles": 738
+    },
+    "lod2": {
+     "file": "c_2_1_lod2.glb",
+     "bytes": 3220,
+     "triangles": 126
+    }
+   }
+  },
+  {
+   "id": "c_2_2",
+   "bounds_xz": [
+    2000.0,
+    2000.0,
+    3000.0,
+    3000.0
+   ],
+   "area_m2": 74000,
+   "lods": {
+    "lod0": {
+     "file": "c_2_2_lod0.glb",
+     "bytes": 25072,
+     "triangles": 4536
+    },
+    "lod1": {
+     "file": "c_2_2_lod1.glb",
+     "bytes": 6976,
+     "triangles": 808
+    },
+    "lod2": {
+     "file": "c_2_2_lod2.glb",
+     "bytes": 3372,
+     "triangles": 166
+    }
+   }
+  },
+  {
+   "id": "c_2_3",
+   "bounds_xz": [
+    2000.0,
+    3000.0,
+    3000.0,
+    4000.0
+   ],
+   "area_m2": 56400,
+   "lods": {
+    "lod1": {
+     "file": "c_2_3_lod1.glb",
+     "bytes": 6712,
+     "triangles": 688
+    },
+    "lod2": {
+     "file": "c_2_3_lod2.glb",
+     "bytes": 3224,
+     "triangles": 120
+    }
+   }
+  },
+  {
+   "id": "c_2_4",
+   "bounds_xz": [
+    2000.0,
+    4000.0,
+    3000.0,
+    5000.0
+   ],
+   "area_m2": 34500,
+   "lods": {
+    "lod1": {
+     "file": "c_2_4_lod1.glb",
+     "bytes": 5388,
+     "triangles": 462
+    },
+    "lod2": {
+     "file": "c_2_4_lod2.glb",
+     "bytes": 3084,
+     "triangles": 98
+    }
+   }
+  },
+  {
+   "id": "c_2_5",
+   "bounds_xz": [
+    2000.0,
+    5000.0,
+    3000.0,
+    6000.0
+   ],
+   "area_m2": 13900,
+   "lods": {
+    "lod1": {
+     "file": "c_2_5_lod1.glb",
+     "bytes": 3248,
+     "triangles": 156
+    },
+    "lod2": {
+     "file": "c_2_5_lod2.glb",
+     "bytes": 2496,
+     "triangles": 26
+    }
+   }
+  },
+  {
+   "id": "c_2_6",
+   "bounds_xz": [
+    2000.0,
+    6000.0,
+    3000.0,
+    7000.0
+   ],
+   "area_m2": 26700,
+   "lods": {
+    "lod2": {
+     "file": "c_2_6_lod2.glb",
+     "bytes": 2788,
+     "triangles": 66
+    }
+   }
+  },
+  {
+   "id": "c_2_7",
+   "bounds_xz": [
+    2000.0,
+    7000.0,
+    3000.0,
+    8000.0
+   ],
+   "area_m2": 10800,
+   "lods": {
+    "lod2": {
+     "file": "c_2_7_lod2.glb",
+     "bytes": 2492,
+     "triangles": 26
+    }
+   }
+  },
+  {
+   "id": "c_3_-9",
+   "bounds_xz": [
+    3000.0,
+    -9000.0,
+    4000.0,
+    -8000.0
+   ],
+   "area_m2": 84700,
+   "lods": {
+    "lod2": {
+     "file": "c_3_-9_lod2.glb",
+     "bytes": 3316,
+     "triangles": 154
+    }
+   }
+  },
+  {
+   "id": "c_3_-8",
+   "bounds_xz": [
+    3000.0,
+    -8000.0,
+    4000.0,
+    -7000.0
+   ],
+   "area_m2": 58800,
+   "lods": {
+    "lod2": {
+     "file": "c_3_-8_lod2.glb",
+     "bytes": 3232,
+     "triangles": 126
+    }
+   }
+  },
+  {
+   "id": "c_3_-7",
+   "bounds_xz": [
+    3000.0,
+    -7000.0,
+    4000.0,
+    -6000.0
+   ],
+   "area_m2": 75000,
+   "lods": {
+    "lod2": {
+     "file": "c_3_-7_lod2.glb",
+     "bytes": 3556,
+     "triangles": 164
+    }
+   }
+  },
+  {
+   "id": "c_3_-6",
+   "bounds_xz": [
+    3000.0,
+    -6000.0,
+    4000.0,
+    -5000.0
+   ],
+   "area_m2": 104900,
+   "lods": {
+    "lod2": {
+     "file": "c_3_-6_lod2.glb",
+     "bytes": 4552,
+     "triangles": 296
+    }
+   }
+  },
+  {
+   "id": "c_3_-5",
+   "bounds_xz": [
+    3000.0,
+    -5000.0,
+    4000.0,
+    -4000.0
+   ],
+   "area_m2": 42600,
+   "lods": {
+    "lod1": {
+     "file": "c_3_-5_lod1.glb",
+     "bytes": 5396,
+     "triangles": 498
+    },
+    "lod2": {
+     "file": "c_3_-5_lod2.glb",
+     "bytes": 3096,
+     "triangles": 110
+    }
+   }
+  },
+  {
+   "id": "c_3_-4",
+   "bounds_xz": [
+    3000.0,
+    -4000.0,
+    4000.0,
+    -3000.0
+   ],
+   "area_m2": 93200,
+   "lods": {
+    "lod1": {
+     "file": "c_3_-4_lod1.glb",
+     "bytes": 10988,
+     "triangles": 1322
+    },
+    "lod2": {
+     "file": "c_3_-4_lod2.glb",
+     "bytes": 4284,
+     "triangles": 272
+    }
+   }
+  },
+  {
+   "id": "c_3_-3",
+   "bounds_xz": [
+    3000.0,
+    -3000.0,
+    4000.0,
+    -2000.0
+   ],
+   "area_m2": 38200,
+   "lods": {
+    "lod1": {
+     "file": "c_3_-3_lod1.glb",
+     "bytes": 5724,
+     "triangles": 510
+    },
+    "lod2": {
+     "file": "c_3_-3_lod2.glb",
+     "bytes": 2960,
+     "triangles": 84
+    }
+   }
+  },
+  {
+   "id": "c_3_-2",
+   "bounds_xz": [
+    3000.0,
+    -2000.0,
+    4000.0,
+    -1000.0
+   ],
+   "area_m2": 2700,
+   "lods": {
+    "lod0": {
+     "file": "c_3_-2_lod0.glb",
+     "bytes": 3504,
+     "triangles": 194
+    },
+    "lod1": {
+     "file": "c_3_-2_lod1.glb",
+     "bytes": 2632,
+     "triangles": 42
+    }
+   }
+  },
+  {
+   "id": "c_3_-1",
+   "bounds_xz": [
+    3000.0,
+    -1000.0,
+    4000.0,
+    0.0
+   ],
+   "area_m2": 224200,
+   "lods": {
+    "lod0": {
+     "file": "c_3_-1_lod0.glb",
+     "bytes": 65576,
+     "triangles": 13196
+    },
+    "lod1": {
+     "file": "c_3_-1_lod1.glb",
+     "bytes": 14428,
+     "triangles": 2248
+    },
+    "lod2": {
+     "file": "c_3_-1_lod2.glb",
+     "bytes": 4816,
+     "triangles": 394
+    }
+   }
+  },
+  {
+   "id": "c_3_0",
+   "bounds_xz": [
+    3000.0,
+    0.0,
+    4000.0,
+    1000.0
+   ],
+   "area_m2": 564400,
+   "lods": {
+    "lod0": {
+     "file": "c_3_0_lod0.glb",
+     "bytes": 145860,
+     "triangles": 32022
+    },
+    "lod1": {
+     "file": "c_3_0_lod1.glb",
+     "bytes": 26912,
+     "triangles": 5232
+    },
+    "lod2": {
+     "file": "c_3_0_lod2.glb",
+     "bytes": 6772,
+     "triangles": 822
+    }
+   }
+  },
+  {
+   "id": "c_3_1",
+   "bounds_xz": [
+    3000.0,
+    1000.0,
+    4000.0,
+    2000.0
+   ],
+   "area_m2": 520100,
+   "lods": {
+    "lod0": {
+     "file": "c_3_1_lod0.glb",
+     "bytes": 141256,
+     "triangles": 30236
+    },
+    "lod1": {
+     "file": "c_3_1_lod1.glb",
+     "bytes": 27796,
+     "triangles": 5072
+    },
+    "lod2": {
+     "file": "c_3_1_lod2.glb",
+     "bytes": 7172,
+     "triangles": 840
+    }
+   }
+  },
+  {
+   "id": "c_3_2",
+   "bounds_xz": [
+    3000.0,
+    2000.0,
+    4000.0,
+    3000.0
+   ],
+   "area_m2": 262600,
+   "lods": {
+    "lod1": {
+     "file": "c_3_2_lod1.glb",
+     "bytes": 18716,
+     "triangles": 2876
+    },
+    "lod2": {
+     "file": "c_3_2_lod2.glb",
+     "bytes": 5668,
+     "triangles": 534
+    }
+   }
+  },
+  {
+   "id": "c_3_3",
+   "bounds_xz": [
+    3000.0,
+    3000.0,
+    4000.0,
+    4000.0
+   ],
+   "area_m2": 103900,
+   "lods": {
+    "lod1": {
+     "file": "c_3_3_lod1.glb",
+     "bytes": 9816,
+     "triangles": 1212
+    },
+    "lod2": {
+     "file": "c_3_3_lod2.glb",
+     "bytes": 4060,
+     "triangles": 248
+    }
+   }
+  },
+  {
+   "id": "c_3_4",
+   "bounds_xz": [
+    3000.0,
+    4000.0,
+    4000.0,
+    5000.0
+   ],
+   "area_m2": 39200,
+   "lods": {
+    "lod1": {
+     "file": "c_3_4_lod1.glb",
+     "bytes": 5852,
+     "triangles": 536
+    },
+    "lod2": {
+     "file": "c_3_4_lod2.glb",
+     "bytes": 3076,
+     "triangles": 96
+    }
+   }
+  },
+  {
+   "id": "c_3_5",
+   "bounds_xz": [
+    3000.0,
+    5000.0,
+    4000.0,
+    6000.0
+   ],
+   "area_m2": 52100,
+   "lods": {
+    "lod2": {
+     "file": "c_3_5_lod2.glb",
+     "bytes": 3244,
+     "triangles": 126
+    }
+   }
+  },
+  {
+   "id": "c_4_-9",
+   "bounds_xz": [
+    4000.0,
+    -9000.0,
+    5000.0,
+    -8000.0
+   ],
+   "area_m2": 2500,
+   "lods": {
+    "lod2": {
+     "file": "c_4_-9_lod2.glb",
+     "bytes": 2376,
+     "triangles": 8
+    }
+   }
+  },
+  {
+   "id": "c_4_-8",
+   "bounds_xz": [
+    4000.0,
+    -8000.0,
+    5000.0,
+    -7000.0
+   ],
+   "area_m2": 561100,
+   "lods": {
+    "lod2": {
+     "file": "c_4_-8_lod2.glb",
+     "bytes": 6980,
+     "triangles": 842
+    }
+   }
+  },
+  {
+   "id": "c_4_-7",
+   "bounds_xz": [
+    4000.0,
+    -7000.0,
+    5000.0,
+    -6000.0
+   ],
+   "area_m2": 691500,
+   "lods": {
+    "lod2": {
+     "file": "c_4_-7_lod2.glb",
+     "bytes": 7588,
+     "triangles": 970
+    }
+   }
+  },
+  {
+   "id": "c_4_-6",
+   "bounds_xz": [
+    4000.0,
+    -6000.0,
+    5000.0,
+    -5000.0
+   ],
+   "area_m2": 437700,
+   "lods": {
+    "lod2": {
+     "file": "c_4_-6_lod2.glb",
+     "bytes": 6636,
+     "triangles": 734
+    }
+   }
+  },
+  {
+   "id": "c_4_-5",
+   "bounds_xz": [
+    4000.0,
+    -5000.0,
+    5000.0,
+    -4000.0
+   ],
+   "area_m2": 35600,
+   "lods": {
+    "lod2": {
+     "file": "c_4_-5_lod2.glb",
+     "bytes": 3340,
+     "triangles": 116
+    }
+   }
+  },
+  {
+   "id": "c_4_-4",
+   "bounds_xz": [
+    4000.0,
+    -4000.0,
+    5000.0,
+    -3000.0
+   ],
+   "area_m2": 16100,
+   "lods": {
+    "lod1": {
+     "file": "c_4_-4_lod1.glb",
+     "bytes": 4296,
+     "triangles": 264
+    },
+    "lod2": {
+     "file": "c_4_-4_lod2.glb",
+     "bytes": 2544,
+     "triangles": 30
+    }
+   }
+  },
+  {
+   "id": "c_4_-3",
+   "bounds_xz": [
+    4000.0,
+    -3000.0,
+    5000.0,
+    -2000.0
+   ],
+   "area_m2": 76200,
+   "lods": {
+    "lod1": {
+     "file": "c_4_-3_lod1.glb",
+     "bytes": 6552,
+     "triangles": 736
+    },
+    "lod2": {
+     "file": "c_4_-3_lod2.glb",
+     "bytes": 2992,
+     "triangles": 132
+    }
+   }
+  },
+  {
+   "id": "c_4_-2",
+   "bounds_xz": [
+    4000.0,
+    -2000.0,
+    5000.0,
+    -1000.0
+   ],
+   "area_m2": 419800,
+   "lods": {
+    "lod1": {
+     "file": "c_4_-2_lod1.glb",
+     "bytes": 19808,
+     "triangles": 3814
+    },
+    "lod2": {
+     "file": "c_4_-2_lod2.glb",
+     "bytes": 5496,
+     "triangles": 594
+    }
+   }
+  },
+  {
+   "id": "c_4_-1",
+   "bounds_xz": [
+    4000.0,
+    -1000.0,
+    5000.0,
+    0.0
+   ],
+   "area_m2": 846600,
+   "lods": {
+    "lod1": {
+     "file": "c_4_-1_lod1.glb",
+     "bytes": 36240,
+     "triangles": 7642
+    },
+    "lod2": {
+     "file": "c_4_-1_lod2.glb",
+     "bytes": 7924,
+     "triangles": 1146
+    }
+   }
+  },
+  {
+   "id": "c_4_0",
+   "bounds_xz": [
+    4000.0,
+    0.0,
+    5000.0,
+    1000.0
+   ],
+   "area_m2": 909800,
+   "lods": {
+    "lod1": {
+     "file": "c_4_0_lod1.glb",
+     "bytes": 37756,
+     "triangles": 8166
+    },
+    "lod2": {
+     "file": "c_4_0_lod2.glb",
+     "bytes": 8260,
+     "triangles": 1204
+    }
+   }
+  },
+  {
+   "id": "c_4_1",
+   "bounds_xz": [
+    4000.0,
+    1000.0,
+    5000.0,
+    2000.0
+   ],
+   "area_m2": 771800,
+   "lods": {
+    "lod1": {
+     "file": "c_4_1_lod1.glb",
+     "bytes": 36576,
+     "triangles": 7210
+    },
+    "lod2": {
+     "file": "c_4_1_lod2.glb",
+     "bytes": 8392,
+     "triangles": 1144
+    }
+   }
+  },
+  {
+   "id": "c_4_2",
+   "bounds_xz": [
+    4000.0,
+    2000.0,
+    5000.0,
+    3000.0
+   ],
+   "area_m2": 478200,
+   "lods": {
+    "lod1": {
+     "file": "c_4_2_lod1.glb",
+     "bytes": 26512,
+     "triangles": 4790
+    },
+    "lod2": {
+     "file": "c_4_2_lod2.glb",
+     "bytes": 6764,
+     "triangles": 782
+    }
+   }
+  },
+  {
+   "id": "c_4_3",
+   "bounds_xz": [
+    4000.0,
+    3000.0,
+    5000.0,
+    4000.0
+   ],
+   "area_m2": 196900,
+   "lods": {
+    "lod1": {
+     "file": "c_4_3_lod1.glb",
+     "bytes": 12884,
+     "triangles": 2030
+    },
+    "lod2": {
+     "file": "c_4_3_lod2.glb",
+     "bytes": 4400,
+     "triangles": 346
+    }
+   }
+  },
+  {
+   "id": "c_4_7",
+   "bounds_xz": [
+    4000.0,
+    7000.0,
+    5000.0,
+    8000.0
+   ],
+   "area_m2": 27200,
+   "lods": {
+    "lod2": {
+     "file": "c_4_7_lod2.glb",
+     "bytes": 2920,
+     "triangles": 68
+    }
+   }
+  },
+  {
+   "id": "c_5_-8",
+   "bounds_xz": [
+    5000.0,
+    -8000.0,
+    6000.0,
+    -7000.0
+   ],
+   "area_m2": 108100,
+   "lods": {
+    "lod2": {
+     "file": "c_5_-8_lod2.glb",
+     "bytes": 3416,
+     "triangles": 178
+    }
+   }
+  },
+  {
+   "id": "c_5_-7",
+   "bounds_xz": [
+    5000.0,
+    -7000.0,
+    6000.0,
+    -6000.0
+   ],
+   "area_m2": 672300,
+   "lods": {
+    "lod2": {
+     "file": "c_5_-7_lod2.glb",
+     "bytes": 7436,
+     "triangles": 954
+    }
+   }
+  },
+  {
+   "id": "c_5_-6",
+   "bounds_xz": [
+    5000.0,
+    -6000.0,
+    6000.0,
+    -5000.0
+   ],
+   "area_m2": 763100,
+   "lods": {
+    "lod2": {
+     "file": "c_5_-6_lod2.glb",
+     "bytes": 7580,
+     "triangles": 1042
+    }
+   }
+  },
+  {
+   "id": "c_5_-5",
+   "bounds_xz": [
+    5000.0,
+    -5000.0,
+    6000.0,
+    -4000.0
+   ],
+   "area_m2": 178700,
+   "lods": {
+    "lod2": {
+     "file": "c_5_-5_lod2.glb",
+     "bytes": 3932,
+     "triangles": 268
+    }
+   }
+  },
+  {
+   "id": "c_5_-3",
+   "bounds_xz": [
+    5000.0,
+    -3000.0,
+    6000.0,
+    -2000.0
+   ],
+   "area_m2": 305800,
+   "lods": {
+    "lod1": {
+     "file": "c_5_-3_lod1.glb",
+     "bytes": 14988,
+     "triangles": 2698
+    },
+    "lod2": {
+     "file": "c_5_-3_lod2.glb",
+     "bytes": 4612,
+     "triangles": 418
+    }
+   }
+  },
+  {
+   "id": "c_5_-2",
+   "bounds_xz": [
+    5000.0,
+    -2000.0,
+    6000.0,
+    -1000.0
+   ],
+   "area_m2": 924000,
+   "lods": {
+    "lod1": {
+     "file": "c_5_-2_lod1.glb",
+     "bytes": 38796,
+     "triangles": 8300
+    },
+    "lod2": {
+     "file": "c_5_-2_lod2.glb",
+     "bytes": 8132,
+     "triangles": 1228
+    }
+   }
+  },
+  {
+   "id": "c_5_-1",
+   "bounds_xz": [
+    5000.0,
+    -1000.0,
+    6000.0,
+    0.0
+   ],
+   "area_m2": 735000,
+   "lods": {
+    "lod1": {
+     "file": "c_5_-1_lod1.glb",
+     "bytes": 32528,
+     "triangles": 6678
+    },
+    "lod2": {
+     "file": "c_5_-1_lod2.glb",
+     "bytes": 7728,
+     "triangles": 1034
+    }
+   }
+  },
+  {
+   "id": "c_5_0",
+   "bounds_xz": [
+    5000.0,
+    0.0,
+    6000.0,
+    1000.0
+   ],
+   "area_m2": 807400,
+   "lods": {
+    "lod1": {
+     "file": "c_5_0_lod1.glb",
+     "bytes": 33652,
+     "triangles": 7284
+    },
+    "lod2": {
+     "file": "c_5_0_lod2.glb",
+     "bytes": 7676,
+     "triangles": 1090
+    }
+   }
+  },
+  {
+   "id": "c_5_1",
+   "bounds_xz": [
+    5000.0,
+    1000.0,
+    6000.0,
+    2000.0
+   ],
+   "area_m2": 887900,
+   "lods": {
+    "lod1": {
+     "file": "c_5_1_lod1.glb",
+     "bytes": 36848,
+     "triangles": 8026
+    },
+    "lod2": {
+     "file": "c_5_1_lod2.glb",
+     "bytes": 7920,
+     "triangles": 1186
+    }
+   }
+  },
+  {
+   "id": "c_5_2",
+   "bounds_xz": [
+    5000.0,
+    2000.0,
+    6000.0,
+    3000.0
+   ],
+   "area_m2": 790800,
+   "lods": {
+    "lod1": {
+     "file": "c_5_2_lod1.glb",
+     "bytes": 36856,
+     "triangles": 7294
+    },
+    "lod2": {
+     "file": "c_5_2_lod2.glb",
+     "bytes": 7828,
+     "triangles": 1116
+    }
+   }
+  },
+  {
+   "id": "c_5_3",
+   "bounds_xz": [
+    5000.0,
+    3000.0,
+    6000.0,
+    4000.0
+   ],
+   "area_m2": 433600,
+   "lods": {
+    "lod2": {
+     "file": "c_5_3_lod2.glb",
+     "bytes": 6236,
+     "triangles": 680
+    }
+   }
+  },
+  {
+   "id": "c_5_4",
+   "bounds_xz": [
+    5000.0,
+    4000.0,
+    6000.0,
+    5000.0
+   ],
+   "area_m2": 277500,
+   "lods": {
+    "lod2": {
+     "file": "c_5_4_lod2.glb",
+     "bytes": 6124,
+     "triangles": 582
+    }
+   }
+  },
+  {
+   "id": "c_5_5",
+   "bounds_xz": [
+    5000.0,
+    5000.0,
+    6000.0,
+    6000.0
+   ],
+   "area_m2": 155300,
+   "lods": {
+    "lod2": {
+     "file": "c_5_5_lod2.glb",
+     "bytes": 4236,
+     "triangles": 292
+    }
+   }
+  },
+  {
+   "id": "c_5_6",
+   "bounds_xz": [
+    5000.0,
+    6000.0,
+    6000.0,
+    7000.0
+   ],
+   "area_m2": 48400,
+   "lods": {
+    "lod2": {
+     "file": "c_5_6_lod2.glb",
+     "bytes": 2824,
+     "triangles": 86
+    }
+   }
+  },
+  {
+   "id": "c_5_7",
+   "bounds_xz": [
+    5000.0,
+    7000.0,
+    6000.0,
+    8000.0
+   ],
+   "area_m2": 5900,
+   "lods": {
+    "lod2": {
+     "file": "c_5_7_lod2.glb",
+     "bytes": 2560,
+     "triangles": 28
+    }
+   }
+  },
+  {
+   "id": "c_6_-7",
+   "bounds_xz": [
+    6000.0,
+    -7000.0,
+    7000.0,
+    -6000.0
+   ],
+   "area_m2": 79000,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-7_lod2.glb",
+     "bytes": 3112,
+     "triangles": 126
+    }
+   }
+  },
+  {
+   "id": "c_6_-6",
+   "bounds_xz": [
+    6000.0,
+    -6000.0,
+    7000.0,
+    -5000.0
+   ],
+   "area_m2": 542600,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-6_lod2.glb",
+     "bytes": 6572,
+     "triangles": 786
+    }
+   }
+  },
+  {
+   "id": "c_6_-5",
+   "bounds_xz": [
+    6000.0,
+    -5000.0,
+    7000.0,
+    -4000.0
+   ],
+   "area_m2": 411500,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-5_lod2.glb",
+     "bytes": 5260,
+     "triangles": 582
+    }
+   }
+  },
+  {
+   "id": "c_6_-3",
+   "bounds_xz": [
+    6000.0,
+    -3000.0,
+    7000.0,
+    -2000.0
+   ],
+   "area_m2": 334300,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-3_lod2.glb",
+     "bytes": 5088,
+     "triangles": 506
+    }
+   }
+  },
+  {
+   "id": "c_6_-2",
+   "bounds_xz": [
+    6000.0,
+    -2000.0,
+    7000.0,
+    -1000.0
+   ],
+   "area_m2": 712500,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-2_lod2.glb",
+     "bytes": 7608,
+     "triangles": 1044
+    }
+   }
+  },
+  {
+   "id": "c_6_-1",
+   "bounds_xz": [
+    6000.0,
+    -1000.0,
+    7000.0,
+    0.0
+   ],
+   "area_m2": 569700,
+   "lods": {
+    "lod2": {
+     "file": "c_6_-1_lod2.glb",
+     "bytes": 6936,
+     "triangles": 838
+    }
+   }
+  },
+  {
+   "id": "c_6_0",
+   "bounds_xz": [
+    6000.0,
+    0.0,
+    7000.0,
+    1000.0
+   ],
+   "area_m2": 823200,
+   "lods": {
+    "lod2": {
+     "file": "c_6_0_lod2.glb",
+     "bytes": 8104,
+     "triangles": 1144
+    }
+   }
+  },
+  {
+   "id": "c_6_1",
+   "bounds_xz": [
+    6000.0,
+    1000.0,
+    7000.0,
+    2000.0
+   ],
+   "area_m2": 677800,
+   "lods": {
+    "lod2": {
+     "file": "c_6_1_lod2.glb",
+     "bytes": 7608,
+     "triangles": 992
+    }
+   }
+  },
+  {
+   "id": "c_6_2",
+   "bounds_xz": [
+    6000.0,
+    2000.0,
+    7000.0,
+    3000.0
+   ],
+   "area_m2": 940500,
+   "lods": {
+    "lod2": {
+     "file": "c_6_2_lod2.glb",
+     "bytes": 8152,
+     "triangles": 1228
+    }
+   }
+  },
+  {
+   "id": "c_6_3",
+   "bounds_xz": [
+    6000.0,
+    3000.0,
+    7000.0,
+    4000.0
+   ],
+   "area_m2": 811300,
+   "lods": {
+    "lod2": {
+     "file": "c_6_3_lod2.glb",
+     "bytes": 8228,
+     "triangles": 1130
+    }
+   }
+  },
+  {
+   "id": "c_6_4",
+   "bounds_xz": [
+    6000.0,
+    4000.0,
+    7000.0,
+    5000.0
+   ],
+   "area_m2": 965800,
+   "lods": {
+    "lod2": {
+     "file": "c_6_4_lod2.glb",
+     "bytes": 7988,
+     "triangles": 1250
+    }
+   }
+  },
+  {
+   "id": "c_6_5",
+   "bounds_xz": [
+    6000.0,
+    5000.0,
+    7000.0,
+    6000.0
+   ],
+   "area_m2": 872600,
+   "lods": {
+    "lod2": {
+     "file": "c_6_5_lod2.glb",
+     "bytes": 7796,
+     "triangles": 1152
+    }
+   }
+  },
+  {
+   "id": "c_6_6",
+   "bounds_xz": [
+    6000.0,
+    6000.0,
+    7000.0,
+    7000.0
+   ],
+   "area_m2": 18400,
+   "lods": {
+    "lod2": {
+     "file": "c_6_6_lod2.glb",
+     "bytes": 2588,
+     "triangles": 36
+    }
+   }
+  },
+  {
+   "id": "c_7_-6",
+   "bounds_xz": [
+    7000.0,
+    -6000.0,
+    8000.0,
+    -5000.0
+   ],
+   "area_m2": 201700,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-6_lod2.glb",
+     "bytes": 4008,
+     "triangles": 292
+    }
+   }
+  },
+  {
+   "id": "c_7_-5",
+   "bounds_xz": [
+    7000.0,
+    -5000.0,
+    8000.0,
+    -4000.0
+   ],
+   "area_m2": 398400,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-5_lod2.glb",
+     "bytes": 5828,
+     "triangles": 616
+    }
+   }
+  },
+  {
+   "id": "c_7_-4",
+   "bounds_xz": [
+    7000.0,
+    -4000.0,
+    8000.0,
+    -3000.0
+   ],
+   "area_m2": 98700,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-4_lod2.glb",
+     "bytes": 3380,
+     "triangles": 164
+    }
+   }
+  },
+  {
+   "id": "c_7_-3",
+   "bounds_xz": [
+    7000.0,
+    -3000.0,
+    8000.0,
+    -2000.0
+   ],
+   "area_m2": 539100,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-3_lod2.glb",
+     "bytes": 7072,
+     "triangles": 842
+    }
+   }
+  },
+  {
+   "id": "c_7_-2",
+   "bounds_xz": [
+    7000.0,
+    -2000.0,
+    8000.0,
+    -1000.0
+   ],
+   "area_m2": 241400,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-2_lod2.glb",
+     "bytes": 5012,
+     "triangles": 424
+    }
+   }
+  },
+  {
+   "id": "c_7_-1",
+   "bounds_xz": [
+    7000.0,
+    -1000.0,
+    8000.0,
+    0.0
+   ],
+   "area_m2": 210500,
+   "lods": {
+    "lod2": {
+     "file": "c_7_-1_lod2.glb",
+     "bytes": 4728,
+     "triangles": 368
+    }
+   }
+  },
+  {
+   "id": "c_7_0",
+   "bounds_xz": [
+    7000.0,
+    0.0,
+    8000.0,
+    1000.0
+   ],
+   "area_m2": 387900,
+   "lods": {
+    "lod2": {
+     "file": "c_7_0_lod2.glb",
+     "bytes": 6148,
+     "triangles": 646
+    }
+   }
+  },
+  {
+   "id": "c_7_1",
+   "bounds_xz": [
+    7000.0,
+    1000.0,
+    8000.0,
+    2000.0
+   ],
+   "area_m2": 436600,
+   "lods": {
+    "lod2": {
+     "file": "c_7_1_lod2.glb",
+     "bytes": 6380,
+     "triangles": 690
+    }
+   }
+  },
+  {
+   "id": "c_7_2",
+   "bounds_xz": [
+    7000.0,
+    2000.0,
+    8000.0,
+    3000.0
+   ],
+   "area_m2": 470400,
+   "lods": {
+    "lod2": {
+     "file": "c_7_2_lod2.glb",
+     "bytes": 6580,
+     "triangles": 736
+    }
+   }
+  },
+  {
+   "id": "c_7_3",
+   "bounds_xz": [
+    7000.0,
+    3000.0,
+    8000.0,
+    4000.0
+   ],
+   "area_m2": 577100,
+   "lods": {
+    "lod2": {
+     "file": "c_7_3_lod2.glb",
+     "bytes": 7424,
+     "triangles": 888
+    }
+   }
+  },
+  {
+   "id": "c_7_4",
+   "bounds_xz": [
+    7000.0,
+    4000.0,
+    8000.0,
+    5000.0
+   ],
+   "area_m2": 875600,
+   "lods": {
+    "lod2": {
+     "file": "c_7_4_lod2.glb",
+     "bytes": 7740,
+     "triangles": 1160
+    }
+   }
+  },
+  {
+   "id": "c_7_5",
+   "bounds_xz": [
+    7000.0,
+    5000.0,
+    8000.0,
+    6000.0
+   ],
+   "area_m2": 276300,
+   "lods": {
+    "lod2": {
+     "file": "c_7_5_lod2.glb",
+     "bytes": 4492,
+     "triangles": 400
+    }
+   }
+  },
+  {
+   "id": "c_8_-5",
+   "bounds_xz": [
+    8000.0,
+    -5000.0,
+    9000.0,
+    -4000.0
+   ],
+   "area_m2": 5700,
+   "lods": {
+    "lod2": {
+     "file": "c_8_-5_lod2.glb",
+     "bytes": 2400,
+     "triangles": 16
+    }
+   }
+  },
+  {
+   "id": "c_8_-4",
+   "bounds_xz": [
+    8000.0,
+    -4000.0,
+    9000.0,
+    -3000.0
+   ],
+   "area_m2": 170700,
+   "lods": {
+    "lod2": {
+     "file": "c_8_-4_lod2.glb",
+     "bytes": 4248,
+     "triangles": 298
+    }
+   }
+  },
+  {
+   "id": "c_8_-3",
+   "bounds_xz": [
+    8000.0,
+    -3000.0,
+    9000.0,
+    -2000.0
+   ],
+   "area_m2": 411500,
+   "lods": {
+    "lod2": {
+     "file": "c_8_-3_lod2.glb",
+     "bytes": 6324,
+     "triangles": 680
+    }
+   }
+  },
+  {
+   "id": "c_8_-2",
+   "bounds_xz": [
+    8000.0,
+    -2000.0,
+    9000.0,
+    -1000.0
+   ],
+   "area_m2": 393800,
+   "lods": {
+    "lod2": {
+     "file": "c_8_-2_lod2.glb",
+     "bytes": 6616,
+     "triangles": 696
+    }
+   }
+  },
+  {
+   "id": "c_8_-1",
+   "bounds_xz": [
+    8000.0,
+    -1000.0,
+    9000.0,
+    0.0
+   ],
+   "area_m2": 124800,
+   "lods": {
+    "lod2": {
+     "file": "c_8_-1_lod2.glb",
+     "bytes": 3940,
+     "triangles": 240
+    }
+   }
+  },
+  {
+   "id": "c_8_0",
+   "bounds_xz": [
+    8000.0,
+    0.0,
+    9000.0,
+    1000.0
+   ],
+   "area_m2": 242700,
+   "lods": {
+    "lod2": {
+     "file": "c_8_0_lod2.glb",
+     "bytes": 4992,
+     "triangles": 416
+    }
+   }
+  },
+  {
+   "id": "c_8_1",
+   "bounds_xz": [
+    8000.0,
+    1000.0,
+    9000.0,
+    2000.0
+   ],
+   "area_m2": 239500,
+   "lods": {
+    "lod2": {
+     "file": "c_8_1_lod2.glb",
+     "bytes": 4892,
+     "triangles": 412
+    }
+   }
+  },
+  {
+   "id": "c_8_2",
+   "bounds_xz": [
+    8000.0,
+    2000.0,
+    9000.0,
+    3000.0
+   ],
+   "area_m2": 395200,
+   "lods": {
+    "lod2": {
+     "file": "c_8_2_lod2.glb",
+     "bytes": 5748,
+     "triangles": 600
+    }
+   }
+  },
+  {
+   "id": "c_8_3",
+   "bounds_xz": [
+    8000.0,
+    3000.0,
+    9000.0,
+    4000.0
+   ],
+   "area_m2": 415500,
+   "lods": {
+    "lod2": {
+     "file": "c_8_3_lod2.glb",
+     "bytes": 5468,
+     "triangles": 604
+    }
+   }
+  },
+  {
+   "id": "c_8_4",
+   "bounds_xz": [
+    8000.0,
+    4000.0,
+    9000.0,
+    5000.0
+   ],
+   "area_m2": 29500,
+   "lods": {
+    "lod2": {
+     "file": "c_8_4_lod2.glb",
+     "bytes": 2784,
+     "triangles": 66
+    }
+   }
+  },
+  {
+   "id": "c_9_-2",
+   "bounds_xz": [
+    9000.0,
+    -2000.0,
+    10000.0,
+    -1000.0
+   ],
+   "area_m2": 20400,
+   "lods": {
+    "lod2": {
+     "file": "c_9_-2_lod2.glb",
+     "bytes": 2680,
+     "triangles": 48
+    }
+   }
+  },
+  {
+   "id": "c_9_-1",
+   "bounds_xz": [
+    9000.0,
+    -1000.0,
+    10000.0,
+    0.0
+   ],
+   "area_m2": 14200,
+   "lods": {
+    "lod2": {
+     "file": "c_9_-1_lod2.glb",
+     "bytes": 2520,
+     "triangles": 30
+    }
+   }
+  },
+  {
+   "id": "c_9_0",
+   "bounds_xz": [
+    9000.0,
+    0.0,
+    10000.0,
+    1000.0
+   ],
+   "area_m2": 31300,
+   "lods": {
+    "lod2": {
+     "file": "c_9_0_lod2.glb",
+     "bytes": 3292,
+     "triangles": 148
+    }
+   }
+  }
+ ],
+ "area_km2": 59.87,
+ "evidence": {
+  "mask": "OSM wood/forest (observed class), park/cemetery/scrub (observed class), Copernicus DSM canopy (estimated), campus slopes and gardens (inferred)",
+  "height_estimated_share": 0.0,
+  "conifer_share_inferred": 0.116
+ },
+ "min_view_distance_m": 120,
+ "note": "hide or fade canopy within ~120 m of the camera, where the campus's own trees take over (same rule as 22A crowns, 150 m)",
+ "totals": {
+  "lod0": {
+   "MB": 11.77,
+   "triangles": 418152
+  },
+  "lod1": {
+   "MB": 7.27,
+   "triangles": 247638
+  },
+  "lod2": {
+   "MB": 3.15,
+   "triangles": 95500
+  }
+ },
+ "sources": "OSM (ODbL), Copernicus GLO-30 DSM/DTM (\u00a9 DLR / Airbus, Copernicus programme)",
+ "published": {
+  "glb": "meshopt (EXT_meshopt_compression), positions 14 bit"
+ }
+}

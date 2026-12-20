@@ -1,0 +1,305 @@
+{
+ "layout": "Float32 x y z yaw sx sy sz r g b (sRGB 0-1); geometry 'crown' = unit sphere centred on the instance",
+ "radius_m": 5000.0,
+ "instances": 54811,
+ "batches": [
+  {
+   "file": "crowns_0_5.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 906,
+   "bounds_xz": [
+    -4500.0,
+    -4500.0,
+    -2500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "crowns_0_6.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 3138,
+   "bounds_xz": [
+    -4500.0,
+    -2500.0,
+    -2500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "crowns_0_7.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 399,
+   "bounds_xz": [
+    -4500.0,
+    -500.0,
+    -2500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "crowns_1_5.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 1376,
+   "bounds_xz": [
+    -2500.0,
+    -4500.0,
+    -500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "crowns_1_6.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 3425,
+   "bounds_xz": [
+    -2500.0,
+    -2500.0,
+    -500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "crowns_1_7.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 1847,
+   "bounds_xz": [
+    -2500.0,
+    -500.0,
+    -500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "crowns_1_8.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 1238,
+   "bounds_xz": [
+    -2500.0,
+    1500.0,
+    -500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "crowns_1_9.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 458,
+   "bounds_xz": [
+    -2500.0,
+    3500.0,
+    -500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "crowns_2_4.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 456,
+   "bounds_xz": [
+    -500.0,
+    -6500.0,
+    1500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "crowns_2_5.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 2964,
+   "bounds_xz": [
+    -500.0,
+    -4500.0,
+    1500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "crowns_2_6.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 2626,
+   "bounds_xz": [
+    -500.0,
+    -2500.0,
+    1500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "crowns_2_7.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 3322,
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "crowns_2_8.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 3038,
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    1500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "crowns_2_9.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 1884,
+   "bounds_xz": [
+    -500.0,
+    3500.0,
+    1500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "crowns_3_4.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 9,
+   "bounds_xz": [
+    1500.0,
+    -6500.0,
+    3500.0,
+    -4500.0
+   ]
+  },
+  {
+   "file": "crowns_3_5.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 23,
+   "bounds_xz": [
+    1500.0,
+    -4500.0,
+    3500.0,
+    -2500.0
+   ]
+  },
+  {
+   "file": "crowns_3_6.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 4030,
+   "bounds_xz": [
+    1500.0,
+    -2500.0,
+    3500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "crowns_3_7.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 4573,
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    3500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "crowns_3_8.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 2641,
+   "bounds_xz": [
+    1500.0,
+    1500.0,
+    3500.0,
+    3500.0
+   ]
+  },
+  {
+   "file": "crowns_3_9.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 154,
+   "bounds_xz": [
+    1500.0,
+    3500.0,
+    3500.0,
+    5500.0
+   ]
+  },
+  {
+   "file": "crowns_4_6.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 3920,
+   "bounds_xz": [
+    3500.0,
+    -2500.0,
+    5500.0,
+    -500.0
+   ]
+  },
+  {
+   "file": "crowns_4_7.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 6276,
+   "bounds_xz": [
+    3500.0,
+    -500.0,
+    5500.0,
+    1500.0
+   ]
+  },
+  {
+   "file": "crowns_4_8.bin",
+   "geometry": "crown",
+   "stride": 10,
+   "count": 6108,
+   "bounds_xz": [
+    3500.0,
+    1500.0,
+    5500.0,
+    3500.0
+   ]
+  }
+ ],
+ "evidence": {
+  "by_class": {
+   "osm_wood": 46258,
+   "osm_park_like": 7115,
+   "dsm_canopy_only": 1438,
+   "urban_gardens": 0
+  },
+  "height": {
+   "estimated_from_dsm": 39,
+   "inferred_11m": 54772
+  },
+  "building_footprints_excluded": 132850
+ },
+ "sources": "OSM landuse/natural (ODbL); Copernicus GLO-30 DSM canopy (DSM - opened DSM)",
+ "step": "23A",
+ "species_mix_inferred": {
+  "broadleaf": 42765,
+  "stone_pine": 4859,
+  "cypress": 4426,
+  "pine": 2761
+ },
+ "note": "22A placements; proportions and colours by inferred species mix; same layout and geometry 'crown'"
+}
