@@ -1,0 +1,3385 @@
+{
+ "schema": "bounverse.distant-buildings.v2",
+ "step": "23A",
+ "frame": "campus-local metres, absolute positions; chunks of 1 km aligned with terrain chunks",
+ "lod_rule": "per chunk: lodK where K = first index with distance(camera, chunk centre) < lod_distance_m[K] (as terrain); only the LODs the playable campus can select are published (minimum lod per chunk listed)",
+ "lod_distance_m": [
+  2500,
+  5000,
+  9000,
+  1000000000.0
+ ],
+ "families": {
+  "apartment_old": 13915,
+  "traditional": 42885,
+  "apartment_modern": 9265,
+  "civic": 1060,
+  "yali": 511,
+  "shed": 2115
+ },
+ "family_evidence": {
+  "observed": 3205,
+  "inferred": 66546
+ },
+ "height_evidence": {
+  "observed": 1492,
+  "estimated": 292,
+  "inferred": 67967
+ },
+ "buildings": 69751,
+ "chunks": [
+  {
+   "id": "b_-5_-5",
+   "bounds_xz": [
+    -5000.0,
+    -5000.0,
+    -4000.0,
+    -4000.0
+   ],
+   "buildings": 204,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-5_-5_lod2.glb",
+     "bytes": 231252,
+     "triangles": 2564
+    }
+   }
+  },
+  {
+   "id": "b_-5_-4",
+   "bounds_xz": [
+    -5000.0,
+    -4000.0,
+    -4000.0,
+    -3000.0
+   ],
+   "buildings": 80,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-5_-4_lod1.glb",
+     "bytes": 135520,
+     "triangles": 1436
+    },
+    "lod2": {
+     "file": "chunks/b_-5_-4_lod2.glb",
+     "bytes": 95260,
+     "triangles": 1012
+    }
+   }
+  },
+  {
+   "id": "b_-5_-3",
+   "bounds_xz": [
+    -5000.0,
+    -3000.0,
+    -4000.0,
+    -2000.0
+   ],
+   "buildings": 18,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-5_-3_lod1.glb",
+     "bytes": 36924,
+     "triangles": 304
+    },
+    "lod2": {
+     "file": "chunks/b_-5_-3_lod2.glb",
+     "bytes": 25076,
+     "triangles": 216
+    }
+   }
+  },
+  {
+   "id": "b_-5_-2",
+   "bounds_xz": [
+    -5000.0,
+    -2000.0,
+    -4000.0,
+    -1000.0
+   ],
+   "buildings": 390,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-5_-2_lod1.glb",
+     "bytes": 621564,
+     "triangles": 7092
+    },
+    "lod2": {
+     "file": "chunks/b_-5_-2_lod2.glb",
+     "bytes": 418844,
+     "triangles": 4732
+    }
+   }
+  },
+  {
+   "id": "b_-5_-1",
+   "bounds_xz": [
+    -5000.0,
+    -1000.0,
+    -4000.0,
+    0.0
+   ],
+   "buildings": 114,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-5_-1_lod1.glb",
+     "bytes": 191916,
+     "triangles": 2088
+    },
+    "lod2": {
+     "file": "chunks/b_-5_-1_lod2.glb",
+     "bytes": 129532,
+     "triangles": 1408
+    }
+   }
+  },
+  {
+   "id": "b_-5_0",
+   "bounds_xz": [
+    -5000.0,
+    0.0,
+    -4000.0,
+    1000.0
+   ],
+   "buildings": 231,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-5_0_lod1.glb",
+     "bytes": 369368,
+     "triangles": 4102
+    },
+    "lod2": {
+     "file": "chunks/b_-5_0_lod2.glb",
+     "bytes": 279628,
+     "triangles": 3086
+    }
+   }
+  },
+  {
+   "id": "b_-4_-5",
+   "bounds_xz": [
+    -4000.0,
+    -5000.0,
+    -3000.0,
+    -4000.0
+   ],
+   "buildings": 5,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-4_-5_lod1.glb",
+     "bytes": 19596,
+     "triangles": 102
+    },
+    "lod2": {
+     "file": "chunks/b_-4_-5_lod2.glb",
+     "bytes": 11840,
+     "triangles": 62
+    }
+   }
+  },
+  {
+   "id": "b_-4_-4",
+   "bounds_xz": [
+    -4000.0,
+    -4000.0,
+    -3000.0,
+    -3000.0
+   ],
+   "buildings": 31,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-4_-4_lod1.glb",
+     "bytes": 50880,
+     "triangles": 462
+    },
+    "lod2": {
+     "file": "chunks/b_-4_-4_lod2.glb",
+     "bytes": 39672,
+     "triangles": 382
+    }
+   }
+  },
+  {
+   "id": "b_-4_-3",
+   "bounds_xz": [
+    -4000.0,
+    -3000.0,
+    -3000.0,
+    -2000.0
+   ],
+   "buildings": 48,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-4_-3_lod1.glb",
+     "bytes": 77288,
+     "triangles": 752
+    },
+    "lod2": {
+     "file": "chunks/b_-4_-3_lod2.glb",
+     "bytes": 59744,
+     "triangles": 608
+    }
+   }
+  },
+  {
+   "id": "b_-4_-2",
+   "bounds_xz": [
+    -4000.0,
+    -2000.0,
+    -3000.0,
+    -1000.0
+   ],
+   "buildings": 464,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-4_-2_lod1.glb",
+     "bytes": 673304,
+     "triangles": 7632
+    },
+    "lod2": {
+     "file": "chunks/b_-4_-2_lod2.glb",
+     "bytes": 512372,
+     "triangles": 5776
+    }
+   }
+  },
+  {
+   "id": "b_-4_-1",
+   "bounds_xz": [
+    -4000.0,
+    -1000.0,
+    -3000.0,
+    0.0
+   ],
+   "buildings": 753,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-4_-1_lod0.glb",
+     "bytes": 2512012,
+     "triangles": 30444
+    },
+    "lod1": {
+     "file": "chunks/b_-4_-1_lod1.glb",
+     "bytes": 1139288,
+     "triangles": 13018
+    },
+    "lod2": {
+     "file": "chunks/b_-4_-1_lod2.glb",
+     "bytes": 830064,
+     "triangles": 9402
+    }
+   }
+  },
+  {
+   "id": "b_-4_0",
+   "bounds_xz": [
+    -4000.0,
+    0.0,
+    -3000.0,
+    1000.0
+   ],
+   "buildings": 376,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-4_0_lod0.glb",
+     "bytes": 1276500,
+     "triangles": 15308
+    },
+    "lod1": {
+     "file": "chunks/b_-4_0_lod1.glb",
+     "bytes": 571756,
+     "triangles": 6460
+    },
+    "lod2": {
+     "file": "chunks/b_-4_0_lod2.glb",
+     "bytes": 418836,
+     "triangles": 4708
+    }
+   }
+  },
+  {
+   "id": "b_-4_1",
+   "bounds_xz": [
+    -4000.0,
+    1000.0,
+    -3000.0,
+    2000.0
+   ],
+   "buildings": 4,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-4_1_lod1.glb",
+     "bytes": 12608,
+     "triangles": 52
+    },
+    "lod2": {
+     "file": "chunks/b_-4_1_lod2.glb",
+     "bytes": 10852,
+     "triangles": 52
+    }
+   }
+  },
+  {
+   "id": "b_-4_6",
+   "bounds_xz": [
+    -4000.0,
+    6000.0,
+    -3000.0,
+    7000.0
+   ],
+   "buildings": 248,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-4_6_lod2.glb",
+     "bytes": 302624,
+     "triangles": 3340
+    }
+   }
+  },
+  {
+   "id": "b_-4_7",
+   "bounds_xz": [
+    -4000.0,
+    7000.0,
+    -3000.0,
+    8000.0
+   ],
+   "buildings": 63,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-4_7_lod2.glb",
+     "bytes": 81240,
+     "triangles": 846
+    }
+   }
+  },
+  {
+   "id": "b_-3_-7",
+   "bounds_xz": [
+    -3000.0,
+    -7000.0,
+    -2000.0,
+    -6000.0
+   ],
+   "buildings": 9,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-3_-7_lod2.glb",
+     "bytes": 15880,
+     "triangles": 110
+    }
+   }
+  },
+  {
+   "id": "b_-3_-6",
+   "bounds_xz": [
+    -3000.0,
+    -6000.0,
+    -2000.0,
+    -5000.0
+   ],
+   "buildings": 100,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-3_-6_lod1.glb",
+     "bytes": 153912,
+     "triangles": 1640
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-6_lod2.glb",
+     "bytes": 115736,
+     "triangles": 1248
+    }
+   }
+  },
+  {
+   "id": "b_-3_-5",
+   "bounds_xz": [
+    -3000.0,
+    -5000.0,
+    -2000.0,
+    -4000.0
+   ],
+   "buildings": 16,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-3_-5_lod1.glb",
+     "bytes": 30108,
+     "triangles": 224
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-5_lod2.glb",
+     "bytes": 23056,
+     "triangles": 192
+    }
+   }
+  },
+  {
+   "id": "b_-3_-4",
+   "bounds_xz": [
+    -3000.0,
+    -4000.0,
+    -2000.0,
+    -3000.0
+   ],
+   "buildings": 27,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-3_-4_lod1.glb",
+     "bytes": 46600,
+     "triangles": 406
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-4_lod2.glb",
+     "bytes": 33856,
+     "triangles": 318
+    }
+   }
+  },
+  {
+   "id": "b_-3_-3",
+   "bounds_xz": [
+    -3000.0,
+    -3000.0,
+    -2000.0,
+    -2000.0
+   ],
+   "buildings": 173,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-3_-3_lod0.glb",
+     "bytes": 797212,
+     "triangles": 9693
+    },
+    "lod1": {
+     "file": "chunks/b_-3_-3_lod1.glb",
+     "bytes": 250380,
+     "triangles": 2762
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-3_lod2.glb",
+     "bytes": 188344,
+     "triangles": 2090
+    }
+   }
+  },
+  {
+   "id": "b_-3_-2",
+   "bounds_xz": [
+    -3000.0,
+    -2000.0,
+    -2000.0,
+    -1000.0
+   ],
+   "buildings": 312,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-3_-2_lod0.glb",
+     "bytes": 975120,
+     "triangles": 11524
+    },
+    "lod1": {
+     "file": "chunks/b_-3_-2_lod1.glb",
+     "bytes": 446832,
+     "triangles": 5012
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-2_lod2.glb",
+     "bytes": 348160,
+     "triangles": 3900
+    }
+   }
+  },
+  {
+   "id": "b_-3_-1",
+   "bounds_xz": [
+    -3000.0,
+    -1000.0,
+    -2000.0,
+    0.0
+   ],
+   "buildings": 286,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-3_-1_lod0.glb",
+     "bytes": 1095664,
+     "triangles": 13385
+    },
+    "lod1": {
+     "file": "chunks/b_-3_-1_lod1.glb",
+     "bytes": 444436,
+     "triangles": 5032
+    },
+    "lod2": {
+     "file": "chunks/b_-3_-1_lod2.glb",
+     "bytes": 308296,
+     "triangles": 3464
+    }
+   }
+  },
+  {
+   "id": "b_-3_0",
+   "bounds_xz": [
+    -3000.0,
+    0.0,
+    -2000.0,
+    1000.0
+   ],
+   "buildings": 645,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-3_0_lod0.glb",
+     "bytes": 2262452,
+     "triangles": 27482
+    },
+    "lod1": {
+     "file": "chunks/b_-3_0_lod1.glb",
+     "bytes": 871708,
+     "triangles": 9902
+    },
+    "lod2": {
+     "file": "chunks/b_-3_0_lod2.glb",
+     "bytes": 706436,
+     "triangles": 7998
+    }
+   }
+  },
+  {
+   "id": "b_-3_1",
+   "bounds_xz": [
+    -3000.0,
+    1000.0,
+    -2000.0,
+    2000.0
+   ],
+   "buildings": 18,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-3_1_lod0.glb",
+     "bytes": 90872,
+     "triangles": 985
+    },
+    "lod1": {
+     "file": "chunks/b_-3_1_lod1.glb",
+     "bytes": 33268,
+     "triangles": 264
+    },
+    "lod2": {
+     "file": "chunks/b_-3_1_lod2.glb",
+     "bytes": 23440,
+     "triangles": 200
+    }
+   }
+  },
+  {
+   "id": "b_-3_5",
+   "bounds_xz": [
+    -3000.0,
+    5000.0,
+    -2000.0,
+    6000.0
+   ],
+   "buildings": 119,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-3_5_lod1.glb",
+     "bytes": 218444,
+     "triangles": 2358
+    },
+    "lod2": {
+     "file": "chunks/b_-3_5_lod2.glb",
+     "bytes": 150536,
+     "triangles": 1622
+    }
+   }
+  },
+  {
+   "id": "b_-3_6",
+   "bounds_xz": [
+    -3000.0,
+    6000.0,
+    -2000.0,
+    7000.0
+   ],
+   "buildings": 545,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-3_6_lod2.glb",
+     "bytes": 652244,
+     "triangles": 7286
+    }
+   }
+  },
+  {
+   "id": "b_-3_7",
+   "bounds_xz": [
+    -3000.0,
+    7000.0,
+    -2000.0,
+    8000.0
+   ],
+   "buildings": 10,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-3_7_lod2.glb",
+     "bytes": 18088,
+     "triangles": 132
+    }
+   }
+  },
+  {
+   "id": "b_-2_-8",
+   "bounds_xz": [
+    -2000.0,
+    -8000.0,
+    -1000.0,
+    -7000.0
+   ],
+   "buildings": 90,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-2_-8_lod2.glb",
+     "bytes": 111828,
+     "triangles": 1192
+    }
+   }
+  },
+  {
+   "id": "b_-2_-7",
+   "bounds_xz": [
+    -2000.0,
+    -7000.0,
+    -1000.0,
+    -6000.0
+   ],
+   "buildings": 459,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-2_-7_lod2.glb",
+     "bytes": 509732,
+     "triangles": 5742
+    }
+   }
+  },
+  {
+   "id": "b_-2_-6",
+   "bounds_xz": [
+    -2000.0,
+    -6000.0,
+    -1000.0,
+    -5000.0
+   ],
+   "buildings": 17,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-2_-6_lod1.glb",
+     "bytes": 36164,
+     "triangles": 286
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-6_lod2.glb",
+     "bytes": 23420,
+     "triangles": 198
+    }
+   }
+  },
+  {
+   "id": "b_-2_-5",
+   "bounds_xz": [
+    -2000.0,
+    -5000.0,
+    -1000.0,
+    -4000.0
+   ],
+   "buildings": 8,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-2_-5_lod1.glb",
+     "bytes": 23152,
+     "triangles": 156
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-5_lod2.glb",
+     "bytes": 14228,
+     "triangles": 92
+    }
+   }
+  },
+  {
+   "id": "b_-2_-4",
+   "bounds_xz": [
+    -2000.0,
+    -4000.0,
+    -1000.0,
+    -3000.0
+   ],
+   "buildings": 42,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-2_-4_lod1.glb",
+     "bytes": 75732,
+     "triangles": 736
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-4_lod2.glb",
+     "bytes": 53408,
+     "triangles": 536
+    }
+   }
+  },
+  {
+   "id": "b_-2_-3",
+   "bounds_xz": [
+    -2000.0,
+    -3000.0,
+    -1000.0,
+    -2000.0
+   ],
+   "buildings": 397,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_-3_lod0.glb",
+     "bytes": 1567968,
+     "triangles": 18795
+    },
+    "lod1": {
+     "file": "chunks/b_-2_-3_lod1.glb",
+     "bytes": 635300,
+     "triangles": 7194
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-3_lod2.glb",
+     "bytes": 447476,
+     "triangles": 5018
+    }
+   }
+  },
+  {
+   "id": "b_-2_-2",
+   "bounds_xz": [
+    -2000.0,
+    -2000.0,
+    -1000.0,
+    -1000.0
+   ],
+   "buildings": 1131,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_-2_lod0.glb",
+     "bytes": 2922700,
+     "triangles": 34804
+    },
+    "lod1": {
+     "file": "chunks/b_-2_-2_lod1.glb",
+     "bytes": 1600144,
+     "triangles": 18330
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-2_lod2.glb",
+     "bytes": 1228904,
+     "triangles": 13970
+    }
+   }
+  },
+  {
+   "id": "b_-2_-1",
+   "bounds_xz": [
+    -2000.0,
+    -1000.0,
+    -1000.0,
+    0.0
+   ],
+   "buildings": 605,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_-1_lod0.glb",
+     "bytes": 2083752,
+     "triangles": 25276
+    },
+    "lod1": {
+     "file": "chunks/b_-2_-1_lod1.glb",
+     "bytes": 875356,
+     "triangles": 10006
+    },
+    "lod2": {
+     "file": "chunks/b_-2_-1_lod2.glb",
+     "bytes": 644280,
+     "triangles": 7318
+    }
+   }
+  },
+  {
+   "id": "b_-2_0",
+   "bounds_xz": [
+    -2000.0,
+    0.0,
+    -1000.0,
+    1000.0
+   ],
+   "buildings": 977,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_0_lod0.glb",
+     "bytes": 2828144,
+     "triangles": 34293
+    },
+    "lod1": {
+     "file": "chunks/b_-2_0_lod1.glb",
+     "bytes": 1234256,
+     "triangles": 14210
+    },
+    "lod2": {
+     "file": "chunks/b_-2_0_lod2.glb",
+     "bytes": 988920,
+     "triangles": 11354
+    }
+   }
+  },
+  {
+   "id": "b_-2_1",
+   "bounds_xz": [
+    -2000.0,
+    1000.0,
+    -1000.0,
+    2000.0
+   ],
+   "buildings": 450,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_1_lod0.glb",
+     "bytes": 1597048,
+     "triangles": 19068
+    },
+    "lod1": {
+     "file": "chunks/b_-2_1_lod1.glb",
+     "bytes": 699320,
+     "triangles": 7936
+    },
+    "lod2": {
+     "file": "chunks/b_-2_1_lod2.glb",
+     "bytes": 502508,
+     "triangles": 5656
+    }
+   }
+  },
+  {
+   "id": "b_-2_2",
+   "bounds_xz": [
+    -2000.0,
+    2000.0,
+    -1000.0,
+    3000.0
+   ],
+   "buildings": 474,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_2_lod0.glb",
+     "bytes": 1460272,
+     "triangles": 17034
+    },
+    "lod1": {
+     "file": "chunks/b_-2_2_lod1.glb",
+     "bytes": 806916,
+     "triangles": 9120
+    },
+    "lod2": {
+     "file": "chunks/b_-2_2_lod2.glb",
+     "bytes": 567976,
+     "triangles": 6336
+    }
+   }
+  },
+  {
+   "id": "b_-2_3",
+   "bounds_xz": [
+    -2000.0,
+    3000.0,
+    -1000.0,
+    4000.0
+   ],
+   "buildings": 141,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-2_3_lod0.glb",
+     "bytes": 479812,
+     "triangles": 5490
+    },
+    "lod1": {
+     "file": "chunks/b_-2_3_lod1.glb",
+     "bytes": 252416,
+     "triangles": 2754
+    },
+    "lod2": {
+     "file": "chunks/b_-2_3_lod2.glb",
+     "bytes": 175476,
+     "triangles": 1906
+    }
+   }
+  },
+  {
+   "id": "b_-2_4",
+   "bounds_xz": [
+    -2000.0,
+    4000.0,
+    -1000.0,
+    5000.0
+   ],
+   "buildings": 30,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-2_4_lod1.glb",
+     "bytes": 60368,
+     "triangles": 556
+    },
+    "lod2": {
+     "file": "chunks/b_-2_4_lod2.glb",
+     "bytes": 42912,
+     "triangles": 412
+    }
+   }
+  },
+  {
+   "id": "b_-2_5",
+   "bounds_xz": [
+    -2000.0,
+    5000.0,
+    -1000.0,
+    6000.0
+   ],
+   "buildings": 877,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-2_5_lod1.glb",
+     "bytes": 1445468,
+     "triangles": 16378
+    },
+    "lod2": {
+     "file": "chunks/b_-2_5_lod2.glb",
+     "bytes": 1060768,
+     "triangles": 11858
+    }
+   }
+  },
+  {
+   "id": "b_-2_6",
+   "bounds_xz": [
+    -2000.0,
+    6000.0,
+    -1000.0,
+    7000.0
+   ],
+   "buildings": 1444,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-2_6_lod2.glb",
+     "bytes": 1607876,
+     "triangles": 18240
+    }
+   }
+  },
+  {
+   "id": "b_-2_7",
+   "bounds_xz": [
+    -2000.0,
+    7000.0,
+    -1000.0,
+    8000.0
+   ],
+   "buildings": 35,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-2_7_lod2.glb",
+     "bytes": 43440,
+     "triangles": 426
+    }
+   }
+  },
+  {
+   "id": "b_-1_-8",
+   "bounds_xz": [
+    -1000.0,
+    -8000.0,
+    0.0,
+    -7000.0
+   ],
+   "buildings": 22,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-1_-8_lod2.glb",
+     "bytes": 33068,
+     "triangles": 300
+    }
+   }
+  },
+  {
+   "id": "b_-1_-7",
+   "bounds_xz": [
+    -1000.0,
+    -7000.0,
+    0.0,
+    -6000.0
+   ],
+   "buildings": 217,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-1_-7_lod2.glb",
+     "bytes": 260532,
+     "triangles": 2874
+    }
+   }
+  },
+  {
+   "id": "b_-1_-6",
+   "bounds_xz": [
+    -1000.0,
+    -6000.0,
+    0.0,
+    -5000.0
+   ],
+   "buildings": 230,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-1_-6_lod1.glb",
+     "bytes": 373340,
+     "triangles": 4164
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-6_lod2.glb",
+     "bytes": 264472,
+     "triangles": 2932
+    }
+   }
+  },
+  {
+   "id": "b_-1_-5",
+   "bounds_xz": [
+    -1000.0,
+    -5000.0,
+    0.0,
+    -4000.0
+   ],
+   "buildings": 488,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-1_-5_lod1.glb",
+     "bytes": 758580,
+     "triangles": 8628
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-5_lod2.glb",
+     "bytes": 543688,
+     "triangles": 6124
+    }
+   }
+  },
+  {
+   "id": "b_-1_-4",
+   "bounds_xz": [
+    -1000.0,
+    -4000.0,
+    0.0,
+    -3000.0
+   ],
+   "buildings": 157,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_-4_lod0.glb",
+     "bytes": 458596,
+     "triangles": 5254
+    },
+    "lod1": {
+     "file": "chunks/b_-1_-4_lod1.glb",
+     "bytes": 256320,
+     "triangles": 2810
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-4_lod2.glb",
+     "bytes": 191220,
+     "triangles": 2090
+    }
+   }
+  },
+  {
+   "id": "b_-1_-3",
+   "bounds_xz": [
+    -1000.0,
+    -3000.0,
+    0.0,
+    -2000.0
+   ],
+   "buildings": 1283,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_-3_lod0.glb",
+     "bytes": 4105572,
+     "triangles": 48853
+    },
+    "lod1": {
+     "file": "chunks/b_-1_-3_lod1.glb",
+     "bytes": 2029396,
+     "triangles": 23182
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-3_lod2.glb",
+     "bytes": 1475984,
+     "triangles": 16662
+    }
+   }
+  },
+  {
+   "id": "b_-1_-2",
+   "bounds_xz": [
+    -1000.0,
+    -2000.0,
+    0.0,
+    -1000.0
+   ],
+   "buildings": 1458,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_-2_lod0.glb",
+     "bytes": 4219004,
+     "triangles": 49781
+    },
+    "lod1": {
+     "file": "chunks/b_-1_-2_lod1.glb",
+     "bytes": 2357920,
+     "triangles": 26936
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-2_lod2.glb",
+     "bytes": 1699952,
+     "triangles": 19168
+    }
+   }
+  },
+  {
+   "id": "b_-1_-1",
+   "bounds_xz": [
+    -1000.0,
+    -1000.0,
+    0.0,
+    0.0
+   ],
+   "buildings": 926,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_-1_lod0.glb",
+     "bytes": 2834200,
+     "triangles": 33854
+    },
+    "lod1": {
+     "file": "chunks/b_-1_-1_lod1.glb",
+     "bytes": 1441508,
+     "triangles": 16484
+    },
+    "lod2": {
+     "file": "chunks/b_-1_-1_lod2.glb",
+     "bytes": 1039852,
+     "triangles": 11764
+    }
+   }
+  },
+  {
+   "id": "b_-1_0",
+   "bounds_xz": [
+    -1000.0,
+    0.0,
+    0.0,
+    1000.0
+   ],
+   "buildings": 828,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_0_lod0.glb",
+     "bytes": 2204720,
+     "triangles": 25880
+    },
+    "lod1": {
+     "file": "chunks/b_-1_0_lod1.glb",
+     "bytes": 1201624,
+     "triangles": 13744
+    },
+    "lod2": {
+     "file": "chunks/b_-1_0_lod2.glb",
+     "bytes": 896248,
+     "triangles": 10184
+    }
+   }
+  },
+  {
+   "id": "b_-1_1",
+   "bounds_xz": [
+    -1000.0,
+    1000.0,
+    0.0,
+    2000.0
+   ],
+   "buildings": 1092,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_1_lod0.glb",
+     "bytes": 2975032,
+     "triangles": 34497
+    },
+    "lod1": {
+     "file": "chunks/b_-1_1_lod1.glb",
+     "bytes": 1750572,
+     "triangles": 19860
+    },
+    "lod2": {
+     "file": "chunks/b_-1_1_lod2.glb",
+     "bytes": 1314864,
+     "triangles": 14756
+    }
+   }
+  },
+  {
+   "id": "b_-1_2",
+   "bounds_xz": [
+    -1000.0,
+    2000.0,
+    0.0,
+    3000.0
+   ],
+   "buildings": 80,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_-1_2_lod0.glb",
+     "bytes": 254820,
+     "triangles": 2760
+    },
+    "lod1": {
+     "file": "chunks/b_-1_2_lod1.glb",
+     "bytes": 147068,
+     "triangles": 1540
+    },
+    "lod2": {
+     "file": "chunks/b_-1_2_lod2.glb",
+     "bytes": 102460,
+     "triangles": 1084
+    }
+   }
+  },
+  {
+   "id": "b_-1_4",
+   "bounds_xz": [
+    -1000.0,
+    4000.0,
+    0.0,
+    5000.0
+   ],
+   "buildings": 630,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-1_4_lod1.glb",
+     "bytes": 1009200,
+     "triangles": 11376
+    },
+    "lod2": {
+     "file": "chunks/b_-1_4_lod2.glb",
+     "bytes": 764832,
+     "triangles": 8544
+    }
+   }
+  },
+  {
+   "id": "b_-1_5",
+   "bounds_xz": [
+    -1000.0,
+    5000.0,
+    0.0,
+    6000.0
+   ],
+   "buildings": 476,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_-1_5_lod1.glb",
+     "bytes": 780012,
+     "triangles": 8860
+    },
+    "lod2": {
+     "file": "chunks/b_-1_5_lod2.glb",
+     "bytes": 539752,
+     "triangles": 6060
+    }
+   }
+  },
+  {
+   "id": "b_-1_6",
+   "bounds_xz": [
+    -1000.0,
+    6000.0,
+    0.0,
+    7000.0
+   ],
+   "buildings": 573,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-1_6_lod2.glb",
+     "bytes": 621732,
+     "triangles": 7042
+    }
+   }
+  },
+  {
+   "id": "b_-1_7",
+   "bounds_xz": [
+    -1000.0,
+    7000.0,
+    0.0,
+    8000.0
+   ],
+   "buildings": 51,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_-1_7_lod2.glb",
+     "bytes": 59740,
+     "triangles": 614
+    }
+   }
+  },
+  {
+   "id": "b_0_-6",
+   "bounds_xz": [
+    0.0,
+    -6000.0,
+    1000.0,
+    -5000.0
+   ],
+   "buildings": 71,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_0_-6_lod1.glb",
+     "bytes": 123840,
+     "triangles": 1310
+    },
+    "lod2": {
+     "file": "chunks/b_0_-6_lod2.glb",
+     "bytes": 83068,
+     "triangles": 878
+    }
+   }
+  },
+  {
+   "id": "b_0_-5",
+   "bounds_xz": [
+    0.0,
+    -5000.0,
+    1000.0,
+    -4000.0
+   ],
+   "buildings": 799,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_0_-5_lod1.glb",
+     "bytes": 1235324,
+     "triangles": 14090
+    },
+    "lod2": {
+     "file": "chunks/b_0_-5_lod2.glb",
+     "bytes": 895344,
+     "triangles": 10114
+    }
+   }
+  },
+  {
+   "id": "b_0_-4",
+   "bounds_xz": [
+    0.0,
+    -4000.0,
+    1000.0,
+    -3000.0
+   ],
+   "buildings": 407,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_-4_lod0.glb",
+     "bytes": 1179452,
+     "triangles": 13594
+    },
+    "lod1": {
+     "file": "chunks/b_0_-4_lod1.glb",
+     "bytes": 704240,
+     "triangles": 7930
+    },
+    "lod2": {
+     "file": "chunks/b_0_-4_lod2.glb",
+     "bytes": 496440,
+     "triangles": 5522
+    }
+   }
+  },
+  {
+   "id": "b_0_-3",
+   "bounds_xz": [
+    0.0,
+    -3000.0,
+    1000.0,
+    -2000.0
+   ],
+   "buildings": 361,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_-3_lod0.glb",
+     "bytes": 1107848,
+     "triangles": 12872
+    },
+    "lod1": {
+     "file": "chunks/b_0_-3_lod1.glb",
+     "bytes": 625316,
+     "triangles": 7026
+    },
+    "lod2": {
+     "file": "chunks/b_0_-3_lod2.glb",
+     "bytes": 435360,
+     "triangles": 4842
+    }
+   }
+  },
+  {
+   "id": "b_0_-2",
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    1000.0,
+    -1000.0
+   ],
+   "buildings": 195,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_-2_lod0.glb",
+     "bytes": 612316,
+     "triangles": 7014
+    },
+    "lod1": {
+     "file": "chunks/b_0_-2_lod1.glb",
+     "bytes": 348692,
+     "triangles": 3862
+    },
+    "lod2": {
+     "file": "chunks/b_0_-2_lod2.glb",
+     "bytes": 241164,
+     "triangles": 2646
+    }
+   }
+  },
+  {
+   "id": "b_0_-1",
+   "bounds_xz": [
+    0.0,
+    -1000.0,
+    1000.0,
+    0.0
+   ],
+   "buildings": 303,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_-1_lod0.glb",
+     "bytes": 866344,
+     "triangles": 9903
+    },
+    "lod1": {
+     "file": "chunks/b_0_-1_lod1.glb",
+     "bytes": 538292,
+     "triangles": 6014
+    },
+    "lod2": {
+     "file": "chunks/b_0_-1_lod2.glb",
+     "bytes": 375200,
+     "triangles": 4150
+    }
+   }
+  },
+  {
+   "id": "b_0_0",
+   "bounds_xz": [
+    0.0,
+    0.0,
+    1000.0,
+    1000.0
+   ],
+   "buildings": 34,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_0_lod0.glb",
+     "bytes": 118256,
+     "triangles": 1208
+    },
+    "lod1": {
+     "file": "chunks/b_0_0_lod1.glb",
+     "bytes": 67628,
+     "triangles": 644
+    },
+    "lod2": {
+     "file": "chunks/b_0_0_lod2.glb",
+     "bytes": 45456,
+     "triangles": 444
+    }
+   }
+  },
+  {
+   "id": "b_0_1",
+   "bounds_xz": [
+    0.0,
+    1000.0,
+    1000.0,
+    2000.0
+   ],
+   "buildings": 488,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_1_lod0.glb",
+     "bytes": 1499792,
+     "triangles": 17460
+    },
+    "lod1": {
+     "file": "chunks/b_0_1_lod1.glb",
+     "bytes": 799380,
+     "triangles": 9040
+    },
+    "lod2": {
+     "file": "chunks/b_0_1_lod2.glb",
+     "bytes": 570740,
+     "triangles": 6392
+    }
+   }
+  },
+  {
+   "id": "b_0_2",
+   "bounds_xz": [
+    0.0,
+    2000.0,
+    1000.0,
+    3000.0
+   ],
+   "buildings": 374,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_2_lod0.glb",
+     "bytes": 947436,
+     "triangles": 11002
+    },
+    "lod1": {
+     "file": "chunks/b_0_2_lod1.glb",
+     "bytes": 541560,
+     "triangles": 6120
+    },
+    "lod2": {
+     "file": "chunks/b_0_2_lod2.glb",
+     "bytes": 404452,
+     "triangles": 4560
+    }
+   }
+  },
+  {
+   "id": "b_0_3",
+   "bounds_xz": [
+    0.0,
+    3000.0,
+    1000.0,
+    4000.0
+   ],
+   "buildings": 587,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_0_3_lod0.glb",
+     "bytes": 1486052,
+     "triangles": 17400
+    },
+    "lod1": {
+     "file": "chunks/b_0_3_lod1.glb",
+     "bytes": 846176,
+     "triangles": 9622
+    },
+    "lod2": {
+     "file": "chunks/b_0_3_lod2.glb",
+     "bytes": 639208,
+     "triangles": 7238
+    }
+   }
+  },
+  {
+   "id": "b_0_4",
+   "bounds_xz": [
+    0.0,
+    4000.0,
+    1000.0,
+    5000.0
+   ],
+   "buildings": 915,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_0_4_lod1.glb",
+     "bytes": 1504664,
+     "triangles": 17130
+    },
+    "lod2": {
+     "file": "chunks/b_0_4_lod2.glb",
+     "bytes": 1070084,
+     "triangles": 12034
+    }
+   }
+  },
+  {
+   "id": "b_0_5",
+   "bounds_xz": [
+    0.0,
+    5000.0,
+    1000.0,
+    6000.0
+   ],
+   "buildings": 698,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_0_5_lod1.glb",
+     "bytes": 1094624,
+     "triangles": 12488
+    },
+    "lod2": {
+     "file": "chunks/b_0_5_lod2.glb",
+     "bytes": 783952,
+     "triangles": 8848
+    }
+   }
+  },
+  {
+   "id": "b_0_6",
+   "bounds_xz": [
+    0.0,
+    6000.0,
+    1000.0,
+    7000.0
+   ],
+   "buildings": 921,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_0_6_lod2.glb",
+     "bytes": 1020084,
+     "triangles": 11558
+    }
+   }
+  },
+  {
+   "id": "b_0_7",
+   "bounds_xz": [
+    0.0,
+    7000.0,
+    1000.0,
+    8000.0
+   ],
+   "buildings": 36,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_0_7_lod2.glb",
+     "bytes": 42640,
+     "triangles": 420
+    }
+   }
+  },
+  {
+   "id": "b_1_-7",
+   "bounds_xz": [
+    1000.0,
+    -7000.0,
+    2000.0,
+    -6000.0
+   ],
+   "buildings": 23,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_1_-7_lod2.glb",
+     "bytes": 29680,
+     "triangles": 270
+    }
+   }
+  },
+  {
+   "id": "b_1_-5",
+   "bounds_xz": [
+    1000.0,
+    -5000.0,
+    2000.0,
+    -4000.0
+   ],
+   "buildings": 287,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_1_-5_lod1.glb",
+     "bytes": 470740,
+     "triangles": 5234
+    },
+    "lod2": {
+     "file": "chunks/b_1_-5_lod2.glb",
+     "bytes": 348516,
+     "triangles": 3858
+    }
+   }
+  },
+  {
+   "id": "b_1_-4",
+   "bounds_xz": [
+    1000.0,
+    -4000.0,
+    2000.0,
+    -3000.0
+   ],
+   "buildings": 212,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_1_-4_lod1.glb",
+     "bytes": 357396,
+     "triangles": 3952
+    },
+    "lod2": {
+     "file": "chunks/b_1_-4_lod2.glb",
+     "bytes": 260032,
+     "triangles": 2856
+    }
+   }
+  },
+  {
+   "id": "b_1_-3",
+   "bounds_xz": [
+    1000.0,
+    -3000.0,
+    2000.0,
+    -2000.0
+   ],
+   "buildings": 70,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_-3_lod0.glb",
+     "bytes": 226460,
+     "triangles": 2462
+    },
+    "lod1": {
+     "file": "chunks/b_1_-3_lod1.glb",
+     "bytes": 133564,
+     "triangles": 1396
+    },
+    "lod2": {
+     "file": "chunks/b_1_-3_lod2.glb",
+     "bytes": 90536,
+     "triangles": 948
+    }
+   }
+  },
+  {
+   "id": "b_1_-2",
+   "bounds_xz": [
+    1000.0,
+    -2000.0,
+    2000.0,
+    -1000.0
+   ],
+   "buildings": 436,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_-2_lod0.glb",
+     "bytes": 1209700,
+     "triangles": 13916
+    },
+    "lod1": {
+     "file": "chunks/b_1_-2_lod1.glb",
+     "bytes": 729208,
+     "triangles": 8192
+    },
+    "lod2": {
+     "file": "chunks/b_1_-2_lod2.glb",
+     "bytes": 536400,
+     "triangles": 5960
+    }
+   }
+  },
+  {
+   "id": "b_1_-1",
+   "bounds_xz": [
+    1000.0,
+    -1000.0,
+    2000.0,
+    0.0
+   ],
+   "buildings": 506,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_-1_lod0.glb",
+     "bytes": 1228636,
+     "triangles": 14211
+    },
+    "lod1": {
+     "file": "chunks/b_1_-1_lod1.glb",
+     "bytes": 715556,
+     "triangles": 8116
+    },
+    "lod2": {
+     "file": "chunks/b_1_-1_lod2.glb",
+     "bytes": 548856,
+     "triangles": 6212
+    }
+   }
+  },
+  {
+   "id": "b_1_0",
+   "bounds_xz": [
+    1000.0,
+    0.0,
+    2000.0,
+    1000.0
+   ],
+   "buildings": 1062,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_0_lod0.glb",
+     "bytes": 2549328,
+     "triangles": 29898
+    },
+    "lod1": {
+     "file": "chunks/b_1_0_lod1.glb",
+     "bytes": 1471728,
+     "triangles": 16836
+    },
+    "lod2": {
+     "file": "chunks/b_1_0_lod2.glb",
+     "bytes": 1149792,
+     "triangles": 13084
+    }
+   }
+  },
+  {
+   "id": "b_1_1",
+   "bounds_xz": [
+    1000.0,
+    1000.0,
+    2000.0,
+    2000.0
+   ],
+   "buildings": 1114,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_1_lod0.glb",
+     "bytes": 3419880,
+     "triangles": 41113
+    },
+    "lod1": {
+     "file": "chunks/b_1_1_lod1.glb",
+     "bytes": 1652204,
+     "triangles": 18956
+    },
+    "lod2": {
+     "file": "chunks/b_1_1_lod2.glb",
+     "bytes": 1213120,
+     "triangles": 13796
+    }
+   }
+  },
+  {
+   "id": "b_1_2",
+   "bounds_xz": [
+    1000.0,
+    2000.0,
+    2000.0,
+    3000.0
+   ],
+   "buildings": 505,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_2_lod0.glb",
+     "bytes": 1956640,
+     "triangles": 23945
+    },
+    "lod1": {
+     "file": "chunks/b_1_2_lod1.glb",
+     "bytes": 763572,
+     "triangles": 8722
+    },
+    "lod2": {
+     "file": "chunks/b_1_2_lod2.glb",
+     "bytes": 537836,
+     "triangles": 6098
+    }
+   }
+  },
+  {
+   "id": "b_1_3",
+   "bounds_xz": [
+    1000.0,
+    3000.0,
+    2000.0,
+    4000.0
+   ],
+   "buildings": 54,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_1_3_lod0.glb",
+     "bytes": 198104,
+     "triangles": 2224
+    },
+    "lod1": {
+     "file": "chunks/b_1_3_lod1.glb",
+     "bytes": 92372,
+     "triangles": 936
+    },
+    "lod2": {
+     "file": "chunks/b_1_3_lod2.glb",
+     "bytes": 63624,
+     "triangles": 656
+    }
+   }
+  },
+  {
+   "id": "b_1_4",
+   "bounds_xz": [
+    1000.0,
+    4000.0,
+    2000.0,
+    5000.0
+   ],
+   "buildings": 765,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_1_4_lod1.glb",
+     "bytes": 1263952,
+     "triangles": 14454
+    },
+    "lod2": {
+     "file": "chunks/b_1_4_lod2.glb",
+     "bytes": 868788,
+     "triangles": 9798
+    }
+   }
+  },
+  {
+   "id": "b_1_5",
+   "bounds_xz": [
+    1000.0,
+    5000.0,
+    2000.0,
+    6000.0
+   ],
+   "buildings": 756,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_1_5_lod1.glb",
+     "bytes": 1228116,
+     "triangles": 14092
+    },
+    "lod2": {
+     "file": "chunks/b_1_5_lod2.glb",
+     "bytes": 822412,
+     "triangles": 9324
+    }
+   }
+  },
+  {
+   "id": "b_1_6",
+   "bounds_xz": [
+    1000.0,
+    6000.0,
+    2000.0,
+    7000.0
+   ],
+   "buildings": 324,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_1_6_lod2.glb",
+     "bytes": 355396,
+     "triangles": 3988
+    }
+   }
+  },
+  {
+   "id": "b_1_7",
+   "bounds_xz": [
+    1000.0,
+    7000.0,
+    2000.0,
+    8000.0
+   ],
+   "buildings": 16,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_1_7_lod2.glb",
+     "bytes": 22980,
+     "triangles": 192
+    }
+   }
+  },
+  {
+   "id": "b_2_-8",
+   "bounds_xz": [
+    2000.0,
+    -8000.0,
+    3000.0,
+    -7000.0
+   ],
+   "buildings": 294,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_2_-8_lod2.glb",
+     "bytes": 352712,
+     "triangles": 3908
+    }
+   }
+  },
+  {
+   "id": "b_2_-7",
+   "bounds_xz": [
+    2000.0,
+    -7000.0,
+    3000.0,
+    -6000.0
+   ],
+   "buildings": 766,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_2_-7_lod2.glb",
+     "bytes": 925700,
+     "triangles": 10352
+    }
+   }
+  },
+  {
+   "id": "b_2_-6",
+   "bounds_xz": [
+    2000.0,
+    -6000.0,
+    3000.0,
+    -5000.0
+   ],
+   "buildings": 88,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_2_-6_lod1.glb",
+     "bytes": 145804,
+     "triangles": 1524
+    },
+    "lod2": {
+     "file": "chunks/b_2_-6_lod2.glb",
+     "bytes": 114212,
+     "triangles": 1212
+    }
+   }
+  },
+  {
+   "id": "b_2_-4",
+   "bounds_xz": [
+    2000.0,
+    -4000.0,
+    3000.0,
+    -3000.0
+   ],
+   "buildings": 15,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_2_-4_lod1.glb",
+     "bytes": 34864,
+     "triangles": 286
+    },
+    "lod2": {
+     "file": "chunks/b_2_-4_lod2.glb",
+     "bytes": 24596,
+     "triangles": 206
+    }
+   }
+  },
+  {
+   "id": "b_2_-3",
+   "bounds_xz": [
+    2000.0,
+    -3000.0,
+    3000.0,
+    -2000.0
+   ],
+   "buildings": 54,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_-3_lod0.glb",
+     "bytes": 172304,
+     "triangles": 1850
+    },
+    "lod1": {
+     "file": "chunks/b_2_-3_lod1.glb",
+     "bytes": 96484,
+     "triangles": 972
+    },
+    "lod2": {
+     "file": "chunks/b_2_-3_lod2.glb",
+     "bytes": 69608,
+     "triangles": 716
+    }
+   }
+  },
+  {
+   "id": "b_2_-2",
+   "bounds_xz": [
+    2000.0,
+    -2000.0,
+    3000.0,
+    -1000.0
+   ],
+   "buildings": 818,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_-2_lod0.glb",
+     "bytes": 2486464,
+     "triangles": 29715
+    },
+    "lod1": {
+     "file": "chunks/b_2_-2_lod1.glb",
+     "bytes": 1269008,
+     "triangles": 14476
+    },
+    "lod2": {
+     "file": "chunks/b_2_-2_lod2.glb",
+     "bytes": 920324,
+     "triangles": 10396
+    }
+   }
+  },
+  {
+   "id": "b_2_-1",
+   "bounds_xz": [
+    2000.0,
+    -1000.0,
+    3000.0,
+    0.0
+   ],
+   "buildings": 641,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_-1_lod0.glb",
+     "bytes": 2063380,
+     "triangles": 24875
+    },
+    "lod1": {
+     "file": "chunks/b_2_-1_lod1.glb",
+     "bytes": 960140,
+     "triangles": 10954
+    },
+    "lod2": {
+     "file": "chunks/b_2_-1_lod2.glb",
+     "bytes": 703552,
+     "triangles": 7962
+    }
+   }
+  },
+  {
+   "id": "b_2_0",
+   "bounds_xz": [
+    2000.0,
+    0.0,
+    3000.0,
+    1000.0
+   ],
+   "buildings": 842,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_0_lod0.glb",
+     "bytes": 2602080,
+     "triangles": 31248
+    },
+    "lod1": {
+     "file": "chunks/b_2_0_lod1.glb",
+     "bytes": 1275416,
+     "triangles": 14564
+    },
+    "lod2": {
+     "file": "chunks/b_2_0_lod2.glb",
+     "bytes": 938252,
+     "triangles": 10612
+    }
+   }
+  },
+  {
+   "id": "b_2_1",
+   "bounds_xz": [
+    2000.0,
+    1000.0,
+    3000.0,
+    2000.0
+   ],
+   "buildings": 1564,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_1_lod0.glb",
+     "bytes": 4846812,
+     "triangles": 58192
+    },
+    "lod1": {
+     "file": "chunks/b_2_1_lod1.glb",
+     "bytes": 2494744,
+     "triangles": 28608
+    },
+    "lod2": {
+     "file": "chunks/b_2_1_lod2.glb",
+     "bytes": 1767332,
+     "triangles": 20008
+    }
+   }
+  },
+  {
+   "id": "b_2_2",
+   "bounds_xz": [
+    2000.0,
+    2000.0,
+    3000.0,
+    3000.0
+   ],
+   "buildings": 1099,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_2_2_lod0.glb",
+     "bytes": 3431844,
+     "triangles": 41122
+    },
+    "lod1": {
+     "file": "chunks/b_2_2_lod1.glb",
+     "bytes": 1746616,
+     "triangles": 19990
+    },
+    "lod2": {
+     "file": "chunks/b_2_2_lod2.glb",
+     "bytes": 1241368,
+     "triangles": 14038
+    }
+   }
+  },
+  {
+   "id": "b_2_3",
+   "bounds_xz": [
+    2000.0,
+    3000.0,
+    3000.0,
+    4000.0
+   ],
+   "buildings": 108,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_2_3_lod1.glb",
+     "bytes": 177748,
+     "triangles": 1916
+    },
+    "lod2": {
+     "file": "chunks/b_2_3_lod2.glb",
+     "bytes": 126124,
+     "triangles": 1364
+    }
+   }
+  },
+  {
+   "id": "b_2_4",
+   "bounds_xz": [
+    2000.0,
+    4000.0,
+    3000.0,
+    5000.0
+   ],
+   "buildings": 452,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_2_4_lod1.glb",
+     "bytes": 707060,
+     "triangles": 8036
+    },
+    "lod2": {
+     "file": "chunks/b_2_4_lod2.glb",
+     "bytes": 497940,
+     "triangles": 5612
+    }
+   }
+  },
+  {
+   "id": "b_2_5",
+   "bounds_xz": [
+    2000.0,
+    5000.0,
+    3000.0,
+    6000.0
+   ],
+   "buildings": 1592,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_2_5_lod1.glb",
+     "bytes": 2502292,
+     "triangles": 28764
+    },
+    "lod2": {
+     "file": "chunks/b_2_5_lod2.glb",
+     "bytes": 1754300,
+     "triangles": 19924
+    }
+   }
+  },
+  {
+   "id": "b_2_6",
+   "bounds_xz": [
+    2000.0,
+    6000.0,
+    3000.0,
+    7000.0
+   ],
+   "buildings": 18,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_2_6_lod2.glb",
+     "bytes": 24660,
+     "triangles": 212
+    }
+   }
+  },
+  {
+   "id": "b_3_-8",
+   "bounds_xz": [
+    3000.0,
+    -8000.0,
+    4000.0,
+    -7000.0
+   ],
+   "buildings": 472,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_3_-8_lod2.glb",
+     "bytes": 557272,
+     "triangles": 6224
+    }
+   }
+  },
+  {
+   "id": "b_3_-7",
+   "bounds_xz": [
+    3000.0,
+    -7000.0,
+    4000.0,
+    -6000.0
+   ],
+   "buildings": 2047,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_3_-7_lod2.glb",
+     "bytes": 2433188,
+     "triangles": 27346
+    }
+   }
+  },
+  {
+   "id": "b_3_-6",
+   "bounds_xz": [
+    3000.0,
+    -6000.0,
+    4000.0,
+    -5000.0
+   ],
+   "buildings": 1262,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_3_-6_lod2.glb",
+     "bytes": 1527208,
+     "triangles": 17104
+    }
+   }
+  },
+  {
+   "id": "b_3_-5",
+   "bounds_xz": [
+    3000.0,
+    -5000.0,
+    4000.0,
+    -4000.0
+   ],
+   "buildings": 139,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_-5_lod1.glb",
+     "bytes": 248636,
+     "triangles": 2690
+    },
+    "lod2": {
+     "file": "chunks/b_3_-5_lod2.glb",
+     "bytes": 177080,
+     "triangles": 1914
+    }
+   }
+  },
+  {
+   "id": "b_3_-4",
+   "bounds_xz": [
+    3000.0,
+    -4000.0,
+    4000.0,
+    -3000.0
+   ],
+   "buildings": 424,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_-4_lod1.glb",
+     "bytes": 657160,
+     "triangles": 7332
+    },
+    "lod2": {
+     "file": "chunks/b_3_-4_lod2.glb",
+     "bytes": 522332,
+     "triangles": 5796
+    }
+   }
+  },
+  {
+   "id": "b_3_-3",
+   "bounds_xz": [
+    3000.0,
+    -3000.0,
+    4000.0,
+    -2000.0
+   ],
+   "buildings": 831,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_-3_lod1.glb",
+     "bytes": 1366976,
+     "triangles": 15522
+    },
+    "lod2": {
+     "file": "chunks/b_3_-3_lod2.glb",
+     "bytes": 996308,
+     "triangles": 11154
+    }
+   }
+  },
+  {
+   "id": "b_3_-2",
+   "bounds_xz": [
+    3000.0,
+    -2000.0,
+    4000.0,
+    -1000.0
+   ],
+   "buildings": 1004,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_3_-2_lod0.glb",
+     "bytes": 3080220,
+     "triangles": 37158
+    },
+    "lod1": {
+     "file": "chunks/b_3_-2_lod1.glb",
+     "bytes": 1452808,
+     "triangles": 16564
+    },
+    "lod2": {
+     "file": "chunks/b_3_-2_lod2.glb",
+     "bytes": 1126896,
+     "triangles": 12748
+    }
+   }
+  },
+  {
+   "id": "b_3_-1",
+   "bounds_xz": [
+    3000.0,
+    -1000.0,
+    4000.0,
+    0.0
+   ],
+   "buildings": 291,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_3_-1_lod0.glb",
+     "bytes": 1008900,
+     "triangles": 12061
+    },
+    "lod1": {
+     "file": "chunks/b_3_-1_lod1.glb",
+     "bytes": 434352,
+     "triangles": 4874
+    },
+    "lod2": {
+     "file": "chunks/b_3_-1_lod2.glb",
+     "bytes": 321468,
+     "triangles": 3602
+    }
+   }
+  },
+  {
+   "id": "b_3_0",
+   "bounds_xz": [
+    3000.0,
+    0.0,
+    4000.0,
+    1000.0
+   ],
+   "buildings": 360,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_3_0_lod0.glb",
+     "bytes": 1290032,
+     "triangles": 15497
+    },
+    "lod1": {
+     "file": "chunks/b_3_0_lod1.glb",
+     "bytes": 606860,
+     "triangles": 6896
+    },
+    "lod2": {
+     "file": "chunks/b_3_0_lod2.glb",
+     "bytes": 397644,
+     "triangles": 4472
+    }
+   }
+  },
+  {
+   "id": "b_3_1",
+   "bounds_xz": [
+    3000.0,
+    1000.0,
+    4000.0,
+    2000.0
+   ],
+   "buildings": 532,
+   "lods": {
+    "lod0": {
+     "file": "chunks/b_3_1_lod0.glb",
+     "bytes": 1531336,
+     "triangles": 18178
+    },
+    "lod1": {
+     "file": "chunks/b_3_1_lod1.glb",
+     "bytes": 817836,
+     "triangles": 9264
+    },
+    "lod2": {
+     "file": "chunks/b_3_1_lod2.glb",
+     "bytes": 614440,
+     "triangles": 6896
+    }
+   }
+  },
+  {
+   "id": "b_3_2",
+   "bounds_xz": [
+    3000.0,
+    2000.0,
+    4000.0,
+    3000.0
+   ],
+   "buildings": 1080,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_2_lod1.glb",
+     "bytes": 1687472,
+     "triangles": 19208
+    },
+    "lod2": {
+     "file": "chunks/b_3_2_lod2.glb",
+     "bytes": 1256900,
+     "triangles": 14144
+    }
+   }
+  },
+  {
+   "id": "b_3_3",
+   "bounds_xz": [
+    3000.0,
+    3000.0,
+    4000.0,
+    4000.0
+   ],
+   "buildings": 1373,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_3_lod1.glb",
+     "bytes": 2202464,
+     "triangles": 25114
+    },
+    "lod2": {
+     "file": "chunks/b_3_3_lod2.glb",
+     "bytes": 1612580,
+     "triangles": 18146
+    }
+   }
+  },
+  {
+   "id": "b_3_4",
+   "bounds_xz": [
+    3000.0,
+    4000.0,
+    4000.0,
+    5000.0
+   ],
+   "buildings": 1512,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_3_4_lod1.glb",
+     "bytes": 2402404,
+     "triangles": 27464
+    },
+    "lod2": {
+     "file": "chunks/b_3_4_lod2.glb",
+     "bytes": 1741264,
+     "triangles": 19648
+    }
+   }
+  },
+  {
+   "id": "b_3_5",
+   "bounds_xz": [
+    3000.0,
+    5000.0,
+    4000.0,
+    6000.0
+   ],
+   "buildings": 784,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_3_5_lod2.glb",
+     "bytes": 858804,
+     "triangles": 9728
+    }
+   }
+  },
+  {
+   "id": "b_3_6",
+   "bounds_xz": [
+    3000.0,
+    6000.0,
+    4000.0,
+    7000.0
+   ],
+   "buildings": 858,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_3_6_lod2.glb",
+     "bytes": 903876,
+     "triangles": 10304
+    }
+   }
+  },
+  {
+   "id": "b_4_-8",
+   "bounds_xz": [
+    4000.0,
+    -8000.0,
+    5000.0,
+    -7000.0
+   ],
+   "buildings": 2,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_-8_lod2.glb",
+     "bytes": 8760,
+     "triangles": 28
+    }
+   }
+  },
+  {
+   "id": "b_4_-7",
+   "bounds_xz": [
+    4000.0,
+    -7000.0,
+    5000.0,
+    -6000.0
+   ],
+   "buildings": 26,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_-7_lod2.glb",
+     "bytes": 36276,
+     "triangles": 340
+    }
+   }
+  },
+  {
+   "id": "b_4_-6",
+   "bounds_xz": [
+    4000.0,
+    -6000.0,
+    5000.0,
+    -5000.0
+   ],
+   "buildings": 731,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_-6_lod2.glb",
+     "bytes": 870016,
+     "triangles": 9714
+    }
+   }
+  },
+  {
+   "id": "b_4_-5",
+   "bounds_xz": [
+    4000.0,
+    -5000.0,
+    5000.0,
+    -4000.0
+   ],
+   "buildings": 1858,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_-5_lod2.glb",
+     "bytes": 2222948,
+     "triangles": 24940
+    }
+   }
+  },
+  {
+   "id": "b_4_-4",
+   "bounds_xz": [
+    4000.0,
+    -4000.0,
+    5000.0,
+    -3000.0
+   ],
+   "buildings": 1303,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_-4_lod1.glb",
+     "bytes": 2148224,
+     "triangles": 24510
+    },
+    "lod2": {
+     "file": "chunks/b_4_-4_lod2.glb",
+     "bytes": 1536792,
+     "triangles": 17278
+    }
+   }
+  },
+  {
+   "id": "b_4_-3",
+   "bounds_xz": [
+    4000.0,
+    -3000.0,
+    5000.0,
+    -2000.0
+   ],
+   "buildings": 867,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_-3_lod1.glb",
+     "bytes": 1423204,
+     "triangles": 16210
+    },
+    "lod2": {
+     "file": "chunks/b_4_-3_lod2.glb",
+     "bytes": 1018484,
+     "triangles": 11442
+    }
+   }
+  },
+  {
+   "id": "b_4_-2",
+   "bounds_xz": [
+    4000.0,
+    -2000.0,
+    5000.0,
+    -1000.0
+   ],
+   "buildings": 736,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_-2_lod1.glb",
+     "bytes": 1162576,
+     "triangles": 13208
+    },
+    "lod2": {
+     "file": "chunks/b_4_-2_lod2.glb",
+     "bytes": 852692,
+     "triangles": 9584
+    }
+   }
+  },
+  {
+   "id": "b_4_-1",
+   "bounds_xz": [
+    4000.0,
+    -1000.0,
+    5000.0,
+    0.0
+   ],
+   "buildings": 85,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_-1_lod1.glb",
+     "bytes": 133680,
+     "triangles": 1410
+    },
+    "lod2": {
+     "file": "chunks/b_4_-1_lod2.glb",
+     "bytes": 103060,
+     "triangles": 1098
+    }
+   }
+  },
+  {
+   "id": "b_4_1",
+   "bounds_xz": [
+    4000.0,
+    1000.0,
+    5000.0,
+    2000.0
+   ],
+   "buildings": 101,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_1_lod1.glb",
+     "bytes": 164572,
+     "triangles": 1758
+    },
+    "lod2": {
+     "file": "chunks/b_4_1_lod2.glb",
+     "bytes": 126100,
+     "triangles": 1350
+    }
+   }
+  },
+  {
+   "id": "b_4_2",
+   "bounds_xz": [
+    4000.0,
+    2000.0,
+    5000.0,
+    3000.0
+   ],
+   "buildings": 694,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_2_lod1.glb",
+     "bytes": 1014592,
+     "triangles": 11472
+    },
+    "lod2": {
+     "file": "chunks/b_4_2_lod2.glb",
+     "bytes": 808452,
+     "triangles": 9072
+    }
+   }
+  },
+  {
+   "id": "b_4_3",
+   "bounds_xz": [
+    4000.0,
+    3000.0,
+    5000.0,
+    4000.0
+   ],
+   "buildings": 1198,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_3_lod1.glb",
+     "bytes": 1898456,
+     "triangles": 21628
+    },
+    "lod2": {
+     "file": "chunks/b_4_3_lod2.glb",
+     "bytes": 1400204,
+     "triangles": 15748
+    }
+   }
+  },
+  {
+   "id": "b_4_4",
+   "bounds_xz": [
+    4000.0,
+    4000.0,
+    5000.0,
+    5000.0
+   ],
+   "buildings": 1148,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_4_4_lod1.glb",
+     "bytes": 1679816,
+     "triangles": 19108
+    },
+    "lod2": {
+     "file": "chunks/b_4_4_lod2.glb",
+     "bytes": 1322168,
+     "triangles": 14892
+    }
+   }
+  },
+  {
+   "id": "b_4_5",
+   "bounds_xz": [
+    4000.0,
+    5000.0,
+    5000.0,
+    6000.0
+   ],
+   "buildings": 845,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_5_lod2.glb",
+     "bytes": 962652,
+     "triangles": 10846
+    }
+   }
+  },
+  {
+   "id": "b_4_6",
+   "bounds_xz": [
+    4000.0,
+    6000.0,
+    5000.0,
+    7000.0
+   ],
+   "buildings": 790,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_6_lod2.glb",
+     "bytes": 849468,
+     "triangles": 9652
+    }
+   }
+  },
+  {
+   "id": "b_4_7",
+   "bounds_xz": [
+    4000.0,
+    7000.0,
+    5000.0,
+    8000.0
+   ],
+   "buildings": 7,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_4_7_lod2.glb",
+     "bytes": 13376,
+     "triangles": 82
+    }
+   }
+  },
+  {
+   "id": "b_5_-7",
+   "bounds_xz": [
+    5000.0,
+    -7000.0,
+    6000.0,
+    -6000.0
+   ],
+   "buildings": 16,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_-7_lod2.glb",
+     "bytes": 24616,
+     "triangles": 208
+    }
+   }
+  },
+  {
+   "id": "b_5_-6",
+   "bounds_xz": [
+    5000.0,
+    -6000.0,
+    6000.0,
+    -5000.0
+   ],
+   "buildings": 84,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_-6_lod2.glb",
+     "bytes": 104756,
+     "triangles": 1108
+    }
+   }
+  },
+  {
+   "id": "b_5_-5",
+   "bounds_xz": [
+    5000.0,
+    -5000.0,
+    6000.0,
+    -4000.0
+   ],
+   "buildings": 691,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_-5_lod2.glb",
+     "bytes": 814340,
+     "triangles": 9118
+    }
+   }
+  },
+  {
+   "id": "b_5_-4",
+   "bounds_xz": [
+    5000.0,
+    -4000.0,
+    6000.0,
+    -3000.0
+   ],
+   "buildings": 1368,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_-4_lod2.glb",
+     "bytes": 1584424,
+     "triangles": 17840
+    }
+   }
+  },
+  {
+   "id": "b_5_-3",
+   "bounds_xz": [
+    5000.0,
+    -3000.0,
+    6000.0,
+    -2000.0
+   ],
+   "buildings": 404,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_5_-3_lod1.glb",
+     "bytes": 650432,
+     "triangles": 7376
+    },
+    "lod2": {
+     "file": "chunks/b_5_-3_lod2.glb",
+     "bytes": 458848,
+     "triangles": 5144
+    }
+   }
+  },
+  {
+   "id": "b_5_-2",
+   "bounds_xz": [
+    5000.0,
+    -2000.0,
+    6000.0,
+    -1000.0
+   ],
+   "buildings": 28,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_5_-2_lod1.glb",
+     "bytes": 58552,
+     "triangles": 552
+    },
+    "lod2": {
+     "file": "chunks/b_5_-2_lod2.glb",
+     "bytes": 38108,
+     "triangles": 360
+    }
+   }
+  },
+  {
+   "id": "b_5_-1",
+   "bounds_xz": [
+    5000.0,
+    -1000.0,
+    6000.0,
+    0.0
+   ],
+   "buildings": 215,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_5_-1_lod1.glb",
+     "bytes": 353864,
+     "triangles": 3942
+    },
+    "lod2": {
+     "file": "chunks/b_5_-1_lod2.glb",
+     "bytes": 247280,
+     "triangles": 2742
+    }
+   }
+  },
+  {
+   "id": "b_5_1",
+   "bounds_xz": [
+    5000.0,
+    1000.0,
+    6000.0,
+    2000.0
+   ],
+   "buildings": 12,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_5_1_lod1.glb",
+     "bytes": 26436,
+     "triangles": 200
+    },
+    "lod2": {
+     "file": "chunks/b_5_1_lod2.glb",
+     "bytes": 20436,
+     "triangles": 160
+    }
+   }
+  },
+  {
+   "id": "b_5_2",
+   "bounds_xz": [
+    5000.0,
+    2000.0,
+    6000.0,
+    3000.0
+   ],
+   "buildings": 9,
+   "lods": {
+    "lod1": {
+     "file": "chunks/b_5_2_lod1.glb",
+     "bytes": 20924,
+     "triangles": 118
+    },
+    "lod2": {
+     "file": "chunks/b_5_2_lod2.glb",
+     "bytes": 15868,
+     "triangles": 110
+    }
+   }
+  },
+  {
+   "id": "b_5_3",
+   "bounds_xz": [
+    5000.0,
+    3000.0,
+    6000.0,
+    4000.0
+   ],
+   "buildings": 161,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_3_lod2.glb",
+     "bytes": 190632,
+     "triangles": 2090
+    }
+   }
+  },
+  {
+   "id": "b_5_4",
+   "bounds_xz": [
+    5000.0,
+    4000.0,
+    6000.0,
+    5000.0
+   ],
+   "buildings": 137,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_4_lod2.glb",
+     "bytes": 161784,
+     "triangles": 1762
+    }
+   }
+  },
+  {
+   "id": "b_5_5",
+   "bounds_xz": [
+    5000.0,
+    5000.0,
+    6000.0,
+    6000.0
+   ],
+   "buildings": 10,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_5_lod2.glb",
+     "bytes": 18000,
+     "triangles": 132
+    }
+   }
+  },
+  {
+   "id": "b_5_6",
+   "bounds_xz": [
+    5000.0,
+    6000.0,
+    6000.0,
+    7000.0
+   ],
+   "buildings": 307,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_6_lod2.glb",
+     "bytes": 323088,
+     "triangles": 3642
+    }
+   }
+  },
+  {
+   "id": "b_5_7",
+   "bounds_xz": [
+    5000.0,
+    7000.0,
+    6000.0,
+    8000.0
+   ],
+   "buildings": 147,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_5_7_lod2.glb",
+     "bytes": 163296,
+     "triangles": 1798
+    }
+   }
+  },
+  {
+   "id": "b_6_-5",
+   "bounds_xz": [
+    6000.0,
+    -5000.0,
+    7000.0,
+    -4000.0
+   ],
+   "buildings": 180,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_-5_lod2.glb",
+     "bytes": 213080,
+     "triangles": 2340
+    }
+   }
+  },
+  {
+   "id": "b_6_-4",
+   "bounds_xz": [
+    6000.0,
+    -4000.0,
+    7000.0,
+    -3000.0
+   ],
+   "buildings": 315,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_-4_lod2.glb",
+     "bytes": 355644,
+     "triangles": 3978
+    }
+   }
+  },
+  {
+   "id": "b_6_-3",
+   "bounds_xz": [
+    6000.0,
+    -3000.0,
+    7000.0,
+    -2000.0
+   ],
+   "buildings": 315,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_-3_lod2.glb",
+     "bytes": 349716,
+     "triangles": 3922
+    }
+   }
+  },
+  {
+   "id": "b_6_-2",
+   "bounds_xz": [
+    6000.0,
+    -2000.0,
+    7000.0,
+    -1000.0
+   ],
+   "buildings": 4,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_-2_lod2.glb",
+     "bytes": 10856,
+     "triangles": 52
+    }
+   }
+  },
+  {
+   "id": "b_6_-1",
+   "bounds_xz": [
+    6000.0,
+    -1000.0,
+    7000.0,
+    0.0
+   ],
+   "buildings": 6,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_-1_lod2.glb",
+     "bytes": 13352,
+     "triangles": 80
+    }
+   }
+  },
+  {
+   "id": "b_6_1",
+   "bounds_xz": [
+    6000.0,
+    1000.0,
+    7000.0,
+    2000.0
+   ],
+   "buildings": 1,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_1_lod2.glb",
+     "bytes": 7092,
+     "triangles": 10
+    }
+   }
+  },
+  {
+   "id": "b_6_4",
+   "bounds_xz": [
+    6000.0,
+    4000.0,
+    7000.0,
+    5000.0
+   ],
+   "buildings": 14,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_4_lod2.glb",
+     "bytes": 23004,
+     "triangles": 188
+    }
+   }
+  },
+  {
+   "id": "b_6_6",
+   "bounds_xz": [
+    6000.0,
+    6000.0,
+    7000.0,
+    7000.0
+   ],
+   "buildings": 158,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_6_lod2.glb",
+     "bytes": 176304,
+     "triangles": 1940
+    }
+   }
+  },
+  {
+   "id": "b_6_7",
+   "bounds_xz": [
+    6000.0,
+    7000.0,
+    7000.0,
+    8000.0
+   ],
+   "buildings": 162,
+   "lods": {
+    "lod2": {
+     "file": "chunks/b_6_7_lod2.glb",
+     "bytes": 189288,
+     "triangles": 2080
+    }
+   }
+  }
+ ],
+ "totals": {
+  "lod0": {
+   "MB": 80.12,
+   "triangles": 952578
+  },
+  "lod1": {
+   "MB": 77.58,
+   "triangles": 879018
+  },
+  "lod2": {
+   "MB": 79.96,
+   "triangles": 896510
+  }
+ },
+ "textures": "tex/*.jpg (shared, relative URIs from chunks/); *_night.jpg are emissive maps (emissiveFactor 0 by day; at night set emissive = (1,1,1) x night_emissive_strength)",
+ "sources": "footprints Overture Maps / OSM (ODbL); heights: OSM tags (observed), Copernicus DSM-DTM (estimated), footprint-area typology (inferred); families and palette inferred",
+ "replaces": "buildings/*.bin instanced boxes (22A)"
+}
