@@ -1,0 +1,219 @@
+{
+ "schema": "bounverse.waterfront.v1",
+ "step": "23A",
+ "frame": "campus-local metres, absolute",
+ "sea_y": -101.118,
+ "tiles": [
+  {
+   "file": "w_-3_2.glb",
+   "bounds_xz": [
+    -6000.0,
+    4000.0,
+    -4000.0,
+    6000.0
+   ],
+   "bytes": 19212,
+   "triangles": 169
+  },
+  {
+   "file": "w_-2_2.glb",
+   "bounds_xz": [
+    -4000.0,
+    4000.0,
+    -2000.0,
+    6000.0
+   ],
+   "bytes": 77548,
+   "triangles": 1069
+  },
+  {
+   "file": "w_-2_3.glb",
+   "bounds_xz": [
+    -4000.0,
+    6000.0,
+    -2000.0,
+    8000.0
+   ],
+   "bytes": 15752,
+   "triangles": 204
+  },
+  {
+   "file": "w_-1_-5.glb",
+   "bounds_xz": [
+    -2000.0,
+    -10000.0,
+    0.0,
+    -8000.0
+   ],
+   "bytes": 6912,
+   "triangles": 54
+  },
+  {
+   "file": "w_-1_0.glb",
+   "bounds_xz": [
+    -2000.0,
+    0.0,
+    0.0,
+    2000.0
+   ],
+   "bytes": 70740,
+   "triangles": 938
+  },
+  {
+   "file": "w_-1_1.glb",
+   "bounds_xz": [
+    -2000.0,
+    2000.0,
+    0.0,
+    4000.0
+   ],
+   "bytes": 33072,
+   "triangles": 424
+  },
+  {
+   "file": "w_-1_2.glb",
+   "bounds_xz": [
+    -2000.0,
+    4000.0,
+    0.0,
+    6000.0
+   ],
+   "bytes": 61740,
+   "triangles": 924
+  },
+  {
+   "file": "w_0_-4.glb",
+   "bounds_xz": [
+    0.0,
+    -8000.0,
+    2000.0,
+    -6000.0
+   ],
+   "bytes": 38624,
+   "triangles": 544
+  },
+  {
+   "file": "w_0_-3.glb",
+   "bounds_xz": [
+    0.0,
+    -6000.0,
+    2000.0,
+    -4000.0
+   ],
+   "bytes": 55612,
+   "triangles": 818
+  },
+  {
+   "file": "w_0_-2.glb",
+   "bounds_xz": [
+    0.0,
+    -4000.0,
+    2000.0,
+    -2000.0
+   ],
+   "bytes": 127420,
+   "triangles": 1805
+  },
+  {
+   "file": "w_0_-1.glb",
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    2000.0,
+    0.0
+   ],
+   "bytes": 55096,
+   "triangles": 834
+  },
+  {
+   "file": "w_0_0.glb",
+   "bounds_xz": [
+    0.0,
+    0.0,
+    2000.0,
+    2000.0
+   ],
+   "bytes": 119144,
+   "triangles": 1806
+  },
+  {
+   "file": "w_0_1.glb",
+   "bounds_xz": [
+    0.0,
+    2000.0,
+    2000.0,
+    4000.0
+   ],
+   "bytes": 32012,
+   "triangles": 460
+  },
+  {
+   "file": "w_0_2.glb",
+   "bounds_xz": [
+    0.0,
+    4000.0,
+    2000.0,
+    6000.0
+   ],
+   "bytes": 3920,
+   "triangles": 24
+  },
+  {
+   "file": "w_1_-4.glb",
+   "bounds_xz": [
+    2000.0,
+    -8000.0,
+    4000.0,
+    -6000.0
+   ],
+   "bytes": 14676,
+   "triangles": 180
+  },
+  {
+   "file": "w_1_-3.glb",
+   "bounds_xz": [
+    2000.0,
+    -6000.0,
+    4000.0,
+    -4000.0
+   ],
+   "bytes": 97680,
+   "triangles": 1478
+  },
+  {
+   "file": "w_1_-2.glb",
+   "bounds_xz": [
+    2000.0,
+    -4000.0,
+    4000.0,
+    -2000.0
+   ],
+   "bytes": 74020,
+   "triangles": 1169
+  },
+  {
+   "file": "w_2_-7.glb",
+   "bounds_xz": [
+    4000.0,
+    -14000.0,
+    6000.0,
+    -12000.0
+   ],
+   "bytes": 18596,
+   "triangles": 229
+  }
+ ],
+ "stats": {
+  "seawall_km": 85.2,
+  "piers": 40,
+  "pavilions": 14,
+  "breakwaters": 1
+ },
+ "evidence": {
+  "coastline": "observed (OSM natural=coastline)",
+  "wall_height": "inferred 1.6 m above the sea",
+  "piers": "observed outlines (OSM), inferred deck height",
+  "pavilions": "observed position (OSM ferry_terminal), inferred form"
+ },
+ "sources": "OSM (ODbL)"
+}
