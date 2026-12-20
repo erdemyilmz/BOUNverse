@@ -1,0 +1,1192 @@
+{
+ "schema": "bounverse.maritime.v1",
+ "step": "23A",
+ "status": "initial contract: models, LODs, lights and wake points are final in shape; visual detail may improve in later 23A versions without schema changes",
+ "frame": {
+  "vessel": "metres; origin on the design waterline at mid-length on the centreline; +X bow, +Y up, +Z starboard",
+  "placement": "world = translate(x, sea_y, z) * rotateY(heading) where heading = atan2(-dz, dx) of the route direction in campus x/z (x east, z south)",
+  "units": "metres, knots in routes"
+ },
+ "routes": {
+  "url": "maritime/v23/routes.json",
+  "bytes": 57292,
+  "sha256": "fb24388767cbb671d1974b39aa4c6abe70701b6e10e73d384a76368a72e4e5b2"
+ },
+ "materials": {
+  "hull_paint": {
+   "color": [
+    0.05,
+    0.05,
+    0.06,
+    1
+   ]
+  },
+  "hull_boot": {
+   "color": [
+    0.45,
+    0.07,
+    0.05,
+    1
+   ]
+  },
+  "superstructure": {
+   "color": [
+    0.86,
+    0.86,
+    0.83,
+    1
+   ]
+  },
+  "deck": {
+   "color": [
+    0.42,
+    0.4,
+    0.36,
+    1
+   ]
+  },
+  "funnel": {
+   "color": [
+    0.85,
+    0.66,
+    0.18,
+    1
+   ]
+  },
+  "funnel_top": {
+   "color": [
+    0.05,
+    0.05,
+    0.05,
+    1
+   ]
+  },
+  "glass": {
+   "color": [
+    0.08,
+    0.1,
+    0.12,
+    1
+   ],
+   "extras": {
+    "note": "no emissive by day; at dusk / night set emissive = extras.night_emissive and emissiveIntensity = extras.night_emissive_strength",
+    "night_emissive_strength": 1.5,
+    "night_emissive": [
+     1.0,
+     0.86,
+     0.62
+    ]
+   }
+  },
+  "metal_grey": {
+   "color": [
+    0.4,
+    0.42,
+    0.43,
+    1
+   ]
+  },
+  "cargo_a": {
+   "color": [
+    0.55,
+    0.12,
+    0.08,
+    1
+   ]
+  },
+  "cargo_b": {
+   "color": [
+    0.1,
+    0.28,
+    0.5,
+    1
+   ]
+  },
+  "cargo_c": {
+   "color": [
+    0.8,
+    0.78,
+    0.72,
+    1
+   ]
+  },
+  "cargo_d": {
+   "color": [
+    0.12,
+    0.42,
+    0.22,
+    1
+   ]
+  },
+  "light_white": {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "extras": {
+    "note": "no emissive by day; at dusk / night set emissive = extras.night_emissive and emissiveIntensity = extras.night_emissive_strength",
+    "night_emissive_strength": 30,
+    "night_emissive": [
+     1,
+     1,
+     0.95
+    ]
+   }
+  },
+  "light_red": {
+   "color": [
+    0.8,
+    0.05,
+    0.05,
+    1
+   ],
+   "extras": {
+    "note": "no emissive by day; at dusk / night set emissive = extras.night_emissive and emissiveIntensity = extras.night_emissive_strength",
+    "night_emissive_strength": 30,
+    "night_emissive": [
+     1,
+     0.05,
+     0.03
+    ]
+   }
+  },
+  "light_green": {
+   "color": [
+    0.05,
+    0.7,
+    0.2,
+    1
+   ],
+   "extras": {
+    "note": "no emissive by day; at dusk / night set emissive = extras.night_emissive and emissiveIntensity = extras.night_emissive_strength",
+    "night_emissive_strength": 30,
+    "night_emissive": [
+     0.05,
+     1,
+     0.3
+    ]
+   }
+  },
+  "sail": {
+   "color": [
+    0.93,
+    0.92,
+    0.88,
+    1
+   ]
+  },
+  "trim_accent": {
+   "color": [
+    0.1,
+    0.25,
+    0.55,
+    1
+   ]
+  }
+ },
+ "variant_rule": "variants[].colors maps material name -> linear RGB baseColor; clone the material per vessel instance group",
+ "lights": {
+  "node_prefix": "nav_",
+  "types": {
+   "masthead": "white, 225 deg forward arc (112.5 each side of ahead)",
+   "sidelight": "red port / green starboard, 112.5 deg from ahead",
+   "sternlight": "white, 135 deg aft arc",
+   "anchor": "white all-round, only when at anchor",
+   "towing": "white masthead in a vertical line when towing",
+   "fishing_allround": "green over white all-round when trawling",
+   "tricolour_masthead": "sailing vessel tricolour"
+  },
+  "emissive_meshes": "lod0 / lod1 carry small emissive boxes at each nav light (materials light_white / light_red / light_green; not emissive by day, night values in material extras)",
+  "extras": "each nav_* node has extras {type, color, arc_deg, range_nm?, when?}"
+ },
+ "wake": {
+  "node_prefix": "wake_ / spray_",
+  "points": {
+   "wake_stern": "centre of the stern wake (extras.width_m)",
+   "wake_bow": "bow wave origin (extras.width_m)",
+   "spray_bow": "bow spray at speed",
+   "wake_prop_*": "propeller wash (twin for catamarans, fore and aft for double-ended ferries)"
+  }
+ },
+ "lod_rule": "lodN for camera distance below lod_distance_m[N]",
+ "vessels": [
+  {
+   "id": "ferry_bosphorus",
+   "label": "Bosphorus passenger ferry (classic double-ended city-line type)",
+   "kind": "ferry",
+   "length_m": 68.0,
+   "beam_m": 13.6,
+   "draft_m": 2.8,
+   "freeboard_m": 1.8,
+   "speed_kn": [
+    10,
+    14
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/ferry_bosphorus_lod0.glb",
+     "bytes": 42424,
+     "triangles": 3708,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "1c65117a500a73933b0ec63863bf0d0235de4c168d6d2d4e8c050e602f04f0c6",
+     "master_bytes": 413052
+    },
+    "lod1": {
+     "url": "maritime/v23/ferry_bosphorus_lod1.glb",
+     "bytes": 17856,
+     "triangles": 852,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "e99faed95f31a733890bcad03677ae228272a5c4d61decdf8650f95ece1f31e9",
+     "master_bytes": 104532
+    },
+    "lod2": {
+     "url": "maritime/v23/ferry_bosphorus_lod2.glb",
+     "bytes": 12188,
+     "triangles": 408,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "b57c78a3d9bd1fb1b2ee5879bc20059099a0d857bfb96b34977353d478507043",
+     "master_bytes": 52960
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "classic",
+     "colors": {}
+    },
+    {
+     "name": "white_hull",
+     "colors": {
+      "hull_paint": [
+       0.85,
+       0.86,
+       0.85
+      ],
+      "funnel": [
+       0.8,
+       0.62,
+       0.15
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 2.8,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_masthead_aft",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_fwd",
+    "wake_prop_aft"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "ferry_catamaran",
+   "label": "Fast passenger catamaran (sea bus type)",
+   "kind": "cat",
+   "length_m": 35.0,
+   "beam_m": 10.0,
+   "draft_m": 1.6,
+   "freeboard_m": 1.4,
+   "speed_kn": [
+    18,
+    28
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/ferry_catamaran_lod0.glb",
+     "bytes": 34140,
+     "triangles": 2832,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "70d7bd8afd366aeb349ce3f6bf13309be6f4d9be5da760596e5393cd93a0ba10",
+     "master_bytes": 314724
+    },
+    "lod1": {
+     "url": "maritime/v23/ferry_catamaran_lod1.glb",
+     "bytes": 20832,
+     "triangles": 1320,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "f0cef41dfc363ef4b63c711235789371dfb33d6baef8073a52dae4502705be9f",
+     "master_bytes": 151388
+    },
+    "lod2": {
+     "url": "maritime/v23/ferry_catamaran_lod2.glb",
+     "bytes": 15848,
+     "triangles": 708,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "7ac8ad5db707248a3c829d67b3e5a4b97dce271d4be5f774855689ea465c5793",
+     "master_bytes": 84564
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "white",
+     "colors": {
+      "hull_paint": [
+       0.86,
+       0.87,
+       0.87
+      ],
+      "trim_accent": [
+       0.06,
+       0.25,
+       0.55
+      ]
+     }
+    },
+    {
+     "name": "white_red",
+     "colors": {
+      "hull_paint": [
+       0.86,
+       0.87,
+       0.87
+      ],
+      "trim_accent": [
+       0.65,
+       0.08,
+       0.08
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 1.6,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_p",
+    "wake_prop_s"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "motor_passenger",
+   "label": "Small passenger motor boat (cross-strait motor)",
+   "kind": "motor",
+   "length_m": 22.0,
+   "beam_m": 5.6,
+   "draft_m": 1.3,
+   "freeboard_m": 0.9,
+   "speed_kn": [
+    8,
+    12
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/motor_passenger_lod0.glb",
+     "bytes": 24512,
+     "triangles": 1548,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "5a156a2954be5301483d520feb3554294749555959bcea57585fe7fca393a675",
+     "master_bytes": 178776
+    },
+    "lod1": {
+     "url": "maritime/v23/motor_passenger_lod1.glb",
+     "bytes": 17008,
+     "triangles": 732,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "5783df07b63dc0dff3fe8ade973694a095e4659bf6fe060f90a9144b3b60ce2c",
+     "master_bytes": 90596
+    },
+    "lod2": {
+     "url": "maritime/v23/motor_passenger_lod2.glb",
+     "bytes": 12032,
+     "triangles": 360,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "8f381212640be394d3f9449c3b45def3a226d3edb9188cc10b795908ac08e75a",
+     "master_bytes": 46756
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "white_blue",
+     "colors": {
+      "hull_paint": [
+       0.85,
+       0.86,
+       0.85
+      ]
+     }
+    },
+    {
+     "name": "white_green",
+     "colors": {
+      "hull_paint": [
+       0.85,
+       0.86,
+       0.85
+      ],
+      "trim_accent": [
+       0.1,
+       0.4,
+       0.22
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 1.3,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "tug",
+   "label": "Harbour / escort tug",
+   "kind": "tug",
+   "length_m": 30.0,
+   "beam_m": 10.5,
+   "draft_m": 4.0,
+   "freeboard_m": 0.2,
+   "speed_kn": [
+    6,
+    12
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/tug_lod0.glb",
+     "bytes": 19284,
+     "triangles": 1332,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "023ccaa99c1eda715020d762772dfd5202ed812d1ed70ac1c71f6a479c8a51b6",
+     "master_bytes": 155508
+    },
+    "lod1": {
+     "url": "maritime/v23/tug_lod1.glb",
+     "bytes": 15624,
+     "triangles": 756,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "0f6844a0ab34e7e91d8d274a35fc66f0c0f112b19ca42729cfea7d3af569dcac",
+     "master_bytes": 93252
+    },
+    "lod2": {
+     "url": "maritime/v23/tug_lod2.glb",
+     "bytes": 10804,
+     "triangles": 360,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "1460d0e336cc3366041fa0a26748960d8c1098ba671a3c0cef48eed688df0777",
+     "master_bytes": 46844
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "red_black",
+     "colors": {
+      "hull_paint": [
+       0.06,
+       0.06,
+       0.06
+      ],
+      "superstructure": [
+       0.75,
+       0.15,
+       0.1
+      ]
+     }
+    },
+    {
+     "name": "blue_white",
+     "colors": {
+      "hull_paint": [
+       0.08,
+       0.18,
+       0.4
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 4.0,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_towing",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "fishing_purse",
+   "label": "Purse-seine fishing boat",
+   "kind": "fishing",
+   "length_m": 24.0,
+   "beam_m": 7.2,
+   "draft_m": 2.4,
+   "freeboard_m": 0.6,
+   "speed_kn": [
+    6,
+    10
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/fishing_purse_lod0.glb",
+     "bytes": 22620,
+     "triangles": 1332,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "05604e37d9bd7616dc8bfcf07745e7890d6a55f1c328f1262885542a887e718c",
+     "master_bytes": 155712
+    },
+    "lod1": {
+     "url": "maritime/v23/fishing_purse_lod1.glb",
+     "bytes": 17300,
+     "triangles": 756,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "2ff0cae9df134f8f76006688b7a90d0db4f4131fb11fd3ba350228f861c37512",
+     "master_bytes": 93460
+    },
+    "lod2": {
+     "url": "maritime/v23/fishing_purse_lod2.glb",
+     "bytes": 11428,
+     "triangles": 336,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "791abed2d7b76b5f314acdc1eb83e363e331f91a31fcfefe6a1300ec0ae38b81",
+     "master_bytes": 43664
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "blue",
+     "colors": {
+      "hull_paint": [
+       0.1,
+       0.25,
+       0.55
+      ]
+     }
+    },
+    {
+     "name": "white_red",
+     "colors": {
+      "hull_paint": [
+       0.85,
+       0.85,
+       0.82
+      ],
+      "trim_accent": [
+       0.6,
+       0.1,
+       0.1
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 2.4,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_fishing",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "yacht_motor",
+   "label": "Motor yacht",
+   "kind": "yacht",
+   "length_m": 24.0,
+   "beam_m": 6.2,
+   "draft_m": 1.6,
+   "freeboard_m": 1.0,
+   "speed_kn": [
+    10,
+    20
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/yacht_motor_lod0.glb",
+     "bytes": 22528,
+     "triangles": 1380,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "ad8623420562b758d291119eb8e45746772d5292da2b9a34933909b8f704920d",
+     "master_bytes": 159868
+    },
+    "lod1": {
+     "url": "maritime/v23/yacht_motor_lod1.glb",
+     "bytes": 16580,
+     "triangles": 732,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "ab1735863a6afbc8a5fcf26c135a092c68441ff5ecfa1fd9292cf1f898783267",
+     "master_bytes": 89840
+    },
+    "lod2": {
+     "url": "maritime/v23/yacht_motor_lod2.glb",
+     "bytes": 11460,
+     "triangles": 348,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "3f159f8ee7a15965155bf6b67c8af30021b9118422dac9a1b15027e9821187f6",
+     "master_bytes": 44688
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "white",
+     "colors": {
+      "hull_paint": [
+       0.92,
+       0.92,
+       0.9
+      ]
+     }
+    },
+    {
+     "name": "navy",
+     "colors": {
+      "hull_paint": [
+       0.05,
+       0.09,
+       0.18
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 1.6,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "yacht_sail",
+   "label": "Sailing yacht",
+   "kind": "sail",
+   "length_m": 14.0,
+   "beam_m": 4.3,
+   "draft_m": 2.0,
+   "freeboard_m": -0.5,
+   "speed_kn": [
+    4,
+    7
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/yacht_sail_lod0.glb",
+     "bytes": 23164,
+     "triangles": 1276,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "c95a3801f25ef59ffa13830456ae1c05d1655de14ed2f57966042164dad92a07",
+     "master_bytes": 148620
+    },
+    "lod1": {
+     "url": "maritime/v23/yacht_sail_lod1.glb",
+     "bytes": 17296,
+     "triangles": 700,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "7b27a2fe4389a3a40593a3fa89015468cb017be8996cc820f4940b030a48edc7",
+     "master_bytes": 86372
+    },
+    "lod2": {
+     "url": "maritime/v23/yacht_sail_lod2.glb",
+     "bytes": 12752,
+     "triangles": 352,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "b53c6d2df2e1f28f3cf82fa85a3c93df14655e3f2529f0d39961929f8c078421",
+     "master_bytes": 46584
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "white",
+     "colors": {
+      "hull_paint": [
+       0.92,
+       0.92,
+       0.9
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 2.0,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_allround",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "cargo_bulk",
+   "label": "Handymax bulk carrier",
+   "kind": "bulk",
+   "length_m": 180.0,
+   "beam_m": 30.0,
+   "draft_m": 10.0,
+   "freeboard_m": 5.0,
+   "speed_kn": [
+    8,
+    11
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/cargo_bulk_lod0.glb",
+     "bytes": 30104,
+     "triangles": 2604,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "630daaca327fe3a7bcfc8c923fe2bf6a802868d1c84abbb17900c6676349c9d2",
+     "master_bytes": 293908
+    },
+    "lod1": {
+     "url": "maritime/v23/cargo_bulk_lod1.glb",
+     "bytes": 19372,
+     "triangles": 1068,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "7050f2733ed298cf9e7eed39447a2d008d0078d7f1f9e4a57c56dee607ec2fdf",
+     "master_bytes": 128692
+    },
+    "lod2": {
+     "url": "maritime/v23/cargo_bulk_lod2.glb",
+     "bytes": 12600,
+     "triangles": 444,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "104e1473f45d3c8d2730acd1eac8d5c03bdcbba1cae24322f6339a50a1fcc0a2",
+     "master_bytes": 57664
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "black_red",
+     "colors": {}
+    },
+    {
+     "name": "blue_red",
+     "colors": {
+      "hull_paint": [
+       0.07,
+       0.15,
+       0.32
+      ]
+     }
+    },
+    {
+     "name": "grey_red",
+     "colors": {
+      "hull_paint": [
+       0.3,
+       0.32,
+       0.33
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 10.0,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_masthead_aft",
+    "nav_anchor_fwd",
+    "nav_anchor_aft",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "cargo_container",
+   "label": "Container feeder",
+   "kind": "container",
+   "length_m": 150.0,
+   "beam_m": 24.0,
+   "draft_m": 8.0,
+   "freeboard_m": 4.0,
+   "speed_kn": [
+    9,
+    13
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/cargo_container_lod0.glb",
+     "bytes": 35848,
+     "triangles": 2976,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "bfbf4db28442e530e13fd92b0e2e3fb62569bf86bad9a3c8b4aaab05b4aa2947",
+     "master_bytes": 336992
+    },
+    "lod1": {
+     "url": "maritime/v23/cargo_container_lod1.glb",
+     "bytes": 19944,
+     "triangles": 1008,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "cfba6c32a87e775db7663ec56dcdab67279e39b0a02907b3621c22db1ab5fff0",
+     "master_bytes": 124340
+    },
+    "lod2": {
+     "url": "maritime/v23/cargo_container_lod2.glb",
+     "bytes": 14148,
+     "triangles": 480,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "26701c3acf825348c41371cfb08d1bb9e2d4b03cea7431f8a6ae216ce5ce8028",
+     "master_bytes": 63700
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "blue",
+     "colors": {
+      "hull_paint": [
+       0.08,
+       0.16,
+       0.36
+      ]
+     }
+    },
+    {
+     "name": "black",
+     "colors": {}
+    },
+    {
+     "name": "green",
+     "colors": {
+      "hull_paint": [
+       0.1,
+       0.28,
+       0.2
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 8.0,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_masthead_aft",
+    "nav_anchor_fwd",
+    "nav_anchor_aft",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "tanker_product",
+   "label": "Product tanker (MR)",
+   "kind": "tanker",
+   "length_m": 183.0,
+   "beam_m": 32.2,
+   "draft_m": 11.0,
+   "freeboard_m": 7.0,
+   "speed_kn": [
+    8,
+    11
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/tanker_product_lod0.glb",
+     "bytes": 29172,
+     "triangles": 2520,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "e9a6fd05879357afba0d43a20e3853b2f3ab091b87f43dd3f3fd2b6735fba655",
+     "master_bytes": 285060
+    },
+    "lod1": {
+     "url": "maritime/v23/tanker_product_lod1.glb",
+     "bytes": 18076,
+     "triangles": 984,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "4fabbfdcc1409e140fa8a71cf2b78b234e77ed8ca8b92aebe2b04c9ade5d3962",
+     "master_bytes": 119120
+    },
+    "lod2": {
+     "url": "maritime/v23/tanker_product_lod2.glb",
+     "bytes": 11776,
+     "triangles": 396,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "9ea1382320933ca02b8ae20863355cc00f0b8b6b6937881f3e8b9b320e373e28",
+     "master_bytes": 51884
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "red",
+     "colors": {
+      "hull_paint": [
+       0.5,
+       0.08,
+       0.06
+      ],
+      "deck": [
+       0.3,
+       0.38,
+       0.3
+      ]
+     }
+    },
+    {
+     "name": "black",
+     "colors": {
+      "deck": [
+       0.3,
+       0.38,
+       0.3
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 11.0,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_masthead_aft",
+    "nav_anchor_fwd",
+    "nav_anchor_aft",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  },
+  {
+   "id": "cargo_general",
+   "label": "Coaster / general cargo",
+   "kind": "general",
+   "length_m": 95.0,
+   "beam_m": 14.0,
+   "draft_m": 5.5,
+   "freeboard_m": 2.0,
+   "speed_kn": [
+    8,
+    11
+   ],
+   "lods": {
+    "lod0": {
+     "url": "maritime/v23/cargo_general_lod0.glb",
+     "bytes": 23164,
+     "triangles": 1728,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "097944e9ccd3d3fcad4aa13e30dedff2fd66ae64ade560ad4cfe4e9a19771deb",
+     "master_bytes": 199236
+    },
+    "lod1": {
+     "url": "maritime/v23/cargo_general_lod1.glb",
+     "bytes": 17800,
+     "triangles": 936,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "ebdbd830bc7661acc46fa90d700b4b22099c481a5b4fb66598e59ae1bcaa2ae8",
+     "master_bytes": 113656
+    },
+    "lod2": {
+     "url": "maritime/v23/cargo_general_lod2.glb",
+     "bytes": 12280,
+     "triangles": 408,
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+     "sha256": "ce8876d687dc858857e9c587c1e65142dd28bb5bfff2700af73e86bf47ff68b2",
+     "master_bytes": 53732
+    }
+   },
+   "lod_distance_m": [
+    400,
+    2000,
+    1000000000.0
+   ],
+   "variants": [
+    {
+     "name": "green",
+     "colors": {
+      "hull_paint": [
+       0.12,
+       0.3,
+       0.2
+      ]
+     }
+    },
+    {
+     "name": "grey",
+     "colors": {
+      "hull_paint": [
+       0.32,
+       0.33,
+       0.34
+      ]
+     }
+    },
+    {
+     "name": "blue",
+     "colors": {
+      "hull_paint": [
+       0.08,
+       0.16,
+       0.36
+      ]
+     }
+    }
+   ],
+   "waterline": {
+    "y": 0.0,
+    "draft_m": 5.5,
+    "note": "origin on the design waterline; place at sea_y and add the hull below"
+   },
+   "nav_lights": [
+    "nav_masthead",
+    "nav_masthead_aft",
+    "nav_anchor_fwd",
+    "nav_anchor_aft",
+    "nav_port",
+    "nav_starboard",
+    "nav_stern"
+   ],
+   "wake_points": [
+    "wake_stern",
+    "wake_bow",
+    "spray_bow",
+    "wake_prop_c"
+   ],
+   "evidence": "inferred: typical class dimensions; no specific ship, name or operator livery"
+  }
+ ],
+ "rights": "own procedural models (CC0), no third-party textures, no names, logos or operator liveries; public-safe"
+}
