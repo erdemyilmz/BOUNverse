@@ -176,6 +176,53 @@ async function lighting(cfg) {
   }
 }
 
+// Step 24A reference implementation of bounverse.terrain-materials.v24: four tileable PBR layers (grass, forest floor,
+// soil, rock) blended over the existing albedo by an RGBA control map per terrain chunk (1 - sum keeps the albedo).
+async function t24Array(root, M, kind, srgb) {
+  let w = 0, h = 0, data = null; const ids = M.layer_order;
+  for (let i = 0; i < ids.length; i++) {
+    const img = await new Promise((r, j) => { const im = new Image(); im.onload = () => r(im); im.onerror = j; im.src = root + M.layers[ids[i]][kind]; });
+    if (!data) { w = img.width; h = img.height; data = new Uint8Array(w * h * 4 * ids.length); }
+    const c = document.createElement("canvas"); c.width = w; c.height = h; const g = c.getContext("2d"); g.drawImage(img, 0, 0, w, h);
+    data.set(g.getImageData(0, 0, w, h).data, i * w * h * 4);
+  }
+  const t = new THREE.DataArrayTexture(data, w, h, ids.length); t.format = THREE.RGBAFormat; t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 16;
+  t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.needsUpdate = true; return t;
+}
+async function terrain24Shared(root) {
+  const M = await (await fetch(root + "terrain24.json", { cache: "no-store" })).json();
+  const U = { talb: { value: await t24Array(root, M, "albedo", true) }, tnrm: { value: await t24Array(root, M, "normal", false) },
+              ttile: { value: M.layer_order.map((k) => M.layers[k].tile_m) }, trough: { value: M.layer_order.map((k) => M.layers[k].roughness) } };
+  return { M, U, tl: new THREE.TextureLoader() };
+}
+async function terrain24Patch(T, root, m, ctlFile, b) {
+  const ctl = await T.tl.loadAsync(root + "control/" + ctlFile); ctl.flipY = false; ctl.colorSpace = THREE.NoColorSpace; ctl.generateMipmaps = false; ctl.minFilter = THREE.LinearFilter;
+  const U = { ...T.U, tctl: { value: ctl }, tzone: { value: new THREE.Vector4(b[0], b[1], b[2] - b[0], b[3] - b[1]) } };
+  const decl = `precision highp sampler2DArray; uniform sampler2DArray talb,tnrm; uniform sampler2D tctl; uniform vec4 tzone; uniform float ttile[4], trough[4]; varying vec3 tW;
+  vec2 th2(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
+  vec4 tnt(sampler2DArray t, vec2 uv, float l){ vec2 c=floor(uv), f=fract(uv); f=f*f*(3.-2.*f); vec2 dx=dFdx(uv), dy=dFdy(uv);
+    vec4 a=vec4(0.); for(int j=0;j<2;j++)for(int i=0;i<2;i++){ vec2 cc=c+vec2(i,j), h=th2(cc); float w=(i==0?1.-f.x:f.x)*(j==0?1.-f.y:f.y); a+=w*textureGrad(t,vec3(uv+h*7.3,l),dx,dy);} return a; }
+  vec4 tsamp(sampler2DArray t, int k){ float tile=ttile[k]; float l=float(k); return mix(tnt(t, tW.xz/tile, l), tnt(t, tW.zx*vec2(-1.,1.)/(tile*4.3)+.37, l), .35); }
+  `;
+  const prev = m.onBeforeCompile;
+  m.onBeforeCompile = (sh, r) => { if (prev) prev(sh, r); Object.assign(sh.uniforms, U);
+    if (!sh.vertexShader.includes("varying vec3 tW;")) sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 tW;").replace("#include <worldpos_vertex>", "#include <worldpos_vertex>\ntW=(modelMatrix*vec4(transformed,1.)).xyz;");
+    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\n" + decl)
+      .replace("#include <color_fragment>", `#include <color_fragment>
+        vec2 tc=(tW.xz-tzone.xy)/tzone.zw; vec4 tw=(tc.x>0.&&tc.y>0.&&tc.x<1.&&tc.y<1.)?texture2D(tctl,tc):vec4(0.); float tsum=tw.r+tw.g+tw.b+tw.a;
+        vec3 tcol=vec3(0.); vec3 tnm=vec3(0.,0.,1.); float trg=1.;
+        if(tsum>0.004){ float twk[4]; twk[0]=tw.r; twk[1]=tw.g; twk[2]=tw.b; twk[3]=tw.a; tcol=vec3(0.); vec3 nn=vec3(0.); trg=0.;
+          for(int k=0;k<4;k++){ if(twk[k]>0.003){ tcol+=twk[k]*tsamp(talb,k).rgb; nn+=twk[k]*(tsamp(tnrm,k).xyz*2.-1.); trg+=twk[k]*trough[k]; } }
+          tcol/=tsum; tnm=normalize(nn/tsum+vec3(0.,0.,.001)); trg/=tsum;
+          float mac=fract(sin(dot(floor(tW.xz/23.),vec2(12.9898,78.233)))*43758.5453); tcol*=.92+.16*mac;
+          diffuseColor.rgb=mix(diffuseColor.rgb, tcol, clamp(tsum,0.,1.)); }`)
+      .replace("#include <roughnessmap_fragment>", "#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor, trg, clamp(tsum,0.,1.));")
+      .replace("#include <normal_fragment_maps>", "#include <normal_fragment_maps>\nif(tsum>0.004){ vec3 nw=normalize(inverseTransformDirection(normal, viewMatrix)); vec3 t=normalize(cross(vec3(0.,0.,1.),nw)); vec3 bb=cross(nw,t); float fade=clamp(1.-length(vViewPosition)/400.,0.,1.); vec3 pn=normalize(t*tnm.x*1.6*fade - bb*tnm.y*1.6*fade + nw*max(tnm.z,.2)); normal=normalize(mix(normal, normalize((viewMatrix*vec4(pn,0.)).xyz), clamp(tsum,0.,1.))); }");
+  };
+  m.needsUpdate = true;
+}
+
 // Step 22A reference loader for the distant Bosphorus environment (bounverse.distant.v1): terrain chunks with a
 // distance-selected LOD and land-cover albedo, flat sea with a reflective water material, instanced buildings,
 // landmark meshes, and exponential-squared aerial haze (the app has no haze yet; see the 22A handoff).
@@ -185,6 +232,7 @@ async function distant(D) {
   const c0 = D.centre ?? [150, 80], tl = new THREE.TextureLoader();
   const lodFor = (d) => man.streaming.lod_distance_m.findIndex((x) => d < x);
   const tasks = [];
+  const T24 = D.v24?.terrain ? await terrain24Shared(D.v24.root + "terrain/") : null;   // 24A landscape materials
   for (const c of man.terrain.chunks) {
     const cx = (c.bounds_xz[0] + c.bounds_xz[2]) / 2, cz = (c.bounds_xz[1] + c.bounds_xz[3]) / 2;
     let k = lodFor(Math.hypot(cx - c0[0], cz - c0[1])); if (k < 0) k = 3;
@@ -193,6 +241,7 @@ async function distant(D) {
     tasks.push((async () => { const o = await loadGltf(D.root + "terrain/" + L.file);
       let map = null; if (c.albedo) { map = await tl.loadAsync(D.root + "landcover/" + c.albedo); map.colorSpace = THREE.SRGBColorSpace; map.flipY = false; map.anisotropy = 8; }
       o.traverse((n) => { if (n.isMesh) { n.geometry.computeVertexNormals(); n.material = new THREE.MeshStandardMaterial({ map, color: map ? 0xffffff : 0x6f7a5a, roughness: .95, metalness: 0, envMapIntensity: .6 }); n.receiveShadow = true; } });
+      if (T24 && T24.M.control.chunks[c.id]) { const ms = []; o.traverse((n) => { if (n.isMesh) ms.push(n.material); }); for (const mm of ms) await terrain24Patch(T24, D.v24.root + "terrain/", mm, T24.M.control.chunks[c.id].file, c.bounds_xz); }
       meshRoot.add(o); })());
   }
   const wm = new THREE.MeshPhysicalMaterial({ color: new THREE.Color(D.waterColor ?? 0x1e3a48), roughness: D.waterRoughness ?? .14, metalness: 0, envMapIntensity: 1.1, ior: 1.333, specularIntensity: 1 });
@@ -204,7 +253,7 @@ async function distant(D) {
                 ...(D.vegetation !== false ? (man.vegetation?.batches ?? []).map((b) => ["vegetation/", b]) : [])];
   {
     for (const [dir, b] of inst) {
-      const arr = new Float32Array(await (await fetch(D.root + dir + b.file)).arrayBuffer());
+      const arr = new Float32Array(await (await fetch((dir === "vegetation/" && D.vegRoot ? D.vegRoot : D.root) + dir + b.file)).arrayBuffer());   // 23A: recoloured crowns
       const n = arr.length / b.stride, geo = b.geometry === "crown" ? new THREE.IcosahedronGeometry(1, 1) : b.geometry === "hip" ? new THREE.ConeGeometry(Math.SQRT1_2, 1, 4, 1).rotateY(Math.PI / 4).translate(0, .5, 0) : new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0);
       const mat = new THREE.MeshStandardMaterial({ roughness: b.geometry === "crown" ? 1 : .9, metalness: 0, envMapIntensity: b.geometry === "crown" ? .35 : .5, flatShading: b.geometry !== "box" });
       const im = new THREE.InstancedMesh(geo, mat, n), M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), C = new THREE.Color();
@@ -216,9 +265,116 @@ async function distant(D) {
     }
   }
   for (const l of man.landmarks?.meshes ?? []) {
+    if (D.v23?.bridges && l.id.startsWith("bridge_")) continue;          // 23A: structural bridges replace the 22A massing
     const o = await loadGltf(D.root + "landmarks/" + l.file); meshRoot.add(o);
   }
-  if (D.haze !== false) scene.fog = new THREE.FogExp2(new THREE.Color(D.hazeColor ?? 0xb7c4d3), D.hazeDensity ?? 1.6e-4);
+  if (D.v24?.buildings && D.v23) { const NB = await (await fetch(D.v24.root + "env24.json", { cache: "no-store" })).json(); D.v23.skipBuildings = NB.buildings?.replaces_23a_chunks ?? []; }
+  if (D.v23) await distant23(D, c0);
+  if (D.v24) await env24(D.v24);
+  if (D.haze !== false) scene.fog = new THREE.FogExp2(new THREE.Color(D.v23?.night && D.v23.nightScale >= 1 ? 0x141c2c : (D.hazeColor ?? 0xb7c4d3)), D.hazeDensity ?? 1.6e-4);   // 23A: night haze is dark
+}
+
+// Step 23A reference loader: Istanbul building chunks (bounverse.distant-buildings.v2), structural bridges
+// (bounverse.bridges.v1) and forest canopy (bounverse.canopy.v1); LOD by horizontal distance from D.centre.
+async function distant23(D, c0) {
+  const V = D.v23, root = V.root, night = !!V.night;
+  const pick = (lods, d, thr) => { let k = thr.findIndex((x) => d < x); if (k < 0) k = thr.length - 1; while (k < 3 && !lods["lod" + k]) k++; return lods["lod" + k] || Object.values(lods).pop(); };
+  const nightify = (o) => o.traverse((n) => { if (!n.isMesh) return; const m = n.material, ex = m.userData ?? {};
+    if (night && ex.night_emissive) { m.emissive = new THREE.Color().fromArray(ex.night_emissive); m.emissiveIntensity = (ex.night_emissive_strength ?? 1) * (V.nightScale ?? 1); m.needsUpdate = true; }
+    if (m.map) m.map.anisotropy = 8; });
+  const tasks = [];
+  if (V.buildings) {
+    const B = await (await fetch(root + "buildings/buildings23.json", { cache: "no-store" })).json();
+    for (const c of B.chunks) { const cx = (c.bounds_xz[0] + c.bounds_xz[2]) / 2, cz = (c.bounds_xz[1] + c.bounds_xz[3]) / 2;
+      if (V.skipBuildings?.includes(c.id)) continue;                       // 24A near band replaces these chunks
+      const L = pick(c.lods, Math.hypot(cx - c0[0], cz - c0[1]), B.lod_distance_m);
+      tasks.push(loadGltf(root + "buildings/" + L.file).then((o) => { nightify(o); o.traverse((n) => { if (n.isMesh) n.material.vertexColors = true; }); meshRoot.add(o); })); }
+  }
+  if (V.bridges) {
+    const BR = await (await fetch(root + "bridges/bridges23.json", { cache: "no-store" })).json();
+    for (const b of BR.bridges) { const t = b.evidence.tower_xz[0]; const L = pick(b.lods, Math.hypot(t[0] - c0[0], t[1] - c0[1]), b.lod_distance_m);
+      tasks.push(loadGltf(root + "bridges/" + L.file).then((o) => { nightify(o); meshRoot.add(o); }));
+      if (night) {        // QA preview of the night-lighting metadata (colours are illustrative; programmes are not modelled)
+        const NL = b.night_lighting, g = new THREE.Group(), k = V.nightScale ?? 1;
+        for (const pl of NL.cable_led) g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pl.map((q) => new THREE.Vector3(...q))), new THREE.LineBasicMaterial({ color: new THREE.Color(0.55, 0.75, 1.0).multiplyScalar(2.2 * k), fog: true })));
+        const pts = (arr, col, size) => { const geo = new THREE.BufferGeometry().setFromPoints(arr.map((q) => new THREE.Vector3(...q)));
+          g.add(new THREE.Points(geo, new THREE.PointsMaterial({ color: col, size, sizeAttenuation: false }))); };
+        pts(NL.road_lamps, new THREE.Color(1.0, 0.75, 0.45).multiplyScalar(2 * k), 2.0);
+        pts(NL.aviation, new THREE.Color(3, 0.1, 0.05), 3.0);
+        for (const f of NL.tower_flood) { const n = 24, arr = []; for (let i = 0; i <= n; i++) arr.push(f.base.map((v, j) => v + (f.top[j] - v) * i / n));
+          g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(arr.map((q) => new THREE.Vector3(...q))), new THREE.LineBasicMaterial({ color: new THREE.Color(1, 0.85, 0.6).multiplyScalar(1.5 * k) }))); }
+        meshRoot.add(g);
+      } }
+  }
+  if (V.canopy) {
+    const C = await (await fetch(root + "canopy/canopy23.json", { cache: "no-store" })).json();
+    for (const c of C.chunks) { const cx = (c.bounds_xz[0] + c.bounds_xz[2]) / 2, cz = (c.bounds_xz[1] + c.bounds_xz[3]) / 2;
+      const L = pick(c.lods, Math.hypot(cx - c0[0], cz - c0[1]), C.lod_distance_m);
+      tasks.push(loadGltf(root + "canopy/" + L.file).then((o) => { o.traverse((n) => { if (n.isMesh) { n.material.vertexColors = true; n.material.envMapIntensity = .35; if (V.canopyClear) clearZone(n.material, V.canopyClear); } }); meshRoot.add(o); })); }
+  }
+  if (V.waterfront) {
+    const W = await (await fetch(root + "waterfront/waterfront23.json", { cache: "no-store" })).json();
+    for (const t of W.tiles) tasks.push(loadGltf(root + "waterfront/" + t.file).then((o) => { o.traverse((n) => { if (n.isMesh) n.material.vertexColors = true; }); meshRoot.add(o); }));
+  }
+  await Promise.all(tasks);
+}
+
+// Step 24A reference loader (bounverse.env.v24): instanced tree/shrub LOD library + placement tiles, terrain material
+// control maps, near-band buildings and props.  LOD per instance by horizontal distance from the render camera.
+function clearZone(m, z) {           // discard fragments inside a horizontal circle (zone handled by another layer)
+  m.onBeforeCompile = (sh) => { sh.uniforms.clr = { value: new THREE.Vector3(z.centre[0], z.centre[1], z.radius) };
+    sh.vertexShader = sh.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vW24;").replace("#include <worldpos_vertex>", "#include <worldpos_vertex>\nvW24 = (modelMatrix * vec4(transformed, 1.0)).xyz;");
+    sh.fragmentShader = sh.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vW24; uniform vec3 clr;").replace("#include <clipping_planes_fragment>", "#include <clipping_planes_fragment>\nif (distance(vW24.xz, clr.xy) < clr.z) discard;"); };
+  m.needsUpdate = true;
+}
+async function env24(E) {
+  const root = E.root, man = await (await fetch(root + "env24.json", { cache: "no-store" })).json();
+  if (E.vegetation) {
+    const V = man.vegetation, lib = await (await fetch(root + V.library, { cache: "no-store" })).json();
+    const place = await (await fetch(root + V.placements, { cache: "no-store" })).json();
+    const vdir = root + V.placements.replace(/[^/]+$/, ""), tdir = root + V.library.replace(/[^/]+$/, "");
+    const inst = []; await Promise.all(place.tiles.map(async (t) => { if (E.layers && !E.layers.includes(t.layer)) return;
+      const a = new Float32Array(await (await fetch(vdir + t.file)).arrayBuffer()); inst.push([t.layer, a]); }));
+    const lods = {}; const nOf = new Array(place.variants.length).fill(0);
+    for (const [, a] of inst) for (let i = 0; i < a.length; i += 8) nOf[a[i + 5]]++;
+    await Promise.all(place.variants.map(async (v, k) => { if (!nOf[k]) return; lods[v] = {};
+      for (const L of ["lod0", "lod1", "lod2", "lod3"]) { const g = await loadGltf(tdir + lib.variants[v].lods[L].file); g.updateMatrixWorld(true);
+        lods[v][L] = []; g.traverse((n) => { if (!n.isMesh) return; const m = n.material; if (m.map) m.map.anisotropy = 8;
+          if (m.alphaTest) { m.alphaToCoverage = !!E.a2c; }
+          const im = new THREE.InstancedMesh(n.geometry, m, nOf[k]); im.count = 0; im.frustumCulled = false; im.castShadow = L !== "lod3"; im.receiveShadow = true;
+          im.userData.base = n.matrixWorld.clone(); im.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(nOf[k] * 3), 3);
+          meshRoot.add(im); lods[v][L].push(im); }); } }));
+    scene.userData.veg24 = { inst, lods, variants: place.variants, dist: E.lodDistance ?? V.lod_distance_m, under: E.understoryDistance ?? V.understory_lod_distance_m };
+  }
+  if (E.buildings) {                    // 24A near-band buildings: lod0 (kit) near the LOD centre, lod1 beyond
+    const NB = await (await fetch(root + man.buildings.near_buildings, { cache: "no-store" })).json(), bdir = root + man.buildings.near_buildings.replace(/[^/]+$/, "");
+    const lc = E.lodCentre ?? [150, 80], thr = E.buildingLodDistance ?? NB.lod_distance_m;
+    await Promise.all(NB.chunks.map(async (c) => { const cx = (c.bounds_xz[0] + c.bounds_xz[2]) / 2, cz = (c.bounds_xz[1] + c.bounds_xz[3]) / 2;
+      const L = Math.hypot(cx - lc[0], cz - lc[1]) < thr[0] ? c.lods.lod0 : c.lods.lod1; const o = await loadGltf(bdir + L.file);
+      o.traverse((n) => { if (!n.isMesh) return; const m = n.material; m.vertexColors = !!n.geometry.attributes.color; if (m.map) m.map.anisotropy = 8;
+        if (E.night && m.userData?.night_emissive) { m.emissive = new THREE.Color().fromArray(m.userData.night_emissive); m.emissiveIntensity = (m.userData.night_emissive_strength ?? 1) * (E.nightScale ?? 2.5); }
+        n.castShadow = n.receiveShadow = true; }); meshRoot.add(o); }));
+  }
+  if (E.props) {                        // 24A campus props: unit models instanced at the guney / court placements, railings in place
+    const P = await (await fetch(root + man.props.library, { cache: "no-store" })).json(), pdir = root + man.props.library.replace(/[^/]+$/, "");
+    const L = E.propLod ?? "lod0", cache = {};
+    for (const it of P.placements) { const f = P.props[it.prop].lods[L].file; cache[f] ??= await loadGltf(pdir + f);
+      const o = cache[f].clone(true); o.position.fromArray(it.position); o.rotation.y = it.yaw; meshRoot.add(o); }
+    for (const r of P.railings) if (r.lod === (L === "lod0" ? 0 : 1)) meshRoot.add(await loadGltf(pdir + r.file));
+    scene.userData.hide24 = [/^hoop_(steel|board|rim)$/];        // the 21A court hoops are replaced
+  }
+  if (E.extra) for (const e of E.extra) { const o = await loadGltf(root + e); meshRoot.add(o); }
+}
+function veg24Update(cam) {
+  const S = scene.userData.veg24; if (!S) return;
+  const M = new THREE.Matrix4(), Q = new THREE.Quaternion(), Y = new THREE.Vector3(0, 1, 0), P = new THREE.Vector3(), Sc = new THREE.Vector3(), C = new THREE.Color();
+  for (const v of Object.values(S.lods)) for (const L of Object.values(v)) for (const im of L) im.count = 0;
+  for (const [layer, a] of S.inst) { const D = layer === "understory" ? S.under : S.dist;
+    for (let i = 0; i < a.length; i += 8) { const d = Math.hypot(a[i] - cam.x, a[i + 2] - cam.z); let k = D.findIndex((x) => d < x); if (k < 0) continue;
+      const set = S.lods[S.variants[a[i + 5]]]["lod" + k]; P.set(a[i], a[i + 1], a[i + 2]); Q.setFromAxisAngle(Y, a[i + 3]); Sc.setScalar(a[i + 4]);
+      M.compose(P, Q, Sc); C.setScalar(a[i + 6]);
+      for (const im of set) { const j = im.count++; im.setMatrixAt(j, M.clone().multiply(im.userData.base)); im.setColorAt(j, C); } } }
+  for (const v of Object.values(S.lods)) for (const L of Object.values(v)) for (const im of L) { im.instanceMatrix.needsUpdate = true; im.instanceColor.needsUpdate = true; }
 }
 
 window.setup = async (cfg) => {
@@ -231,7 +387,10 @@ window.setup = async (cfg) => {
     }
     const data = await (await fetch("/campus/campus.json", { cache: "no-store" })).json();
     if (data.terrain.modelUrl) { const terr = await loadGltf("/campus/" + data.terrain.modelUrl); if (cfg.lawn) await lawnPatch(terr, cfg.lawn);
-      if (cfg.distant) terr.traverse((n) => { if (n.isMesh && /^(sea|water)$/i.test(n.name)) { n.geometry.computeVertexNormals(); n.material = new THREE.MeshPhysicalMaterial({ color: 0x1e3a48, roughness: .14, metalness: 0, envMapIntensity: 1.1, ior: 1.333 }); } });   // 22A: the app's own sea mesh, drawn as water
+      if (cfg.distant) terr.traverse((n) => { if (n.isMesh && /^(sea|water)$/i.test(n.name)) { n.geometry.computeVertexNormals(); n.material = new THREE.MeshPhysicalMaterial({ color: cfg.distant.waterColor ?? 0x1e3a48, roughness: cfg.distant.waterRoughness ?? .14, metalness: 0, envMapIntensity: 1.1, ior: 1.333 }); } });   // 22A: the app's own sea mesh, drawn as water (23A: same colour as the distant water)
+      if (cfg.distant?.v24?.terrain) { const r24 = cfg.distant.v24.root + "terrain/", T = await terrain24Shared(r24), cr = T.M.control.campus_rect; const ms = [];
+        terr.traverse((n) => { if (n.isMesh && !/^(sea|water)$/i.test(n.name)) { if (!cfg.lawn) n.material = n.material.clone(); ms.push(n.material); } });
+        for (const mm of ms) await terrain24Patch(T, r24, mm, cr.file, cr.bounds_xz); }   // 24A: landscape materials around the playable area
       meshRoot.add(terr); }
     const skip = new Set(cfg.skipAssets || []);
     const near = (a) => !cfg.meshRadius || Math.hypot(a.position[0] - cfg.meshCentre[0], a.position[2] - cfg.meshCentre[2]) < cfg.meshRadius;
@@ -247,6 +406,7 @@ window.setup = async (cfg) => {
     }
     const o = await loadGltf(e.url);
     if (e.position) o.position.fromArray(e.position);
+    if (e.rotationY) o.rotation.y = e.rotationY;                // 23A: vessel heading about +Y
     if (e.unlit) o.traverse((n) => { if (n.isMesh) { const m = n.material; n.material = new THREE.MeshBasicMaterial({ map: m.map, color: m.map ? 0xffffff : m.color, side: THREE.DoubleSide }); } });
     if (e.offset) o.traverse((n) => { if (n.isMesh) { n.material.polygonOffset = true; n.material.polygonOffsetFactor = -e.offset; n.material.polygonOffsetUnits = -e.offset * 4; } });
     if (e.lightmap) {                                  // Step 17A baked indirect light on TEXCOORD_2 (sun stays real-time)
@@ -272,6 +432,7 @@ window.setup = async (cfg) => {
     }
     meshRoot.add(o);
   }
+  if (scene.userData.hide24) meshRoot.traverse((n) => { if (n.isMesh && scene.userData.hide24.some((r) => r.test(n.material?.name ?? ""))) n.visible = false; });
   if (scene.userData.sun) meshRoot.traverse((n) => { if (n.isMesh) { n.castShadow = true; n.receiveShadow = true; } });
   if (cfg.splats && cfg.splats.length) {
     const S = await import("@sparkjsdev/spark");
@@ -313,6 +474,7 @@ window.renderCam = async (c, settle = 12) => {
       M.compose(new THREE.Vector3(a[o], a[o + 1], a[o + 2]), Q.setFromAxisAngle(Y, a[o + 3]), near ? new THREE.Vector3(0, 0, 0) : new THREE.Vector3(a[o + 4], a[o + 5], a[o + 6])); im.setMatrixAt(i, M); }
     im.instanceMatrix.needsUpdate = true;
   }
+  veg24Update(camera.position);
   const sun = scene.userData.sun;
   if (sun) { sun.target.position.copy(camera.position); sun.position.copy(camera.position).addScaledVector(scene.userData.sunDir, 175); sun.target.updateMatrixWorld(); }
   for (let i = 0; i < settle; i++) { renderer.render(scene, camera); await frame(); }
