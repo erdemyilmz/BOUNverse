@@ -1,0 +1,942 @@
+{
+ "schema": "bounverse.props.v24",
+ "step": "24A",
+ "frame": "prop models: origin at the ground contact point, +Y up, front +Z, metres; instance transform = translate(position) * rotateY(yaw)",
+ "lod_distance_m": [
+  25,
+  120
+ ],
+ "props": {
+  "bin_post": {
+   "lods": {
+    "lod0": {
+     "file": "models/bin_post_lod0.glb",
+     "master_bytes": 42216,
+     "triangles": 832,
+     "bytes": 13740,
+     "sha256": "157ec3e27ba6a87b853b0815cce9380b5be6d5ea2255552e5c1e691f677b6d5d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/bin_post_lod1.glb",
+     "master_bytes": 14808,
+     "triangles": 196,
+     "bytes": 9080,
+     "sha256": "752ac49f231dc0f2fc4bbb1dba3d527cab203404b6b0a404c17a8be42a953dee",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "dumpster_1100": {
+   "lods": {
+    "lod0": {
+     "file": "models/dumpster_1100_lod0.glb",
+     "master_bytes": 87300,
+     "triangles": 1384,
+     "bytes": 19992,
+     "sha256": "d9d115eab48ca28fda1fb61a3c39d7ed7872d44f803c84cdf839a595a445a52f",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/dumpster_1100_lod1.glb",
+     "master_bytes": 31400,
+     "triangles": 440,
+     "bytes": 11112,
+     "sha256": "dbba96ade0d31c5cfcb53ed996cc6946650d82170d10ef4ce519bef261aa135e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "hoop": {
+   "lods": {
+    "lod0": {
+     "file": "models/hoop_lod0.glb",
+     "master_bytes": 47556,
+     "triangles": 774,
+     "bytes": 14604,
+     "sha256": "933dd1f71a72e13760e4b0ccb03c4e57f1ba69c2bc5a4d4cd994f729cb7e98f9",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/hoop_lod1.glb",
+     "master_bytes": 18216,
+     "triangles": 178,
+     "bytes": 9640,
+     "sha256": "a752b12832fa48edf640ab7a221a27caeafa5c4a57da95eaa5e7c4855eb259e1",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "bench_slat": {
+   "lods": {
+    "lod0": {
+     "file": "models/bench_slat_lod0.glb",
+     "master_bytes": 106776,
+     "triangles": 924,
+     "bytes": 24088,
+     "sha256": "a4c6c80b31b99cdbd0f1a8a040460f1d2c62f2ea26eb9448ccab905e99c0112b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/bench_slat_lod1.glb",
+     "master_bytes": 29004,
+     "triangles": 204,
+     "bytes": 10896,
+     "sha256": "70c01dbe317e107a7df0fd24febb9ff8a6d74df918c33487acebaa23491f165f",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "picnic_table": {
+   "lods": {
+    "lod0": {
+     "file": "models/picnic_table_lod0.glb",
+     "master_bytes": 80788,
+     "triangles": 684,
+     "bytes": 20200,
+     "sha256": "19b8bebf48945072cbecc672d89812ddcca0ab0bccb581827495f4348582fbc1",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/picnic_table_lod1.glb",
+     "master_bytes": 28936,
+     "triangles": 204,
+     "bytes": 10928,
+     "sha256": "e327b748a57b2bb5f96f7bcde2440bf7a485a3044ebf082a011719927c7cc7ee",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "globe_lamp": {
+   "lods": {
+    "lod0": {
+     "file": "models/globe_lamp_lod0.glb",
+     "master_bytes": 36832,
+     "triangles": 728,
+     "bytes": 12284,
+     "sha256": "1ff16185121787bc629ba0d71c99f0ac9e330cd2bf30d6126270201ec10d36ad",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/globe_lamp_lod1.glb",
+     "master_bytes": 16176,
+     "triangles": 288,
+     "bytes": 9012,
+     "sha256": "aac7bf5215711154434d0c4c0b50d41d4cbf5b4ed88961238d392448572837c7",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "bollard_light": {
+   "lods": {
+    "lod0": {
+     "file": "models/bollard_light_lod0.glb",
+     "master_bytes": 16668,
+     "triangles": 288,
+     "bytes": 9164,
+     "sha256": "d62bd0ca4657e2c44eca2c0690d979db423b66ff14d1fb7cbd3ef6a9ab4f600a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/bollard_light_lod1.glb",
+     "master_bytes": 12052,
+     "triangles": 144,
+     "bytes": 8336,
+     "sha256": "c69596acb26ad58520d0b79706d315c1e11ec46a3b286599d6eeb76304c4a6db",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "planter": {
+   "lods": {
+    "lod0": {
+     "file": "models/planter_lod0.glb",
+     "master_bytes": 32964,
+     "triangles": 234,
+     "bytes": 11272,
+     "sha256": "bbf4c1900898a3ae2f6e3d6d9f37659608d46918f60aa6e091b1076340e4cf95",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/planter_lod1.glb",
+     "master_bytes": 13416,
+     "triangles": 60,
+     "bytes": 7832,
+     "sha256": "7e3e3b905a85020010ffa5840e2e5ac9d646927ab2898e12bcd0ac477edfafc4",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "flagpole": {
+   "lods": {
+    "lod0": {
+     "file": "models/flagpole_lod0.glb",
+     "master_bytes": 20132,
+     "triangles": 260,
+     "bytes": 9864,
+     "sha256": "dd557166204c5ca9e2e8c2ba590d0f81d8e5b3a8ee0be734eeec71969548cced",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/flagpole_lod1.glb",
+     "master_bytes": 14356,
+     "triangles": 164,
+     "bytes": 8908,
+     "sha256": "31f3a51ac9982b9e1002404a4448d098ba71e7fda191e24cebca887d23dfb97a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "lamp_banner": {
+   "lods": {
+    "lod0": {
+     "file": "models/lamp_banner_lod0.glb",
+     "master_bytes": 24240,
+     "triangles": 466,
+     "bytes": 10900,
+     "sha256": "d814bb7818cd63addbd32880300be7a8a3d8b6f86259333e732b82ba773297c0",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/lamp_banner_lod1.glb",
+     "master_bytes": 16608,
+     "triangles": 226,
+     "bytes": 9552,
+     "sha256": "004c7a0e739a0b695a3ac3ec0f2b4ce81d3490119c2118b24f460daa02177032",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "cafe_set_1059": {
+   "lods": {
+    "lod0": {
+     "file": "models/cafe_set_1059_lod0.glb",
+     "master_bytes": 132280,
+     "triangles": 1160,
+     "bytes": 28600,
+     "sha256": "31988b61752d07f7195cdcbb3ab93b47c41ec0137df5845896c555d2b37a98c3",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/cafe_set_1059_lod1.glb",
+     "master_bytes": 56236,
+     "triangles": 456,
+     "bytes": 15864,
+     "sha256": "e6195fdc2513b6842fa7e66abc3e4c46a1fc1e09b383f6b76aa364c54d31f6bb",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "cafe_set_1060": {
+   "lods": {
+    "lod0": {
+     "file": "models/cafe_set_1060_lod0.glb",
+     "master_bytes": 132280,
+     "triangles": 1160,
+     "bytes": 28840,
+     "sha256": "1e0b6fe1c07db933e9a50737812a49e2900d8edc575e05d2190d94e1e6cc65d6",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/cafe_set_1060_lod1.glb",
+     "master_bytes": 56232,
+     "triangles": 456,
+     "bytes": 15912,
+     "sha256": "4410f19ec8f0aee248ce4d3551c035e0aee846f02a0a734e2639cc6fb773a0af",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "cafe_set_1061": {
+   "lods": {
+    "lod0": {
+     "file": "models/cafe_set_1061_lod0.glb",
+     "master_bytes": 132276,
+     "triangles": 1160,
+     "bytes": 28544,
+     "sha256": "6fcb883af151469fca8c304c87571beddb7e2d300a8a7881ac2e101ab7f00232",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/cafe_set_1061_lod1.glb",
+     "master_bytes": 56232,
+     "triangles": 456,
+     "bytes": 15832,
+     "sha256": "629fb7fad2edb2576d792f9d2f32f1f82546c87df6d23676b15f6be6756136c7",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "cafe_set_1062": {
+   "lods": {
+    "lod0": {
+     "file": "models/cafe_set_1062_lod0.glb",
+     "master_bytes": 132280,
+     "triangles": 1160,
+     "bytes": 28804,
+     "sha256": "684bcf844cb5a3945e2981f87703983ff2065cdc464256446fe111c49d86bea3",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/cafe_set_1062_lod1.glb",
+     "master_bytes": 56236,
+     "triangles": 456,
+     "bytes": 15904,
+     "sha256": "c09dc76adca109cc42310c2fbfbaccd9a6037c57ace47cd5d990d6609d7b804d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  "cafe_set_1063": {
+   "lods": {
+    "lod0": {
+     "file": "models/cafe_set_1063_lod0.glb",
+     "master_bytes": 132280,
+     "triangles": 1160,
+     "bytes": 28804,
+     "sha256": "17537c5ff872ab164d5b54f16050b4104434d4a9f591d8567b1d637eab9f0778",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "models/cafe_set_1063_lod1.glb",
+     "master_bytes": 56236,
+     "triangles": 456,
+     "bytes": 15868,
+     "sha256": "8acb2c670435ecee012a895c4fc03e6be164b9f1da3eccb0f42d96a37eff2806",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  }
+ },
+ "railings": [
+  {
+   "id": "gm-rail-162852684-r",
+   "lod": 0,
+   "file": "models/railing_gm-rail-162852684-r_lod0.glb",
+   "master_bytes": 56492,
+   "triangles": 1192,
+   "evidence": "observed",
+   "source": "green steel railings along the passage stairs, TMsyf4WBJ9Q 460-470 s; offsets estimated",
+   "frame": "campus coordinates (absolute)",
+   "replaces": "campus.json structure rendering (same line)",
+   "bytes": 16040,
+   "sha256": "ade658cac237adbd973cba36b7c44fee03af25d782e853830893239541b21987",
+   "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+  },
+  {
+   "id": "gm-rail-162852684-r",
+   "lod": 1,
+   "file": "models/railing_gm-rail-162852684-r_lod1.glb",
+   "master_bytes": 25308,
+   "triangles": 530,
+   "evidence": "observed",
+   "source": "green steel railings along the passage stairs, TMsyf4WBJ9Q 460-470 s; offsets estimated",
+   "frame": "campus coordinates (absolute)",
+   "replaces": "campus.json structure rendering (same line)",
+   "bytes": 10864,
+   "sha256": "ffd34c1eeae76dad46b1e237ac3e5e7162bb386035fb672094298e7850de3681",
+   "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+  }
+ ],
+ "placements": [
+  {
+   "id": "gm-029",
+   "prop": "flagpole",
+   "position": [
+    82.6,
+    -15.912,
+    94.4
+   ],
+   "yaw": 0.0,
+   "evidence": "estimated",
+   "source": "same frame: Turkish flag on a pole in front of the Rectorate's north-east front; HWS0S5J4CrM 600 s and 762 s",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-040",
+   "prop": "lamp_banner",
+   "position": [
+    101.05,
+    -15.009,
+    46.0
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385 s + 390 s (1.9 m apart): tall lamp post with a blue university banner; also HWS0S5J4CrM 666 s",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-041",
+   "prop": "bollard_light",
+   "position": [
+    105.7,
+    -14.898,
+    46.3
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-042",
+   "prop": "bollard_light",
+   "position": [
+    110.2,
+    -14.677,
+    47.23
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-043",
+   "prop": "bollard_light",
+   "position": [
+    103.3,
+    -14.984,
+    48.1
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-044",
+   "prop": "bollard_light",
+   "position": [
+    139.86,
+    -13.878,
+    69.66
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-045",
+   "prop": "bollard_light",
+   "position": [
+    143.3,
+    -13.865,
+    70.0
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-423 s: short path light",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-046",
+   "prop": "bin_post",
+   "position": [
+    100.32,
+    -15.014,
+    51.75
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-047",
+   "prop": "bin_post",
+   "position": [
+    123.9,
+    -14.451,
+    53.9
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-048",
+   "prop": "bin_post",
+   "position": [
+    142.5,
+    -14.056,
+    58.2
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-049",
+   "prop": "bin_post",
+   "position": [
+    141.06,
+    -13.889,
+    66.9
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-050",
+   "prop": "bin_post",
+   "position": [
+    152.4,
+    -13.939,
+    60.3
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-051",
+   "prop": "bin_post",
+   "position": [
+    163.8,
+    -13.707,
+    70.2
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-052",
+   "prop": "bin_post",
+   "position": [
+    146.2,
+    -13.792,
+    69.0
+   ],
+   "yaw": 0.0,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 385-440 s: green litter bin on a post",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-053",
+   "prop": "bench_slat",
+   "position": [
+    141.8,
+    -14.125,
+    49.3
+   ],
+   "yaw": 0.0298,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-054",
+   "prop": "bench_slat",
+   "position": [
+    164.2,
+    -13.806,
+    67.5
+   ],
+   "yaw": -2.6311,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-055",
+   "prop": "bench_slat",
+   "position": [
+    167.8,
+    -13.847,
+    63.2
+   ],
+   "yaw": -2.2896,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 414-440 s: wooden slat bench on cast-iron legs",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-056",
+   "prop": "bench_slat",
+   "position": [
+    187.32,
+    -15.267,
+    66.15
+   ],
+   "yaw": -1.5869,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: slat bench at the edge of the cobbled terrace",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-057",
+   "prop": "bench_slat",
+   "position": [
+    183.08,
+    -14.355,
+    71.68
+   ],
+   "yaw": -2.0501,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: second bench",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-058",
+   "prop": "picnic_table",
+   "position": [
+    185.9,
+    -15.351,
+    72.45
+   ],
+   "yaw": -1.7919,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 452-455 s: wooden picnic table with attached benches",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-059",
+   "prop": "picnic_table",
+   "position": [
+    185.8,
+    -15.334,
+    72.9
+   ],
+   "yaw": -1.6539,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 452 s: second picnic table",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-060",
+   "prop": "cafe_set_1059",
+   "position": [
+    205.54,
+    -17.937,
+    88.83
+   ],
+   "yaw": -0.8163,
+   "evidence": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-061",
+   "prop": "cafe_set_1060",
+   "position": [
+    207.55,
+    -17.936,
+    90.45
+   ],
+   "yaw": -0.8626,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-062",
+   "prop": "cafe_set_1061",
+   "position": [
+    209.34,
+    -17.943,
+    91.86
+   ],
+   "yaw": -0.7138,
+   "evidence": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-063",
+   "prop": "cafe_set_1062",
+   "position": [
+    211.33,
+    -17.932,
+    93.73
+   ],
+   "yaw": -0.8654,
+   "evidence": "estimated",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-064",
+   "prop": "cafe_set_1063",
+   "position": [
+    213.11,
+    -17.928,
+    95.39
+   ],
+   "yaw": -0.8274,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 479-482 s: row of café tables and chairs against the facade from about 20 m to 31 m along it; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-065",
+   "prop": "dumpster_1100",
+   "position": [
+    211.1,
+    -18.238,
+    86.1
+   ],
+   "yaw": 0.9847,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 481.7 s, 8.5 m: green wheeled container beside the court fence",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-066",
+   "prop": "dumpster_1100",
+   "position": [
+    209.9,
+    -18.253,
+    84.8
+   ],
+   "yaw": 0.9752,
+   "evidence": "observed",
+   "source": "TMsyf4WBJ9Q 481.7 s, 8.0 m: second container",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-073",
+   "prop": "bench_slat",
+   "position": [
+    145.5,
+    -13.98,
+    104.0
+   ],
+   "yaw": -2.3996,
+   "evidence": "estimated",
+   "source": "Commons: 'Quidditch match in front of Albert Long Hall' (Jwslubbock, CC BY-SA 3.0): bench at the edge of the lawn",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-074",
+   "prop": "globe_lamp",
+   "position": [
+    78.25,
+    -14.133,
+    63.0
+   ],
+   "yaw": 0.0,
+   "evidence": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-075",
+   "prop": "globe_lamp",
+   "position": [
+    74.09,
+    -13.978,
+    70.35
+   ],
+   "yaw": 0.0,
+   "evidence": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-076",
+   "prop": "globe_lamp",
+   "position": [
+    81.0,
+    -14.879,
+    79.5
+   ],
+   "yaw": 0.0,
+   "evidence": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "gm-077",
+   "prop": "globe_lamp",
+   "position": [
+    88.91,
+    -15.771,
+    87.69
+   ],
+   "yaw": 0.0,
+   "evidence": "estimated",
+   "source": "Commons 'Anderson Hall, Bogazici University' (CC BY-SA): white globe lamps along the road edge; spacing estimated",
+   "replaces": "models/guney/furniture.glb (same id, 21A)"
+  },
+  {
+   "id": "hoop-1",
+   "prop": "hoop",
+   "position": [
+    216.887,
+    -18.46,
+    88.181
+   ],
+   "yaw": 2.3951,
+   "evidence": "observed",
+   "source": "r09_cafe_terrace / r10_cafe_summer frames (19A cameras); second hoop inferred",
+   "replaces": "production/garden/v21/court_fence.glb meshes hoop_steel / hoop_board / hoop_rim"
+  },
+  {
+   "id": "hoop-3",
+   "prop": "hoop",
+   "position": [
+    236.743,
+    -18.46,
+    66.884
+   ],
+   "yaw": -0.7461,
+   "evidence": "inferred",
+   "source": "r09_cafe_terrace / r10_cafe_summer frames (19A cameras); second hoop inferred",
+   "replaces": "production/garden/v21/court_fence.glb meshes hoop_steel / hoop_board / hoop_rim"
+  }
+ ],
+ "colliders": "unchanged: keep the 21A furniture_collider.glb / campus.json structure colliders (the v24 props keep the same footprints)",
+ "night": "material 'opal' extras.night_emissive: emissive = night_emissive x night_emissive_strength at night",
+ "sources": "own procedural models; textures own procedural + CC0 scans (Poly Haven painted_wooden_bench colour, concrete_floor_02)",
+ "textures": {
+  "backboard_albedo.jpg": {
+   "file": "backboard_albedo.jpg",
+   "bytes": 39630,
+   "sha256": "4644de8d86ac0da8dd8f30bf76b60f19aa08dd1104462c0259962d7a3850e148"
+  },
+  "banner_albedo.jpg": {
+   "file": "banner_albedo.jpg",
+   "bytes": 5021,
+   "sha256": "08bf8c52747ee7df9e1f28efe2d5d76b7539f799e2dc220bb7a0b80e21510445"
+  },
+  "cast_iron_albedo.jpg": {
+   "file": "cast_iron_albedo.jpg",
+   "bytes": 24842,
+   "sha256": "17ba5f734b6a92d1dd055a6a83c81de4be6be4dc57b57b85ae9795f88c9d0d92"
+  },
+  "cast_iron_arm.jpg": {
+   "file": "cast_iron_arm.jpg",
+   "bytes": 51085,
+   "sha256": "fa42180be45738acd881f7e8928e0b49a5711826cbfeceac7a7072b459d25da2"
+  },
+  "cast_iron_normal.jpg": {
+   "file": "cast_iron_normal.jpg",
+   "bytes": 131580,
+   "sha256": "31f255de9933c51bade4af7ca77e30f02bf0e3eed7fab457d6fc7fa64ae91ace"
+  },
+  "concrete_albedo.jpg": {
+   "file": "concrete_albedo.jpg",
+   "bytes": 138276,
+   "sha256": "d843639dbe7e2219596b91358587d5f5506ca63c6324c5331b2ce506b4533021"
+  },
+  "concrete_arm.jpg": {
+   "file": "concrete_arm.jpg",
+   "bytes": 58136,
+   "sha256": "d56fbc418f50535e63ea5013c10ba0d5bf976983f4709315d99c64267bf966ee"
+  },
+  "concrete_normal.jpg": {
+   "file": "concrete_normal.jpg",
+   "bytes": 79658,
+   "sha256": "19671e563501ebd3be4bf713ff0cb90b37696c6e7677c11ab6c8b578a2b06533"
+  },
+  "flag_albedo.jpg": {
+   "file": "flag_albedo.jpg",
+   "bytes": 10357,
+   "sha256": "7265944a9efcc8ca5663bdd0c1c3a32879a1f26c7d3fde5cafbb1ddc6f84970d"
+  },
+  "galvanised_albedo.jpg": {
+   "file": "galvanised_albedo.jpg",
+   "bytes": 36605,
+   "sha256": "8e086198fcaf3df5830c6ed418959f9b15f6e4936269e4eb38034769446da12d"
+  },
+  "galvanised_arm.jpg": {
+   "file": "galvanised_arm.jpg",
+   "bytes": 53778,
+   "sha256": "56b8609811f70d474ea17f7d76ebcd5a3d3e2404ceef5087ec6f7ac68589cdc9"
+  },
+  "galvanised_normal.jpg": {
+   "file": "galvanised_normal.jpg",
+   "bytes": 51657,
+   "sha256": "02878ba2b86af85fdec0034817fd7ed41711c1cd5800f5804a074bb99438b3a4"
+  },
+  "hdpe_green_albedo.jpg": {
+   "file": "hdpe_green_albedo.jpg",
+   "bytes": 17672,
+   "sha256": "cdd3bb792f94970370f6efd5165ff2497630d553344882e10c4b2023a9bc467b"
+  },
+  "hdpe_green_arm.jpg": {
+   "file": "hdpe_green_arm.jpg",
+   "bytes": 9235,
+   "sha256": "f54f2849fafa1614c301433ea931988d6715040aaf5481aa698fc1a67f025b88"
+  },
+  "hdpe_green_normal.jpg": {
+   "file": "hdpe_green_normal.jpg",
+   "bytes": 157507,
+   "sha256": "e0b0bb1ce48f6fa0e0348f70c1ffd4b4f54f6f9532081053b65c7216b8a113bc"
+  },
+  "net_albedo.png": {
+   "file": "net_albedo.png",
+   "bytes": 11326,
+   "sha256": "62ef2477760fbc2460fb76b15944fed712a36669ed119cfa6cd1ed50cc5f2d6a"
+  },
+  "opal_albedo.jpg": {
+   "file": "opal_albedo.jpg",
+   "bytes": 4723,
+   "sha256": "fc7a18729a28d639cf4f308eb0b7313a2fc93c179ec5d69407773637c3260af8"
+  },
+  "opal_arm.jpg": {
+   "file": "opal_arm.jpg",
+   "bytes": 4726,
+   "sha256": "b2e408edfb9ed2bbf091d5941465b5f78bc89a7a2d6c342b6379d43ca00f34c6"
+  },
+  "perforated_green_albedo.jpg": {
+   "file": "perforated_green_albedo.jpg",
+   "bytes": 116458,
+   "sha256": "4d2ce2ded2451c353ccc219193f83fc8a17eeb0df4c638ac77296002b14a4815"
+  },
+  "perforated_green_arm.jpg": {
+   "file": "perforated_green_arm.jpg",
+   "bytes": 96865,
+   "sha256": "418144a3d51a5451b10ad0fe33548a39e0247b67d93641f1352525d259c7c706"
+  },
+  "perforated_green_normal.jpg": {
+   "file": "perforated_green_normal.jpg",
+   "bytes": 174981,
+   "sha256": "f3a1b362dd646abbea4ae2312b4b1453bd310de7ae4d3273f8d40b308418bd46"
+  },
+  "powder_green_albedo.jpg": {
+   "file": "powder_green_albedo.jpg",
+   "bytes": 42443,
+   "sha256": "675213ae67f578bbb5b46fe38fe32efef4c9388930d661242660a969345faf77"
+  },
+  "powder_green_arm.jpg": {
+   "file": "powder_green_arm.jpg",
+   "bytes": 80513,
+   "sha256": "6bd7045a3e6e7a8fefef502931079830dfc3e3337be9ba8df09758d783416765"
+  },
+  "powder_green_normal.jpg": {
+   "file": "powder_green_normal.jpg",
+   "bytes": 150328,
+   "sha256": "524d085db78d35813303224724bbdbaeed87f18d9d0e99cfc34fc689c44401ac"
+  },
+  "timber_albedo.jpg": {
+   "file": "timber_albedo.jpg",
+   "bytes": 59809,
+   "sha256": "d84b769c0116b06c203d1457f24ea0c9eef684ebf837f3dd0f76e6a4216d1ce8"
+  },
+  "timber_arm.jpg": {
+   "file": "timber_arm.jpg",
+   "bytes": 47876,
+   "sha256": "124b2737fe4b1288aa467992a6641618d6cc70179dee713d7246afdc13181693"
+  },
+  "timber_normal.jpg": {
+   "file": "timber_normal.jpg",
+   "bytes": 29727,
+   "sha256": "cf4670d3123c13dc320595ecf473ec138f9fa211dc402bfc60f67ed34d829dae"
+  }
+ },
+ "totals_bytes": {
+  "models": 491280,
+  "textures": 1684814
+ }
+}

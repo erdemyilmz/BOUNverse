@@ -1,0 +1,81 @@
+{
+ "schema": "bounverse.campus-species-map.v24",
+ "step": "24A",
+ "purpose": "optional: draw the app's own campus.json vegetation entries with the v24 tree library (positions, ids and colliders unchanged; campus.json is not modified)",
+ "rule": "variant = candidates[hash(id) % len(candidates)]; scale = clamp(entry height or library height_m, 0.75, 1.25 x height_m) / height_m; yaw = hash(id) * 2 pi",
+ "map": {
+  "tree": {
+   "candidates": [
+    "oak_a",
+    "oak_b",
+    "oak_c",
+    "linden_a",
+    "linden_b",
+    "stonepine_a",
+    "laurel_a"
+   ],
+   "evidence": "inferred: generic 'tree' entries; mix weighted to the broadleaf / stone-pine stock seen in campus photographs"
+  },
+  "shrub": {
+   "candidates": [
+    "shrub_a",
+    "shrub_b",
+    "laurel_b"
+   ],
+   "evidence": "inferred"
+  },
+  "tree_umbrella_pine": {
+   "candidates": [
+    "stonepine_a",
+    "stonepine_b",
+    "stonepine_c"
+   ],
+   "evidence": "species observed (21A)"
+  },
+  "tree_conifer_pine": {
+   "candidates": [
+    "blackpine_a",
+    "blackpine_b"
+   ],
+   "evidence": "species observed (21A)"
+  },
+  "tree_conifer_cedar": {
+   "candidates": [
+    "blackpine_a",
+    "blackpine_b"
+   ],
+   "evidence": "closest available form (cedar not in the v24 library)"
+  },
+  "tree_conifer_spruce": {
+   "candidates": [
+    "blackpine_b"
+   ],
+   "evidence": "closest available form"
+  },
+  "tree_conifer_small": {
+   "candidates": [
+    "cypress_b"
+   ],
+   "evidence": "closest available form"
+  },
+  "tree_broadleaf_plane": {
+   "candidates": [
+    "plane_a",
+    "plane_b"
+   ],
+   "evidence": "species observed (21A)"
+  },
+  "tree_broadleaf_small": {
+   "candidates": [
+    "laurel_a"
+   ],
+   "evidence": "closest available form"
+  },
+  "tree_broadleaf_birch": {
+   "candidates": [
+    "linden_b"
+   ],
+   "evidence": "closest available form (birch not in the v24 library)"
+  }
+ }
+}

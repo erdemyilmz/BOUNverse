@@ -1,0 +1,2035 @@
+{
+ "schema": "bounverse.near-buildings.v24",
+ "step": "24A",
+ "frame": "campus-local metres, absolute positions; 500 m chunks",
+ "replaces_23a_chunks": [
+  "b_-1_-1",
+  "b_-1_-2",
+  "b_-1_0",
+  "b_-1_1",
+  "b_-2_-1",
+  "b_-2_-2",
+  "b_-2_0",
+  "b_-2_1",
+  "b_0_-1",
+  "b_0_-2",
+  "b_0_0",
+  "b_0_1",
+  "b_1_-1",
+  "b_1_-2",
+  "b_1_0",
+  "b_1_1"
+ ],
+ "lod_rule": "per 500 m chunk: lod0 when the horizontal distance from the camera to the chunk centre < lod_distance_m[0], else lod1",
+ "lod_distance_m": [
+  700.0,
+  2600.0
+ ],
+ "buildings": 11605,
+ "families": {
+  "apartment_old": 1748,
+  "traditional": 6717,
+  "civic": 204,
+  "apartment_modern": 1018,
+  "shed": 1702,
+  "yali": 216
+ },
+ "height_evidence": {
+  "observed": 107,
+  "estimated": 36,
+  "inferred": 11462
+ },
+ "chunks": [
+  {
+   "id": "n_-4_-4",
+   "bounds_xz": [
+    -2000.0,
+    -2000.0,
+    -1500.0,
+    -1500.0
+   ],
+   "buildings": 20,
+   "distance_from_campus_centre_m": 2638,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_-4_lod0.glb",
+     "triangles": 15856,
+     "master_bytes": 1275960,
+     "bytes": 173220,
+     "sha256": "12ecb1f6a278ffad3a2404cac0e6ffa87f0d0c02710d5507ebf5d184e9be05fc",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_-4_lod1.glb",
+     "triangles": 1088,
+     "master_bytes": 110384,
+     "bytes": 36344,
+     "sha256": "f3a99b030b856510b15f2fa842481dcc1b64fe3089912af6be1c7479064be250",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_-3",
+   "bounds_xz": [
+    -2000.0,
+    -1500.0,
+    -1500.0,
+    -1000.0
+   ],
+   "buildings": 302,
+   "distance_from_campus_centre_m": 2319,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_-3_lod0.glb",
+     "triangles": 71443,
+     "master_bytes": 5612956,
+     "bytes": 773124,
+     "sha256": "0685f18673ebd8256728b1c4e954dcdc0f5b1a4d2cab82239afdf44e37f85385",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_-3_lod1.glb",
+     "triangles": 7163,
+     "master_bytes": 629888,
+     "bytes": 149092,
+     "sha256": "3617ec5e5c9944c8760bda9f9b9296ebf3aadb2575ee0b16eb240663947a2e8e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_-2",
+   "bounds_xz": [
+    -2000.0,
+    -1000.0,
+    -1500.0,
+    -500.0
+   ],
+   "buildings": 102,
+   "distance_from_campus_centre_m": 2073,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_-2_lod0.glb",
+     "triangles": 57101,
+     "master_bytes": 4486476,
+     "bytes": 623556,
+     "sha256": "b35ae92d4762f9d10004416006ab8ca51091fd0e431efd6d561795f31b6ba035",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_-2_lod1.glb",
+     "triangles": 2687,
+     "master_bytes": 248772,
+     "bytes": 68016,
+     "sha256": "807ff7dd308789898f4105b20129cc1ed5765674673b1dbe9185fb06986b2710",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_-1",
+   "bounds_xz": [
+    -2000.0,
+    -500.0,
+    -1500.0,
+    0.0
+   ],
+   "buildings": 114,
+   "distance_from_campus_centre_m": 1928,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_-1_lod0.glb",
+     "triangles": 120608,
+     "master_bytes": 9336440,
+     "bytes": 1299732,
+     "sha256": "bc037c54ce2e60fefd29a1afeeda14d03a5abda890f7729517a870e9999fc873",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_-1_lod1.glb",
+     "triangles": 3402,
+     "master_bytes": 306588,
+     "bytes": 82948,
+     "sha256": "37bc8fe9673ef65bc1bdaaa3fb91ee7d4eab72c311e23172a366a947bb714887",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_0",
+   "bounds_xz": [
+    -2000.0,
+    0.0,
+    -1500.0,
+    500.0
+   ],
+   "buildings": 162,
+   "distance_from_campus_centre_m": 1908,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_0_lod0.glb",
+     "triangles": 155465,
+     "master_bytes": 12027560,
+     "bytes": 1675000,
+     "sha256": "cada0b84db8b7cd396b86da70e8ac6f13ce3db5bb50477048ec2c7f083778677",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_0_lod1.glb",
+     "triangles": 4555,
+     "master_bytes": 403592,
+     "bytes": 104228,
+     "sha256": "cc50c6c7ba6aeb8e9ecdc5a0c74ec6bb9df7b26ddb642f49e5eba4c9f0190c3e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_1",
+   "bounds_xz": [
+    -2000.0,
+    500.0,
+    -1500.0,
+    1000.0
+   ],
+   "buildings": 268,
+   "distance_from_campus_centre_m": 2015,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_1_lod0.glb",
+     "triangles": 129759,
+     "master_bytes": 10053448,
+     "bytes": 1395256,
+     "sha256": "91b78607586244175ca6013133e5815a058ed26f26d747501847dad17956bdfe",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_1_lod1.glb",
+     "triangles": 6217,
+     "master_bytes": 543796,
+     "bytes": 129956,
+     "sha256": "557777b3321d2875c0ee1763035f7594292cf0c0ee8edc782d076ed489b3d1f1",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_2",
+   "bounds_xz": [
+    -2000.0,
+    1000.0,
+    -1500.0,
+    1500.0
+   ],
+   "buildings": 125,
+   "distance_from_campus_centre_m": 2231,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_2_lod0.glb",
+     "triangles": 100529,
+     "master_bytes": 7827752,
+     "bytes": 1112080,
+     "sha256": "edc9900a342ee6f49cdd117369374f4b634714f8a9c2779e57a30c8e24314cfc",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_2_lod1.glb",
+     "triangles": 4099,
+     "master_bytes": 365500,
+     "bytes": 95332,
+     "sha256": "6dcf86bd8694b99be0fa5c38e6904688228fd5d8f120703e65dcc609f1673fee",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-4_3",
+   "bounds_xz": [
+    -2000.0,
+    1500.0,
+    -1500.0,
+    2000.0
+   ],
+   "buildings": 61,
+   "distance_from_campus_centre_m": 2530,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-4_3_lod0.glb",
+     "triangles": 68069,
+     "master_bytes": 5310068,
+     "bytes": 745452,
+     "sha256": "d80cdf53c1a1120c80a618efd1a8fdde31a9e1f1e2287c5697afb2726baa3f0c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-4_3_lod1.glb",
+     "triangles": 2297,
+     "master_bytes": 212024,
+     "bytes": 59996,
+     "sha256": "19668147f958409729ecb0a1ce47584297da2c60c2fadde98e01fe51a391af38",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_-4",
+   "bounds_xz": [
+    -1500.0,
+    -2000.0,
+    -1000.0,
+    -1500.0
+   ],
+   "buildings": 39,
+   "distance_from_campus_centre_m": 2304,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_-4_lod0.glb",
+     "triangles": 21560,
+     "master_bytes": 1703732,
+     "bytes": 257080,
+     "sha256": "15dc31951bcaca198d57e87c5832b82f32dd9bdb54d4c85aae752225caf95096",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_-4_lod1.glb",
+     "triangles": 1376,
+     "master_bytes": 136648,
+     "bytes": 42668,
+     "sha256": "0697304600ff22e3dbc0082d34e0b17f039a98dfa6d892952cf2ce0fd213f6b4",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_-3",
+   "bounds_xz": [
+    -1500.0,
+    -1500.0,
+    -1000.0,
+    -1000.0
+   ],
+   "buildings": 770,
+   "distance_from_campus_centre_m": 1931,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_-3_lod0.glb",
+     "triangles": 139853,
+     "master_bytes": 10954184,
+     "bytes": 1537652,
+     "sha256": "2a61782420cfedf15a3aa534710953e4eb5ce98a01376b83e8bf1feec86c6f57",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_-3_lod1.glb",
+     "triangles": 19367,
+     "master_bytes": 1678676,
+     "bytes": 380896,
+     "sha256": "bb8dba49151b3bd016f58a94e7a21040cb09573ec72e5e62bbb513fdcdcd32f5",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_-2",
+   "bounds_xz": [
+    -1500.0,
+    -1000.0,
+    -1000.0,
+    -500.0
+   ],
+   "buildings": 244,
+   "distance_from_campus_centre_m": 1628,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_-2_lod0.glb",
+     "triangles": 99682,
+     "master_bytes": 7743916,
+     "bytes": 1103392,
+     "sha256": "faba94f140681b88bc92abc01f14b3be1296d367672c428e1e39b745ff9cfb15",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_-2_lod1.glb",
+     "triangles": 6460,
+     "master_bytes": 571480,
+     "bytes": 139368,
+     "sha256": "ac012024e1df74608f58e94e966e7d32b347ec871f4b4f894e86e748c5c7e9fc",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_-1",
+   "bounds_xz": [
+    -1500.0,
+    -500.0,
+    -1000.0,
+    0.0
+   ],
+   "buildings": 145,
+   "distance_from_campus_centre_m": 1438,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_-1_lod0.glb",
+     "triangles": 196317,
+     "master_bytes": 15099920,
+     "bytes": 2136196,
+     "sha256": "b152af3dca62dc0b26bc0e6a159ac5329a2793a10dc1707f57ee5c89c7c3a3c5",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_-1_lod1.glb",
+     "triangles": 4847,
+     "master_bytes": 428088,
+     "bytes": 111276,
+     "sha256": "eb66d0c93d2d3687d846875bfb61aa87ec4810830bf6a26b384c1f1f0f83a682",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_0",
+   "bounds_xz": [
+    -1500.0,
+    0.0,
+    -1000.0,
+    500.0
+   ],
+   "buildings": 263,
+   "distance_from_campus_centre_m": 1410,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_0_lod0.glb",
+     "triangles": 132923,
+     "master_bytes": 10393500,
+     "bytes": 1427092,
+     "sha256": "7c9aed58ae8dbe7bdecd86e52a9eaad2dfbfb747df6264c29059fd6628fbc14a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_0_lod1.glb",
+     "triangles": 6601,
+     "master_bytes": 575840,
+     "bytes": 139788,
+     "sha256": "9d7e7d54531cf8b71a9c4eac5021588c30b146bc91df63ad151557188b47c716",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_1",
+   "bounds_xz": [
+    -1500.0,
+    500.0,
+    -1000.0,
+    1000.0
+   ],
+   "buildings": 284,
+   "distance_from_campus_centre_m": 1552,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_1_lod0.glb",
+     "triangles": 47454,
+     "master_bytes": 3745488,
+     "bytes": 512448,
+     "sha256": "f154805be7f9cb0b2fd712521e70c73a6d8ca822318eb578d467ebc5e1fa19d3",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_1_lod1.glb",
+     "triangles": 7180,
+     "master_bytes": 630012,
+     "bytes": 147132,
+     "sha256": "e4565572f9ce51f946f9fc8a7dbff48f33ae2e8c4a6b28e92f14495c9adfefff",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_2",
+   "bounds_xz": [
+    -1500.0,
+    1000.0,
+    -1000.0,
+    1500.0
+   ],
+   "buildings": 126,
+   "distance_from_campus_centre_m": 1825,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_2_lod0.glb",
+     "triangles": 32617,
+     "master_bytes": 2594160,
+     "bytes": 375744,
+     "sha256": "e12115db68055a0909709a93ec4a90dcadbf2a701539428eb5046da37d5f158c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_2_lod1.glb",
+     "triangles": 4285,
+     "master_bytes": 382024,
+     "bytes": 94988,
+     "sha256": "a7f28e12dbf81b95fe2f7a0ef28de99787d2ab61d7229796aa52ac4730349133",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-3_3",
+   "bounds_xz": [
+    -1500.0,
+    1500.0,
+    -1000.0,
+    2000.0
+   ],
+   "buildings": 138,
+   "distance_from_campus_centre_m": 2179,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-3_3_lod0.glb",
+     "triangles": 26691,
+     "master_bytes": 2105544,
+     "bytes": 298420,
+     "sha256": "944f71bd5f45c40a32011ec019a67253f929300d0a7e186e8a4dfeabca0284aa",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-3_3_lod1.glb",
+     "triangles": 4507,
+     "master_bytes": 403880,
+     "bytes": 101228,
+     "sha256": "31caf2847881d74e61038d48a8c6e371d62e7cd8685fc036ed572dedeb659067",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_-4",
+   "bounds_xz": [
+    -1000.0,
+    -2000.0,
+    -500.0,
+    -1500.0
+   ],
+   "buildings": 179,
+   "distance_from_campus_centre_m": 2039,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_-4_lod0.glb",
+     "triangles": 44542,
+     "master_bytes": 3470284,
+     "bytes": 506140,
+     "sha256": "b66cbc17fd13f4e74adb3218b47de05db2f8cc9e74d35116cb103463043d9b48",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_-4_lod1.glb",
+     "triangles": 5422,
+     "master_bytes": 483364,
+     "bytes": 119584,
+     "sha256": "36f1e5bcdd5616827f172c6a4b0c6430d1a3f05e1de31800d3901109e0a64611",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_-3",
+   "bounds_xz": [
+    -1000.0,
+    -1500.0,
+    -500.0,
+    -1000.0
+   ],
+   "buildings": 643,
+   "distance_from_campus_centre_m": 1606,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_-3_lod0.glb",
+     "triangles": 175133,
+     "master_bytes": 13699756,
+     "bytes": 1893832,
+     "sha256": "b9bcd93e7835a7f384f5b6490368874387da76ee513fb267f0c0d93a7e897f40",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_-3_lod1.glb",
+     "triangles": 18951,
+     "master_bytes": 1638024,
+     "bytes": 379796,
+     "sha256": "102def114f54a16f23955a7fc8f28beea41e31a8a198d2f9067cb7011fdb5713",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_-2",
+   "bounds_xz": [
+    -1000.0,
+    -1000.0,
+    -500.0,
+    -500.0
+   ],
+   "buildings": 337,
+   "distance_from_campus_centre_m": 1224,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_-2_lod0.glb",
+     "triangles": 73866,
+     "master_bytes": 5792692,
+     "bytes": 795868,
+     "sha256": "bff97e2af5e349571fcdd051203b9918d7b9f8d70eeda9b8803c7f05d4dfc1d9",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_-2_lod1.glb",
+     "triangles": 9244,
+     "master_bytes": 809160,
+     "bytes": 190148,
+     "sha256": "a62e7e1d4961669eb81e5c9d34f03875765b2c1990ebf0c51853985924afd553",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_-1",
+   "bounds_xz": [
+    -1000.0,
+    -500.0,
+    -500.0,
+    0.0
+   ],
+   "buildings": 131,
+   "distance_from_campus_centre_m": 959,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_-1_lod0.glb",
+     "triangles": 152446,
+     "master_bytes": 11724576,
+     "bytes": 1656144,
+     "sha256": "0066ad4b48a9f9d00f807cb207a840981f9ce0734a2bed097a42f0bc22b40d2b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_-1_lod1.glb",
+     "triangles": 3818,
+     "master_bytes": 342248,
+     "bytes": 90512,
+     "sha256": "c3839cf8b1c50df60e6b8e439b2538cc23fdb44f05bf045133238694ed3220ee",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_0",
+   "bounds_xz": [
+    -1000.0,
+    0.0,
+    -500.0,
+    500.0
+   ],
+   "buildings": 273,
+   "distance_from_campus_centre_m": 916,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_0_lod0.glb",
+     "triangles": 48544,
+     "master_bytes": 3821068,
+     "bytes": 535040,
+     "sha256": "76ce160dc77a9b5fa5eb7a0aebcd6a54cd3f15241f6947f53ab9fae8c68ce13c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_0_lod1.glb",
+     "triangles": 8444,
+     "master_bytes": 739176,
+     "bytes": 174252,
+     "sha256": "8a0223d3f0a59afe569f1769d65fce168ec330d47cb2bacd3c9df50d82e93c5a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_1",
+   "bounds_xz": [
+    -1000.0,
+    500.0,
+    -500.0,
+    1000.0
+   ],
+   "buildings": 365,
+   "distance_from_campus_centre_m": 1122,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_1_lod0.glb",
+     "triangles": 54988,
+     "master_bytes": 4309436,
+     "bytes": 635084,
+     "sha256": "c1c92d44b6096624ae490aba93f0886ff463a6866d4a9b5be0874b24c3a01a90",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_1_lod1.glb",
+     "triangles": 10024,
+     "master_bytes": 874580,
+     "bytes": 201888,
+     "sha256": "56e84123c962757a42e8ddc5dd595c2b4d1f93df4ef4149b7057aa8e37eb34f0",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_2",
+   "bounds_xz": [
+    -1000.0,
+    1000.0,
+    -500.0,
+    1500.0
+   ],
+   "buildings": 259,
+   "distance_from_campus_centre_m": 1476,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_2_lod0.glb",
+     "triangles": 39165,
+     "master_bytes": 3043520,
+     "bytes": 445748,
+     "sha256": "e463266d6eec098cae2d7e4177f2ed1901bafc806a584ae252a08e8ef2dde17b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_2_lod1.glb",
+     "triangles": 7985,
+     "master_bytes": 707180,
+     "bytes": 169612,
+     "sha256": "de045df91b2a2e6a62326be6002753342c6f485e50af52790919f97c8d7a4497",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-2_3",
+   "bounds_xz": [
+    -1000.0,
+    1500.0,
+    -500.0,
+    2000.0
+   ],
+   "buildings": 804,
+   "distance_from_campus_centre_m": 1897,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-2_3_lod0.glb",
+     "triangles": 69632,
+     "master_bytes": 5269224,
+     "bytes": 865044,
+     "sha256": "6d3f9655b9b174d2d010d1dab9d5e532382f36101a0412d2e21c4a218519f5e4",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-2_3_lod1.glb",
+     "triangles": 24836,
+     "master_bytes": 2153756,
+     "bytes": 483832,
+     "sha256": "c9e91a7409174eafe1c1a2d53c192f8b6a8499d1966bc4b306c37384c62c0ecd",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_-4",
+   "bounds_xz": [
+    -500.0,
+    -2000.0,
+    0.0,
+    -1500.0
+   ],
+   "buildings": 283,
+   "distance_from_campus_centre_m": 1873,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_-4_lod0.glb",
+     "triangles": 57983,
+     "master_bytes": 4539024,
+     "bytes": 660740,
+     "sha256": "2354fdcc22568d2966c9dcfbc01022a96e52f12b0a0876492e458723861c8495",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_-4_lod1.glb",
+     "triangles": 8861,
+     "master_bytes": 776536,
+     "bytes": 186696,
+     "sha256": "83842a2bfb42a172cbedccb8c34857c64d96d7023520778b34a61f6d3202a37d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_-3",
+   "bounds_xz": [
+    -500.0,
+    -1500.0,
+    0.0,
+    -1000.0
+   ],
+   "buildings": 353,
+   "distance_from_campus_centre_m": 1389,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_-3_lod0.glb",
+     "triangles": 54537,
+     "master_bytes": 4245348,
+     "bytes": 616864,
+     "sha256": "23c9ac45e51580e34a3aa8169c6e17759b8ed19f6281931b83249cd48042c3a3",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_-3_lod1.glb",
+     "triangles": 10677,
+     "master_bytes": 935804,
+     "bytes": 222420,
+     "sha256": "fc7b1dc1c2dd93648b5607c62d154aacd93af3aefcdf7aaeb63089acb5cba549",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_-2",
+   "bounds_xz": [
+    -500.0,
+    -1000.0,
+    0.0,
+    -500.0
+   ],
+   "buildings": 238,
+   "distance_from_campus_centre_m": 921,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_-2_lod0.glb",
+     "triangles": 52134,
+     "master_bytes": 4057052,
+     "bytes": 589460,
+     "sha256": "5dd02f17094d6a7e4764e37b2c3780982bae95e726754223bbc41f0d4487690a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_-2_lod1.glb",
+     "triangles": 7390,
+     "master_bytes": 649812,
+     "bytes": 157676,
+     "sha256": "f61eb7bb3b0db369341c33a21a6137d8d9a8b6646eeb5904b7d0beb9a4e6e686",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_-1",
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    0.0,
+    0.0
+   ],
+   "buildings": 220,
+   "distance_from_campus_centre_m": 519,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_-1_lod0.glb",
+     "triangles": 89274,
+     "master_bytes": 6980212,
+     "bytes": 972184,
+     "sha256": "b370bf5a07320add7dab7122588fb63410b456aff3c253a29f2537fd5644d385",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_-1_lod1.glb",
+     "triangles": 7342,
+     "master_bytes": 644520,
+     "bytes": 158808,
+     "sha256": "1becbc47acf12d3516353d82c6f82d3e559f4db0ed9f86297f084ab41ecd55f2",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_0",
+   "bounds_xz": [
+    -500.0,
+    0.0,
+    0.0,
+    500.0
+   ],
+   "buildings": 130,
+   "distance_from_campus_centre_m": 435,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_0_lod0.glb",
+     "triangles": 19624,
+     "master_bytes": 1570384,
+     "bytes": 232868,
+     "sha256": "8d415c86ac6cd93851525d06ac9313de86a9262d947a9d13d44d3971727bc8f4",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_0_lod1.glb",
+     "triangles": 4150,
+     "master_bytes": 372424,
+     "bytes": 92980,
+     "sha256": "63379c35d1d9899e003117e60f2e69eab38ad9b7a32163bc2855781a8064834d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_1",
+   "bounds_xz": [
+    -500.0,
+    500.0,
+    0.0,
+    1000.0
+   ],
+   "buildings": 60,
+   "distance_from_campus_centre_m": 780,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_1_lod0.glb",
+     "triangles": 9118,
+     "master_bytes": 733136,
+     "bytes": 127072,
+     "sha256": "52586d47da54b1c249fe84c2946755b23fde69699f0a5c15bf112a99feeba79c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_1_lod1.glb",
+     "triangles": 1562,
+     "master_bytes": 153364,
+     "bytes": 46248,
+     "sha256": "df8446ada9a03a9f9b5a63cfb50932a8c5017acce0ea3a5eec32ffdd4ed50dbc",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_-1_3",
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    0.0,
+    2000.0
+   ],
+   "buildings": 29,
+   "distance_from_campus_centre_m": 1717,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_-1_3_lod0.glb",
+     "triangles": 3178,
+     "master_bytes": 262328,
+     "bytes": 53052,
+     "sha256": "a4a057b231404f5a7d5767ce28c314dd024f4b99f0ede1f6531c80e34970b04d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_-1_3_lod1.glb",
+     "triangles": 976,
+     "master_bytes": 100652,
+     "bytes": 33912,
+     "sha256": "1567a7977f3e1a6a35c13f8d686f160591c2a5eb43423f7f153f1e310591501c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_-4",
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    500.0,
+    -1500.0
+   ],
+   "buildings": 133,
+   "distance_from_campus_centre_m": 1833,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_-4_lod0.glb",
+     "triangles": 28522,
+     "master_bytes": 2239592,
+     "bytes": 318508,
+     "sha256": "f18cf350e852c81865694f3fcc67cd9ae1303d7c3052fa23b103c8e1128183cb",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_-4_lod1.glb",
+     "triangles": 4438,
+     "master_bytes": 398720,
+     "bytes": 101968,
+     "sha256": "910515a7ec19c200376c7b2068572497f9be4ab3b239d195f31fe94eb23c8ab0",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_-3",
+   "bounds_xz": [
+    0.0,
+    -1500.0,
+    500.0,
+    -1000.0
+   ],
+   "buildings": 62,
+   "distance_from_campus_centre_m": 1334,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_-3_lod0.glb",
+     "triangles": 11878,
+     "master_bytes": 953752,
+     "bytes": 138156,
+     "sha256": "717e5db4aa2b09177e24284b1f99303ea8c537dc3e3c18e2306f684db21772c9",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_-3_lod1.glb",
+     "triangles": 2106,
+     "master_bytes": 199488,
+     "bytes": 57068,
+     "sha256": "ef41afc52d3bdb5600c2b9fae607a2dda182acb7fc39c186a1b69ae9dbfd86e0",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_-2",
+   "bounds_xz": [
+    0.0,
+    -1000.0,
+    500.0,
+    -500.0
+   ],
+   "buildings": 169,
+   "distance_from_campus_centre_m": 836,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_-2_lod0.glb",
+     "triangles": 24460,
+     "master_bytes": 1906536,
+     "bytes": 284624,
+     "sha256": "ad80f12cafd72e1d65d98becc97cfdd48b209413893b758049959c99363d4fdf",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_-2_lod1.glb",
+     "triangles": 5260,
+     "master_bytes": 472680,
+     "bytes": 119372,
+     "sha256": "59828d0bff5cdc0ac114a6e4ab3d305850ee565060b1e8a4b77e876dd5f5c569",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_-1",
+   "bounds_xz": [
+    0.0,
+    -500.0,
+    500.0,
+    0.0
+   ],
+   "buildings": 126,
+   "distance_from_campus_centre_m": 345,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_-1_lod0.glb",
+     "triangles": 17528,
+     "master_bytes": 1362196,
+     "bytes": 213616,
+     "sha256": "3b90135fdeaa898326cb2cda1e12bf54a77f2b0ad4822b7db9a20e5f8abfcc17",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_-1_lod1.glb",
+     "triangles": 4040,
+     "master_bytes": 367432,
+     "bytes": 95188,
+     "sha256": "208daa94f66377ce669755bc5075b0cab47825ab75c326255423df30411373c2",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_0",
+   "bounds_xz": [
+    0.0,
+    0.0,
+    500.0,
+    500.0
+   ],
+   "buildings": 22,
+   "distance_from_campus_centre_m": 197,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_0_lod0.glb",
+     "triangles": 7066,
+     "master_bytes": 567940,
+     "bytes": 95888,
+     "sha256": "d0f93d91f2edafd663a0ecc0c8723cd43efe045a4277d10172cb7b6501ef138b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_0_lod1.glb",
+     "triangles": 728,
+     "master_bytes": 79544,
+     "bytes": 29412,
+     "sha256": "0e4eb98910dfd64457345d3a5f34adef379535a63e60d530f978bdd50b480f52",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_2",
+   "bounds_xz": [
+    0.0,
+    1000.0,
+    500.0,
+    1500.0
+   ],
+   "buildings": 40,
+   "distance_from_campus_centre_m": 1174,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_2_lod0.glb",
+     "triangles": 6514,
+     "master_bytes": 523484,
+     "bytes": 97340,
+     "sha256": "d1dfd3b0daf32b575e657a751c772ea111c0cc6de4d3489cec25684c1557a838",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_2_lod1.glb",
+     "triangles": 1624,
+     "master_bytes": 158976,
+     "bytes": 47624,
+     "sha256": "f7836104e5660c835dd4d241e20c8f020b15b77d0f1a85c845a9f38b20c83939",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_0_3",
+   "bounds_xz": [
+    0.0,
+    1500.0,
+    500.0,
+    2000.0
+   ],
+   "buildings": 3,
+   "distance_from_campus_centre_m": 1673,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_0_3_lod0.glb",
+     "triangles": 140,
+     "master_bytes": 24972,
+     "bytes": 14804,
+     "sha256": "ccba526f6128db51c48c62d35db4555dd2d5b8729397bfabbb916195b0d3d83c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_0_3_lod1.glb",
+     "triangles": 70,
+     "master_bytes": 19820,
+     "bytes": 13760,
+     "sha256": "1971b7846f1ebc4905b5c1bd8367099b48013acc54f0033eec6426d6734efd4a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_1_-2",
+   "bounds_xz": [
+    500.0,
+    -1000.0,
+    1000.0,
+    -500.0
+   ],
+   "buildings": 6,
+   "distance_from_campus_centre_m": 1024,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_1_-2_lod0.glb",
+     "triangles": 408,
+     "master_bytes": 46872,
+     "bytes": 19576,
+     "sha256": "9f54d51607247aa2b8faecdabe9f44c7433f3baad93c4891b0f8c0e4ae399f19",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_1_-2_lod1.glb",
+     "triangles": 208,
+     "master_bytes": 31756,
+     "bytes": 16712,
+     "sha256": "f6d54542b7a0461239e1f99c8919fb11dcf12d63a22cb251a9c9a37774d2b6be",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_1_-1",
+   "bounds_xz": [
+    500.0,
+    -500.0,
+    1000.0,
+    0.0
+   ],
+   "buildings": 2,
+   "distance_from_campus_centre_m": 685,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_1_-1_lod0.glb",
+     "triangles": 1195,
+     "master_bytes": 115396,
+     "bytes": 28060,
+     "sha256": "902c134c877cb3b0851ef7e4196669a8d68c5ba03bf5ec4a07769e0903a6ef50",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_1_-1_lod1.glb",
+     "triangles": 135,
+     "master_bytes": 26584,
+     "bytes": 16268,
+     "sha256": "ea724a58251f44e061544473d87afeba3f867cdba306a378d7d015992efa31c6",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_1_1",
+   "bounds_xz": [
+    500.0,
+    500.0,
+    1000.0,
+    1000.0
+   ],
+   "buildings": 12,
+   "distance_from_campus_centre_m": 899,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_1_1_lod0.glb",
+     "triangles": 684,
+     "master_bytes": 67636,
+     "bytes": 23884,
+     "sha256": "2360d726c5e1d31f1da9d997d72fa89ad2dba21e47a92ec4600a042d8f38872a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_1_1_lod1.glb",
+     "triangles": 370,
+     "master_bytes": 47368,
+     "bytes": 20944,
+     "sha256": "0afb087f7eba8750df2887f99baab548a7f90c3bc72b8b76847ffdf66d82efa6",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_1_2",
+   "bounds_xz": [
+    500.0,
+    1000.0,
+    1000.0,
+    1500.0
+   ],
+   "buildings": 242,
+   "distance_from_campus_centre_m": 1315,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_1_2_lod0.glb",
+     "triangles": 30153,
+     "master_bytes": 2343144,
+     "bytes": 367196,
+     "sha256": "c64c8adf553eb5eafa77399b35e61787c4f92da327322b4143d7ef47b9d863c6",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_1_2_lod1.glb",
+     "triangles": 8565,
+     "master_bytes": 755280,
+     "bytes": 179716,
+     "sha256": "1c1cccd6e7dd10a9e5a65c722f80854b125b251f8bccd2e4c18d3763b03a4772",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_1_3",
+   "bounds_xz": [
+    500.0,
+    1500.0,
+    1000.0,
+    2000.0
+   ],
+   "buildings": 203,
+   "distance_from_campus_centre_m": 1775,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_1_3_lod0.glb",
+     "triangles": 37053,
+     "master_bytes": 2945668,
+     "bytes": 408504,
+     "sha256": "dad9e146dcbca8276c3bec1613e22849a0f25b18b291fd2f14b416686097d802",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_1_3_lod1.glb",
+     "triangles": 6291,
+     "master_bytes": 557836,
+     "bytes": 134464,
+     "sha256": "570533713e23d416e7faa38b8b2cd52049562364cada89f8cb843a650ceace18",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_-4",
+   "bounds_xz": [
+    1000.0,
+    -2000.0,
+    1500.0,
+    -1500.0
+   ],
+   "buildings": 166,
+   "distance_from_campus_centre_m": 2135,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_-4_lod0.glb",
+     "triangles": 24264,
+     "master_bytes": 1901544,
+     "bytes": 279904,
+     "sha256": "146043d7ebdd8cede03d56babb65453494b51103fd706243330ebdd95ad13c6a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_-4_lod1.glb",
+     "triangles": 5210,
+     "master_bytes": 467536,
+     "bytes": 116940,
+     "sha256": "c9676e5bbbff7639e25a4af1155fb5dff530d706468ca8cc5b79f0f94448f0eb",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_-3",
+   "bounds_xz": [
+    1000.0,
+    -1500.0,
+    1500.0,
+    -1000.0
+   ],
+   "buildings": 57,
+   "distance_from_campus_centre_m": 1726,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_-3_lod0.glb",
+     "triangles": 7234,
+     "master_bytes": 575668,
+     "bytes": 99348,
+     "sha256": "db414022acf550ce4bc610c4eed07378d6a9c784e1625799ea41bbd6d7e34a7e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_-3_lod1.glb",
+     "triangles": 1820,
+     "master_bytes": 175948,
+     "bytes": 51464,
+     "sha256": "eafab3916925db42319f4824e147f7ecf8414ba25bbc5f1253dd1df0d8792963",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_-2",
+   "bounds_xz": [
+    1000.0,
+    -1000.0,
+    1500.0,
+    -500.0
+   ],
+   "buildings": 67,
+   "distance_from_campus_centre_m": 1378,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_-2_lod0.glb",
+     "triangles": 4591,
+     "master_bytes": 378744,
+     "bytes": 75168,
+     "sha256": "e3d08ac6e1cbe304b0525d3f668da6cc6f20f74d157de961b779251ddac2f0bd",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_-2_lod1.glb",
+     "triangles": 1559,
+     "master_bytes": 153412,
+     "bytes": 44980,
+     "sha256": "b81fb84b8f5eaaa32b67477942661bd3d848e0f68a88998ea11656ef78f81078",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_-1",
+   "bounds_xz": [
+    1000.0,
+    -500.0,
+    1500.0,
+    0.0
+   ],
+   "buildings": 88,
+   "distance_from_campus_centre_m": 1148,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_-1_lod0.glb",
+     "triangles": 7048,
+     "master_bytes": 566004,
+     "bytes": 103688,
+     "sha256": "9f81f33b3e503adb55972201688f41230bc549e80a1f732f266336a70e49014d",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_-1_lod1.glb",
+     "triangles": 2474,
+     "master_bytes": 231820,
+     "bytes": 62276,
+     "sha256": "dca028d171c1c9bdf7bc248bb8144d85575cce6e3b3081382cc30c26112cc0ca",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_0",
+   "bounds_xz": [
+    1000.0,
+    0.0,
+    1500.0,
+    500.0
+   ],
+   "buildings": 181,
+   "distance_from_campus_centre_m": 1113,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_0_lod0.glb",
+     "triangles": 11108,
+     "master_bytes": 876584,
+     "bytes": 160760,
+     "sha256": "b550472508a1bb57f9a70a649402b5ea7ff0b5d0be237dd1f77c75494d046d46",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_0_lod1.glb",
+     "triangles": 4562,
+     "master_bytes": 410820,
+     "bytes": 101628,
+     "sha256": "a5d24bda0ee815d4bca25e2459e00930a2526c0e6bccc295553ae45eae9b5a6a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_1",
+   "bounds_xz": [
+    1000.0,
+    500.0,
+    1500.0,
+    1000.0
+   ],
+   "buildings": 87,
+   "distance_from_campus_centre_m": 1288,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_1_lod0.glb",
+     "triangles": 12409,
+     "master_bytes": 999760,
+     "bytes": 148240,
+     "sha256": "9ef56d0ce95086021b34f5f1857a80254ff1eb9f3b67b88271c748dea087b7b6",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_1_lod1.glb",
+     "triangles": 2123,
+     "master_bytes": 203056,
+     "bytes": 56820,
+     "sha256": "899473044e11686d2c8d12a0fc0f63c0b0cab11278587a0b89c6aca36ed2c065",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_2",
+   "bounds_xz": [
+    1000.0,
+    1000.0,
+    1500.0,
+    1500.0
+   ],
+   "buildings": 204,
+   "distance_from_campus_centre_m": 1606,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_2_lod0.glb",
+     "triangles": 40942,
+     "master_bytes": 3207536,
+     "bytes": 470304,
+     "sha256": "066ac76041e29ce1ab64c0ad497fdc6501f28804907d738b6939c7c4dc5f5148",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_2_lod1.glb",
+     "triangles": 6538,
+     "master_bytes": 576948,
+     "bytes": 139684,
+     "sha256": "e6314602dd6040e208cb1f263a520528bbe772838dae554a715eb1aa0f1e7664",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_2_3",
+   "bounds_xz": [
+    1000.0,
+    1500.0,
+    1500.0,
+    2000.0
+   ],
+   "buildings": 190,
+   "distance_from_campus_centre_m": 2000,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_2_3_lod0.glb",
+     "triangles": 103941,
+     "master_bytes": 8124088,
+     "bytes": 1105164,
+     "sha256": "44000c1d894e4cc173856bc414de94f0da3c95767bb1e3370c836957c737b23e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_2_3_lod1.glb",
+     "triangles": 6867,
+     "master_bytes": 601564,
+     "bytes": 145928,
+     "sha256": "a3ed8dcb6daecbba5d01555fd41e18024cf5f66f115570a94b09a09b8bf0cf60",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_-4",
+   "bounds_xz": [
+    1500.0,
+    -2000.0,
+    2000.0,
+    -1500.0
+   ],
+   "buildings": 148,
+   "distance_from_campus_centre_m": 2431,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_-4_lod0.glb",
+     "triangles": 27308,
+     "master_bytes": 2136452,
+     "bytes": 321744,
+     "sha256": "ee5425e204413a151e713c4a4053ce82147d8f54e65138981ad3eb2be55f287f",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_-4_lod1.glb",
+     "triangles": 4666,
+     "master_bytes": 419320,
+     "bytes": 106132,
+     "sha256": "862b77b80e1e2cfb6867588377043e5a96d86501a021ce3d7ea2835e2029aaec",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_-3",
+   "bounds_xz": [
+    1500.0,
+    -1500.0,
+    2000.0,
+    -1000.0
+   ],
+   "buildings": 65,
+   "distance_from_campus_centre_m": 2081,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_-3_lod0.glb",
+     "triangles": 9932,
+     "master_bytes": 787624,
+     "bytes": 127544,
+     "sha256": "1f494b04e4a78db6439f1693d4b2ba2cb1b29e87c365a4c051d05be5e4d6ef0b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_-3_lod1.glb",
+     "triangles": 1890,
+     "master_bytes": 180376,
+     "bytes": 51864,
+     "sha256": "b02be51872f635add5ae46d98a081a4ab34de1fe80e2781d3f0d1b9936a30a4a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_-2",
+   "bounds_xz": [
+    1500.0,
+    -1000.0,
+    2000.0,
+    -500.0
+   ],
+   "buildings": 78,
+   "distance_from_campus_centre_m": 1802,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_-2_lod0.glb",
+     "triangles": 5853,
+     "master_bytes": 476776,
+     "bytes": 81632,
+     "sha256": "66cb395673252dd5be0537e9818f93a63054f0250b8518538e15bf719e09226e",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_-2_lod1.glb",
+     "triangles": 1973,
+     "master_bytes": 184544,
+     "bytes": 49596,
+     "sha256": "d6120c00226445452c9e3e31259f57b6a253eab448150c3dc7545a554eb72629",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_-1",
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    2000.0,
+    0.0
+   ],
+   "buildings": 273,
+   "distance_from_campus_centre_m": 1634,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_-1_lod0.glb",
+     "triangles": 22027,
+     "master_bytes": 1734196,
+     "bytes": 282108,
+     "sha256": "2bbf0397d6bf3875491878490c5272decb9410af121611173c9633ab624f795c",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_-1_lod1.glb",
+     "triangles": 7885,
+     "master_bytes": 692884,
+     "bytes": 161528,
+     "sha256": "5702e8adc44bf8733220bd3ca0ee660a524c274b102fe828ceaa50ea447bbe1f",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_0",
+   "bounds_xz": [
+    1500.0,
+    0.0,
+    2000.0,
+    500.0
+   ],
+   "buildings": 246,
+   "distance_from_campus_centre_m": 1609,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_0_lod0.glb",
+     "triangles": 38097,
+     "master_bytes": 3012756,
+     "bytes": 401072,
+     "sha256": "c2d9f57b2ffeb26343247d655345ac905809856694ecb658ad36ff74dbb6bdfe",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_0_lod1.glb",
+     "triangles": 6693,
+     "master_bytes": 592912,
+     "bytes": 141468,
+     "sha256": "a783ea8427bd271e96697ee880d3409a06f03ae41532df8e4eda5ea707d78b13",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_1",
+   "bounds_xz": [
+    1500.0,
+    500.0,
+    2000.0,
+    1000.0
+   ],
+   "buildings": 548,
+   "distance_from_campus_centre_m": 1735,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_1_lod0.glb",
+     "triangles": 51946,
+     "master_bytes": 4054472,
+     "bytes": 616552,
+     "sha256": "999f23cb0b3291395308b6b4406ccd1a47b8fb74b7a04a7c2bbcd1890a5190e7",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_1_lod1.glb",
+     "triangles": 14590,
+     "master_bytes": 1264860,
+     "bytes": 283908,
+     "sha256": "f13ada8e5f5b3694af0f74af3e37c64ea2e79a824cd58cd04033fcf507671b98",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_2",
+   "bounds_xz": [
+    1500.0,
+    1000.0,
+    2000.0,
+    1500.0
+   ],
+   "buildings": 485,
+   "distance_from_campus_centre_m": 1982,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_2_lod0.glb",
+     "triangles": 97667,
+     "master_bytes": 7676292,
+     "bytes": 1086736,
+     "sha256": "65bdadeb82d646c175e0de571390b6002b1fef60524d471cecb3a59fd143d40b",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_2_lod1.glb",
+     "triangles": 12847,
+     "master_bytes": 1115264,
+     "bytes": 257840,
+     "sha256": "fb7f2c192df84859f766f02ab20492cdfdbd33c2eb4ff18c747647c29df061b7",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  },
+  {
+   "id": "n_3_3",
+   "bounds_xz": [
+    1500.0,
+    1500.0,
+    2000.0,
+    2000.0
+   ],
+   "buildings": 235,
+   "distance_from_campus_centre_m": 2313,
+   "lods": {
+    "lod0": {
+     "file": "chunks/n_3_3_lod0.glb",
+     "triangles": 137471,
+     "master_bytes": 10675556,
+     "bytes": 1494476,
+     "sha256": "b3db70c3aa8403510a76edea18333b41e9a15570ab76fd3de52ebe9a80bf33de",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    },
+    "lod1": {
+     "file": "chunks/n_3_3_lod1.glb",
+     "triangles": 6901,
+     "master_bytes": 603708,
+     "bytes": 147392,
+     "sha256": "06956a11a672de844d2029f43a9a7d1ddf99a854da05740bc24daa01f1314c1a",
+     "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr)"
+    }
+   }
+  }
+ ],
+ "totals": {
+  "lod0": {
+   "MB_master": 244.07,
+   "triangles": 3127530
+  },
+  "lod1": {
+   "MB_master": 30.0,
+   "triangles": 338246
+  }
+ },
+ "evidence": {
+  "footprints": "Overture Maps / OSM (ODbL), observed",
+  "heights": "OSM tags observed / Copernicus DSM-DTM estimated / typology inferred (per-building counts above)",
+  "family": "inferred from height, area and distance to the water (yalis observed where OSM names them)",
+  "kit": "balconies, cumbas, eaves, chimneys, parapets, plinths, facade layouts: INFERRED from typical Bosphorus architecture, not surveyed per building"
+ },
+ "materials": "../tex/ (facades24.json); COLOR_0 (linear) multiplies the near-white facade albedo",
+ "textures": {
+  "apartment_modern_ground_albedo.jpg": {
+   "file": "apartment_modern_ground_albedo.jpg",
+   "bytes": 24233,
+   "sha256": "0fc52869d631fb2caf091efac566ca906914f3ada58e4a36636a9d9bd89bd8ed"
+  },
+  "apartment_modern_ground_arm.jpg": {
+   "file": "apartment_modern_ground_arm.jpg",
+   "bytes": 11295,
+   "sha256": "465da3c197ba0eb89f1ed8e0d50ea05dc12b76ec3d32919b0694123415826bd3"
+  },
+  "apartment_modern_ground_night.jpg": {
+   "file": "apartment_modern_ground_night.jpg",
+   "bytes": 3202,
+   "sha256": "d2847673583b0843c54f994726789b3cc815131041c4458fb185527b93619b3f"
+  },
+  "apartment_modern_ground_normal.jpg": {
+   "file": "apartment_modern_ground_normal.jpg",
+   "bytes": 10160,
+   "sha256": "bd8b9a508de4206ad9712486c9382dfc54cd5b2c4b0c24a09de564cb897fdb30"
+  },
+  "apartment_modern_upper_albedo.jpg": {
+   "file": "apartment_modern_upper_albedo.jpg",
+   "bytes": 103824,
+   "sha256": "d76201bff9d254e31e12d0fa4cedc50c0f2fa63d2179fd1b3038328c531214f9"
+  },
+  "apartment_modern_upper_arm.jpg": {
+   "file": "apartment_modern_upper_arm.jpg",
+   "bytes": 34652,
+   "sha256": "37c06f9c397e17861a672a8ebc88672610bd038cfb26c23b2764361a47d69a54"
+  },
+  "apartment_modern_upper_night.jpg": {
+   "file": "apartment_modern_upper_night.jpg",
+   "bytes": 4229,
+   "sha256": "b32072c2211468ae55374aaeb450e83e2e35dfa6fa6258936a7ff56d3fcf7fb5"
+  },
+  "apartment_modern_upper_normal.jpg": {
+   "file": "apartment_modern_upper_normal.jpg",
+   "bytes": 46366,
+   "sha256": "e1fb5828fb1aad034ea05b3717939e1598414672454a0bdc7e922de06d747dd9"
+  },
+  "apartment_old_ground_albedo.jpg": {
+   "file": "apartment_old_ground_albedo.jpg",
+   "bytes": 24309,
+   "sha256": "5f4bbf64203848ccadb07cc1b815c1cf3f487ec779d5d1cfa5280193b99efab9"
+  },
+  "apartment_old_ground_arm.jpg": {
+   "file": "apartment_old_ground_arm.jpg",
+   "bytes": 11190,
+   "sha256": "978cfa7b6dbd76638d4e5018307cfe632ec620ae4f4450eca7230bbbb579cdea"
+  },
+  "apartment_old_ground_night.jpg": {
+   "file": "apartment_old_ground_night.jpg",
+   "bytes": 3322,
+   "sha256": "600b93e5846f34c8c006d77e0c8411d2ce39d60ae9be3daad1d28272bcf7d267"
+  },
+  "apartment_old_ground_normal.jpg": {
+   "file": "apartment_old_ground_normal.jpg",
+   "bytes": 10191,
+   "sha256": "cbc1f4c88de9f3c30871b2c04b3b9bdf0761ecb97a9afc675b5b19d2055b6c5a"
+  },
+  "apartment_old_upper_albedo.jpg": {
+   "file": "apartment_old_upper_albedo.jpg",
+   "bytes": 139499,
+   "sha256": "e2083bc23e0adad12d9c90215a06dac283669c6dbc38995d0df459e3415b7fd2"
+  },
+  "apartment_old_upper_arm.jpg": {
+   "file": "apartment_old_upper_arm.jpg",
+   "bytes": 27853,
+   "sha256": "943bddaff6aec9a9583d078b342f898f09ccd2e2ded8671bc8cbdc1cc818989d"
+  },
+  "apartment_old_upper_night.jpg": {
+   "file": "apartment_old_upper_night.jpg",
+   "bytes": 4155,
+   "sha256": "0fc68b4b054f5f067c6effbe0405e84c577cacdfe39759d355cadb8108a31515"
+  },
+  "apartment_old_upper_normal.jpg": {
+   "file": "apartment_old_upper_normal.jpg",
+   "bytes": 46202,
+   "sha256": "9a8a6ff0e8a09ce665006d96a0f8ffa8ca60f05152eefb15d01518f19fb93fcd"
+  },
+  "civic_ground_albedo.jpg": {
+   "file": "civic_ground_albedo.jpg",
+   "bytes": 20847,
+   "sha256": "d6c288c3a826692995bd14262e86ec8b720cbf27adfae2cc7c790381bc7a072f"
+  },
+  "civic_ground_arm.jpg": {
+   "file": "civic_ground_arm.jpg",
+   "bytes": 7823,
+   "sha256": "1cce7302e2662a7ebcc11449f995e21077620ceb5956528f7badb7d965017843"
+  },
+  "civic_ground_night.jpg": {
+   "file": "civic_ground_night.jpg",
+   "bytes": 1783,
+   "sha256": "093c572405462f8427a98a2fcb128596164131ecd762f1acc3511cd6ab899724"
+  },
+  "civic_ground_normal.jpg": {
+   "file": "civic_ground_normal.jpg",
+   "bytes": 9636,
+   "sha256": "9cfafaac72f313f4262a9bea5540445effb44591ef699482ebab8a2984905c0d"
+  },
+  "civic_upper_albedo.jpg": {
+   "file": "civic_upper_albedo.jpg",
+   "bytes": 146270,
+   "sha256": "79e43b4a6f372d7871aa0c319f3d5deda6419114043ac1b2ff38caa1a4821d01"
+  },
+  "civic_upper_arm.jpg": {
+   "file": "civic_upper_arm.jpg",
+   "bytes": 34199,
+   "sha256": "257d330496e9162bb0dbedc8f9a2c5cf9f24fa1b7aefa27a12f72bef287e61f1"
+  },
+  "civic_upper_night.jpg": {
+   "file": "civic_upper_night.jpg",
+   "bytes": 4287,
+   "sha256": "a7f2fcb6230370489cc13b90b4a5e0df19ec8f4e12a6bbe321c3abb195aaad33"
+  },
+  "civic_upper_normal.jpg": {
+   "file": "civic_upper_normal.jpg",
+   "bytes": 52749,
+   "sha256": "468de6996e37934664f5c5f9f2bb3b7f64e94670c77f23dab37ba3010f26986f"
+  },
+  "facades24.json": {
+   "file": "facades24.json",
+   "bytes": 4240,
+   "sha256": "1fd8280036539f229a5815cd8a99eac0d5ca3829967051d845fe97ba5b0bf70e"
+  },
+  "railing_rgba.png": {
+   "file": "railing_rgba.png",
+   "bytes": 12996,
+   "sha256": "b17430bccae49885a3495c2a48db8598f7006261ecee8a0a94e46613f3c5a111"
+  },
+  "roof_flat_albedo.jpg": {
+   "file": "roof_flat_albedo.jpg",
+   "bytes": 109626,
+   "sha256": "0dd0ebf4a20de8176a9d518f89bf910e0ec86e3fcf4bb687ccf053d64bb148a4"
+  },
+  "roof_flat_arm.jpg": {
+   "file": "roof_flat_arm.jpg",
+   "bytes": 40850,
+   "sha256": "238613604c223768b8879672214750979f3b3c04140e69ee92cdda9c36183b23"
+  },
+  "roof_flat_normal.jpg": {
+   "file": "roof_flat_normal.jpg",
+   "bytes": 38811,
+   "sha256": "68c5858b88399b5258df9453c7b16ed4aee026da7e1b563d3374ebf9eb69a2bd"
+  },
+  "roof_tile_albedo.jpg": {
+   "file": "roof_tile_albedo.jpg",
+   "bytes": 80477,
+   "sha256": "b1ec58112e6a8f1581ad379d341e320cb1f0344addf5221571fb371ebbc92fb5"
+  },
+  "roof_tile_arm.jpg": {
+   "file": "roof_tile_arm.jpg",
+   "bytes": 57174,
+   "sha256": "80442327e65198113eeb9a071670fe1cf9bca98e350f9d4f85490ba7c873e4ff"
+  },
+  "roof_tile_normal.jpg": {
+   "file": "roof_tile_normal.jpg",
+   "bytes": 117090,
+   "sha256": "26eb06441f9c6d68ad687dc599899bb91de6605f3b3f799621b2f21e0b552947"
+  },
+  "stone_albedo.jpg": {
+   "file": "stone_albedo.jpg",
+   "bytes": 75976,
+   "sha256": "6d96342d96780879c423f9f244aed45188496063c334b3022824ff5b8924f84e"
+  },
+  "stone_arm.jpg": {
+   "file": "stone_arm.jpg",
+   "bytes": 44841,
+   "sha256": "fd2312f04aa0d8fcaf62a61343b47c6b1b0b6c5bc5a6ebb4c04bb40de7a9ed16"
+  },
+  "stone_normal.jpg": {
+   "file": "stone_normal.jpg",
+   "bytes": 144031,
+   "sha256": "ce51a93f954a15e550b524e8ab0a6b8f3d06b7b6d547ced3125ee629dbc4396c"
+  },
+  "traditional_ground_albedo.jpg": {
+   "file": "traditional_ground_albedo.jpg",
+   "bytes": 34922,
+   "sha256": "213622f42eb9c8a2264d25cda3b0ff4ee6c7339393923261f748a093218176af"
+  },
+  "traditional_ground_arm.jpg": {
+   "file": "traditional_ground_arm.jpg",
+   "bytes": 7405,
+   "sha256": "07572d5b370762f4e2ddefac090e18076c6d99a6df38d19a4ac774fa08624bb3"
+  },
+  "traditional_ground_night.jpg": {
+   "file": "traditional_ground_night.jpg",
+   "bytes": 1354,
+   "sha256": "c65a6a64ddca6f72008cd60c58a92f7905eda64610d13e593ecf783466eba588"
+  },
+  "traditional_ground_normal.jpg": {
+   "file": "traditional_ground_normal.jpg",
+   "bytes": 13404,
+   "sha256": "850972df69c0d0c244a7661efe6e4506ba2d6717b7c7ab34c9c7972806311030"
+  },
+  "traditional_upper_albedo.jpg": {
+   "file": "traditional_upper_albedo.jpg",
+   "bytes": 166292,
+   "sha256": "e69b03194cdc35d3e4aa88e7698f5a34266e81e8a2dff64d18ac5e5b4b1c345e"
+  },
+  "traditional_upper_arm.jpg": {
+   "file": "traditional_upper_arm.jpg",
+   "bytes": 32156,
+   "sha256": "de7a8664e4f2ea3a48f3ca7efe743d285de4e817cb9162a0d1c4b5898e997ece"
+  },
+  "traditional_upper_night.jpg": {
+   "file": "traditional_upper_night.jpg",
+   "bytes": 2877,
+   "sha256": "e8decff77bf2013037ee6a99656af3be07751fd625d4e6c7e6c7c485b8d08927"
+  },
+  "traditional_upper_normal.jpg": {
+   "file": "traditional_upper_normal.jpg",
+   "bytes": 60180,
+   "sha256": "eff369194a66c82878bf9fca1402c52afb0e19c1019c42a3d76d792b3f1bc84b"
+  },
+  "yali_ground_albedo.jpg": {
+   "file": "yali_ground_albedo.jpg",
+   "bytes": 37316,
+   "sha256": "7c2800f5cf1af3d3661ad03d166ff895a5f0e8b3811fcf6ce7bd61c9dda7f162"
+  },
+  "yali_ground_arm.jpg": {
+   "file": "yali_ground_arm.jpg",
+   "bytes": 7961,
+   "sha256": "e00f85c5c4a9bbe3a355e2f64ee6f15d0e571ec35465ab52c015498e798e4d37"
+  },
+  "yali_ground_night.jpg": {
+   "file": "yali_ground_night.jpg",
+   "bytes": 883,
+   "sha256": "616f50b1c3fd074b69cce651227f0c6fc401161be10dd0b3e0175df50d5df9e9"
+  },
+  "yali_ground_normal.jpg": {
+   "file": "yali_ground_normal.jpg",
+   "bytes": 13762,
+   "sha256": "8add2a2ba6e710eba6aebeb736ed591fa0d0a42d7a2447ee3669c52910aa1b36"
+  },
+  "yali_upper_albedo.jpg": {
+   "file": "yali_upper_albedo.jpg",
+   "bytes": 210762,
+   "sha256": "9a0a3a4f204ff90957c9775c3b3863a1e727c7918d71cb8e26c7182786acc202"
+  },
+  "yali_upper_arm.jpg": {
+   "file": "yali_upper_arm.jpg",
+   "bytes": 33198,
+   "sha256": "b3a7121c0b3cb4ee5aab3b9622629eec764adc7322664d8c0ea9ba3c9e806fee"
+  },
+  "yali_upper_night.jpg": {
+   "file": "yali_upper_night.jpg",
+   "bytes": 3742,
+   "sha256": "35f6ec0425b91080bc43cfabab07d24a24b65ca30e999094455f17d16b7e0ed8"
+  },
+  "yali_upper_normal.jpg": {
+   "file": "yali_upper_normal.jpg",
+   "bytes": 72457,
+   "sha256": "50115d62ff1c58583e2c146ed24040bc0572eecfc0dff7f94bcf7d82e3a48b90"
+  }
+ },
+ "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14 -vtf -tr); textures referenced as ../tex/<name>",
+ "totals_bytes": {
+  "lod0": 34895180,
+  "lod1": 7343564,
+  "textures": 2207059
+ }
+}

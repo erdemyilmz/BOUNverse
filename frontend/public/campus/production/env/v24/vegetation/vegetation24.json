@@ -1,0 +1,1465 @@
+{
+ "schema": "bounverse.vegetation.v24",
+ "step": "24A",
+ "layout": "Float32 stride 8: x, y_ground, z, yaw (rad about +Y), scale (uniform), variant (index into variants), tint (brightness x), height_m",
+ "variants": [
+  "oak_a",
+  "oak_b",
+  "oak_c",
+  "linden_a",
+  "linden_b",
+  "plane_a",
+  "plane_b",
+  "stonepine_a",
+  "stonepine_b",
+  "stonepine_c",
+  "cypress_a",
+  "cypress_b",
+  "blackpine_a",
+  "blackpine_b",
+  "laurel_a",
+  "laurel_b",
+  "shrub_a",
+  "shrub_b"
+ ],
+ "tiles": [
+  {
+   "file": "v_trees_-3_-2.bin",
+   "layer": "trees",
+   "count": 50,
+   "bounds_xz": [
+    -1500.0,
+    -1000.0,
+    -1000.0,
+    -500.0
+   ],
+   "bytes": 1600,
+   "sha256": "abe6f538509390561d23d4c37066d0bad05a2b06712ebd34f5a41d66a05a0330"
+  },
+  {
+   "file": "v_trees_-3_0.bin",
+   "layer": "trees",
+   "count": 50,
+   "bounds_xz": [
+    -1500.0,
+    0.0,
+    -1000.0,
+    500.0
+   ],
+   "bytes": 1600,
+   "sha256": "f2c853586295d8c6f05f2c5d1e497fc991f627af2f2a0352d7eb88469378af16"
+  },
+  {
+   "file": "v_trees_-3_1.bin",
+   "layer": "trees",
+   "count": 487,
+   "bounds_xz": [
+    -1500.0,
+    500.0,
+    -1000.0,
+    1000.0
+   ],
+   "bytes": 15584,
+   "sha256": "e210a6ae56f86581a89d3c4a0f2849e1adfa1c40474f3e09068664c9a9ead9a3"
+  },
+  {
+   "file": "v_trees_-3_2.bin",
+   "layer": "trees",
+   "count": 61,
+   "bounds_xz": [
+    -1500.0,
+    1000.0,
+    -1000.0,
+    1500.0
+   ],
+   "bytes": 1952,
+   "sha256": "0e06fedc218641c65956982b02b86a5d9851ca7b731b62a4c61ad3da06cb9eb9"
+  },
+  {
+   "file": "v_trees_-2_-2.bin",
+   "layer": "trees",
+   "count": 398,
+   "bounds_xz": [
+    -1000.0,
+    -1000.0,
+    -500.0,
+    -500.0
+   ],
+   "bytes": 12736,
+   "sha256": "0cbaf4a9778c4ec3474991957705c08a43dd4a87e28049f26c04dd001eb7d559"
+  },
+  {
+   "file": "v_trees_-2_-1.bin",
+   "layer": "trees",
+   "count": 250,
+   "bounds_xz": [
+    -1000.0,
+    -500.0,
+    -500.0,
+    0.0
+   ],
+   "bytes": 8000,
+   "sha256": "1e134686eb8d22a0c731dfeafb86e91c4065c3d4255bd8d57fc9fceef0d10f98"
+  },
+  {
+   "file": "v_trees_-2_0.bin",
+   "layer": "trees",
+   "count": 404,
+   "bounds_xz": [
+    -1000.0,
+    0.0,
+    -500.0,
+    500.0
+   ],
+   "bytes": 12928,
+   "sha256": "74d3784217c0519a91b75d2fe18847396fac4b6c76ae9d1a0f49ecb287491b8a"
+  },
+  {
+   "file": "v_trees_-2_1.bin",
+   "layer": "trees",
+   "count": 763,
+   "bounds_xz": [
+    -1000.0,
+    500.0,
+    -500.0,
+    1000.0
+   ],
+   "bytes": 24416,
+   "sha256": "4d24525fd3364c279b51cf3b3ff0f151d12cc9432f94c04780e4fcaa30dcf81a"
+  },
+  {
+   "file": "v_trees_-2_2.bin",
+   "layer": "trees",
+   "count": 885,
+   "bounds_xz": [
+    -1000.0,
+    1000.0,
+    -500.0,
+    1500.0
+   ],
+   "bytes": 28320,
+   "sha256": "4fe0c475ea9f9f5d070c72b0cca67115f532da0085dc6bfe90613594c0ada5f0"
+  },
+  {
+   "file": "v_trees_-1_-4.bin",
+   "layer": "trees",
+   "count": 4,
+   "bounds_xz": [
+    -500.0,
+    -2000.0,
+    0.0,
+    -1500.0
+   ],
+   "bytes": 128,
+   "sha256": "bfec1380f8d9823d7ddb534eaf832b8b9b6a2fb99710af3fa51270c10b630b2b"
+  },
+  {
+   "file": "v_trees_-1_-3.bin",
+   "layer": "trees",
+   "count": 583,
+   "bounds_xz": [
+    -500.0,
+    -1500.0,
+    0.0,
+    -1000.0
+   ],
+   "bytes": 18656,
+   "sha256": "6927c1f455dc777e0ce8135bd06f892ebfc8582bd3bcbd9bf8a5e65b0600cd9d"
+  },
+  {
+   "file": "v_trees_-1_-2.bin",
+   "layer": "trees",
+   "count": 1100,
+   "bounds_xz": [
+    -500.0,
+    -1000.0,
+    0.0,
+    -500.0
+   ],
+   "bytes": 35200,
+   "sha256": "d4e8e9c5b04d8aeeb57a65af3714bd75fe3588ed580fa2aa3b31490a60f4db48"
+  },
+  {
+   "file": "v_trees_-1_-1.bin",
+   "layer": "trees",
+   "count": 389,
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    0.0,
+    0.0
+   ],
+   "bytes": 12448,
+   "sha256": "a7d649fe1b9ecb3a1b2c707e3e120d778d54cb920580f56553152172e1dd2b9d"
+  },
+  {
+   "file": "v_trees_-1_0.bin",
+   "layer": "trees",
+   "count": 329,
+   "bounds_xz": [
+    -500.0,
+    0.0,
+    0.0,
+    500.0
+   ],
+   "bytes": 10528,
+   "sha256": "208b739223d7c7396a0bc706cbdfe8cf33e691fd0ac9cbc9af13357b1d7fe152"
+  },
+  {
+   "file": "v_trees_-1_1.bin",
+   "layer": "trees",
+   "count": 176,
+   "bounds_xz": [
+    -500.0,
+    500.0,
+    0.0,
+    1000.0
+   ],
+   "bytes": 5632,
+   "sha256": "6d70fc2a660dbc8243a15bc5e72a942a3adc37c137dc87bc74f0db6ae8b7fb4f"
+  },
+  {
+   "file": "v_trees_-1_2.bin",
+   "layer": "trees",
+   "count": 149,
+   "bounds_xz": [
+    -500.0,
+    1000.0,
+    0.0,
+    1500.0
+   ],
+   "bytes": 4768,
+   "sha256": "adbde204e9fef673edcc463dc4094337a7505c065cc0cd71f1388de3b4f1756f"
+  },
+  {
+   "file": "v_trees_-1_3.bin",
+   "layer": "trees",
+   "count": 72,
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    0.0,
+    2000.0
+   ],
+   "bytes": 2304,
+   "sha256": "a6eca2c2577b380fdf6b9be306c82bf70c9f9a1f4098d5831768469a4a2a422c"
+  },
+  {
+   "file": "v_trees_0_-4.bin",
+   "layer": "trees",
+   "count": 4,
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    500.0,
+    -1500.0
+   ],
+   "bytes": 128,
+   "sha256": "e97e6ebe197949a244e1005d81a280cb8b7cd751bbc842b6ed9f8229d51273cf"
+  },
+  {
+   "file": "v_trees_0_-3.bin",
+   "layer": "trees",
+   "count": 825,
+   "bounds_xz": [
+    0.0,
+    -1500.0,
+    500.0,
+    -1000.0
+   ],
+   "bytes": 26400,
+   "sha256": "8136737cb330b2282a584d6354607021e0e571ed21a8f14941f9cbf56f8f2728"
+  },
+  {
+   "file": "v_trees_0_-2.bin",
+   "layer": "trees",
+   "count": 1041,
+   "bounds_xz": [
+    0.0,
+    -1000.0,
+    500.0,
+    -500.0
+   ],
+   "bytes": 33312,
+   "sha256": "cffecfcffb657ff2fccdc57b4f4f62a52647b30b850846e8e1e5ae700acf0c36"
+  },
+  {
+   "file": "v_trees_0_-1.bin",
+   "layer": "trees",
+   "count": 733,
+   "bounds_xz": [
+    0.0,
+    -500.0,
+    500.0,
+    0.0
+   ],
+   "bytes": 23456,
+   "sha256": "8fb906721c8469e900d62dd97b42b6b6032a270dbfc4522d85dd171722fd345b"
+  },
+  {
+   "file": "v_trees_0_0.bin",
+   "layer": "trees",
+   "count": 596,
+   "bounds_xz": [
+    0.0,
+    0.0,
+    500.0,
+    500.0
+   ],
+   "bytes": 19072,
+   "sha256": "e0db2b9d49a5149b7196d6814e93e12aaec2d8358b95a4b869d1179cd8c04cf4"
+  },
+  {
+   "file": "v_trees_0_1.bin",
+   "layer": "trees",
+   "count": 6,
+   "bounds_xz": [
+    0.0,
+    500.0,
+    500.0,
+    1000.0
+   ],
+   "bytes": 192,
+   "sha256": "9aedbe28ac71195a00506bd3c19472e41add8abcee61b9eeaf3974b89747491a"
+  },
+  {
+   "file": "v_trees_0_2.bin",
+   "layer": "trees",
+   "count": 29,
+   "bounds_xz": [
+    0.0,
+    1000.0,
+    500.0,
+    1500.0
+   ],
+   "bytes": 928,
+   "sha256": "c3fb3fd796681a5f933221bc74bb0b81230e198b129657aa9cddeaf5b8dc61c5"
+  },
+  {
+   "file": "v_trees_1_-2.bin",
+   "layer": "trees",
+   "count": 14,
+   "bounds_xz": [
+    500.0,
+    -1000.0,
+    1000.0,
+    -500.0
+   ],
+   "bytes": 448,
+   "sha256": "2aaea54040c3e46c5b7bb8579364e80a5ea4e8f9ebf80191ec24fec155f1366b"
+  },
+  {
+   "file": "v_trees_1_-1.bin",
+   "layer": "trees",
+   "count": 83,
+   "bounds_xz": [
+    500.0,
+    -500.0,
+    1000.0,
+    0.0
+   ],
+   "bytes": 2656,
+   "sha256": "d12112a47ed8ca4b09607eed2ab71917eb973df10322cb2c1719b068437185f0"
+  },
+  {
+   "file": "v_trees_1_0.bin",
+   "layer": "trees",
+   "count": 47,
+   "bounds_xz": [
+    500.0,
+    0.0,
+    1000.0,
+    500.0
+   ],
+   "bytes": 1504,
+   "sha256": "967c00caec37d01d18bbddad1ccba186f21c5c80e3f3bf4c6b81b4f34f4baf8c"
+  },
+  {
+   "file": "v_trees_1_1.bin",
+   "layer": "trees",
+   "count": 53,
+   "bounds_xz": [
+    500.0,
+    500.0,
+    1000.0,
+    1000.0
+   ],
+   "bytes": 1696,
+   "sha256": "499b789d8e2f904517696a7718a433077f860e735af464346b0899eb70d1c4e2"
+  },
+  {
+   "file": "v_trees_1_2.bin",
+   "layer": "trees",
+   "count": 1123,
+   "bounds_xz": [
+    500.0,
+    1000.0,
+    1000.0,
+    1500.0
+   ],
+   "bytes": 35936,
+   "sha256": "ac9b59265fd194cbdf543f03b71d71c30a5f6b879943f780961c27d7786b4849"
+  },
+  {
+   "file": "v_trees_1_3.bin",
+   "layer": "trees",
+   "count": 117,
+   "bounds_xz": [
+    500.0,
+    1500.0,
+    1000.0,
+    2000.0
+   ],
+   "bytes": 3744,
+   "sha256": "0996a9af9b321cf236438ef85595ec549448f1e3020c22911351490db019b176"
+  },
+  {
+   "file": "v_trees_2_-3.bin",
+   "layer": "trees",
+   "count": 1,
+   "bounds_xz": [
+    1000.0,
+    -1500.0,
+    1500.0,
+    -1000.0
+   ],
+   "bytes": 32,
+   "sha256": "153cfa9de7d91afb4463259e2b27307b860914d09967cfb971089faf6f32de7a"
+  },
+  {
+   "file": "v_trees_2_-2.bin",
+   "layer": "trees",
+   "count": 539,
+   "bounds_xz": [
+    1000.0,
+    -1000.0,
+    1500.0,
+    -500.0
+   ],
+   "bytes": 17248,
+   "sha256": "f083498274f9ab7ef14574ef41d18f71ca1acbae27f43f3f0fe14994b48b6ac8"
+  },
+  {
+   "file": "v_trees_2_-1.bin",
+   "layer": "trees",
+   "count": 495,
+   "bounds_xz": [
+    1000.0,
+    -500.0,
+    1500.0,
+    0.0
+   ],
+   "bytes": 15840,
+   "sha256": "af23f8aceab146a585c73dd7e721b64b2b04a31ca0cd7323333c2c68fda2fea8"
+  },
+  {
+   "file": "v_trees_2_0.bin",
+   "layer": "trees",
+   "count": 296,
+   "bounds_xz": [
+    1000.0,
+    0.0,
+    1500.0,
+    500.0
+   ],
+   "bytes": 9472,
+   "sha256": "c9493753df7f1eda52bbb789b4f3052d299d37fa8c3ef2375861833a18e5f526"
+  },
+  {
+   "file": "v_trees_2_1.bin",
+   "layer": "trees",
+   "count": 657,
+   "bounds_xz": [
+    1000.0,
+    500.0,
+    1500.0,
+    1000.0
+   ],
+   "bytes": 21024,
+   "sha256": "ee2a8556744875c3ba6af2e8841b63857cfa28b5297d73b21b5a6224c9c49cc7"
+  },
+  {
+   "file": "v_trees_2_2.bin",
+   "layer": "trees",
+   "count": 806,
+   "bounds_xz": [
+    1000.0,
+    1000.0,
+    1500.0,
+    1500.0
+   ],
+   "bytes": 25792,
+   "sha256": "60feba47a6c7eab5d9619c64fd42dd817f9162a97d6dc8e8617eb3f1dd350d31"
+  },
+  {
+   "file": "v_trees_3_-2.bin",
+   "layer": "trees",
+   "count": 36,
+   "bounds_xz": [
+    1500.0,
+    -1000.0,
+    2000.0,
+    -500.0
+   ],
+   "bytes": 1152,
+   "sha256": "b8a5b1c8bfbe1c63ebf57e0f08841c3446b7d69091831c57bb1c2722a51680ba"
+  },
+  {
+   "file": "v_trees_3_-1.bin",
+   "layer": "trees",
+   "count": 542,
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    2000.0,
+    0.0
+   ],
+   "bytes": 17344,
+   "sha256": "4d574170526102268afe13ad9d3345fcbf4c32461e3df3c1857298980a6142a8"
+  },
+  {
+   "file": "v_trees_3_0.bin",
+   "layer": "trees",
+   "count": 203,
+   "bounds_xz": [
+    1500.0,
+    0.0,
+    2000.0,
+    500.0
+   ],
+   "bytes": 6496,
+   "sha256": "95b007cb3997ca723db92abfb9bd6184c940c00f304ba2884e5fb5bf53e9a68c"
+  },
+  {
+   "file": "v_trees_3_1.bin",
+   "layer": "trees",
+   "count": 97,
+   "bounds_xz": [
+    1500.0,
+    500.0,
+    2000.0,
+    1000.0
+   ],
+   "bytes": 3104,
+   "sha256": "fb031fa3911aab8b7b62f4fd09c78f604378784824677c62795270c41aa5ee8c"
+  },
+  {
+   "file": "v_trees_far_-3_-2.bin",
+   "layer": "trees_far",
+   "count": 79,
+   "bounds_xz": [
+    -6000.0,
+    -4000.0,
+    -4000.0,
+    -2000.0
+   ],
+   "bytes": 2528,
+   "sha256": "2b3cb28ccd1ba43eb8ff76b25b5e12d3b37655db8adfb0ab9f2fd54ba19325c2"
+  },
+  {
+   "file": "v_trees_far_-3_-1.bin",
+   "layer": "trees_far",
+   "count": 39,
+   "bounds_xz": [
+    -6000.0,
+    -2000.0,
+    -4000.0,
+    0.0
+   ],
+   "bytes": 1248,
+   "sha256": "604a816605432fc0d4c493b40c053842d1d5ba866cc28d99a9effbdbeb19ee4f"
+  },
+  {
+   "file": "v_trees_far_-2_-3.bin",
+   "layer": "trees_far",
+   "count": 366,
+   "bounds_xz": [
+    -4000.0,
+    -6000.0,
+    -2000.0,
+    -4000.0
+   ],
+   "bytes": 11712,
+   "sha256": "b89be4fc07dc9d5164a43ea9bd0b2d3f72bc05cb7fb5692bda7f1e7ed78221a2"
+  },
+  {
+   "file": "v_trees_far_-2_-2.bin",
+   "layer": "trees_far",
+   "count": 2855,
+   "bounds_xz": [
+    -4000.0,
+    -4000.0,
+    -2000.0,
+    -2000.0
+   ],
+   "bytes": 91360,
+   "sha256": "09fde733a283a7ed5e9b52f0622623908683128e884fe493c66bd57f35a1b830"
+  },
+  {
+   "file": "v_trees_far_-2_-1.bin",
+   "layer": "trees_far",
+   "count": 2184,
+   "bounds_xz": [
+    -4000.0,
+    -2000.0,
+    -2000.0,
+    0.0
+   ],
+   "bytes": 69888,
+   "sha256": "306bf4872220692b2b0d73cbe421cea4e3ece7c5b340a40090b3d6b9fd03b3b2"
+  },
+  {
+   "file": "v_trees_far_-2_0.bin",
+   "layer": "trees_far",
+   "count": 189,
+   "bounds_xz": [
+    -4000.0,
+    0.0,
+    -2000.0,
+    2000.0
+   ],
+   "bytes": 6048,
+   "sha256": "d52f36d866d0a5926b436f5a47ba1374776d0ac263fab072fecddd8f9bbbb035"
+  },
+  {
+   "file": "v_trees_far_-1_-2.bin",
+   "layer": "trees_far",
+   "count": 2864,
+   "bounds_xz": [
+    -2000.0,
+    -4000.0,
+    0.0,
+    -2000.0
+   ],
+   "bytes": 91648,
+   "sha256": "239403c55295753810ebcb3a32b0ee191c58ed5bd9612ad3989cfbe66970be20"
+  },
+  {
+   "file": "v_trees_far_-1_-1.bin",
+   "layer": "trees_far",
+   "count": 1419,
+   "bounds_xz": [
+    -2000.0,
+    -2000.0,
+    0.0,
+    0.0
+   ],
+   "bytes": 45408,
+   "sha256": "e4400d7ab97e1669e6a77ad0e9879dddedf7075adbe51cba7f2e4dd2362f808a"
+  },
+  {
+   "file": "v_trees_far_-1_0.bin",
+   "layer": "trees_far",
+   "count": 519,
+   "bounds_xz": [
+    -2000.0,
+    0.0,
+    0.0,
+    2000.0
+   ],
+   "bytes": 16608,
+   "sha256": "78df87a13797aee3ba4cf0e966a30a3ddde17eca45bb983edac6a7494c2ca9e1"
+  },
+  {
+   "file": "v_trees_far_-1_1.bin",
+   "layer": "trees_far",
+   "count": 1171,
+   "bounds_xz": [
+    -2000.0,
+    2000.0,
+    0.0,
+    4000.0
+   ],
+   "bytes": 37472,
+   "sha256": "1b6d0353b10681a4260842a9fdd6ee3211d231d835a93bfe70266de203e469ce"
+  },
+  {
+   "file": "v_trees_far_-1_2.bin",
+   "layer": "trees_far",
+   "count": 899,
+   "bounds_xz": [
+    -2000.0,
+    4000.0,
+    0.0,
+    6000.0
+   ],
+   "bytes": 28768,
+   "sha256": "7ca2911f8e1b3b76c18209a54eb5ee09fcdcbf9e4c6fbc4128815f24b9b43e4c"
+  },
+  {
+   "file": "v_trees_far_0_-3.bin",
+   "layer": "trees_far",
+   "count": 994,
+   "bounds_xz": [
+    0.0,
+    -6000.0,
+    2000.0,
+    -4000.0
+   ],
+   "bytes": 31808,
+   "sha256": "3bd0c1b93c93c367b16f6cd6c47b90bb0040a9b4266fed4317cf0c7777183439"
+  },
+  {
+   "file": "v_trees_far_0_-2.bin",
+   "layer": "trees_far",
+   "count": 2506,
+   "bounds_xz": [
+    0.0,
+    -4000.0,
+    2000.0,
+    -2000.0
+   ],
+   "bytes": 80192,
+   "sha256": "509c05134385fe0c8894962bd1d0bfca1519de48d153afcd4042e8d729abd047"
+  },
+  {
+   "file": "v_trees_far_0_-1.bin",
+   "layer": "trees_far",
+   "count": 1870,
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    2000.0,
+    0.0
+   ],
+   "bytes": 59840,
+   "sha256": "b16a82552ad6787f8bfc8b503210c24944ef530475e169f7033bedffdd1bf3f9"
+  },
+  {
+   "file": "v_trees_far_0_0.bin",
+   "layer": "trees_far",
+   "count": 659,
+   "bounds_xz": [
+    0.0,
+    0.0,
+    2000.0,
+    2000.0
+   ],
+   "bytes": 21088,
+   "sha256": "403ba959680bcf1090ec5dcad72f24df3d0de7afcf2bf6bc05ed5b69104f3b5c"
+  },
+  {
+   "file": "v_trees_far_0_1.bin",
+   "layer": "trees_far",
+   "count": 2753,
+   "bounds_xz": [
+    0.0,
+    2000.0,
+    2000.0,
+    4000.0
+   ],
+   "bytes": 88096,
+   "sha256": "d74e895af47219314a39112e68d65f4e8c2edfe30b836f16645d6f38bdb90f5f"
+  },
+  {
+   "file": "v_trees_far_0_2.bin",
+   "layer": "trees_far",
+   "count": 1381,
+   "bounds_xz": [
+    0.0,
+    4000.0,
+    2000.0,
+    6000.0
+   ],
+   "bytes": 44192,
+   "sha256": "1febe886cf0d9e95ba8cb02a5df00882d9ea8e0cea65410b7abedf922e88e120"
+  },
+  {
+   "file": "v_trees_far_1_-2.bin",
+   "layer": "trees_far",
+   "count": 686,
+   "bounds_xz": [
+    2000.0,
+    -4000.0,
+    4000.0,
+    -2000.0
+   ],
+   "bytes": 21952,
+   "sha256": "a6ad0ab9022c5dd1d28d4c003f353c5da537e90a9dfaafeb9077ff3086b70177"
+  },
+  {
+   "file": "v_trees_far_1_-1.bin",
+   "layer": "trees_far",
+   "count": 2948,
+   "bounds_xz": [
+    2000.0,
+    -2000.0,
+    4000.0,
+    0.0
+   ],
+   "bytes": 94336,
+   "sha256": "47e2e6903a023e3676bc77d35ed63fe5f32fbe1fcae1b2fe767908a695823d38"
+  },
+  {
+   "file": "v_trees_far_1_0.bin",
+   "layer": "trees_far",
+   "count": 6837,
+   "bounds_xz": [
+    2000.0,
+    0.0,
+    4000.0,
+    2000.0
+   ],
+   "bytes": 218784,
+   "sha256": "075956a6d6eb8da6c46d542a31b51acc2638704267efe26642c16cae09253600"
+  },
+  {
+   "file": "v_trees_far_1_1.bin",
+   "layer": "trees_far",
+   "count": 3131,
+   "bounds_xz": [
+    2000.0,
+    2000.0,
+    4000.0,
+    4000.0
+   ],
+   "bytes": 100192,
+   "sha256": "075928e347eac0e057043413f0809c69493325671ac05d4889145a75929ff636"
+  },
+  {
+   "file": "v_trees_far_1_2.bin",
+   "layer": "trees_far",
+   "count": 13,
+   "bounds_xz": [
+    2000.0,
+    4000.0,
+    4000.0,
+    6000.0
+   ],
+   "bytes": 416,
+   "sha256": "e173695d532a24ce74eece650481b024e90cbb71eeede187c60f80e71fb7b478"
+  },
+  {
+   "file": "v_trees_far_2_-1.bin",
+   "layer": "trees_far",
+   "count": 5919,
+   "bounds_xz": [
+    4000.0,
+    -2000.0,
+    6000.0,
+    0.0
+   ],
+   "bytes": 189408,
+   "sha256": "d562dd05205a04ae10957ac8cbefe0f91f33697296d1ee2c20731235e8c96532"
+  },
+  {
+   "file": "v_trees_far_2_0.bin",
+   "layer": "trees_far",
+   "count": 3898,
+   "bounds_xz": [
+    4000.0,
+    0.0,
+    6000.0,
+    2000.0
+   ],
+   "bytes": 124736,
+   "sha256": "5982287b29306f92a037fbcb38311e7f39752d2413350085f1009e911804216a"
+  },
+  {
+   "file": "v_trees_far_2_1.bin",
+   "layer": "trees_far",
+   "count": 1662,
+   "bounds_xz": [
+    4000.0,
+    2000.0,
+    6000.0,
+    4000.0
+   ],
+   "bytes": 53184,
+   "sha256": "029a3b351909bc48b778b3183584221967f6b9722046c9b5957e19b60f35ca71"
+  },
+  {
+   "file": "v_understory_-3_-2.bin",
+   "layer": "understory",
+   "count": 210,
+   "bounds_xz": [
+    -1500.0,
+    -1000.0,
+    -1000.0,
+    -500.0
+   ],
+   "bytes": 6720,
+   "sha256": "7ea41b76342989c10bea1c1b5b2d82c625702cf78d99c2fd3d6c28a15893badb"
+  },
+  {
+   "file": "v_understory_-3_0.bin",
+   "layer": "understory",
+   "count": 192,
+   "bounds_xz": [
+    -1500.0,
+    0.0,
+    -1000.0,
+    500.0
+   ],
+   "bytes": 6144,
+   "sha256": "62c64a07dae8004bf2d4d5d5ce23b9abdf1703e5ba9450656c156739633a9820"
+  },
+  {
+   "file": "v_understory_-3_1.bin",
+   "layer": "understory",
+   "count": 1060,
+   "bounds_xz": [
+    -1500.0,
+    500.0,
+    -1000.0,
+    1000.0
+   ],
+   "bytes": 33920,
+   "sha256": "6d0f28e1039fad13d9d12aac2247ae0c7a8aafaba93f1d438e264e5882d2a77b"
+  },
+  {
+   "file": "v_understory_-3_2.bin",
+   "layer": "understory",
+   "count": 257,
+   "bounds_xz": [
+    -1500.0,
+    1000.0,
+    -1000.0,
+    1500.0
+   ],
+   "bytes": 8224,
+   "sha256": "8fee266a6c1d3dddcb6348722b96fc336cbf42c94b8d4fe39ef9f928e6e2cfd0"
+  },
+  {
+   "file": "v_understory_-2_-2.bin",
+   "layer": "understory",
+   "count": 1370,
+   "bounds_xz": [
+    -1000.0,
+    -1000.0,
+    -500.0,
+    -500.0
+   ],
+   "bytes": 43840,
+   "sha256": "2a903f08c1870cb123ce2a60e0b974ff1cbb1f1f3c0d46c5cafab0cc16d4b754"
+  },
+  {
+   "file": "v_understory_-2_-1.bin",
+   "layer": "understory",
+   "count": 591,
+   "bounds_xz": [
+    -1000.0,
+    -500.0,
+    -500.0,
+    0.0
+   ],
+   "bytes": 18912,
+   "sha256": "2f5a8dc870251b57a0b66d141b7a8866ba7b3d5edf767c56e947cabf0633996f"
+  },
+  {
+   "file": "v_understory_-2_0.bin",
+   "layer": "understory",
+   "count": 1939,
+   "bounds_xz": [
+    -1000.0,
+    0.0,
+    -500.0,
+    500.0
+   ],
+   "bytes": 62048,
+   "sha256": "328a5326d1746ac2651c40c1739fdb185aebd56a95dabb6efed791d8088212af"
+  },
+  {
+   "file": "v_understory_-2_1.bin",
+   "layer": "understory",
+   "count": 1666,
+   "bounds_xz": [
+    -1000.0,
+    500.0,
+    -500.0,
+    1000.0
+   ],
+   "bytes": 53312,
+   "sha256": "f9bbd6e01bf8aeb8f994c0df3f7fa6bc3d230bb6a7ef8a32cf17b02324134ce7"
+  },
+  {
+   "file": "v_understory_-2_2.bin",
+   "layer": "understory",
+   "count": 1523,
+   "bounds_xz": [
+    -1000.0,
+    1000.0,
+    -500.0,
+    1500.0
+   ],
+   "bytes": 48736,
+   "sha256": "73a7dbfd0e74ed4fd5053283de22db402d51c0f8686b90bf80e1ba71c01a5609"
+  },
+  {
+   "file": "v_understory_-1_-4.bin",
+   "layer": "understory",
+   "count": 13,
+   "bounds_xz": [
+    -500.0,
+    -2000.0,
+    0.0,
+    -1500.0
+   ],
+   "bytes": 416,
+   "sha256": "8eb23f2d60cce3cf0735e81ad38d29ec50a304c4358084c90723265d0df13a72"
+  },
+  {
+   "file": "v_understory_-1_-3.bin",
+   "layer": "understory",
+   "count": 2391,
+   "bounds_xz": [
+    -500.0,
+    -1500.0,
+    0.0,
+    -1000.0
+   ],
+   "bytes": 76512,
+   "sha256": "2d15d06efc619bed3378e9b84f6fb66ec2d4aea935b54628eaef22ec445fcd68"
+  },
+  {
+   "file": "v_understory_-1_-2.bin",
+   "layer": "understory",
+   "count": 3004,
+   "bounds_xz": [
+    -500.0,
+    -1000.0,
+    0.0,
+    -500.0
+   ],
+   "bytes": 96128,
+   "sha256": "d5d86211fe88ad1ad67b6bacec0f47de9f55939a86b9d52d4b31cd14d1b91f62"
+  },
+  {
+   "file": "v_understory_-1_-1.bin",
+   "layer": "understory",
+   "count": 1162,
+   "bounds_xz": [
+    -500.0,
+    -500.0,
+    0.0,
+    0.0
+   ],
+   "bytes": 37184,
+   "sha256": "5d25e74216e3def3771f0bee36a557c69b70a33194784f6e14f40ca1dae37ee3"
+  },
+  {
+   "file": "v_understory_-1_0.bin",
+   "layer": "understory",
+   "count": 1280,
+   "bounds_xz": [
+    -500.0,
+    0.0,
+    0.0,
+    500.0
+   ],
+   "bytes": 40960,
+   "sha256": "d039ea53bd07a00374bd0d8b745532519c30fe4bf7441bcea7c76df82c252113"
+  },
+  {
+   "file": "v_understory_-1_1.bin",
+   "layer": "understory",
+   "count": 876,
+   "bounds_xz": [
+    -500.0,
+    500.0,
+    0.0,
+    1000.0
+   ],
+   "bytes": 28032,
+   "sha256": "12b391ff1fb4761df65ec4397edc6f1e8dff96f0e7d8d46a3a228aeb4040df33"
+  },
+  {
+   "file": "v_understory_-1_2.bin",
+   "layer": "understory",
+   "count": 352,
+   "bounds_xz": [
+    -500.0,
+    1000.0,
+    0.0,
+    1500.0
+   ],
+   "bytes": 11264,
+   "sha256": "46d2800817bf33942c18b8519bb7d60370566fed90cc63e6b80c40d5f610e951"
+  },
+  {
+   "file": "v_understory_-1_3.bin",
+   "layer": "understory",
+   "count": 168,
+   "bounds_xz": [
+    -500.0,
+    1500.0,
+    0.0,
+    2000.0
+   ],
+   "bytes": 5376,
+   "sha256": "ad1ffa3d444974cfd6bde12824e2515cdb42eabfc4e7489a599c72beeee67106"
+  },
+  {
+   "file": "v_understory_0_-4.bin",
+   "layer": "understory",
+   "count": 48,
+   "bounds_xz": [
+    0.0,
+    -2000.0,
+    500.0,
+    -1500.0
+   ],
+   "bytes": 1536,
+   "sha256": "702549c8805da234667ef4878d3307cd158e079c08be62408b0d1bb297355d94"
+  },
+  {
+   "file": "v_understory_0_-3.bin",
+   "layer": "understory",
+   "count": 1476,
+   "bounds_xz": [
+    0.0,
+    -1500.0,
+    500.0,
+    -1000.0
+   ],
+   "bytes": 47232,
+   "sha256": "e367f8be107f9cf471ef46f5a3de3f7e408b3ea5ae3afdf730cc17f14f2a3653"
+  },
+  {
+   "file": "v_understory_0_-2.bin",
+   "layer": "understory",
+   "count": 2531,
+   "bounds_xz": [
+    0.0,
+    -1000.0,
+    500.0,
+    -500.0
+   ],
+   "bytes": 80992,
+   "sha256": "c8beb1c78e34b00941e0647d78d3d23ef8765f4d5a82cc2c5ad2a33ae6a5e68f"
+  },
+  {
+   "file": "v_understory_0_-1.bin",
+   "layer": "understory",
+   "count": 2074,
+   "bounds_xz": [
+    0.0,
+    -500.0,
+    500.0,
+    0.0
+   ],
+   "bytes": 66368,
+   "sha256": "377f32633053489db82659a2ffe712d2ef5146c31e6bee0c048f2dcdb2e064c2"
+  },
+  {
+   "file": "v_understory_0_0.bin",
+   "layer": "understory",
+   "count": 2074,
+   "bounds_xz": [
+    0.0,
+    0.0,
+    500.0,
+    500.0
+   ],
+   "bytes": 66368,
+   "sha256": "499ed47329fc130a2506f59509952d5c0024c5e8b3a5cf0251969942e1f8f1d5"
+  },
+  {
+   "file": "v_understory_0_1.bin",
+   "layer": "understory",
+   "count": 46,
+   "bounds_xz": [
+    0.0,
+    500.0,
+    500.0,
+    1000.0
+   ],
+   "bytes": 1472,
+   "sha256": "21925375c4bbdd46ff983d9f4a67c08ab7794561f9a9db2c3ec3eac12dc11873"
+  },
+  {
+   "file": "v_understory_0_2.bin",
+   "layer": "understory",
+   "count": 139,
+   "bounds_xz": [
+    0.0,
+    1000.0,
+    500.0,
+    1500.0
+   ],
+   "bytes": 4448,
+   "sha256": "2335a355d3bfade06ecc81dee4b32e2793ca26bf7ae69ba1842eb0fcae189ca6"
+  },
+  {
+   "file": "v_understory_0_3.bin",
+   "layer": "understory",
+   "count": 7,
+   "bounds_xz": [
+    0.0,
+    1500.0,
+    500.0,
+    2000.0
+   ],
+   "bytes": 224,
+   "sha256": "8125ca1eb03a6e82cecfc35a30ed3927a6f312f500eb245b8319ad6a958ca58e"
+  },
+  {
+   "file": "v_understory_1_-2.bin",
+   "layer": "understory",
+   "count": 81,
+   "bounds_xz": [
+    500.0,
+    -1000.0,
+    1000.0,
+    -500.0
+   ],
+   "bytes": 2592,
+   "sha256": "3d011c394f78e17e4fa1a75e683f3045ecf908be07edf7c46bbdbee934c3b206"
+  },
+  {
+   "file": "v_understory_1_-1.bin",
+   "layer": "understory",
+   "count": 355,
+   "bounds_xz": [
+    500.0,
+    -500.0,
+    1000.0,
+    0.0
+   ],
+   "bytes": 11360,
+   "sha256": "dd9d1870378a86bd42516b461fd85128a87979fee2dbc92aae2ee4069a7ea9d9"
+  },
+  {
+   "file": "v_understory_1_0.bin",
+   "layer": "understory",
+   "count": 103,
+   "bounds_xz": [
+    500.0,
+    0.0,
+    1000.0,
+    500.0
+   ],
+   "bytes": 3296,
+   "sha256": "cae1899a7be254f8e44fd47a838f12646934f5ec51a7a43c3ce061c0c31171d2"
+  },
+  {
+   "file": "v_understory_1_1.bin",
+   "layer": "understory",
+   "count": 223,
+   "bounds_xz": [
+    500.0,
+    500.0,
+    1000.0,
+    1000.0
+   ],
+   "bytes": 7136,
+   "sha256": "17930ed1166c651297a308f66684cbf884fa13909b92569a5712fa7b52ac6fc0"
+  },
+  {
+   "file": "v_understory_1_2.bin",
+   "layer": "understory",
+   "count": 2427,
+   "bounds_xz": [
+    500.0,
+    1000.0,
+    1000.0,
+    1500.0
+   ],
+   "bytes": 77664,
+   "sha256": "0688454872b6b5a5e51d42a8d49a1842143cc99e919fff2afde88a41ddc09bd8"
+  },
+  {
+   "file": "v_understory_1_3.bin",
+   "layer": "understory",
+   "count": 345,
+   "bounds_xz": [
+    500.0,
+    1500.0,
+    1000.0,
+    2000.0
+   ],
+   "bytes": 11040,
+   "sha256": "f2d2cbf849739ddbeee75770759f30532a009873e3287b043ab1de16893500c8"
+  },
+  {
+   "file": "v_understory_2_-3.bin",
+   "layer": "understory",
+   "count": 13,
+   "bounds_xz": [
+    1000.0,
+    -1500.0,
+    1500.0,
+    -1000.0
+   ],
+   "bytes": 416,
+   "sha256": "9ad6fe281e1679b875a8b69a2b47cb401cc8d2e712d4c5b226455c9f6bf29924"
+  },
+  {
+   "file": "v_understory_2_-2.bin",
+   "layer": "understory",
+   "count": 1052,
+   "bounds_xz": [
+    1000.0,
+    -1000.0,
+    1500.0,
+    -500.0
+   ],
+   "bytes": 33664,
+   "sha256": "8cbcaa31585850efd331938eea75b3f16b85e2b5bcb360b3b80b4c3854e91597"
+  },
+  {
+   "file": "v_understory_2_-1.bin",
+   "layer": "understory",
+   "count": 807,
+   "bounds_xz": [
+    1000.0,
+    -500.0,
+    1500.0,
+    0.0
+   ],
+   "bytes": 25824,
+   "sha256": "3ef3e1f2e23f2df85caea7bebdd5d895928cb31a71f24061af8c4755da70cb07"
+  },
+  {
+   "file": "v_understory_2_0.bin",
+   "layer": "understory",
+   "count": 1120,
+   "bounds_xz": [
+    1000.0,
+    0.0,
+    1500.0,
+    500.0
+   ],
+   "bytes": 35840,
+   "sha256": "4a0a43e9bbc4ba27404da2fe7175df849437c1033ac6921530d63a0441424989"
+  },
+  {
+   "file": "v_understory_2_1.bin",
+   "layer": "understory",
+   "count": 2542,
+   "bounds_xz": [
+    1000.0,
+    500.0,
+    1500.0,
+    1000.0
+   ],
+   "bytes": 81344,
+   "sha256": "ef88ef59daeb7d3ccd349696125f3e733130bb36a2a07f90f47c3a203150818d"
+  },
+  {
+   "file": "v_understory_2_2.bin",
+   "layer": "understory",
+   "count": 1162,
+   "bounds_xz": [
+    1000.0,
+    1000.0,
+    1500.0,
+    1500.0
+   ],
+   "bytes": 37184,
+   "sha256": "4c5236a35ae8b4245281d72866c081dbcaa2c9c22221ddcc75e602d6c0d560af"
+  },
+  {
+   "file": "v_understory_3_-2.bin",
+   "layer": "understory",
+   "count": 394,
+   "bounds_xz": [
+    1500.0,
+    -1000.0,
+    2000.0,
+    -500.0
+   ],
+   "bytes": 12608,
+   "sha256": "0a9dac0a757690f724703ec15aa0c55ff600fc8240e6ab47a21091b20c14f9de"
+  },
+  {
+   "file": "v_understory_3_-1.bin",
+   "layer": "understory",
+   "count": 984,
+   "bounds_xz": [
+    1500.0,
+    -500.0,
+    2000.0,
+    0.0
+   ],
+   "bytes": 31488,
+   "sha256": "3d705acec6305384b02d0b6f6006a41824b758441ce2dad7d928205ebaa27b03"
+  },
+  {
+   "file": "v_understory_3_0.bin",
+   "layer": "understory",
+   "count": 1181,
+   "bounds_xz": [
+    1500.0,
+    0.0,
+    2000.0,
+    500.0
+   ],
+   "bytes": 37792,
+   "sha256": "4537c308e48b1be61ff31f1e6a8d8fe320525b7a549bba90884510cb75fbd5d8"
+  },
+  {
+   "file": "v_understory_3_1.bin",
+   "layer": "understory",
+   "count": 597,
+   "bounds_xz": [
+    1500.0,
+    500.0,
+    2000.0,
+    1000.0
+   ],
+   "bytes": 19104,
+   "sha256": "eb20e314b84c4370ee9eb14105923f906f6c7da040ab45e9d94985b5467e0e00"
+  }
+ ],
+ "counts": {
+  "A": {
+   "oak_a": 1734,
+   "oak_b": 1717,
+   "oak_c": 1751,
+   "linden_a": 1052,
+   "linden_b": 1011,
+   "plane_a": 710,
+   "plane_b": 695,
+   "stonepine_a": 794,
+   "stonepine_b": 811,
+   "stonepine_c": 824,
+   "cypress_a": 367,
+   "cypress_b": 396,
+   "blackpine_a": 577,
+   "blackpine_b": 612,
+   "laurel_a": 692,
+   "laurel_b": 750
+  },
+  "B": {
+   "oak_a": 5729,
+   "oak_b": 6029,
+   "oak_c": 6018,
+   "linden_a": 3343,
+   "linden_b": 3270,
+   "plane_a": 1505,
+   "plane_b": 1597,
+   "stonepine_a": 2777,
+   "stonepine_b": 2786,
+   "stonepine_c": 2812,
+   "cypress_a": 1467,
+   "cypress_b": 1419,
+   "blackpine_a": 2241,
+   "blackpine_b": 2199,
+   "laurel_a": 2325,
+   "laurel_b": 2324
+  },
+  "U": {
+   "laurel_a": 5939,
+   "laurel_b": 5993,
+   "shrub_a": 14021,
+   "shrub_b": 13882
+  }
+ },
+ "totals": {
+  "zoneA_trees": 14493,
+  "zoneB_trees": 47841,
+  "understory": 39835
+ },
+ "zones_m": {
+  "A_dense_stand": 1600.0,
+  "B_22A_positions": 5000.0
+ },
+ "evidence": {
+  "positions_A": "inferred stocking inside observed OSM classes / 23A canopy mask / wooded campus slopes",
+  "positions_B": "22A crown placements (OSM classes observed, DSM canopy estimated)",
+  "species": "inferred mix by context (see module doc)",
+  "heights": "inferred (zone A); 22A estimated/inferred (zone B)"
+ },
+ "totals_bytes": 3269408
+}

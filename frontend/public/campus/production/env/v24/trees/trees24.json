@@ -1,0 +1,772 @@
+{
+ "schema": "bounverse.tree-library.v24",
+ "variants": {
+  "oak_a": {
+   "species": "oak",
+   "variant": "a",
+   "height_m": 12.96,
+   "crown_radius_m": 4.83,
+   "lods": {
+    "lod0": {
+     "file": "oak_a_lod0.glb",
+     "bytes": 383656,
+     "sha256": "2cda2a743a0fd71e1430ad98da8e1d020b64c4db3469b4af7a6b9578e306b20c",
+     "triangles": 21808,
+     "master_bytes": 1562880
+    },
+    "lod1": {
+     "file": "oak_a_lod1.glb",
+     "bytes": 33200,
+     "sha256": "ba916d6e07c11a14153c1afba4649977907f9f52d22a6a0f31f1b613e6a7aece",
+     "triangles": 1810,
+     "master_bytes": 118156
+    },
+    "lod2": {
+     "file": "oak_a_lod2.glb",
+     "bytes": 10204,
+     "sha256": "8571009602f1494b18cdf15a48a3a6c73716cc916ae0c15ed73a73b1f1578662",
+     "triangles": 440,
+     "master_bytes": 25576
+    },
+    "lod3": {
+     "file": "oak_a_lod3.glb",
+     "bytes": 2708,
+     "sha256": "fb33306c75025e52907689ea30e1975e176af42b704ab4b17a38b4cac0354708",
+     "triangles": 8,
+     "master_bytes": 2216
+    }
+   }
+  },
+  "oak_b": {
+   "species": "oak",
+   "variant": "b",
+   "height_m": 13.58,
+   "crown_radius_m": 4.93,
+   "lods": {
+    "lod0": {
+     "file": "oak_b_lod0.glb",
+     "bytes": 384564,
+     "sha256": "c989a022e7480d2b5e20992c4448dfcd19e044a28b213deac98ad19fd999bdf0",
+     "triangles": 21640,
+     "master_bytes": 1560864
+    },
+    "lod1": {
+     "file": "oak_b_lod1.glb",
+     "bytes": 32492,
+     "sha256": "94f6b830b061b02e84b5701873de1a3d77b64a966f26148e94d578f5415c32c5",
+     "triangles": 1730,
+     "master_bytes": 114552
+    },
+    "lod2": {
+     "file": "oak_b_lod2.glb",
+     "bytes": 10188,
+     "sha256": "19af67650b7f306ae007b0f793e06a8b31ae4f14b65fab61bc4413e057ea8974",
+     "triangles": 422,
+     "master_bytes": 25360
+    },
+    "lod3": {
+     "file": "oak_b_lod3.glb",
+     "bytes": 2708,
+     "sha256": "ddd76af6acbbe2e931c62e7bdc0f117189527c3e2601db46284d604114166cff",
+     "triangles": 8,
+     "master_bytes": 2216
+    }
+   }
+  },
+  "oak_c": {
+   "species": "oak",
+   "variant": "c",
+   "height_m": 12.6,
+   "crown_radius_m": 5.04,
+   "lods": {
+    "lod0": {
+     "file": "oak_c_lod0.glb",
+     "bytes": 393420,
+     "sha256": "898c5e38cdd6d9ce06c77c63a191395bb49fdc7d9e20116102df9dbc19e2dc87",
+     "triangles": 22144,
+     "master_bytes": 1587348
+    },
+    "lod1": {
+     "file": "oak_c_lod1.glb",
+     "bytes": 33400,
+     "sha256": "149f7479eeea5f169ed2faf1ff858473d4d3a545f1aee002cdcc1c499b9f8b2b",
+     "triangles": 1780,
+     "master_bytes": 117288
+    },
+    "lod2": {
+     "file": "oak_c_lod2.glb",
+     "bytes": 11064,
+     "sha256": "aeb00b53f882fd463685725e04b68217adbb131d253bcb3aeadd4233633a287a",
+     "triangles": 524,
+     "master_bytes": 28760
+    },
+    "lod3": {
+     "file": "oak_c_lod3.glb",
+     "bytes": 2708,
+     "sha256": "9570a0ae9687edc314863b50ae80cffb1194a7e69645f22b1525c79a1a5753fa",
+     "triangles": 8,
+     "master_bytes": 2216
+    }
+   }
+  },
+  "linden_a": {
+   "species": "linden",
+   "variant": "a",
+   "height_m": 16.2,
+   "crown_radius_m": 4.65,
+   "lods": {
+    "lod0": {
+     "file": "linden_a_lod0.glb",
+     "bytes": 331140,
+     "sha256": "9091b21861adcfe05c906ee284b165b13680863cd233335d33af859e17b95bf0",
+     "triangles": 17900,
+     "master_bytes": 1343796
+    },
+    "lod1": {
+     "file": "linden_a_lod1.glb",
+     "bytes": 30492,
+     "sha256": "215613ad0aebdf05a9924148448400606ac8a99a92ab11625da2e3fc6fa3a308",
+     "triangles": 1540,
+     "master_bytes": 106732
+    },
+    "lod2": {
+     "file": "linden_a_lod2.glb",
+     "bytes": 10192,
+     "sha256": "0d7f5c8ee75040c552e82aa759dfae6de993b1619baf3c19d778faf1b7e9f248",
+     "triangles": 434,
+     "master_bytes": 25508
+    },
+    "lod3": {
+     "file": "linden_a_lod3.glb",
+     "bytes": 2708,
+     "sha256": "62c4beb5c4213caa6c7917a1de231ccdc585bdaa97fe5a4726c1ef93ba3fae41",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "linden_b": {
+   "species": "linden",
+   "variant": "b",
+   "height_m": 15.57,
+   "crown_radius_m": 4.03,
+   "lods": {
+    "lod0": {
+     "file": "linden_b_lod0.glb",
+     "bytes": 323872,
+     "sha256": "cac57350b347ce1fc9f5dd53a6fc2083cc53efab44ebfe29e981c4643741955d",
+     "triangles": 16654,
+     "master_bytes": 1292588
+    },
+    "lod1": {
+     "file": "linden_b_lod1.glb",
+     "bytes": 29372,
+     "sha256": "177c81ac56b9a2b828f6ee0f8dcaae7df986f65616c91fdd6335b2b2acfbb7c0",
+     "triangles": 1420,
+     "master_bytes": 101336
+    },
+    "lod2": {
+     "file": "linden_b_lod2.glb",
+     "bytes": 10308,
+     "sha256": "38f81c4eac04db66e2e1495c871aafa31d01eb980de30989f9946a07e4ac8bf7",
+     "triangles": 452,
+     "master_bytes": 25988
+    },
+    "lod3": {
+     "file": "linden_b_lod3.glb",
+     "bytes": 2708,
+     "sha256": "9b723cb772b6eb677885bbc84fec69a934301b5f2484ce6a642274107500e60c",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "plane_a": {
+   "species": "plane",
+   "variant": "a",
+   "height_m": 20.97,
+   "crown_radius_m": 9.6,
+   "lods": {
+    "lod0": {
+     "file": "plane_a_lod0.glb",
+     "bytes": 514748,
+     "sha256": "655ae4ed418850a37803b813fafbe7da65c20c6cc02bb21b6c3ae79fc0b83ff9",
+     "triangles": 29824,
+     "master_bytes": 2121516
+    },
+    "lod1": {
+     "file": "plane_a_lod1.glb",
+     "bytes": 53908,
+     "sha256": "c335470d6e50c7438d319ff0a446fe6a264353f612d16b72f6abefc0fdef05e4",
+     "triangles": 3550,
+     "master_bytes": 206156
+    },
+    "lod2": {
+     "file": "plane_a_lod2.glb",
+     "bytes": 15148,
+     "sha256": "b7820b1946b2398296dc652fb5c5e4c3031dea470e1436955869b5d95fa98367",
+     "triangles": 844,
+     "master_bytes": 43484
+    },
+    "lod3": {
+     "file": "plane_a_lod3.glb",
+     "bytes": 2708,
+     "sha256": "4eda5b2e4fbabce63b76add4aaccb1dfd9b209ce01a28a4bc148116dd3e569bd",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "plane_b": {
+   "species": "plane",
+   "variant": "b",
+   "height_m": 19.9,
+   "crown_radius_m": 9.32,
+   "lods": {
+    "lod0": {
+     "file": "plane_b_lod0.glb",
+     "bytes": 510716,
+     "sha256": "24bab7cfe03435191ee0ba8b9db11d7288eda7d79cf9c1235820546f91b5651a",
+     "triangles": 29460,
+     "master_bytes": 2095324
+    },
+    "lod1": {
+     "file": "plane_b_lod1.glb",
+     "bytes": 52448,
+     "sha256": "8c2f5405fb080503df7a34761ad5f15e820c0514d479daf8339657a0bfecf2c5",
+     "triangles": 3490,
+     "master_bytes": 201216
+    },
+    "lod2": {
+     "file": "plane_b_lod2.glb",
+     "bytes": 13612,
+     "sha256": "289afeecf53f1236d3097e4d9e2bce9f4cead8b0ff353fb69fb6257ede8427c7",
+     "triangles": 694,
+     "master_bytes": 37464
+    },
+    "lod3": {
+     "file": "plane_b_lod3.glb",
+     "bytes": 2708,
+     "sha256": "1a7be95a01b7aec6154cf786c108b7d2d1b9b003c1a9abc675523adad75f327a",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "stonepine_a": {
+   "species": "stonepine",
+   "variant": "a",
+   "height_m": 15.27,
+   "crown_radius_m": 6.65,
+   "lods": {
+    "lod0": {
+     "file": "stonepine_a_lod0.glb",
+     "bytes": 308928,
+     "sha256": "3dc9925d3fcde7c9407f75b2481e2c3877a217bcfb103b1acf085d52cabe5a52",
+     "triangles": 16666,
+     "master_bytes": 1246196
+    },
+    "lod1": {
+     "file": "stonepine_a_lod1.glb",
+     "bytes": 30552,
+     "sha256": "3acd4a36925cfd145d009b089a612d132a896dce04c4e3601a635542f74622f8",
+     "triangles": 1566,
+     "master_bytes": 108236
+    },
+    "lod2": {
+     "file": "stonepine_a_lod2.glb",
+     "bytes": 10124,
+     "sha256": "6565aa6625a4cb670f6dce52ebbed9b65a0275e2b66aaba6fd496d10c583c8d7",
+     "triangles": 402,
+     "master_bytes": 25120
+    },
+    "lod3": {
+     "file": "stonepine_a_lod3.glb",
+     "bytes": 2720,
+     "sha256": "089c7afa0c717ae58dc2e377d01477a5c4ef3f091a70dedcf9ec393d9216b822",
+     "triangles": 8,
+     "master_bytes": 2232
+    }
+   }
+  },
+  "stonepine_b": {
+   "species": "stonepine",
+   "variant": "b",
+   "height_m": 15.47,
+   "crown_radius_m": 6.45,
+   "lods": {
+    "lod0": {
+     "file": "stonepine_b_lod0.glb",
+     "bytes": 315112,
+     "sha256": "d528506a88d248bb76b526199ea8fd5fb303b047a0adae89fac3bec71b38c2d5",
+     "triangles": 17324,
+     "master_bytes": 1273804
+    },
+    "lod1": {
+     "file": "stonepine_b_lod1.glb",
+     "bytes": 30348,
+     "sha256": "d29e9a93fd9e0ce5ba8f7ed88238446b1259e03c3a5c1ca09a7aef05f917f345",
+     "triangles": 1602,
+     "master_bytes": 107952
+    },
+    "lod2": {
+     "file": "stonepine_b_lod2.glb",
+     "bytes": 9556,
+     "sha256": "8dc96d9cb594990a907ca8bdfbe5d4d88ed7bb956392c04aa8a481cea482f59d",
+     "triangles": 368,
+     "master_bytes": 23048
+    },
+    "lod3": {
+     "file": "stonepine_b_lod3.glb",
+     "bytes": 2720,
+     "sha256": "35b901e534b6a78205b403656dbb79e3b3cf77a64226667c0129b13fda924897",
+     "triangles": 8,
+     "master_bytes": 2232
+    }
+   }
+  },
+  "stonepine_c": {
+   "species": "stonepine",
+   "variant": "c",
+   "height_m": 15.49,
+   "crown_radius_m": 6.48,
+   "lods": {
+    "lod0": {
+     "file": "stonepine_c_lod0.glb",
+     "bytes": 321976,
+     "sha256": "bab56233bf213a194c3f1f328d61f81eb9e881811366a1d5e318800b51c93181",
+     "triangles": 18304,
+     "master_bytes": 1310556
+    },
+    "lod1": {
+     "file": "stonepine_c_lod1.glb",
+     "bytes": 31296,
+     "sha256": "be8dbd35cb60a09e440d859a3a6e23d52e6b5dc124873c8876ef2f787f104957",
+     "triangles": 1646,
+     "master_bytes": 111840
+    },
+    "lod2": {
+     "file": "stonepine_c_lod2.glb",
+     "bytes": 10308,
+     "sha256": "ffc54980df99ecb09334858c688e8655e1fef71e9efbd366e35f8fb2777b1e7c",
+     "triangles": 436,
+     "master_bytes": 25976
+    },
+    "lod3": {
+     "file": "stonepine_c_lod3.glb",
+     "bytes": 2720,
+     "sha256": "2f041da35ecf9117338db4d6c740854c7e896c57b3f97bca921997c8af4b6317",
+     "triangles": 8,
+     "master_bytes": 2232
+    }
+   }
+  },
+  "cypress_a": {
+   "species": "cypress",
+   "variant": "a",
+   "height_m": 15.17,
+   "crown_radius_m": 2.63,
+   "lods": {
+    "lod0": {
+     "file": "cypress_a_lod0.glb",
+     "bytes": 210584,
+     "sha256": "c3b5752b3dbfe3da4e5605e4f00507c9b9cd0ab5c34ec8fa8ac8f36a2b80aef1",
+     "triangles": 7472,
+     "master_bytes": 766580
+    },
+    "lod1": {
+     "file": "cypress_a_lod1.glb",
+     "bytes": 22396,
+     "sha256": "7c5b4b597d1d6b2aedd300d2f0c6c74451649323b00f019d8752f2a5c4bdca8a",
+     "triangles": 740,
+     "master_bytes": 68256
+    },
+    "lod2": {
+     "file": "cypress_a_lod2.glb",
+     "bytes": 7080,
+     "sha256": "eb0de1c7252dc78a0d33409f80c297b79fd5179b9026b3c02ed9540e417343b3",
+     "triangles": 154,
+     "master_bytes": 13816
+    },
+    "lod3": {
+     "file": "cypress_a_lod3.glb",
+     "bytes": 2716,
+     "sha256": "ac66841997d73cb86f7472d71550a03b69ce6c2f9af8926c8c5628e91d66ac27",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "cypress_b": {
+   "species": "cypress",
+   "variant": "b",
+   "height_m": 14.79,
+   "crown_radius_m": 1.6,
+   "lods": {
+    "lod0": {
+     "file": "cypress_b_lod0.glb",
+     "bytes": 210856,
+     "sha256": "00fb49456f5a9619d4eb927f810046b354b48783e6789f4784248ed1b319eada",
+     "triangles": 7290,
+     "master_bytes": 758756
+    },
+    "lod1": {
+     "file": "cypress_b_lod1.glb",
+     "bytes": 21824,
+     "sha256": "3e287ecef6c9ba869cb642d8c0a16d7a41fe8c3ef282222fdb16f906ae111b22",
+     "triangles": 680,
+     "master_bytes": 65120
+    },
+    "lod2": {
+     "file": "cypress_b_lod2.glb",
+     "bytes": 7036,
+     "sha256": "c3373c76883ef0bbffeacc9fa153286a5a309aff4a898b61110f15e9c8df88f7",
+     "triangles": 148,
+     "master_bytes": 13612
+    },
+    "lod3": {
+     "file": "cypress_b_lod3.glb",
+     "bytes": 2716,
+     "sha256": "27735cbd86d0c7e431abd7b0f53ae91d8f9a085a679cac284b35f01dba19ff8c",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "blackpine_a": {
+   "species": "blackpine",
+   "variant": "a",
+   "height_m": 14.51,
+   "crown_radius_m": 4.19,
+   "lods": {
+    "lod0": {
+     "file": "blackpine_a_lod0.glb",
+     "bytes": 271708,
+     "sha256": "0db864df31f4b41d898cf1a2f2ecdb9d3c8973e8d4e87a35bc8cd0a0064d331b",
+     "triangles": 14124,
+     "master_bytes": 1108716
+    },
+    "lod1": {
+     "file": "blackpine_a_lod1.glb",
+     "bytes": 29788,
+     "sha256": "1c0ab23783a1fd88b0ed22f43d5330d0ddc714f7ca25175d70c9ab5f7a530352",
+     "triangles": 1510,
+     "master_bytes": 102708
+    },
+    "lod2": {
+     "file": "blackpine_a_lod2.glb",
+     "bytes": 9316,
+     "sha256": "30ab41d6a2c8cad47277639100204fd74295d85c23ba3398a290bcf5362b4d9c",
+     "triangles": 358,
+     "master_bytes": 22160
+    },
+    "lod3": {
+     "file": "blackpine_a_lod3.glb",
+     "bytes": 2716,
+     "sha256": "d336087baefeb5953f4ae472fec20d542a4e83eb61eb7a84a4826933158150c2",
+     "triangles": 8,
+     "master_bytes": 2232
+    }
+   }
+  },
+  "blackpine_b": {
+   "species": "blackpine",
+   "variant": "b",
+   "height_m": 13.99,
+   "crown_radius_m": 4.08,
+   "lods": {
+    "lod0": {
+     "file": "blackpine_b_lod0.glb",
+     "bytes": 275800,
+     "sha256": "d812b42400f679f5e17be7be4bdbec0bdcbe1cca57da303fc71ddf9216afc8f3",
+     "triangles": 14124,
+     "master_bytes": 1112920
+    },
+    "lod1": {
+     "file": "blackpine_b_lod1.glb",
+     "bytes": 28604,
+     "sha256": "8ff728f93c471db00f38f9219c9c5286d9b69fc0b6504e3f057c3e4373b1be8a",
+     "triangles": 1410,
+     "master_bytes": 97528
+    },
+    "lod2": {
+     "file": "blackpine_b_lod2.glb",
+     "bytes": 10192,
+     "sha256": "571afb7cb5e09d477e4297be5fccb1a4fe1d608f607dd2869adbc43928abf43e",
+     "triangles": 466,
+     "master_bytes": 25892
+    },
+    "lod3": {
+     "file": "blackpine_b_lod3.glb",
+     "bytes": 2716,
+     "sha256": "b23e09a460aef3da8d2574596f8b136a803601d815bd7dffb2023382f137317f",
+     "triangles": 8,
+     "master_bytes": 2232
+    }
+   }
+  },
+  "laurel_a": {
+   "species": "laurel",
+   "variant": "a",
+   "height_m": 5.07,
+   "crown_radius_m": 2.49,
+   "lods": {
+    "lod0": {
+     "file": "laurel_a_lod0.glb",
+     "bytes": 156496,
+     "sha256": "4a5fa0e3e46cea8cadb3d8e1ea23eecf79b3f5cdacaae93f54f16251aa086053",
+     "triangles": 12230,
+     "master_bytes": 664828
+    },
+    "lod1": {
+     "file": "laurel_a_lod1.glb",
+     "bytes": 13880,
+     "sha256": "f82ec7c34b87d9f2d038fce9640b5378d1e474a1d05a3521f83dd31746ceea26",
+     "triangles": 518,
+     "master_bytes": 39080
+    },
+    "lod2": {
+     "file": "laurel_a_lod2.glb",
+     "bytes": 5040,
+     "sha256": "f3aa2ffca79dc5d3223e80696ad6aa043ea37fc7bdd6091c16536912f1bafe9f",
+     "triangles": 64,
+     "master_bytes": 7532
+    },
+    "lod3": {
+     "file": "laurel_a_lod3.glb",
+     "bytes": 2712,
+     "sha256": "ad391cfe70c6d87f8926a9444cd30396d2ad96788d3215a7f2ccc7d41fc0006e",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "laurel_b": {
+   "species": "laurel",
+   "variant": "b",
+   "height_m": 5.13,
+   "crown_radius_m": 2.65,
+   "lods": {
+    "lod0": {
+     "file": "laurel_b_lod0.glb",
+     "bytes": 154048,
+     "sha256": "9a2cf48394ec3e0060163b4c7ceed262456505ee979b379f39ce407c24e66107",
+     "triangles": 12020,
+     "master_bytes": 653856
+    },
+    "lod1": {
+     "file": "laurel_b_lod1.glb",
+     "bytes": 14116,
+     "sha256": "ba8856d578ea3c83889d50e126a1cfd74ae2792c599113d2a2de733819de5b66",
+     "triangles": 538,
+     "master_bytes": 40112
+    },
+    "lod2": {
+     "file": "laurel_b_lod2.glb",
+     "bytes": 5036,
+     "sha256": "b0cb9f74bbd21e6acd4be4679d3a69076dae4497a02ef6543c8685bcc05357b3",
+     "triangles": 64,
+     "master_bytes": 7532
+    },
+    "lod3": {
+     "file": "laurel_b_lod3.glb",
+     "bytes": 2712,
+     "sha256": "32e95fae452a0c8f7e037b1e985f3aa5d5c7d712afe4517080e342f608f3bd42",
+     "triangles": 8,
+     "master_bytes": 2224
+    }
+   }
+  },
+  "shrub_a": {
+   "species": "shrub",
+   "variant": "a",
+   "height_m": 1.9,
+   "crown_radius_m": 1.41,
+   "lods": {
+    "lod0": {
+     "file": "shrub_a_lod0.glb",
+     "bytes": 32592,
+     "sha256": "ee0c6e1dcbcfcac72495f84d4c201faea6d28f0fd40573858cc2ccd7825c469c",
+     "triangles": 1480,
+     "master_bytes": 107040
+    },
+    "lod1": {
+     "file": "shrub_a_lod1.glb",
+     "bytes": 6196,
+     "sha256": "27e267673ab259ed0e50c7c54237618fc029b74c8c1a182c121a1eb9256ab180",
+     "triangles": 80,
+     "master_bytes": 11276
+    },
+    "lod2": {
+     "file": "shrub_a_lod2.glb",
+     "bytes": 4168,
+     "sha256": "102a60552d288683c7c5962e24328a7d854c39b0694c4c044b3286bafcb83ca8",
+     "triangles": 32,
+     "master_bytes": 4832
+    },
+    "lod3": {
+     "file": "shrub_a_lod3.glb",
+     "bytes": 2704,
+     "sha256": "0687256e20555c8555bc15f2c4c09b6ffbe10cd85f5cab6bc55bc7d47cb42ba7",
+     "triangles": 8,
+     "master_bytes": 2208
+    }
+   }
+  },
+  "shrub_b": {
+   "species": "shrub",
+   "variant": "b",
+   "height_m": 1.82,
+   "crown_radius_m": 1.31,
+   "lods": {
+    "lod0": {
+     "file": "shrub_b_lod0.glb",
+     "bytes": 32604,
+     "sha256": "e1baa35557c1adde0253b797b1fe9f3300742b3dd2749a10ab15810a8073d5f3",
+     "triangles": 1508,
+     "master_bytes": 107332
+    },
+    "lod1": {
+     "file": "shrub_b_lod1.glb",
+     "bytes": 6248,
+     "sha256": "c0ab9f76ae82902162287a5f05d3aa81ed11a584905596efd062598a115abc92",
+     "triangles": 80,
+     "master_bytes": 11304
+    },
+    "lod2": {
+     "file": "shrub_b_lod2.glb",
+     "bytes": 4172,
+     "sha256": "1869798fc0a17cffebdf3ba559eab2c8889f9488ac7bd9727371a78cad87c5b8",
+     "triangles": 32,
+     "master_bytes": 4836
+    },
+    "lod3": {
+     "file": "shrub_b_lod3.glb",
+     "bytes": 2704,
+     "sha256": "af746f149a90dd9ea6b7ac0501b79e046508af0dbe83b538a0892ce3e4b13119",
+     "triangles": 8,
+     "master_bytes": 2208
+    }
+   }
+  }
+ },
+ "textures": {
+  "foliage_albedo.png": {
+   "file": "foliage_albedo.png",
+   "bytes": 4778338,
+   "sha256": "cbba880b14b9d9bfcd1d14441fb429e002be2e3427c976b6c973bf2fef136be2"
+  },
+  "foliage_normal.png": {
+   "file": "foliage_normal.png",
+   "bytes": 1462950,
+   "sha256": "c89b6f92069c30b6999b6661aea78c1418dab6226c2a1d16efc8d3010cec07f4"
+  },
+  "bark_broadleaf.jpg": {
+   "file": "bark_broadleaf.jpg",
+   "bytes": 269741,
+   "sha256": "d5c1a5cd9153b92c03945b5eb41cf6e1779a99e6791521c4a87e4fe949d45fa6"
+  },
+  "bark_broadleaf_normal.jpg": {
+   "file": "bark_broadleaf_normal.jpg",
+   "bytes": 424524,
+   "sha256": "2a9c5609a2f7dfb810c405f7776eebc7f77717018313ad3aa869af8e1f4b43b8"
+  },
+  "bark_pine.jpg": {
+   "file": "bark_pine.jpg",
+   "bytes": 246566,
+   "sha256": "f442a4ce7f1bb30cc0aefee64a3c07c70c48f7ef5c1f3a2171c9fc1185c27b81"
+  },
+  "bark_pine_normal.jpg": {
+   "file": "bark_pine_normal.jpg",
+   "bytes": 347744,
+   "sha256": "1d031d8a9a9914f418452de82b2d74c080c5c34a733d4b0ffeebd2fdb23ab7d7"
+  },
+  "impostors_albedo.png": {
+   "file": "impostors_albedo.png",
+   "bytes": 4666131,
+   "sha256": "3c9a6f26061aeadf177c04365366c720f1e545df4b5193eded853659413c9783"
+  },
+  "impostors_normal.png": {
+   "file": "impostors_normal.png",
+   "bytes": 3761596,
+   "sha256": "5bf8b2257e499b1625effe2102b4649b5e03ab175cfb98897cb1346e053b27fa"
+  }
+ },
+ "impostors": {
+  "atlas_px": [
+   2048,
+   2048
+  ],
+  "tile_px": 256,
+  "views": 8,
+  "elevation_deg": 0,
+  "rows": [
+   "oak",
+   "linden",
+   "plane",
+   "stonepine",
+   "cypress",
+   "blackpine",
+   "laurel",
+   "shrub"
+  ],
+  "view_rule": "tile k: camera at azimuth 2*pi*k/8 from +Z towards +X, looking at the trunk; quad local frame x right, y up",
+  "species": {
+   "oak": {
+    "row": 0,
+    "half_extent_m": 6.739,
+    "centre_y_m": 6.604,
+    "baked_from": "oak_a_lod0"
+   },
+   "linden": {
+    "row": 1,
+    "half_extent_m": 8.424,
+    "centre_y_m": 8.256,
+    "baked_from": "linden_a_lod0"
+   },
+   "plane": {
+    "row": 2,
+    "half_extent_m": 10.904,
+    "centre_y_m": 10.686,
+    "baked_from": "plane_a_lod0"
+   },
+   "stonepine": {
+    "row": 3,
+    "half_extent_m": 7.94,
+    "centre_y_m": 7.782,
+    "baked_from": "stonepine_a_lod0"
+   },
+   "cypress": {
+    "row": 4,
+    "half_extent_m": 7.888,
+    "centre_y_m": 7.731,
+    "baked_from": "cypress_a_lod0"
+   },
+   "blackpine": {
+    "row": 5,
+    "half_extent_m": 7.545,
+    "centre_y_m": 7.394,
+    "baked_from": "blackpine_a_lod0"
+   },
+   "laurel": {
+    "row": 6,
+    "half_extent_m": 2.636,
+    "centre_y_m": 2.584,
+    "baked_from": "laurel_a_lod0"
+   },
+   "shrub": {
+    "row": 7,
+    "half_extent_m": 1.466,
+    "centre_y_m": 1.466,
+    "baked_from": "shrub_a_lod0"
+   }
+  }
+ },
+ "frame": "origin = trunk base on the ground, +Y up, metres; instance transform = translate(x, y_ground, z) * rotateY(yaw) * scale(s)",
+ "encoding": "meshopt (gltfpack -cc -kn -km -ke -kv -vtf -tr -vp 14); textures referenced as ../tex/<name>",
+ "totals_bytes": {
+  "masters": 22830260,
+  "published_glb": 5844936,
+  "textures": 15957590
+ }
+}

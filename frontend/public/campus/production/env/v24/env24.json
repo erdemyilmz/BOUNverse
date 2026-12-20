@@ -1,0 +1,58 @@
+{
+ "schema": "bounverse.env.v24",
+ "step": "24A",
+ "frame": "campus-local metres: X east, Y up, Z south; absolute positions",
+ "contract": "ENVIRONMENT_HANDOFF_24A.md",
+ "vegetation": {
+  "library": "trees/trees24.json",
+  "placements": "vegetation/vegetation24.json",
+  "lod_distance_m": [
+   30,
+   110,
+   450,
+   5000
+  ],
+  "understory_lod_distance_m": [
+   18,
+   60,
+   180,
+   600
+  ]
+ },
+ "terrain": {
+  "materials": "terrain/terrain24.json",
+  "schema": "bounverse.terrain-materials.v24",
+  "bytes": 13348298,
+  "note": "control maps and PBR layers only; terrain geometry, heights, shoreline and colliders are unchanged (22A chunks, campus terrain.glb)"
+ },
+ "buildings": {
+  "near_buildings": "buildings/buildings24.json",
+  "schema": "bounverse.near-buildings.v24",
+  "replaces_23a_chunks": [
+   "b_-1_-1",
+   "b_-1_-2",
+   "b_-1_0",
+   "b_-1_1",
+   "b_-2_-1",
+   "b_-2_-2",
+   "b_-2_0",
+   "b_-2_1",
+   "b_0_-1",
+   "b_0_-2",
+   "b_0_0",
+   "b_0_1",
+   "b_1_-1",
+   "b_1_-2",
+   "b_1_0",
+   "b_1_1"
+  ],
+  "lod_distance_m": [
+   700.0,
+   2600.0
+  ]
+ },
+ "props": {
+  "library": "props/props24.json",
+  "schema": "bounverse.props.v24"
+ }
+}

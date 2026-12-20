@@ -1,0 +1,233 @@
+{
+ "families": {
+  "yali": {
+   "bay_m": 2.6,
+   "storey_m": 3.1,
+   "ground_storey_m": 3.4,
+   "tile_m": [
+    10.4,
+    12.4
+   ],
+   "ground_tile_m": [
+    10.4,
+    3.4
+   ],
+   "upper": {
+    "albedo": "yali_upper_albedo.jpg",
+    "normal": "yali_upper_normal.jpg",
+    "arm": "yali_upper_arm.jpg",
+    "night": "yali_upper_night.jpg"
+   },
+   "balcony_bays": [],
+   "ground": {
+    "albedo": "yali_ground_albedo.jpg",
+    "normal": "yali_ground_normal.jpg",
+    "arm": "yali_ground_arm.jpg",
+    "night": "yali_ground_night.jpg"
+   }
+  },
+  "traditional": {
+   "bay_m": 3.0,
+   "storey_m": 3.1,
+   "ground_storey_m": 3.4,
+   "tile_m": [
+    12.0,
+    12.4
+   ],
+   "ground_tile_m": [
+    12.0,
+    3.4
+   ],
+   "upper": {
+    "albedo": "traditional_upper_albedo.jpg",
+    "normal": "traditional_upper_normal.jpg",
+    "arm": "traditional_upper_arm.jpg",
+    "night": "traditional_upper_night.jpg"
+   },
+   "balcony_bays": [],
+   "ground": {
+    "albedo": "traditional_ground_albedo.jpg",
+    "normal": "traditional_ground_normal.jpg",
+    "arm": "traditional_ground_arm.jpg",
+    "night": "traditional_ground_night.jpg"
+   }
+  },
+  "apartment_old": {
+   "bay_m": 3.4,
+   "storey_m": 3.1,
+   "ground_storey_m": 3.4,
+   "tile_m": [
+    13.6,
+    12.4
+   ],
+   "ground_tile_m": [
+    13.6,
+    3.4
+   ],
+   "upper": {
+    "albedo": "apartment_old_upper_albedo.jpg",
+    "normal": "apartment_old_upper_normal.jpg",
+    "arm": "apartment_old_upper_arm.jpg",
+    "night": "apartment_old_upper_night.jpg"
+   },
+   "balcony_bays": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "ground": {
+    "albedo": "apartment_old_ground_albedo.jpg",
+    "normal": "apartment_old_ground_normal.jpg",
+    "arm": "apartment_old_ground_arm.jpg",
+    "night": "apartment_old_ground_night.jpg"
+   }
+  },
+  "apartment_modern": {
+   "bay_m": 3.6,
+   "storey_m": 3.1,
+   "ground_storey_m": 3.4,
+   "tile_m": [
+    14.4,
+    12.4
+   ],
+   "ground_tile_m": [
+    14.4,
+    3.4
+   ],
+   "upper": {
+    "albedo": "apartment_modern_upper_albedo.jpg",
+    "normal": "apartment_modern_upper_normal.jpg",
+    "arm": "apartment_modern_upper_arm.jpg",
+    "night": "apartment_modern_upper_night.jpg"
+   },
+   "balcony_bays": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "ground": {
+    "albedo": "apartment_modern_ground_albedo.jpg",
+    "normal": "apartment_modern_ground_normal.jpg",
+    "arm": "apartment_modern_ground_arm.jpg",
+    "night": "apartment_modern_ground_night.jpg"
+   }
+  },
+  "civic": {
+   "bay_m": 4.0,
+   "storey_m": 3.6,
+   "ground_storey_m": 3.4,
+   "tile_m": [
+    16.0,
+    14.4
+   ],
+   "ground_tile_m": [
+    16.0,
+    3.4
+   ],
+   "upper": {
+    "albedo": "civic_upper_albedo.jpg",
+    "normal": "civic_upper_normal.jpg",
+    "arm": "civic_upper_arm.jpg",
+    "night": "civic_upper_night.jpg"
+   },
+   "balcony_bays": [],
+   "ground": {
+    "albedo": "civic_ground_albedo.jpg",
+    "normal": "civic_ground_normal.jpg",
+    "arm": "civic_ground_arm.jpg",
+    "night": "civic_ground_night.jpg"
+   }
+  }
+ },
+ "surfaces": {
+  "roof_tile": {
+   "albedo": "roof_tile_albedo.jpg",
+   "normal": "roof_tile_normal.jpg",
+   "arm": "roof_tile_arm.jpg",
+   "tile_m": 2.5,
+   "source": "Poly Haven clay_roof_tiles_02 (CC0)"
+  },
+  "stone": {
+   "albedo": "stone_albedo.jpg",
+   "normal": "stone_normal.jpg",
+   "arm": "stone_arm.jpg",
+   "tile_m": 3.0,
+   "source": "Poly Haven old_stone_wall (CC0)"
+  }
+ },
+ "note": "albedo near-white: multiply by the per-building COLOR_0 (linear) for paint colour; roof_tile and stone are true colour"
+}
