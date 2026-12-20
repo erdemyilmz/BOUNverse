@@ -1,4 +1,4 @@
-import {siteFetch} from './site';
+import {siteFetch,publicSite} from './site';
 import * as T from 'three';
 import {mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
@@ -23,13 +23,21 @@ export function distantGeometry(kind:Index['batches'][number]['kind']){
 }
 
 export function releaseStrait(group:T.Group,water:T.Material){
+ const geometries=new Set<T.BufferGeometry>(),materials=new Set<T.Material>(),textures=new Set<T.Texture>();
  group.removeFromParent();
  group.traverse(o=>{
   if(!(o instanceof T.Mesh))return;
   if(o instanceof T.InstancedMesh)o.dispose();
-  o.geometry.dispose();
-  for(const m of Array.isArray(o.material)?o.material:[o.material])if(m!==water){m.map?.dispose();m.dispose();}
+  geometries.add(o.geometry);
+  for(const m of Array.isArray(o.material)?o.material:[o.material])if(m!==water){materials.add(m);if(m.map)textures.add(m.map);}
  });
+ geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());textures.forEach(t=>t.dispose());
+}
+
+/** Preserve every source instance/colour; spatial bounds allow ordinary camera frustum culling. */
+export function contextCells(values:Float32Array,size=1024){
+ if(values.length%10)throw Error('Invalid geographic instance stride');
+ const cells=new Map<string,number[]>();for(let i=0;i<values.length;i+=10){const k=Math.floor(values[i]/size)+','+Math.floor(values[i+2]/size),list=cells.get(k)??[];list.push(i);cells.set(k,list);}return cells;
 }
 
 export async function loadStrait(water:T.Material,renderer:T.WebGLRenderer,signal:AbortSignal,seaY:number,publication:string){
@@ -67,7 +75,7 @@ export async function loadStrait(water:T.Material,renderer:T.WebGLRenderer,signa
   const loader=new GLTFLoader();
   for(const [offset,length] of index.marks){
    signal.throwIfAborted();
-   group.add((await loader.parseAsync(bytes.slice(offset,offset+length),root)).scene);
+   const landmark=(await loader.parseAsync(bytes.slice(offset,offset+length),root)).scene;landmark.userData.contextLandmark=index.marks.findIndex(v=>v[0]===offset);group.add(landmark);
    await tick();
   }
   const v=new T.Vector3(),scale=new T.Vector3(),q=new T.Quaternion(),up=new T.Vector3(0,1,0),mat=new T.Matrix4(),colour=new T.Color();
@@ -75,12 +83,10 @@ export async function loadStrait(water:T.Material,renderer:T.WebGLRenderer,signa
    signal.throwIfAborted();
    if(length%40)throw Error('Invalid context instance stride');
    const a=new Float32Array(bytes,offset,length/4),crown=kind==='crown';
-   const geometry=distantGeometry(kind);
-   const batch=new T.InstancedMesh(geometry,new T.MeshStandardMaterial({roughness:crown?1:.9,flatShading:true}),a.length/10);
+   const geometry=distantGeometry(kind),material=new T.MeshStandardMaterial({roughness:crown?1:.9,flatShading:true});material.userData.contextKind=crown?'forest':'structure';
    // Publisher minViewDistance protects the near campus vegetation library.
    // Reject the entire instance by centre, including all vertices at its edge.
    if(crown){
-    const material=batch.material as T.MeshStandardMaterial;
     material.customProgramCacheKey=()=> 'strait-crown-150m';
     material.onBeforeCompile=shader=>{
      shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>',`#include <project_vertex>
@@ -88,12 +94,11 @@ export async function loadStrait(water:T.Material,renderer:T.WebGLRenderer,signa
        if(dot(crownOffset,crownOffset)<22500.0) gl_Position=vec4(2.,2.,2.,1.);`);
     };
    }
-   for(let i=0;i<a.length;i+=10){
-    batch.setMatrixAt(i/10,mat.compose(v.fromArray(a,i),q.setFromAxisAngle(up,a[i+3]),scale.fromArray(a,i+4)));
-    batch.setColorAt(i/10,colour.setRGB(a[i+7],a[i+8],a[i+9],T.SRGBColorSpace));
-   }
-   if(crown)crowns+=batch.count;else structures+=batch.count;
-   batch.computeBoundingSphere();group.add(batch);await tick();
+   const cells=!publicSite&&!new URLSearchParams(location.search).has('legacyEnvironment23')?contextCells(a):new Map([['legacy',Array.from({length:a.length/10},(_,i)=>i*10)]]);
+   let prepared=0;for(const [cell,offsets]of cells){const batch=new T.InstancedMesh(geometry,material,offsets.length);batch.name='context-'+kind+'-'+cell;batch.userData.contextCell=cell;
+    for(let j=0;j<offsets.length;j++){const i=offsets[j];batch.setMatrixAt(j,mat.compose(v.fromArray(a,i),q.setFromAxisAngle(up,a[i+3]),scale.fromArray(a,i+4)));batch.setColorAt(j,colour.setRGB(a[i+7],a[i+8],a[i+9],T.SRGBColorSpace));}
+    if(crown)crowns+=batch.count;else structures+=batch.count;batch.computeBoundingSphere();group.add(batch);if(++prepared%12===0)await tick();
+   }await tick();
   }
   signal.throwIfAborted();
   const mask=new T.DataTexture(new Uint8Array(bytes,index.mask[0],index.mask[1]),2048,2048,T.RedFormat);

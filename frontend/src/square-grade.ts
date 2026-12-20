@@ -1,3 +1,5 @@
+import {rendering24} from './rendering24';
+import {recomputeShadingNormals} from './shading-normals';
 import * as T from 'three';
 
 // Bound to the reviewed campus elevation datum. The boundary fades into each
@@ -54,7 +56,7 @@ export function gradeLegacyPaving(root:T.Group,support:(x:number,z:number)=>numb
    if(m.name.includes('curb')&&p.getY(i)<y-.45)continue;
    p.setY(i,y+.015);count++;changed=true;
   }
-  if(changed){p.needsUpdate=true;m.geometry.computeVertexNormals();m.geometry.computeBoundingSphere();m.geometry.computeBoundingBox();}
+  if(changed){p.needsUpdate=true;if(rendering24)recomputeShadingNormals(m.geometry);else m.geometry.computeVertexNormals();m.geometry.computeBoundingSphere();m.geometry.computeBoundingBox();}
  });
  if(count){root.userData.productionBakeGeometryChanged=true;root.userData.gradedVertices=count;}
 }

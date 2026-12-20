@@ -1,3 +1,4 @@
+import {rendering24} from './rendering24';
 import * as T from 'three';
 import {gradeAt,gradeTerrain,gradeWeight} from './square-grade';
 import R from '@dimforge/rapier3d-compat';
@@ -114,7 +115,7 @@ export class PedestrianInfrastructure {
   private markCourt(a:SurfaceArea,height:(x:number,z:number)=>number){
     const center=a.polygon.reduce((v,p)=>v.add(new T.Vector2(...p)),new T.Vector2()).multiplyScalar(1/a.polygon.length);let longest=0,axis=new T.Vector2(1,0);
     for(let i=0;i<a.polygon.length;i++){const p=a.polygon[i],q=a.polygon[(i+1)%a.polygon.length],v=new T.Vector2(q[0]-p[0],q[1]-p[1]);if(v.length()>longest){longest=v.length();axis=v.normalize();}}
-    const side=new T.Vector2(-axis.y,axis.x),local=a.polygon.map(p=>{const v=new T.Vector2(...p).sub(center);return new T.Vector2(v.dot(axis),v.dot(side));}),box=new T.Box2().setFromPoints(local),length=Math.min(a.sport==='tennis'?23.77:28,box.max.x-box.min.x-.8),width=Math.min(a.sport==='tennis'?10.97:15,box.max.y-box.min.y-.8),white=new T.MeshBasicMaterial({color:0xe5e9dd,side:T.DoubleSide});this.ownedMaterials.add(white);
+    const side=new T.Vector2(-axis.y,axis.x),local=a.polygon.map(p=>{const v=new T.Vector2(...p).sub(center);return new T.Vector2(v.dot(axis),v.dot(side));}),box=new T.Box2().setFromPoints(local),length=Math.min(a.sport==='tennis'?23.77:28,box.max.x-box.min.x-.8),width=Math.min(a.sport==='tennis'?10.97:15,box.max.y-box.min.y-.8),white=rendering24?new T.MeshStandardMaterial({color:0xe5e9dd,roughness:.9,metalness:0,side:T.DoubleSide}):new T.MeshBasicMaterial({color:0xe5e9dd,side:T.DoubleSide});this.ownedMaterials.add(white);
     const markingVertices:number[]=[],markingIndices:number[]=[];
     const line=(coords:Vec2[])=>{for(let i=1;i<coords.length;i++){const p=coords[i-1],q=coords[i],d=new T.Vector2(q[0]-p[0],q[1]-p[1]).normalize().multiplyScalar(.025),offset=markingVertices.length/3;for(const [v,sign]of [[p,-1],[p,1],[q,-1],[q,1]] as [Vec2,number][]){const x=center.x+axis.x*v[0]+side.x*v[1]-d.y*sign,z=center.y+axis.y*v[0]+side.y*v[1]+d.x*sign;markingVertices.push(x,height(x,z)+.014,z);}markingIndices.push(offset,offset+1,offset+2,offset+1,offset+3,offset+2);}};
     line([[-length/2,-width/2],[length/2,-width/2],[length/2,width/2],[-length/2,width/2],[-length/2,-width/2]]);line([[0,-width/2],[0,width/2]]);

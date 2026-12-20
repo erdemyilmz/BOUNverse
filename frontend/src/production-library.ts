@@ -1,3 +1,6 @@
+import {rendering24} from './rendering24';
+import {transitionLod,patchLod24,type LodTransition} from './vegetation-lod24';
+import {patchAerial24} from './aerial24';
 import {Residency,renderBytes} from './residency';
 import {restoreWindAttributes,transformNativeBranch} from './production-compression';
 import {EnvironmentWind,patchWind,foliageLighting,animatedShadows,isTreeCategory,isVegetationCategory,isFoliageMaterial} from './environment-wind';
@@ -10,7 +13,7 @@ import type {Quality} from './environment-lighting';
 import {stableSeed,treeAppearance} from './environment-vegetation';
 import {ProductionStore,disposeProductionObject,type ProductionAsset,type ProductionLod} from './production-assets';
 export interface EvidenceItem {id:string;kind:string;xz:[number,number];to?:[number,number];face?:[number,number];small?:boolean;status:string;source:string}
-export interface PlacedLibrary {id:string;asset:string;position:T.Vector3;matrix:T.Matrix4;kind:string;radius:number;height:number;source?:string;ready:boolean;lod?:ProductionLod}
+export interface PlacedLibrary {id:string;asset:string;position:T.Vector3;matrix:T.Matrix4;kind:string;radius:number;height:number;source?:string;ready:boolean;lod?:ProductionLod;transition24?:LodTransition;wanted24?:ProductionLod}
 type Parts={meshes:T.InstancedMesh[];lastUsed:number};
 type Entry={asset:ProductionAsset;placements:PlacedLibrary[];levels:Partial<Record<ProductionLod,Parts>>;loading:Set<ProductionLod>;error:string};
 // A nearby tree can cast into view even when its trunk is behind the camera.
@@ -81,6 +84,7 @@ export class ProductionLibrary {
  setQuality(value:Quality){this.quality=value;this.retained.trim(({low:0,medium:16,high:24,ultra:40}[value])*1024*1024);this.elapsed=1;const anisotropy=value==='low'?2:value==='medium'?8:16;for(const e of this.entries.values())for(const level of Object.values(e.levels))for(const mesh of level?.meshes??[])for(const material of Array.isArray(mesh.material)?mesh.material:[mesh.material])if(material instanceof T.MeshStandardMaterial)for(const key of ['map','normalMap','roughnessMap','metalnessMap','aoMap'] as const){const texture=material[key];if(texture&&texture.anisotropy!==anisotropy){texture.anisotropy=anisotropy;texture.needsUpdate=true;}}}
  setCamera(camera:T.Camera){this.camera=camera;}
  setWind(value:boolean){this.wind.configure({enabled:value});}
+ private observer24={value:new T.Vector3()};private shadows24={value:31};
  private settings(){return this.quality==='ultra'?{near:65,far:260,props:110}:this.quality==='high'?{near:45,far:210,props:90}:this.quality==='low'?{near:15,far:95,props:45}:{near:30,far:160,props:70};}
  private tree(e:Entry){return isTreeCategory(e.asset.category);}
  has(id:string){const e=this.entries.get(this.byId.get(id)?.asset??'');return !!e&&(!!e.levels.lod0||!!e.levels.lod1);}
@@ -101,11 +105,11 @@ export class ProductionLibrary {
   if(p.kind==='terrace-plant')return ['and-n1','and-c2','and-c1','and-s1','and-south-mass'].every(id=>this.has(id));
   return false;
  }
- update(position:T.Vector3,dt:number){this.position.copy(position);if(!this.enabled){if(performance.now()-this.disabledAt>12000)for(const e of this.entries.values())for(const lod of ['lod0','lod1'] as ProductionLod[]){e.levels[lod]?.meshes.forEach(disposeProductionObject);delete e.levels[lod];}return;}this.elapsed+=dt;const turned=this.camera&&Math.abs(this.camera.quaternion.dot(this.rotation))<.99999;if(this.elapsed<.18&&!turned)return;this.elapsed=0;if(this.camera){this.camera.updateMatrixWorld();this.rotation.copy(this.camera.quaternion);this.frustum.setFromProjectionMatrix(this.clip.multiplyMatrices(this.camera.projectionMatrix,this.camera.matrixWorldInverse));}const cfg=this.settings();
+ update(position:T.Vector3,dt:number){this.observer24.value.copy(position);this.shadows24.value=canopyRange(this.quality);this.position.copy(position);if(!this.enabled){if(performance.now()-this.disabledAt>12000)for(const e of this.entries.values())for(const lod of ['lod0','lod1'] as ProductionLod[]){e.levels[lod]?.meshes.forEach(disposeProductionObject);delete e.levels[lod];}return;}this.elapsed+=dt;const turned=this.camera&&Math.abs(this.camera.quaternion.dot(this.rotation))<.99999;if(this.elapsed<.18&&!turned)return;this.elapsed=0;if(this.camera){this.camera.updateMatrixWorld();this.rotation.copy(this.camera.quaternion);this.frustum.setFromProjectionMatrix(this.clip.multiplyMatrices(this.camera.projectionMatrix,this.camera.matrixWorldInverse));}const cfg=this.settings();
   for(const e of this.entries.values()){const far=e.asset.category==='grass'?22:this.tree(e)?cfg.far:cfg.props,near=e.asset.category==='grass'?7:this.tree(e)?cfg.near:Math.min(25,cfg.near);const selected=e.placements.filter(p=>p.position.distanceTo(position)<far);
    for(const p of selected)if(!p.ready){const y=this.ground(p.position.x,p.position.z);if(y!==undefined){p.position.y=y;p.matrix.setPosition(p.position);p.ready=true;}}
    for(const p of selected){const d=p.position.distanceTo(position),threshold=this.tree(e)?treeLodDistance(near,p.height):near;
-    if(!p.lod||Math.abs(d-threshold)>4)p.lod=d<threshold?'lod0':'lod1';}const needed=new Set(selected.filter(p=>p.ready).map(p=>p.lod!) as ProductionLod[]);
+    if(rendering24&&this.tree(e)){if(!p.wanted24||Math.abs(d-threshold)>4)p.wanted24=d<threshold?'lod0':'lod1';const state=transitionLod(p.lod,p.wanted24,e.levels,this.wind.time.value,p.transition24);p.lod=state.current;p.transition24=state.transition;}else if(!p.lod||Math.abs(d-threshold)>4)p.lod=d<threshold?'lod0':'lod1';}const needed=new Set(selected.filter(p=>p.ready).flatMap(p=>rendering24&&this.tree(e)?[p.lod!,p.wanted24??p.lod!]:[p.lod!]) as ProductionLod[]);
    for(const lod of needed)if(!e.levels[lod]&&!e.loading.has(lod)&&!e.error){
     const reuse=this.retained.take(e.asset.lods[lod].sha256);
     if(reuse){e.levels[lod]=reuse;reuse.lastUsed=performance.now();for(const m of reuse.meshes)this.group.add(m);this.revision++;this.changed();}
@@ -115,7 +119,7 @@ export class ProductionLibrary {
    for(const lod of ['lod0','lod1'] as ProductionLod[]){
     const parts=e.levels[lod];if(!parts)continue;
     const group=selected.filter(p=>{
-     if(!p.ready||this.covered(p)||p.lod!==lod&&e.levels[p.lod!])return false;
+     if(!p.ready||this.covered(p)||(p.transition24?![p.transition24.from,p.transition24.to].includes(lod):p.lod!==lod&&!!e.levels[p.lod!]))return false;
      if(!this.camera||tree&&p.position.distanceToSquared(position)<shadowRange*shadowRange)return true;
      this.sphere.center.copy(p.position);this.sphere.center.y+=p.height*.5;
      this.sphere.radius=Math.hypot(p.radius,p.height*.5)+(tree?.35:0);
@@ -123,9 +127,9 @@ export class ProductionLibrary {
     });
     if(group.length)parts.lastUsed=performance.now();
     for(const mesh of parts.meshes){
-     mesh.castShadow=this.quality!=='low'&&e.asset.category!=='grass';
+     mesh.castShadow=this.quality!=='low'&&e.asset.category!=='grass'&&(!rendering24||!tree||group.some(p=>p.position.distanceToSquared(position)<shadowRange*shadowRange));
      const old=this.lastGroups.get(mesh);
-     if(old&&old.length===group.length&&group.every((p,i)=>old[i]===p))continue;
+     const key24=rendering24&&tree?group.map(p=>p.id+':'+(p.transition24?.start??'')+':'+(p.transition24?.to??'')).join('|'):'';if(old&&old.length===group.length&&group.every((p,i)=>old[i]===p)&&mesh.userData.lodKey24===key24)continue;mesh.userData.lodKey24=key24;
      this.lastGroups.set(mesh,group);
      const native=mesh.userData.nativeSize as T.Vector3;
      for(let i=0;i<group.length;i++){
@@ -133,9 +137,9 @@ export class ProductionLibrary {
       p.matrix.decompose(this.translationScratch,this.rotationScratch,scale);
       if(e.asset.id==='hedge_procedural')scale.divide(native);
       else scale.setScalar(scale.y/native.y);
-      mesh.setMatrixAt(i,this.instance.compose(this.translationScratch,this.rotationScratch,scale));
+      mesh.setMatrixAt(i,this.instance.compose(this.translationScratch,this.rotationScratch,scale));if(rendering24&&tree){const a=mesh.geometry.attributes.instanceLod24 as T.InstancedBufferAttribute,t=p.transition24;a.setXY(i,t?.start??0,t?(lod===t.to?1:-1):0);}
      }
-     mesh.count=group.length;mesh.visible=group.length>0;mesh.instanceMatrix.needsUpdate=true;
+     if(rendering24&&tree)(mesh.geometry.attributes.instanceLod24 as T.InstancedBufferAttribute).needsUpdate=true;mesh.count=group.length;mesh.visible=group.length>0;mesh.instanceMatrix.needsUpdate=true;
      if(group.length){mesh.computeBoundingSphere();if(tree&&mesh.boundingSphere)mesh.boundingSphere.radius+=.45;}
     }
     if(!needed.has(lod)&&performance.now()-parts.lastUsed>12000){for(const m of parts.meshes)m.removeFromParent();
@@ -152,7 +156,7 @@ export class ProductionLibrary {
    m.userData.calibratedLeaf=true;
  }
  m.alphaTest=m.map?Math.max(m.alphaTest,.35):m.alphaTest;foliageLighting(m);}patchWind(m,this.wind,{height:Math.max(.1,size.y),foliage:leaf,grass:e.asset.category==='grass',authored:geometry.hasAttribute('_wind'),branchRig:geometry.hasAttribute('_branch'),profile:e.asset.wind});}}
-    const mesh=new T.InstancedMesh(geometry,material,Math.max(1,e.placements.length));mesh.count=0;mesh.receiveShadow=true;mesh.name='production-library-'+e.asset.id+'-'+lod;mesh.userData.nativeSize=size;mesh.userData.productionVariantBand=band;if(isVegetationCategory(e.asset.category)||/cypress/.test(e.asset.id??''))animatedShadows(mesh,this.wind,{height:Math.max(.1,size.y),foliage:isFoliageMaterial(Array.isArray(material)?material[0]:material),grass:e.asset.category==='grass',authored:geometry.hasAttribute('_wind'),branchRig:geometry.hasAttribute('_branch'),profile:e.asset.wind});parts.push(mesh);if(this.renderer&&this.camera)await this.store.prepare(mesh,this.renderer,this.camera,this.scene);if(!this.active){parts.forEach(disposeProductionObject);return;}this.group.add(mesh);}root.traverse(o=>{if(o instanceof T.Mesh)o.geometry.dispose();});e.levels[lod]={meshes:parts,lastUsed:performance.now()};this.revision++;this.changed();}catch(error){parts.forEach(disposeProductionObject);e.error=String(error);}finally{e.loading.delete(lod);}}
- snapshot(){return {residency:this.retained.snapshot(),registered:this.entries.size,placed:this.placements.length,revision:this.revision,assets:[...this.entries.values()].map(e=>({id:e.asset.id,placements:e.placements.length,nativeBounds:Object.values(e.levels)[0]?.meshes[0]?.userData.nativeSize?.toArray(),variantBand:Object.values(e.levels)[0]?.meshes[0]?.userData.productionVariantBand,loaded:Object.keys(e.levels),loading:[...e.loading],error:e.error,instances:Object.values(e.levels).reduce((n,p)=>n+(p?.meshes[0]?.count??0),0)}))};}
+    for(const m of Array.isArray(material)?material:[material])if(m instanceof T.MeshStandardMaterial)patchAerial24(m);const mesh=new T.InstancedMesh(geometry,material,Math.max(1,e.placements.length));mesh.count=0;mesh.receiveShadow=true;mesh.name='production-library-'+e.asset.id+'-'+lod;mesh.userData.nativeSize=size;mesh.userData.productionVariantBand=band;if(isVegetationCategory(e.asset.category)||/cypress/.test(e.asset.id??''))animatedShadows(mesh,this.wind,{height:Math.max(.1,size.y),foliage:isFoliageMaterial(Array.isArray(material)?material[0]:material),grass:e.asset.category==='grass',authored:geometry.hasAttribute('_wind'),branchRig:geometry.hasAttribute('_branch'),profile:e.asset.wind});if(rendering24&&this.tree(e)){geometry.setAttribute('instanceLod24',new T.InstancedBufferAttribute(new Float32Array(Math.max(1,e.placements.length)*2),2));for(const m of Array.isArray(material)?material:[material])patchLod24(m,this.wind.time,this.observer24,this.shadows24);if(mesh.customDepthMaterial)patchLod24(mesh.customDepthMaterial,this.wind.time,this.observer24,this.shadows24,true);if(mesh.customDistanceMaterial)patchLod24(mesh.customDistanceMaterial,this.wind.time,this.observer24,this.shadows24,true);}parts.push(mesh);if(this.renderer&&this.camera)await this.store.prepare(mesh,this.renderer,this.camera,this.scene);if(!this.active){parts.forEach(disposeProductionObject);return;}this.group.add(mesh);}root.traverse(o=>{if(o instanceof T.Mesh)o.geometry.dispose();});e.levels[lod]={meshes:parts,lastUsed:performance.now()};this.revision++;this.changed();}catch(error){parts.forEach(disposeProductionObject);e.error=String(error);}finally{e.loading.delete(lod);}}
+ snapshot(){return {lod24:{enabled:rendering24,durationSeconds:.8,shadowRadius:canopyRange(this.quality),transitions:this.placements.filter(p=>p.transition24).length,passes:['colour','depth','distance']},residency:this.retained.snapshot(),registered:this.entries.size,placed:this.placements.length,revision:this.revision,assets:[...this.entries.values()].map(e=>({id:e.asset.id,placements:e.placements.length,nativeBounds:Object.values(e.levels)[0]?.meshes[0]?.userData.nativeSize?.toArray(),variantBand:Object.values(e.levels)[0]?.meshes[0]?.userData.productionVariantBand,loaded:Object.keys(e.levels),loading:[...e.loading],error:e.error,instances:Object.values(e.levels).reduce((n,p)=>n+(p?.meshes[0]?.count??0),0)}))};}
  dispose(){this.active=false;this.retained.trim(0);for(const e of this.entries.values())for(const p of Object.values(e.levels))p?.meshes.forEach(disposeProductionObject);this.group.removeFromParent();}
 }

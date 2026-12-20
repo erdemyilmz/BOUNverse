@@ -1,3 +1,6 @@
+import {rendering24} from './rendering24';
+import {packedGrass24} from './surface-pack24';
+import {patchAerial24} from './aerial24';
 import * as T from 'three';
 import {PhotographicLawn,lawnShader,lawnBlend} from './photographic-lawn';
 import type {Campus} from './types';
@@ -54,6 +57,10 @@ export class EnvironmentMaterials {
   surface(surface:Surface,landcover?:T.Texture,edgeFade=false){
     const key=surface+(landcover?':'+landcover.uuid:'')+(edgeFade?':edge':'');if(this.cache.has(key))return this.cache.get(key)!;
     const maps=this.set(surface==='court'?'concrete':surface),m=new T.MeshStandardMaterial({name:'environment-'+surface,color:surface==='court'?0x407868:0xffffff,map:maps.color,normalMap:maps.normal,normalScale:new T.Vector2(surface==='grass'?.55:surface==='court'?.18:surface==='cobblestone'?.85:.65,surface==='grass'?.55:surface==='court'?.18:surface==='cobblestone'?.85:.65),roughnessMap:maps.arm,aoMap:maps.ao,aoMapIntensity:.8,roughness:1,metalness:0});
+    if(rendering24&&surface==='grass'){
+      const packed=new T.DataTexture(new Uint8Array([255,255,0,255]),1,1);packed.name='runtime24 AO.R roughness.G';packed.wrapS=packed.wrapT=T.RepeatWrapping;packed.magFilter=T.LinearFilter;packed.minFilter=T.LinearMipmapLinearFilter;packed.generateMipmaps=true;packed.anisotropy=this.anisotropy;packed.needsUpdate=true;this.textures.push(packed);m.roughnessMap=m.aoMap=packed;
+      this.pending++;void packedGrass24(maps.ao,maps.arm,packed).catch(e=>this.failed.push(String(e))).finally(()=>this.pending--);
+    }
     const macro=surface==='grass'?this.set('grass-macro').color:maps.color;
     const paving=surface==='grass'&&landcover?this.set('stone').color:maps.color,asphalt=surface==='grass'&&landcover?this.set('asphalt').color:maps.color;
     const pavingMaps=surface==='grass'&&landcover?this.set('stone'):maps,asphaltMaps=surface==='grass'&&landcover?this.set('asphalt'):maps;
@@ -119,7 +126,8 @@ export class EnvironmentMaterials {
       if(surface==='grass'&&landcover)shader.fragmentShader=shader.fragmentShader.replace('#include <aomap_fragment>',T.ShaderChunk.aomap_fragment.replace('texture2D( aoMap, vAoMapUv )','mix(mix(texture2D(envPavingArm,envWorld.xz/2.0),texture2D(envAsphaltArm,envWorld.xz/3.0),envRoad),mix(grassNoTile(aoMap,vAoMapUv),lawnOrh,lawnMix),envVegetation)'));
     };
     m.customProgramCacheKey=()=>`environment-v4-${surface}-${!!landcover}-${edgeFade}`;
-    this.materials.push(m);this.cache.set(key,m);return m;
+    if(rendering24&&surface==='grass'){const before=m.onBeforeCompile.bind(m);m.onBeforeCompile=(s,r)=>{before(s,r);s.fragmentShader=s.fragmentShader.replace('#include <aomap_pars_fragment>',T.ShaderChunk.aomap_pars_fragment.replace('uniform sampler2D aoMap;','#define aoMap roughnessMap\n'));};const cache=m.customProgramCacheKey();m.customProgramCacheKey=()=>cache+':shared-AO-rough24';}
+    patchAerial24(m);this.materials.push(m);this.cache.set(key,m);return m;
   }
   /** Replace known procedural surfaces only; never touch photographic reconstruction materials. */
   apply(root:T.Object3D,kind:string){
