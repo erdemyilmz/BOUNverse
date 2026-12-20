@@ -1,0 +1,26 @@
+{
+ "iteration": "Step 24A environmental assets, 2026-12-20",
+ "authorised_usd": "about 10-20 per iteration; ask Erdem before exceeding 20",
+ "hard_cap_usd": 20.0,
+ "entries": [
+  {
+   "at": "2026-12-20",
+   "service": "Poly Haven API (CC0 textures: forest_leaves_02, rocky_terrain_02, dry_ground_01, rock_face, aerial_rocks_02)",
+   "usd": 0.0,
+   "status": "free download, provenance.json per asset"
+  },
+  {
+   "at": "2026-12-20",
+   "service": "World Labs Atlas / Marble",
+   "usd": 0.0,
+   "status": "not used: produces Gaussian-splat worlds, not instanceable meshes; the 23A account answered 402 CREDITS_UNAVAILABLE"
+  },
+  {
+   "at": "2026-12-20",
+   "service": "AI image-to-3D (Higgsfield generate_3d and similar)",
+   "usd": 0.0,
+   "status": "not used: procedural kit met the dimension evidence; see PERFORMANCE_ASSETS_24A.md section 6"
+  }
+ ],
+ "total_usd": 0.0
+}
