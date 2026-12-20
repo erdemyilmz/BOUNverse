@@ -1,0 +1,62 @@
+[
+  {
+    "phase": "walk-before",
+    "reverse": false,
+    "pass": true,
+    "samples": 332,
+    "fps": 136.91650173138717,
+    "p50": 5.600000000005821,
+    "p95": 14,
+    "p99": 25.099999999998545,
+    "max": 113.90000000000146,
+    "framesOver50ms": 16,
+    "heapMB": 917.741463,
+    "allGrounded": true,
+    "allInside": true
+  },
+  {
+    "phase": "walk-before",
+    "reverse": true,
+    "pass": true,
+    "samples": 335,
+    "fps": 110.40966931030655,
+    "p50": 8.299999999988358,
+    "p95": 16.70000000001164,
+    "p99": 33.40000000002328,
+    "max": 122.10000000000582,
+    "framesOver50ms": 12,
+    "heapMB": 897.990056,
+    "allGrounded": true,
+    "allInside": true
+  },
+  {
+    "phase": "walk-after",
+    "reverse": false,
+    "pass": true,
+    "samples": 326,
+    "fps": 115.43253842407985,
+    "p50": 8.299999999988358,
+    "p95": 16.69999999999709,
+    "p99": 30.5,
+    "max": 155.5,
+    "framesOver50ms": 21,
+    "heapMB": 1117.738429,
+    "allGrounded": true,
+    "allInside": true
+  },
+  {
+    "phase": "walk-after",
+    "reverse": true,
+    "pass": true,
+    "samples": 328,
+    "fps": 94.83541159046398,
+    "p50": 8.39999999999418,
+    "p95": 19.5,
+    "p99": 39,
+    "max": 113.89999999999418,
+    "framesOver50ms": 16,
+    "heapMB": 1065.012168,
+    "allGrounded": true,
+    "allInside": true
+  }
+]

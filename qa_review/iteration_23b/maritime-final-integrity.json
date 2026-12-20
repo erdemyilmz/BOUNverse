@@ -1,0 +1,279 @@
+{
+  "manifest": {
+    "url": "/campus/production/maritime/v23/manifest.json",
+    "bytes": 25820,
+    "sha256": "a483b2a0c9d182141737910a78c185620de8121fd00c58dcfd7456a3db95e936"
+  },
+  "files": [
+    {
+      "url": "maritime/v23/routes.json",
+      "bytes": 57292,
+      "sha256": "fb24388767cbb671d1974b39aa4c6abe70701b6e10e73d384a76368a72e4e5b2"
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod0.glb",
+      "bytes": 42424,
+      "triangles": 3708,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "1c65117a500a73933b0ec63863bf0d0235de4c168d6d2d4e8c050e602f04f0c6",
+      "master_bytes": 413052
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod1.glb",
+      "bytes": 17856,
+      "triangles": 852,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "e99faed95f31a733890bcad03677ae228272a5c4d61decdf8650f95ece1f31e9",
+      "master_bytes": 104532
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod2.glb",
+      "bytes": 12188,
+      "triangles": 408,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "b57c78a3d9bd1fb1b2ee5879bc20059099a0d857bfb96b34977353d478507043",
+      "master_bytes": 52960
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod0.glb",
+      "bytes": 34140,
+      "triangles": 2832,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "70d7bd8afd366aeb349ce3f6bf13309be6f4d9be5da760596e5393cd93a0ba10",
+      "master_bytes": 314724
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod1.glb",
+      "bytes": 20832,
+      "triangles": 1320,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "f0cef41dfc363ef4b63c711235789371dfb33d6baef8073a52dae4502705be9f",
+      "master_bytes": 151388
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod2.glb",
+      "bytes": 15848,
+      "triangles": 708,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "7ac8ad5db707248a3c829d67b3e5a4b97dce271d4be5f774855689ea465c5793",
+      "master_bytes": 84564
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod0.glb",
+      "bytes": 24512,
+      "triangles": 1548,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "5a156a2954be5301483d520feb3554294749555959bcea57585fe7fca393a675",
+      "master_bytes": 178776
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod1.glb",
+      "bytes": 17008,
+      "triangles": 732,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "5783df07b63dc0dff3fe8ade973694a095e4659bf6fe060f90a9144b3b60ce2c",
+      "master_bytes": 90596
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod2.glb",
+      "bytes": 12032,
+      "triangles": 360,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "8f381212640be394d3f9449c3b45def3a226d3edb9188cc10b795908ac08e75a",
+      "master_bytes": 46756
+    },
+    {
+      "url": "maritime/v23/tug_lod0.glb",
+      "bytes": 19284,
+      "triangles": 1332,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "023ccaa99c1eda715020d762772dfd5202ed812d1ed70ac1c71f6a479c8a51b6",
+      "master_bytes": 155508
+    },
+    {
+      "url": "maritime/v23/tug_lod1.glb",
+      "bytes": 15624,
+      "triangles": 756,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "0f6844a0ab34e7e91d8d274a35fc66f0c0f112b19ca42729cfea7d3af569dcac",
+      "master_bytes": 93252
+    },
+    {
+      "url": "maritime/v23/tug_lod2.glb",
+      "bytes": 10804,
+      "triangles": 360,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "1460d0e336cc3366041fa0a26748960d8c1098ba671a3c0cef48eed688df0777",
+      "master_bytes": 46844
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod0.glb",
+      "bytes": 22620,
+      "triangles": 1332,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "05604e37d9bd7616dc8bfcf07745e7890d6a55f1c328f1262885542a887e718c",
+      "master_bytes": 155712
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod1.glb",
+      "bytes": 17300,
+      "triangles": 756,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "2ff0cae9df134f8f76006688b7a90d0db4f4131fb11fd3ba350228f861c37512",
+      "master_bytes": 93460
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod2.glb",
+      "bytes": 11428,
+      "triangles": 336,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "791abed2d7b76b5f314acdc1eb83e363e331f91a31fcfefe6a1300ec0ae38b81",
+      "master_bytes": 43664
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod0.glb",
+      "bytes": 22528,
+      "triangles": 1380,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "ad8623420562b758d291119eb8e45746772d5292da2b9a34933909b8f704920d",
+      "master_bytes": 159868
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod1.glb",
+      "bytes": 16580,
+      "triangles": 732,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "ab1735863a6afbc8a5fcf26c135a092c68441ff5ecfa1fd9292cf1f898783267",
+      "master_bytes": 89840
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod2.glb",
+      "bytes": 11460,
+      "triangles": 348,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "3f159f8ee7a15965155bf6b67c8af30021b9118422dac9a1b15027e9821187f6",
+      "master_bytes": 44688
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod0.glb",
+      "bytes": 23164,
+      "triangles": 1276,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "c95a3801f25ef59ffa13830456ae1c05d1655de14ed2f57966042164dad92a07",
+      "master_bytes": 148620
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod1.glb",
+      "bytes": 17296,
+      "triangles": 700,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "7b27a2fe4389a3a40593a3fa89015468cb017be8996cc820f4940b030a48edc7",
+      "master_bytes": 86372
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod2.glb",
+      "bytes": 12752,
+      "triangles": 352,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "b53c6d2df2e1f28f3cf82fa85a3c93df14655e3f2529f0d39961929f8c078421",
+      "master_bytes": 46584
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod0.glb",
+      "bytes": 30104,
+      "triangles": 2604,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "630daaca327fe3a7bcfc8c923fe2bf6a802868d1c84abbb17900c6676349c9d2",
+      "master_bytes": 293908
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod1.glb",
+      "bytes": 19372,
+      "triangles": 1068,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "7050f2733ed298cf9e7eed39447a2d008d0078d7f1f9e4a57c56dee607ec2fdf",
+      "master_bytes": 128692
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod2.glb",
+      "bytes": 12600,
+      "triangles": 444,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "104e1473f45d3c8d2730acd1eac8d5c03bdcbba1cae24322f6339a50a1fcc0a2",
+      "master_bytes": 57664
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod0.glb",
+      "bytes": 35848,
+      "triangles": 2976,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "bfbf4db28442e530e13fd92b0e2e3fb62569bf86bad9a3c8b4aaab05b4aa2947",
+      "master_bytes": 336992
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod1.glb",
+      "bytes": 19944,
+      "triangles": 1008,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "cfba6c32a87e775db7663ec56dcdab67279e39b0a02907b3621c22db1ab5fff0",
+      "master_bytes": 124340
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod2.glb",
+      "bytes": 14148,
+      "triangles": 480,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "26701c3acf825348c41371cfb08d1bb9e2d4b03cea7431f8a6ae216ce5ce8028",
+      "master_bytes": 63700
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod0.glb",
+      "bytes": 29172,
+      "triangles": 2520,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "e9a6fd05879357afba0d43a20e3853b2f3ab091b87f43dd3f3fd2b6735fba655",
+      "master_bytes": 285060
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod1.glb",
+      "bytes": 18076,
+      "triangles": 984,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "4fabbfdcc1409e140fa8a71cf2b78b234e77ed8ca8b92aebe2b04c9ade5d3962",
+      "master_bytes": 119120
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod2.glb",
+      "bytes": 11776,
+      "triangles": 396,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "9ea1382320933ca02b8ae20863355cc00f0b8b6b6937881f3e8b9b320e373e28",
+      "master_bytes": 51884
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod0.glb",
+      "bytes": 23164,
+      "triangles": 1728,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "097944e9ccd3d3fcad4aa13e30dedff2fd66ae64ade560ad4cfe4e9a19771deb",
+      "master_bytes": 199236
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod1.glb",
+      "bytes": 17800,
+      "triangles": 936,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "ebdbd830bc7661acc46fa90d700b4b22099c481a5b4fb66598e59ae1bcaa2ae8",
+      "master_bytes": 113656
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod2.glb",
+      "bytes": 12280,
+      "triangles": 408,
+      "encoding": "meshopt (gltfpack -cc -kn -km -ke -vp 14)",
+      "sha256": "ce8876d687dc858857e9c587c1e65142dd28bb5bfff2700af73e86bf47ff68b2",
+      "master_bytes": 53732
+    }
+  ],
+  "errors": []
+}
