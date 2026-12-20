@@ -1,0 +1,489 @@
+{
+  "before": {
+    "pass": true,
+    "localReadyMs": 29953.100000023842,
+    "errors": 0,
+    "windows": [
+      {
+        "mode": "production",
+        "timing": {
+          "samples": 1214,
+          "seconds": 12.021600000000007,
+          "meanFPS": 100.98489385772271,
+          "meanMs": 9.90247116968699,
+          "p50Ms": 5.600000000005821,
+          "p95Ms": 22.30000000000291,
+          "p99Ms": 111.09999999999127,
+          "maxMs": 394.5,
+          "over33ms": 35,
+          "over100ms": 15
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 818,
+            "textures": 547,
+            "programs": 117
+          },
+          "calls": 370,
+          "triangles": 4458450,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 129708111
+        },
+        "city": {
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 28162.200000047684,
+          "drawables": 524,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 307,
+            "lastCpuMs": 4.799999952316284,
+            "maxCpuMs": 110.39999997615814,
+            "calls": 236,
+            "triangles": 1763923,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      },
+      {
+        "mode": "production-sunset",
+        "timing": {
+          "samples": 1497,
+          "seconds": 12.004899999999994,
+          "meanFPS": 124.69908120850657,
+          "meanMs": 8.019305277221106,
+          "p50Ms": 5.599999999976717,
+          "p95Ms": 16.79999999998836,
+          "p99Ms": 58.29999999998836,
+          "maxMs": 186.19999999998254,
+          "over33ms": 33,
+          "over100ms": 8
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 835,
+            "textures": 549,
+            "programs": 175
+          },
+          "calls": 360,
+          "triangles": 4457718,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 129708111
+        },
+        "city": {
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 28162.200000047684,
+          "drawables": 524,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 443,
+            "lastCpuMs": 2,
+            "maxCpuMs": 709.5,
+            "calls": 226,
+            "triangles": 1763191,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      },
+      {
+        "mode": "production-bosphorus-night",
+        "timing": {
+          "samples": 1420,
+          "seconds": 12.002100000000006,
+          "meanFPS": 118.31262862332419,
+          "meanMs": 8.452183098591554,
+          "p50Ms": 5.600000000005821,
+          "p95Ms": 16.79999999998836,
+          "p99Ms": 50,
+          "maxMs": 119.39999999999418,
+          "over33ms": 30,
+          "over100ms": 7
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 824,
+            "textures": 550,
+            "programs": 249
+          },
+          "calls": 352,
+          "triangles": 4456782,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 129708111
+        },
+        "city": {
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 28162.200000047684,
+          "drawables": 524,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 576,
+            "lastCpuMs": 2.600000023841858,
+            "maxCpuMs": 3695.5,
+            "calls": 218,
+            "triangles": 1762255,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      }
+    ],
+    "renderDiagnostics": null
+  },
+  "final": {
+    "pass": null,
+    "localReadyMs": 37067.10000002384,
+    "errors": 0,
+    "windows": [
+      {
+        "mode": "production",
+        "timing": {
+          "samples": 1610,
+          "seconds": 12.002,
+          "meanFPS": 134.14430928178638,
+          "meanMs": 7.454658385093167,
+          "p50Ms": 5.599999999991269,
+          "p95Ms": 14,
+          "p99Ms": 47.30000000000291,
+          "maxMs": 252.8000000000029,
+          "over33ms": 31,
+          "over100ms": 3
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 825,
+            "textures": 549,
+            "programs": 126
+          },
+          "calls": 375,
+          "triangles": 4463150,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 117957824
+        },
+        "city": {
+          "hierarchy24": {
+            "sourceDrawables": 530,
+            "cells": 27,
+            "visible": 14,
+            "culled": 13,
+            "overscanMeters": 250,
+            "secondaryViewIncluded": true
+          },
+          "gpuResourceEstimateBytes": 161795584,
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 42512.299999952316,
+          "drawables": 530,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 377,
+            "lastCpuMs": 2.799999952316284,
+            "maxCpuMs": 135.39999997615814,
+            "calls": 238,
+            "triangles": 1763923,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      },
+      {
+        "mode": "production-sunset",
+        "timing": {
+          "samples": 723,
+          "seconds": 12.007700000000012,
+          "meanFPS": 60.21136437452628,
+          "meanMs": 16.608160442600294,
+          "p50Ms": 11.199999999982538,
+          "p95Ms": 47.20000000001164,
+          "p99Ms": 88.79999999998836,
+          "maxMs": 152.70000000001164,
+          "over33ms": 60,
+          "over100ms": 7
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 850,
+            "textures": 551,
+            "programs": 236
+          },
+          "calls": 354,
+          "triangles": 4461482,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 117957824
+        },
+        "city": {
+          "hierarchy24": {
+            "sourceDrawables": 530,
+            "cells": 27,
+            "visible": 14,
+            "culled": 13,
+            "overscanMeters": 250,
+            "secondaryViewIncluded": true
+          },
+          "gpuResourceEstimateBytes": 161795584,
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 42512.299999952316,
+          "drawables": 530,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 517,
+            "lastCpuMs": 5.899999976158142,
+            "maxCpuMs": 1283.1000000238419,
+            "calls": 217,
+            "triangles": 1762255,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      },
+      {
+        "mode": "production-bosphorus-night",
+        "timing": {
+          "samples": 709,
+          "seconds": 12.013200000000012,
+          "meanFPS": 59.01841307894644,
+          "meanMs": 16.943864598025403,
+          "p50Ms": 13.700000000011642,
+          "p95Ms": 36.10000000000582,
+          "p99Ms": 86.10000000000582,
+          "maxMs": 141.70000000001164,
+          "over33ms": 45,
+          "over100ms": 6
+        },
+        "diagnostics": {
+          "resources": {
+            "geometries": 777,
+            "textures": 541,
+            "programs": 309
+          },
+          "calls": 368,
+          "triangles": 4460582,
+          "distantObjects": 523,
+          "distantEligibleDraws": 522,
+          "distantEligibleTriangles": 2764596,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 Laptop GPU (0x000027A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "transfers": 117957824
+        },
+        "city": {
+          "hierarchy24": {
+            "sourceDrawables": 530,
+            "cells": 27,
+            "visible": 14,
+            "culled": 13,
+            "overscanMeters": 250,
+            "secondaryViewIncluded": true
+          },
+          "gpuResourceEstimateBytes": 161795584,
+          "ready": true,
+          "committed": true,
+          "error": "",
+          "bytes": 27791092,
+          "loaded": 398,
+          "expected": 398,
+          "ms": 42512.299999952316,
+          "drawables": 530,
+          "materials": 28,
+          "textures": 22,
+          "quality": "high",
+          "lodPolicy": "campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics",
+          "accuracy": "OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin"
+        },
+        "water": {
+          "model": "8 rotated non-tiled gradient-noise bands, footprint filtering; dielectric IOR 1.333",
+          "quality": "high",
+          "reflection": {
+            "enabled": true,
+            "active": true,
+            "width": 640,
+            "height": 360,
+            "hz": 5,
+            "updates": 650,
+            "lastCpuMs": 6.799999952316284,
+            "maxCpuMs": 2295.1999999284744,
+            "calls": 231,
+            "triangles": 1762987,
+            "scope": "sky and geographic context only; local campus/grass excluded"
+          },
+          "gpuTargetBytes": 2764800,
+          "physics": false
+        }
+      }
+    ],
+    "renderDiagnostics": null
+  },
+  "walk-before": {
+    "pass_": true,
+    "errors": 0,
+    "walks": [
+      {
+        "reverse": false,
+        "pass_": true,
+        "timing": {
+          "samples": 6521,
+          "seconds": 58.116099999999996,
+          "meanFPS": 112.20642816706557,
+          "meanMs": 8.912145376476001,
+          "p50Ms": 8.299999999988358,
+          "p95Ms": 16.69999999999709,
+          "p99Ms": 33.299999999995634,
+          "maxMs": 255.40000000000146,
+          "over33ms": 64,
+          "over100ms": 6
+        },
+        "grounded": 324,
+        "inside": 324,
+        "samples": 324,
+        "colliders": [
+          1800,
+          1802,
+          1804,
+          1806,
+          1808,
+          1810,
+          1812,
+          1814
+        ],
+        "peakHeap": 1051926254
+      },
+      {
+        "reverse": true,
+        "pass_": true,
+        "timing": {
+          "samples": 3230,
+          "seconds": 33.57579999999999,
+          "meanFPS": 96.20023945818123,
+          "meanMs": 10.394984520123835,
+          "p50Ms": 8.39999999999418,
+          "p95Ms": 19.400000000023283,
+          "p99Ms": 36.10000000000582,
+          "maxMs": 116.69999999998254,
+          "over33ms": 43,
+          "over100ms": 2
+        },
+        "grounded": 331,
+        "inside": 331,
+        "samples": 331,
+        "colliders": [
+          1800,
+          1802,
+          1804,
+          1806,
+          1808,
+          1810,
+          1812,
+          1814
+        ],
+        "peakHeap": 1121267133
+      }
+    ]
+  }
+}
