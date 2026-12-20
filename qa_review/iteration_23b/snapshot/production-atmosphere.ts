@@ -1,0 +1,117 @@
+import {siteFetch} from './site';
+import {loadStrait,releaseStrait} from './strait22';
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import type {Quality} from './environment-lighting';
+import {EnvironmentWind,windFieldGLSL} from './environment-wind';
+
+/** Low-altitude aerial perspective only on the approximate distant context. */
+function distantAir(material:T.MeshStandardMaterial){
+ if(material.userData.livingAir)return;material.userData.livingAir=true;
+ const before=material.onBeforeCompile.bind(material),key=material.customProgramCacheKey();
+ material.onBeforeCompile=(s,r)=>{before(s,r);s.vertexShader='varying vec3 livingAirWorld;\n'+s.vertexShader;s.vertexShader=s.vertexShader.replace('#include <worldpos_vertex>',`#include <worldpos_vertex>
+ vec4 livingAirVertex=vec4(transformed,1.0);
+ #ifdef USE_INSTANCING
+ livingAirVertex=instanceMatrix*livingAirVertex;
+ #endif
+ livingAirWorld=(modelMatrix*livingAirVertex).xyz;`);
+ s.fragmentShader='varying vec3 livingAirWorld;\n'+s.fragmentShader;
+ s.fragmentShader=s.fragmentShader.replace('#include <fog_fragment>',`
+ #ifdef USE_FOG
+  float airDistance=distance(cameraPosition,livingAirWorld);
+  float airHeight=exp(-max(livingAirWorld.y+60.0,0.0)/420.0);
+  float airAmount=(1.0-exp(-airDistance*.00019*(.4+.6*airHeight)))*smoothstep(250.0,900.0,airDistance);
+  gl_FragColor.rgb=mix(gl_FragColor.rgb,fogColor,clamp(airAmount,0.0,.75));
+ #endif
+ `);};material.customProgramCacheKey=()=>key+':distant-height-air-v1';material.needsUpdate=true;
+}
+/** Georeferenced visual context; inferred heights/roofs are deliberately not a digital twin. */
+export class ProductionAtmosphere {
+ readonly group=new T.Group();private enabled=false;private active=true;private started=false;private ready=false;private adapted=new Set<T.Object3D>();private textures:T.Texture[]=[];private quality:Quality='medium';private time={value:0};private micro={value:1};private error='';
+ private controller=new AbortController();
+ private strait?:Awaited<ReturnType<typeof loadStrait>>;
+ private upgrading=false;
+ private contextError='';
+ get surface(){return this.water;}
+ get geographic(){return !!this.strait;}
+ async upgrade(renderer:T.WebGLRenderer,seaY:number,publication:string,changed:()=>void){
+  if(this.upgrading||!this.enabled||!this.ready||!this.active)return;
+  this.upgrading=true;
+  try{
+   const next=await loadStrait(this.water,renderer,this.controller.signal,seaY,publication);
+   if(!this.active){releaseStrait(next.group,this.water);next.mask.dispose();return;}
+   next.group.traverse(o=>{
+    if(o instanceof T.Mesh&&o.material!==this.water&&o.material instanceof T.MeshStandardMaterial)distantAir(o.material);
+   });
+   this.strait=next;
+   this.coastMap.value.dispose();this.coastMap.value=next.mask;
+   this.bounds.value.set(-16384,-16384,32768,32768);
+   for(const o of this.group.children)o.visible=false;
+   this.group.add(next.group);changed();
+  }catch(e){this.contextError=String(e);}
+ }
+ private coast=new T.DataTexture(new Uint8Array([0]),1,1,T.RedFormat);
+ private coastMap={value:this.coast};
+ private bounds={value:new T.Vector4(0,0,1,1)};
+ private night={value:0};
+ // Build a low-frequency shallows mask from the existing DSM in campus metres.
+ // Only a regular height field supplies depth. Unknown terrain keeps deep water.
+ private shore(g:T.BufferGeometry){
+  const p=g.attributes.position,n=Math.sqrt(p.count);
+  if(!Number.isInteger(n)||n<2||n>1024)return;
+  g.computeBoundingBox();const b=g.boundingBox!,w=b.max.x-b.min.x,h=b.max.z-b.min.z;
+  if(!(w>0&&h>0))return;
+  const sea=this.background.getObjectByName('nextgen-sea-level-visual-only');
+  if(!sea)return;
+  const pixels=new Uint8Array(p.count),seen=new Set<number>();
+  for(let i=0;i<p.count;i++){
+   const x=Math.round((p.getX(i)-b.min.x)/w*(n-1)),z=Math.round((p.getZ(i)-b.min.z)/h*(n-1));
+   const at=z*n+x;
+   if(seen.has(at))return;
+   seen.add(at);pixels[at]=Math.round(255*T.MathUtils.smoothstep(p.getY(i)-sea.position.y,-14,2));
+  }
+  this.bounds.value.set(b.min.x,b.min.z,w,h);
+  this.coastMap.value.dispose();
+  const map=new T.DataTexture(pixels,n,n,T.RedFormat);map.magFilter=map.minFilter=T.LinearFilter;map.needsUpdate=true;this.coastMap.value=map;
+ }
+ private water=new T.MeshPhysicalMaterial({color:0x214e55,metalness:0,roughness:.29,ior:1.333,specularIntensity:1,envMapIntensity:.94});
+ constructor(private background:T.Object3D,private wind=new EnvironmentWind()){this.coast.needsUpdate=true;this.group.name='production-mapped-opposite-shore';this.group.visible=false;this.water.onBeforeCompile=shader=>{shader.uniforms.shoreMask=this.coastMap;shader.uniforms.shoreBounds=this.bounds;shader.uniforms.shoreNight=this.night;shader.uniforms.shoreTime=this.time;shader.uniforms.shoreMicro=this.micro;Object.assign(shader.uniforms,{livingTime:this.wind.time,livingDirection:this.wind.direction,livingStrength:this.wind.strength,livingGusts:this.wind.gusts,livingEnabled:this.wind.enabled});shader.vertexShader='varying vec3 shoreWorld;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nshoreWorld=(modelMatrix*vec4(transformed,1.0)).xyz;');shader.fragmentShader=windFieldGLSL+'varying vec3 shoreWorld;uniform float shoreTime;uniform float shoreMicro;uniform float shoreNight;uniform vec4 shoreBounds;uniform sampler2D shoreMask;\n'+shader.fragmentShader;shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+ float shoreFootprint=max(length(dFdx(shoreWorld.xz)),length(dFdy(shoreWorld.xz)));
+ float rangeM=distance(cameraPosition,shoreWorld);
+ vec2 coastUv=(shoreWorld.xz-shoreBounds.xy)/shoreBounds.zw;
+ float shallows=texture2D(shoreMask,coastUv).r*(1.-smoothstep(.47,.5,max(abs(coastUv.x-.5),abs(coastUv.y-.5))));
+ float detail=(1.-smoothstep(.15,2.4,shoreFootprint))*(1.-smoothstep(130.,720.,rangeM));
+ vec2 xz=shoreWorld.xz;
+ float t=shoreTime;
+ // Break up long parallel stripes with cross-current phase variation.
+ vec2 drift=xz+vec2(4.6*sin(xz.y*.039+t*.14),3.9*sin(xz.x*.057-t*.17));
+ drift+=vec2(1.1*cos(dot(xz,vec2(.15,.083))+.4*t),1.3*sin(dot(xz,vec2(.09,-.11))-.33*t));
+ vec2 slope=vec2(.023,.014)*sin(dot(drift,vec2(.127,.081))-t*.87)
+           +vec2(.009,-.019)*sin(dot(drift,vec2(.094,-.235))-t*1.15)
+           +vec2(-.014,.011)*cos(dot(drift,vec2(-.39,.27))+t*1.74);
+ float breeze=.45+livingField(xz);
+ slope+=vec2(.012,-.016)*cos(dot(drift,vec2(.61,-.83))-.9*t+sin(xz.y*.3))*(1.-smoothstep(.9,4.,shoreFootprint));
+ slope+=detail*shoreMicro*breeze*(.031*livingDirection*sin(dot(drift,livingDirection)*2.43-t*2.6)
+      +.015*vec2(sin(dot(drift,vec2(3.6,-2.4))+t*3.2),cos(dot(drift,vec2(2.1,4.3))-t*3.7)));
+ slope*=mix(1.,.32,smoothstep(360.,2350.,rangeM))*(1.-.24*shallows);
+ normal=normalize(mat3(viewMatrix)*normalize(vec3(slope.x,1.,slope.y)));
+ diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.035,.145,.128),shallows*.62)*mix(1.,.49,shoreNight);
+ roughnessFactor=mix(.21,.385,smoothstep(25.,1250.,rangeM))+.045*shallows;
+ `).replace('#include <fog_fragment>',`#include <fog_fragment>
+ #ifdef USE_FOG
+  gl_FragColor.rgb=mix(gl_FragColor.rgb,fogColor,.36*smoothstep(650.,3850.,rangeM)*(1.-shoreNight));
+ #endif`);};this.water.customProgramCacheKey=()=> 'production-water-coast-v2';}
+ setEnabled(value:boolean){this.enabled=value;this.group.visible=value;if(value&&!this.started)void this.load();}
+ setQuality(value:Quality){this.quality=value;this.micro.value=value==='ultra'?1.5:value==='low'?.35:1;}
+ private async load(){this.started=true;try{const root=(await new GLTFLoader().loadAsync('/environment/production/opposite-shore.glb')).scene;if(!this.active){root.traverse(o=>{if(o instanceof T.Mesh)o.geometry.dispose();});return;}root.traverse(o=>{if(o instanceof T.Mesh){o.castShadow=false;o.receiveShadow=false;if(o.material instanceof T.MeshStandardMaterial){o.material.roughness=.95;o.material.side=T.DoubleSide;distantAir(o.material);}}});this.group.add(root);
+  const [data,texture]=await Promise.all([siteFetch('/environment/production/distant-woodland.json').then(r=>r.json()) as Promise<{points:number[][]}>,new T.TextureLoader().loadAsync('/environment/vegetation/broadleaf-0-atlas.png')]);if(!this.active){texture.dispose();return;}texture.colorSpace=T.SRGBColorSpace;this.textures.push(texture);const geometry=new T.PlaneGeometry(1,1);geometry.translate(0,.5,0);const uv=geometry.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)/3,uv.getY(i)/3);const material=new T.MeshBasicMaterial({map:texture,alphaTest:.35,side:T.DoubleSide,color:0xb7c0a5,fog:true});material.onBeforeCompile=shader=>{shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>',`vec4 shoreCentre=modelMatrix*instanceMatrix*vec4(0.0,0.0,0.0,1.0);
+ vec4 mvPosition=viewMatrix*shoreCentre;
+ mvPosition.xyz+=vec3(position.x*length(instanceMatrix[0].xyz),position.y*length(instanceMatrix[1].xyz),0.0);
+ gl_Position=projectionMatrix*mvPosition;`);};material.customProgramCacheKey=()=> 'production-distant-woodland-billboard';const mesh=new T.InstancedMesh(geometry,material,data.points.length);for(let i=0;i<data.points.length;i++){const p=data.points[i],h=11+(i%7);mesh.setMatrixAt(i,new T.Matrix4().compose(new T.Vector3(...p as [number,number,number]),new T.Quaternion(),new T.Vector3(h*.85,h,1)));}mesh.computeBoundingSphere();mesh.name='OSM-woodland-boundaries-inferred-canopy-positions';this.group.add(mesh);this.ready=true;
+ }catch(e){this.error=String(e);}}
+ update(dt:number,night=0){this.night.value=night;this.time.value+=dt;if(!this.enabled)return;this.background.traverse(o=>{
+ if(this.strait&&['georeferenced-distant-Bosphorus','nextgen-sea-level-visual-only','approximate-distant-urban-mass-not-surveyed'].includes(o.name)){o.visible=false;return;}
+ if(this.adapted.has(o))return;if(o instanceof T.Mesh&&(o.name.includes('Bosphorus-water')||o.name==='nextgen-sea-level-visual-only')){if(o.material instanceof T.Material)o.material.dispose();o.material=this.water;this.adapted.add(o);}else if(o instanceof T.InstancedMesh&&o.name==='approximate-distant-urban-mass-not-surveyed'&&this.ready){const matrix=new T.Matrix4();for(let i=0;i<o.count;i++){o.getMatrixAt(i,matrix);const x=matrix.elements[12],z=matrix.elements[14];if(x>1200&&x<4000&&z> -1950&&z<1350){matrix.scale(new T.Vector3(0,0,0));o.setMatrixAt(i,matrix);}}o.instanceMatrix.needsUpdate=true;this.adapted.add(o);}else if(o instanceof T.Mesh&&o.name==='distant-terrain'){if(!this.strait)this.shore(o.geometry);o.geometry.computeVertexNormals();for(const m of Array.isArray(o.material)?o.material:[o.material])if(m instanceof T.MeshStandardMaterial)distantAir(m);this.adapted.add(o);}});}
+ snapshot(){return {ready:this.ready,error:this.error,shoreGrid:this.coastMap.value.image.width,night:this.night.value,geographic:this.strait?.stats,contextError:this.contextError,mappedBuildings:this.strait?.stats.structures??4287,forestParkCanopies:this.strait?.stats.crowns??2526,water:'dielectric HDR/Fresnel reflection, analytic normal waves, derivative-limited microdetail',aerialPerspective:'distance and altitude dependent, distant context only; near campus unmodified',windLinkedWater:true,accuracy:this.strait?'22A terrain, shoreline, landmark and instance batches. Inferred heights and shapes. Fixed campus-centred distance bands.':'OSM footprints and park/wood polygons on existing DSM; most heights, roofs and canopy positions inferred; no physical geometry',quality:this.quality};}
+ dispose(){this.active=false;this.controller.abort();if(this.strait)releaseStrait(this.strait.group,this.water);this.group.traverse(o=>{if(o instanceof T.Mesh){if(o instanceof T.InstancedMesh)o.dispose();o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material])m.dispose();}});this.group.removeFromParent();this.coastMap.value.dispose();this.water.dispose();this.textures.forEach(t=>t.dispose());}
+}
