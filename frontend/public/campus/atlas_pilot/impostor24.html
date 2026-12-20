@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Step 24A impostor baker (pipeline QA tool, not part of the game)</title>
+<style>html,body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// Renders a GLB from N azimuths with an orthographic camera into a row of square tiles.
+//  pass "albedo": unlit base colour x COLOR_0 (crown occlusion baked by the publisher), alpha-tested, sRGB, straight alpha
+//  pass "normal": view-space normal per tile (x right, y up, z towards the viewer) encoded 0.5 + 0.5 n; alpha = coverage
+// Tile k looks from azimuth phi_k = 2 pi k / N measured from +Z towards +X (the camera sits at (sin phi, ., cos phi)).
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
+const renderer = new THREE.WebGLRenderer({ antialias: false, alpha: true, preserveDrawingBuffer: true, premultipliedAlpha: false });
+renderer.setPixelRatio(1); document.body.appendChild(renderer.domElement);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
+window.bake = async (cfg) => {
+  const g = await new Promise((res, rej) => loader.load(cfg.url, (x) => res(x.scene), undefined, rej));
+  const T = cfg.tile, N = cfg.views, el = (cfg.elevationDeg ?? 0) * Math.PI / 180, ss = cfg.supersample ?? 2;
+  renderer.setSize(T * N * ss, T * ss);
+  const box = new THREE.Box3().setFromObject(g), c = box.getCenter(new THREE.Vector3());
+  const half = cfg.halfExtent, cy = cfg.centreY;
+  const scene = new THREE.Scene(); scene.add(g);
+  const mats = new Map();
+  g.traverse((n) => { if (!n.isMesh) return; const m = n.material;
+    const alb = new THREE.MeshBasicMaterial({ map: m.map, color: 0xffffff, vertexColors: !!n.geometry.attributes.color, alphaTest: m.alphaTest || 0, side: THREE.FrontSide });
+    if (!m.map) alb.color.copy(m.color);
+    const nrm = new THREE.ShaderMaterial({ uniforms: { map: { value: m.map }, cut: { value: m.alphaTest || 0 }, hasMap: { value: !!m.map } },
+      vertexShader: "varying vec3 vN; varying vec2 vUv; void main(){ vN = normalize(normalMatrix * normal); vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+      fragmentShader: "uniform sampler2D map; uniform float cut; uniform bool hasMap; varying vec3 vN; varying vec2 vUv; void main(){ float a = hasMap ? texture2D(map, vUv).a : 1.0; if (a < cut) discard; vec3 n = normalize(vN); gl_FragColor = vec4(n * 0.5 + 0.5, 1.0); }" });
+    nrm.toneMapped = false;
+    mats.set(n, { alb, nrm }); });
+  const cam = new THREE.OrthographicCamera(-half, half, half, -half, 0.1, 1000);
+  const out = {};
+  for (const pass of ["albedo", "normal"]) {
+    g.traverse((n) => { if (n.isMesh) n.material = mats.get(n)[pass === "albedo" ? "alb" : "nrm"]; });
+    renderer.setClearColor(0x000000, 0); renderer.setScissorTest(true); renderer.clear();
+    for (let k = 0; k < N; k++) {
+      const phi = 2 * Math.PI * k / N, d = 200;
+      cam.position.set(c.x + Math.sin(phi) * Math.cos(el) * d, cy + Math.sin(el) * d, c.z + Math.cos(phi) * Math.cos(el) * d);
+      cam.up.set(0, 1, 0); cam.lookAt(c.x, cy, c.z); cam.updateMatrixWorld(true);
+      renderer.setViewport(k * T * ss, 0, T * ss, T * ss); renderer.setScissor(k * T * ss, 0, T * ss, T * ss);
+      renderer.render(scene, cam);
+    }
+    renderer.setScissorTest(false);
+    out[pass] = renderer.domElement.toDataURL("image/png");
+  }
+  return out;
+};
+window.ready = true;
+</script></body></html>
