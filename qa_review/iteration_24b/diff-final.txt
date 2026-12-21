@@ -1,0 +1,25 @@
+ frontend/public/environment/24/registry.json       | 2730 +++++++++++++++++++-
+ frontend/src/distant23.ts                          |   20 +-
+ frontend/src/infrastructure.ts                     |    4 +-
+ frontend/src/landscape21.ts                        |    5 +-
+ frontend/src/maritime23.ts                         |    3 +-
+ frontend/src/night24.ts                            |    5 +
+ frontend/src/production-atmosphere.ts              |   16 +-
+ frontend/src/production-batching.ts                |    3 +-
+ frontend/src/production-library.ts                 |    3 +-
+ frontend/src/production-world.ts                   |    7 +-
+ frontend/src/publication24.ts                      |    7 +-
+ frontend/src/rendering24.test.ts                   |   19 +-
+ qa_review/iteration_24b/IMPLEMENTATION.md          |    4 +
+ qa_review/iteration_24b/PAUSE_QA                   |    2 +-
+ qa_review/iteration_24b/README.md                  |    8 +
+ .../contact-production-bosphorus-night.jpg         |  Bin 511823 -> 514993 bytes
+ .../iteration_24b/contact-production-sunset.jpg    |  Bin 931814 -> 937236 bytes
+ qa_review/iteration_24b/contact-production.jpg     |  Bin 1098026 -> 1103752 bytes
+ qa_review/iteration_24b/index.html                 |   59 +-
+ qa_review/iteration_24b/integrity.mjs              |    8 +-
+ qa_review/iteration_24b/metrics.json               | 1398 +++++++++-
+ qa_review/iteration_24b/mode-regression.mjs        |    8 +-
+ qa_review/iteration_24b/summarize.py               |   13 +-
+ qa_review/iteration_24b/walk.mjs                   |    5 +-
+ 24 files changed, 4142 insertions(+), 185 deletions(-)

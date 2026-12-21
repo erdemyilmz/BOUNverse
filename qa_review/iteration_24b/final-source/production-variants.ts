@@ -1,0 +1,11 @@
+import {expandTransformAttributes} from './production-compression';
+import * as T from 'three';
+/** Select one separated display-row module while preserving its original UVs/maps. */
+export function productionVariantBand(root:T.Object3D,category:string|undefined):[number,number]|undefined {
+ if(category!=='grass'&&category!=='shrub')return;root.updateMatrixWorld(true);const box=new T.Box3().setFromObject(root),size=box.getSize(new T.Vector3());if(size.x/Math.max(.01,size.y)<2.6)return;
+ const occupied=new Uint8Array(512),point=new T.Vector3();root.traverse(o=>{if(!(o instanceof T.Mesh))return;const p=o.geometry.attributes.position,index=o.geometry.index;for(let i=0;i<(index?.count??p.count);i+=3){let min=Infinity,max=-Infinity;for(let k=0;k<3;k++){point.fromBufferAttribute(p,index?index.getX(i+k):i+k).applyMatrix4(o.matrixWorld);min=Math.min(min,point.x);max=Math.max(max,point.x);}const lo=Math.max(0,Math.floor((min-box.min.x)/size.x*511)),hi=Math.min(511,Math.ceil((max-box.min.x)/size.x*511));occupied.fill(1,lo,hi+1);}});
+ const runs:[number,number][]=[];let start=-1;for(let i=0;i<=512;i++){if(i<512&&occupied[i]){if(start<0)start=i;}else if(start>=0){const end=i-1;if(end-start>4)runs.push([box.min.x+start/511*size.x-.003,box.min.x+end/511*size.x+.003]);start=-1;}}
+ const usable=runs.filter(r=>r[1]-r[0]>size.y*.25);if(usable.length>1)return usable.sort((a,b)=>Math.abs((a[0]+a[1])/2-box.getCenter(new T.Vector3()).x)-Math.abs((b[0]+b[1])/2-box.getCenter(new T.Vector3()).x))[0];
+ const centre=box.getCenter(new T.Vector3()).x;return [centre-size.y*.8,centre+size.y*.8];
+}
+export function cropProductionGeometry(source:T.BufferGeometry,matrix:T.Matrix4,band?:[number,number]){let geometry=expandTransformAttributes(source.clone());geometry.applyMatrix4(matrix);if(band){const p=geometry.attributes.position,index=geometry.index,keep:number[]=[];for(let i=0;i<(index?.count??p.count);i+=3){const a=index?index.getX(i):i,b=index?index.getX(i+1):i+1,c=index?index.getX(i+2):i+2,x=(p.getX(a)+p.getX(b)+p.getX(c))/3;if(x>=band[0]&&x<=band[1])keep.push(a,b,c);}if(!keep.length){geometry.dispose();return undefined;}geometry.setIndex(keep);const compact=geometry.toNonIndexed();geometry.dispose();geometry=compact;}geometry.computeBoundingBox();geometry.computeBoundingSphere();return geometry;}
