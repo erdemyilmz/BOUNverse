@@ -14,6 +14,11 @@ export class Night24{
  }
  configure(items:EvidenceItem[],campus:Campus){this.items=items;this.campus=campus;}
  setEnabled(value:boolean){this.active=value;this.group.visible=value;}
+ private publishedSignature='';
+ setPublishedFixtures(origins:Map<string,T.Vector3>){const signature=[...origins].map(([id,p])=>id+':'+p.toArray().join(',')).join('|');if(signature===this.publishedSignature)return;this.publishedSignature=signature;
+  for(const f of this.fixtures){const origin=origins.get(f.id.replace(/^practical-/,''));if(!origin)continue;f.position.copy(origin);f.target.set(origin.x,this.ground(origin.x,origin.z)??f.target.y,origin.z);for(const slot of this.slots)if(slot.id===f.id){slot.light.position.copy(f.position);slot.light.target.position.copy(f.target);}}
+  for(const child of this.group.children)if(child.name.startsWith('practical-'))child.visible=false;
+ }
  setQuality(value:Quality){this.quality=value;const size=value==='ultra'?1024:512;for(const s of this.slots)if(s.light.shadow.mapSize.x!==size){s.light.shadow.map?.dispose();s.light.shadow.map=null;s.light.shadow.mapSize.set(size,size);}}
  private add(f:Fixture){
   this.fixtures.push(f);if(f.marker===false)return;const metal=new T.MeshStandardMaterial({color:0x293335,roughness:.65,metalness:.55}),head=new T.MeshStandardMaterial({color:0xffe6be,roughness:.4,emissive:0xffd4a0,emissiveIntensity:0});
