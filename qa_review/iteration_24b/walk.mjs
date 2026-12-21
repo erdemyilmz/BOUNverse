@@ -1,6 +1,6 @@
 import {chromium} from '../../frontend/node_modules/@playwright/test/index.mjs';
 import fs from 'node:fs/promises';import path from 'node:path';
-if(await fs.stat('qa_review/iteration_24b/PAUSE_QA').catch(()=>null)){console.log('QA paused before recording');process.exit(77);}
+const hold24=await fs.readFile('qa_review/iteration_24b/PAUSE_QA','utf8').catch(()=>'');if(hold24&&!hold24.startsWith('RESUMED')){console.log('QA paused before recording');process.exit(77);}
 const video=!!process.env.BOUNVERSE_VIDEO;
 const root=path.resolve('qa_review/iteration_24b/'+(process.env.BOUNVERSE_PHASE||'after')),output=path.join(root,process.env.BOUNVERSE_VIDEO?'walking-recorded':'walking-interactive');await fs.mkdir(output,{recursive:true});
 const original=JSON.parse(await fs.readFile(path.resolve('qa_review/iteration_10/inputs/final_publication/viewing_regions.json'))).observed_headings;
@@ -34,6 +34,7 @@ try{
  await page.goto((process.env.BOUNVERSE_URL||'http://127.0.0.1:5173')+'/?production=1&dev=1'+(process.env.LEGACY?'&legacyEnvironment23=1':''));await page.waitForFunction(()=>window.bounverse?.getState().grounded&&window.bounverse.getState().environment.vegetation.ready,null,{timeout:120000});await page.waitForFunction(()=>!window.bounverse.getState().transition.busy,null,{timeout:150000});await page.click('#explore');await page.waitForFunction(()=>{const p=window.bounverse.getState().environment.production,n=p.base.vegetation.meadow?.native;return p.manifestReady&&(!n||['ready','error','unpublished'].includes(n.state));},null,{timeout:180000});await page.evaluate(()=>{window.bounverse.setVisualMode('production');const q=document.getElementById('quality');q.value='high';q.dispatchEvent(new Event('change'));});await page.waitForFunction(()=>!window.bounverse.getState().transition.busy&&window.bounverse.getState().environment.production.base.vegetation.grassReady&&window.bounverse.getState().environment.production.ground.ready&&window.bounverse.getState().environment.production.buildings.every(m=>m.loaded),null,{timeout:120000});await page.waitForFunction(()=>{const p=window.bounverse.getState().environment.production;return p.loading.inFlight===0&&p.loading.queued===0&&p.loading.preparation.pending===0&&p.library.assets.every(a=>a.loading.length===0);},null,{timeout:180000});await page.waitForTimeout(6000);await page.mouse.move(mouseX,720);
  await page.evaluate(()=>{window.qaFrames=[];window.qaCollect=false;let last;function tick(t){if(window.qaCollect&&last!==undefined&&!window.qaSkipNext)window.qaFrames.push({t,dt:t-last});window.qaSkipNext=false;last=t;requestAnimationFrame(tick);}requestAnimationFrame(tick);});
  await page.waitForFunction(()=>{const a=window.bounverse.getState().environment.production.atmosphere;if(a.scenery23?.error)throw Error(a.scenery23.error);return a.geographic&&(new URL(location.href).searchParams.has('legacyEnvironment23')||a.scenery23?.committed)},null,{timeout:240000});
+ if(!process.env.LEGACY&&!process.env.PRE24)await page.waitForFunction(()=>{const e=window.bounverse.getState().environment.production.atmosphere.environment24;if(e?.errors.length)throw Error(JSON.stringify(e.errors));return e?.ready;},null,{timeout:480000});
  if(process.env.ATMOSPHERE)await page.evaluate(m=>window.bounverse.setVisualMode(m),process.env.ATMOSPHERE);
  report.ready=await page.evaluate(()=>performance.now());
  if(video){
@@ -82,3 +83,5 @@ finally{
  }
  await save();await browser.close();clearTimeout(watchdog);
 }
+
+
