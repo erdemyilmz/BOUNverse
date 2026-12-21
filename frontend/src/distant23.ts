@@ -43,9 +43,9 @@ export class Distant23{
  private registry!: {basePublication:string;root:string;files:Record<string,File>};
  private urls:string[]=[];private textures=new Set<T.Texture>();private sourceMaterials=new Set<T.Material>();
  private materials=new Map<string,T.MeshStandardMaterial>();private maps=new Map<string,T.Texture>();
- private buckets=new Map<string,{material:T.MeshStandardMaterial;geometries:T.BufferGeometry[];canopy:boolean}>();
+ private buckets=new Map<string,{material:T.MeshStandardMaterial;geometries:T.BufferGeometry[];canopy:boolean;replace24:boolean}>();
  private hierarchy?:Spatial24;private estimate=0;private canopy:T.Mesh[]=[];private working=false;private ready=false;private error='';private bytes=0;private loaded=0;private expected=0;private start=performance.now();private loadMs=0;private committed=false;
- private loader:GLTFLoader;private night=-1;
+ private canopy24={value:0};private loader:GLTFLoader;private night=-1;private building24:T.Mesh[]=[];private crown24=new Map<T.InstancedMesh,{matrix:Float32Array;colour?:Float32Array;count:number}>();
  constructor(private renderer:T.WebGLRenderer,private scene:T.Scene,private camera:T.Camera,private quality:Quality,private air:(m:T.MeshStandardMaterial)=>void){
   this.group.name='23A geographic visual replacements';const manager=new T.LoadingManager();this.loader=new GLTFLoader(manager).setMeshoptDecoder(MeshoptDecoder);
  }
@@ -62,14 +62,14 @@ export class Distant23{
    let shared=this.maps.get(key);if(!shared){shared=t.clone();if(baked){shared.repeat.set(1,1);shared.offset.set(0,0);shared.rotation=0;shared.updateMatrix();}this.maps.set(key,shared);this.textures.add(shared);}bindings[name]=shared;signatures.push(name+':'+key);
   }
   const key=[source.name,source.color.getHex(),source.roughness,source.metalness,canopy,...signatures].join('|');let m=this.materials.get(key);
-  if(!m){m=source.clone();Object.assign(m,bindings);m.vertexColors=true;m.envMapIntensity=canopy?.35:1;m.userData.contextKind='published23';this.air(m);if(canopy){const before=m.onBeforeCompile.bind(m);m.onBeforeCompile=(s,r)=>{before(s,r);s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',`if(distance(cameraPosition,${rendering24?'aerialWorld24':'livingAirWorld'})<120.)discard;\n#include <opaque_fragment>`);};const cache=m.customProgramCacheKey();m.customProgramCacheKey=()=>cache+':canopy120';}this.materials.set(key,m);}return m;
+  if(!m){m=source.clone();Object.assign(m,bindings);m.vertexColors=true;m.envMapIntensity=canopy?.35:1;m.userData.contextKind='published23';this.air(m);if(canopy){const before=m.onBeforeCompile.bind(m);m.onBeforeCompile=(s,r)=>{before(s,r);s.uniforms.canopyReplacement24=this.canopy24;s.fragmentShader='uniform float canopyReplacement24;\n'+s.fragmentShader;s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',`if(canopyReplacement24>.5&&distance(${rendering24?'aerialWorld24':'livingAirWorld'}.xz,vec2(150.,80.))<1600.)discard;if(distance(cameraPosition,${rendering24?'aerialWorld24':'livingAirWorld'})<120.)discard;\n#include <opaque_fragment>`);};const cache=m.customProgramCacheKey();m.customProgramCacheKey=()=>cache+':canopy120';}this.materials.set(key,m);}return m;
  }
- private async model(path:string,bounds:number[],canopy=false){
+ private async model(path:string,bounds:number[],canopy=false,replace24=false){
   const bytes=await this.verified(path),root=(await this.loader.parseAsync(bytes,this.registry.root+path.slice(0,path.lastIndexOf('/')+1))).scene;root.updateMatrixWorld(true);
   const sources=new Set<T.BufferGeometry>();root.traverse(o=>{
    if(o instanceof T.Mesh){sources.add(o.geometry);const materials=Array.isArray(o.material)?o.material:[o.material];if(materials.length!==1)throw Error('23A unexpected multi-material primitive');
     const g=worldGeometry(o),baked=bakeTextureTransform(g,materials[0] as T.MeshStandardMaterial),material=this.material(materials[0] as T.MeshStandardMaterial,canopy,baked),cell=canopy?Math.floor((bounds[0]+bounds[2])/2/1000)+','+Math.floor((bounds[1]+bounds[3])/2/1000):Math.floor((bounds[0]+bounds[2])/2/4000)+','+Math.floor((bounds[1]+bounds[3])/2/4000);
-    const key=cell+'|'+material.uuid,bucket=this.buckets.get(key)??{material,geometries:[],canopy};bucket.geometries.push(g);this.buckets.set(key,bucket);
+    const key=cell+'|'+material.uuid+'|'+Number(replace24),bucket=this.buckets.get(key)??{material,geometries:[],canopy,replace24};bucket.geometries.push(g);this.buckets.set(key,bucket);
    }else if(o instanceof T.LineSegments){const a=o.geometry.attributes.position,values=new Float32Array(a.count*3);for(let i=0;i<a.count;i++)for(let k=0;k<3;k++)values[i*3+k]=a.getComponent(i,k);const g=new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(values,3));if(o.geometry.index)g.setIndex(o.geometry.index.clone());g.applyMatrix4(o.matrixWorld);const mat=new T.LineBasicMaterial({color:0x72818b,transparent:true,opacity:.35});this.sourceMaterials.add(mat);const line=new T.LineSegments(g,mat);line.layers.enable(2);this.group.add(line);sources.add(o.geometry);}
   });sources.forEach(g=>g.dispose());
   // Only canonical texture clones and merged materials remain resident. Close
@@ -88,7 +88,7 @@ export class Distant23{
   this.expected=buildings.chunks.length+canopy.chunks.length+bridges.bridges.length+waterfront.tiles.length;
   for(const [directory,descriptor,isCanopy]of [['buildings/',buildings,false],['canopy/',canopy,true]] as const){
    const chunks=[...descriptor.chunks].sort((a:Chunk,b:Chunk)=>Math.hypot(a.bounds_xz[0],a.bounds_xz[1])-Math.hypot(b.bounds_xz[0],b.bounds_xz[1]));
-   for(const chunk of chunks){this.controller.signal.throwIfAborted();const lod=geographicLod(chunk,descriptor.lod_distance_m,this.quality);await this.model(directory+chunk.lods[lod].file,chunk.bounds_xz,isCanopy);}
+   for(const chunk of chunks){this.controller.signal.throwIfAborted();const lod=geographicLod(chunk,descriptor.lod_distance_m,this.quality);await this.model(directory+chunk.lods[lod].file,chunk.bounds_xz,isCanopy,!isCanopy&&/^b_(-2|-1|0|1)_(-2|-1|0|1)$/.test(chunk.id));}
   }
   for(const bridge of bridges.bridges){if(rendering24)for(const path of bridge.night_lighting?.cable_led??[]){const g=new T.BufferGeometry().setFromPoints(path.map((p:number[])=>new T.Vector3(...p as [number,number,number]))),m=new T.LineBasicMaterial({color:0x8bbfff,transparent:true,opacity:0,toneMapped:false});this.sourceMaterials.add(m);const line=new T.Line(g,m);line.name='24B published bridge cable lighting';line.layers.enable(2);this.group.add(line);}const p=bridge.evidence.tower_xz[0],chunk={bounds_xz:[p[0],p[1],p[0],p[1]],lods:bridge.lods},lod=geographicLod(chunk,bridge.lod_distance_m,this.quality);await this.model('bridges/'+bridge.lods[lod].file,chunk.bounds_xz);}
   for(const tile of waterfront.tiles)await this.model('waterfront/'+tile.file,tile.bounds_xz);
@@ -100,12 +100,14 @@ export class Distant23{
     filtered.forEach((i,n)=>{matrix.compose(new T.Vector3(values[i],values[i+1],values[i+2]),q.setFromAxisAngle(up,values[i+3]),new T.Vector3(values[i+4],values[i+5],values[i+6]));mesh.setMatrixAt(n,matrix);mesh.setColorAt(n,colour.setRGB(values[i+7],values[i+8],values[i+9],T.SRGBColorSpace));});mesh.computeBoundingSphere();mesh.layers.enable(2);this.group.add(mesh);
    }await tick();}
   if(rendering24)for(const texture of this.maps.values()){this.controller.signal.throwIfAborted();this.renderer.initTexture(texture);await tick();}
-  for(const {material,geometries,canopy}of this.buckets.values()){
-   this.controller.signal.throwIfAborted();const geometry=mergeGeometries(geometries);if(!geometry)throw Error('23A merge attribute mismatch');geometries.forEach(g=>g.dispose());const mesh=new T.Mesh(geometry,material);mesh.name=canopy?'23A canopy cell':'23A material/cell batch';mesh.layers.enable(2);geometry.computeBoundingSphere();this.group.add(mesh);if(canopy)this.canopy.push(mesh);
+  for(const {material,geometries,canopy,replace24}of this.buckets.values()){
+   this.controller.signal.throwIfAborted();const geometry=mergeGeometries(geometries);if(!geometry)throw Error('23A merge attribute mismatch');geometries.forEach(g=>g.dispose());const mesh=new T.Mesh(geometry,material);mesh.name=canopy?'23A canopy cell':'23A material/cell batch';mesh.layers.enable(2);geometry.computeBoundingSphere();this.group.add(mesh);if(canopy)this.canopy.push(mesh);if(replace24)this.building24.push(mesh);
    await this.renderer.compileAsync(mesh,this.camera,this.scene);await tick();
   }
   this.buckets.clear();if(!this.active)return;if(rendering24)this.hierarchy=new Spatial24(this.group);this.estimate=renderBytes(this.group);this.ready=true;
  }catch(e){this.error=String(e);}finally{this.loadMs=performance.now()-this.start;this.working=false;if(!this.active)this.dispose();}return this.ready;}
+ setBuildings24(value:boolean){for(const mesh of this.building24)mesh.visible=!value;}
+ setVegetation24(value:boolean){this.canopy24.value=Number(value);this.group.traverse(o=>{if(!(o instanceof T.InstancedMesh)||!o.name.startsWith('23A crowns'))return;if(value&&!this.crown24.has(o)){const matrix=new Float32Array(o.instanceMatrix.array),colour=o.instanceColor?new Float32Array(o.instanceColor.array):undefined,count=o.count;this.crown24.set(o,{matrix,colour,count});let n=0;for(let i=0;i<count;i++){if(Math.hypot(matrix[i*16+12]-150,matrix[i*16+14]-80)<5000)continue;o.instanceMatrix.array.set(matrix.subarray(i*16,i*16+16),n*16);if(colour&&o.instanceColor)o.instanceColor.array.set(colour.subarray(i*3,i*3+3),n*3);n++;}o.count=n;}else if(!value&&this.crown24.has(o)){const saved=this.crown24.get(o)!;o.instanceMatrix.array.set(saved.matrix);if(saved.colour&&o.instanceColor)o.instanceColor.array.set(saved.colour);o.count=saved.count;this.crown24.delete(o);}o.instanceMatrix.needsUpdate=true;if(o.instanceColor)o.instanceColor.needsUpdate=true;o.boundingSphere=null;o.computeBoundingSphere();});}
  commit(){this.committed=true;}
  update(night:number,camera:T.Camera,reflection?:T.Camera){
   this.hierarchy?.update(camera,reflection);
@@ -115,4 +117,6 @@ export class Distant23{
  snapshot(){return {hierarchy24:this.hierarchy?.snapshot(),gpuResourceEstimateBytes:this.estimate,ready:this.ready,committed:this.committed,error:this.error,bytes:this.bytes,loaded:this.loaded,expected:this.expected,ms:this.loadMs||performance.now()-this.start,drawables:this.hierarchy?.snapshot().sourceDrawables??this.group.children.length,materials:this.materials.size,textures:this.maps.size,quality:this.quality,lodPolicy:'campus-centred published LOD, lower on Low; merged 4km material cells / 1km canopy cells; no physics',accuracy:'OSM/Overture-derived; mostly inferred heights/facade types, not an accurate digital twin'};}
  dispose(){this.active=false;this.controller.abort();if(this.working)return;this.group.traverse(o=>{if(o instanceof T.Line)o.geometry.dispose();});const sentinel=new T.Material();releaseStrait(this.group,sentinel);sentinel.dispose();for(const b of this.buckets.values())b.geometries.forEach(g=>g.dispose());this.buckets.clear();this.sourceMaterials.forEach(m=>m.dispose());this.materials.forEach(m=>m.dispose());this.textures.forEach(t=>t.dispose());this.urls.forEach(u=>URL.revokeObjectURL(u));}
 }
+
+
 
