@@ -1,0 +1,105 @@
+[
+  {
+    "phase": "video-day-final",
+    "decodeExit": 0,
+    "meanDb": "-40.3",
+    "maxDb": "-17.1",
+    "bytes": 141963099,
+    "encoding": {
+      "duration": 142.24232387542725,
+      "encodedFps": 15,
+      "captured": 1474,
+      "distinctUsed": 1473,
+      "distinctPerSecond": 10.35556759667412,
+      "firstFrameOffset": -0.0353090763092041,
+      "rotations": [
+        [
+          13.006999969482422,
+          11.109,
+          6.282
+        ],
+        [
+          43.986000061035156,
+          10.742,
+          6.281999999999984
+        ]
+      ]
+    },
+    "routePass": true,
+    "frames": 1474,
+    "captureErrors": [],
+    "pass": true
+  },
+  {
+    "phase": "video-night-final",
+    "decodeExit": 0,
+    "meanDb": "-41.5",
+    "maxDb": "-16.8",
+    "bytes": 91286340,
+    "encoding": {
+      "duration": 98.56346893310547,
+      "encodedFps": 15,
+      "captured": 1067,
+      "distinctUsed": 1066,
+      "distinctPerSecond": 10.815366093937794,
+      "firstFrameOffset": 0.005295991897583008,
+      "rotations": [
+        [
+          3.6489999294281006,
+          11.055,
+          6.282000000000002
+        ],
+        [
+          19.235999822616577,
+          10.98,
+          6.283999999999985
+        ],
+        [
+          34.71000003814697,
+          10.793,
+          6.284000000000056
+        ]
+      ]
+    },
+    "routePass": true,
+    "frames": 1067,
+    "captureErrors": [],
+    "pass": true
+  },
+  {
+    "phase": "video-sunset-final",
+    "decodeExit": 0,
+    "meanDb": "-41.6",
+    "maxDb": "-17.5",
+    "bytes": 96801667,
+    "encoding": {
+      "duration": 101.10834789276123,
+      "encodedFps": 15,
+      "captured": 1038,
+      "distinctUsed": 1037,
+      "distinctPerSecond": 10.256324246340922,
+      "firstFrameOffset": 0.0057828426361083984,
+      "rotations": [
+        [
+          3.681999921798706,
+          10.934,
+          6.282000000000002
+        ],
+        [
+          19.323999881744385,
+          11.061,
+          6.281999999999984
+        ],
+        [
+          35.01799988746643,
+          10.991,
+          6.282000000000053
+        ]
+      ]
+    },
+    "routePass": true,
+    "frames": 1038,
+    "captureErrors": [],
+    "pass": true
+  }
+]
