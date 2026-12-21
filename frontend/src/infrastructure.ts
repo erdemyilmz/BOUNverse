@@ -137,8 +137,8 @@ export class PedestrianInfrastructure {
         if(s.kind==='railing'||s.kind==='fence'){
           const postHeight=Math.max(.1,pa[1]-p[1]),post=new T.Mesh(new T.CylinderGeometry(.025,.025,postHeight,6),mat);post.position.set(p[0],p[1]+postHeight/2,p[2]);post.castShadow=true;
           if(s.id==='gm-court-fence'&&n%6!==0&&!(s.openings??[]).some(([,end])=>Math.abs(distance+stations[n]-end)<.001))post.userData.courtInfill=true;
-          this.group.add(post);this.ownedGeometries.add(post.geometry);
-          const rail=new T.Mesh(new T.CylinderGeometry(.025,.025,new T.Vector3(...pa).distanceTo(new T.Vector3(...qa)),6),mat);rail.position.copy(new T.Vector3(...pa).add(new T.Vector3(...qa)).multiplyScalar(.5));rail.quaternion.setFromUnitVectors(T.Object3D.DEFAULT_UP,new T.Vector3(...qa).sub(new T.Vector3(...pa)).normalize());this.group.add(rail);this.ownedGeometries.add(rail.geometry);
+          post.userData.featureId=s.id;this.group.add(post);this.ownedGeometries.add(post.geometry);
+          const rail=new T.Mesh(new T.CylinderGeometry(.025,.025,new T.Vector3(...pa).distanceTo(new T.Vector3(...qa)),6),mat);rail.position.copy(new T.Vector3(...pa).add(new T.Vector3(...qa)).multiplyScalar(.5));rail.quaternion.setFromUnitVectors(T.Object3D.DEFAULT_UP,new T.Vector3(...qa).sub(new T.Vector3(...pa)).normalize());rail.userData.featureId=s.id;this.group.add(rail);this.ownedGeometries.add(rail.geometry);
           if(s.kind==='fence'){const wire=new T.Mesh(g,new T.MeshBasicMaterial({color:0x4f6965,wireframe:true,transparent:true,opacity:.55,side:T.DoubleSide}));if(s.id==='gm-court-fence'){
             wire.userData.courtInfill=true;
             wire.userData.courtPanel=[p,q,pa,qa,distance+stations[n],distance+stations[n+1]];

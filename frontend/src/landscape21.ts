@@ -36,7 +36,7 @@ export async function readLandscape(index:LandscapeIndex,existing:ProductionAsse
 export class LandscapeMeshes{
  private slots:{spec:MeshSpec;root?:T.Group;lod?:ProductionLod;pending?:boolean;error?:string}[]=[];
  private disposed=false;
- error='';
+ error='';private externalProps24=false;setExternalProps24(value:boolean){this.externalProps24=value;for(const s of this.slots)if(s.spec.id==='court-fence')s.root?.traverse(o=>{if(o instanceof T.Mesh&&/^hoop_/.test(o.material.name))o.visible=!value;});}
  constructor(private store:ProductionStore,private group:T.Group,private changed:()=>void){}
  register(plan:Plan){this.slots=plan.meshes.map(spec=>({spec}));}
  get garden(){return this.slots.some(s=>s.spec.id==='anderson-garden'&&s.root);}
@@ -55,7 +55,7 @@ export class LandscapeMeshes{
       if(!(o instanceof T.Mesh))return;
       // Published perimeter is closed. Preserve the playable entrance and use only the hoops.
       if(s.spec.id==='court-fence'&&!/^hoop_/.test(o.material.name)){o.visible=false;return;}
-      count++;o.receiveShadow=true;o.castShadow=s.spec.id!=='anderson-banks';
+      count++;if(s.spec.id==='court-fence'&&this.externalProps24)o.visible=false;o.receiveShadow=true;o.castShadow=s.spec.id!=='anderson-banks';
       for(const m of Array.isArray(o.material)?o.material:[o.material]){
        if(s.spec.id==='anderson-banks'){m.polygonOffset=true;m.polygonOffsetFactor=-1;m.polygonOffsetUnits=-1;}
        if(s.spec.id==='washburn-climber'&&isFoliageMaterial(m))foliageLighting(m);
@@ -72,3 +72,4 @@ export class LandscapeMeshes{
  }
  dispose(){this.disposed=true;for(const s of this.slots)if(s.root)disposeProductionObject(s.root);}
 }
+
