@@ -9,8 +9,11 @@ import {estimateResources24} from './render-diagnostics24';
 import {validateImpostor24,validatePublicationFile24} from './publication24';
 import {createImpostor24} from './impostor24';
 import {Wake24} from './wake24';
-import {distantAir} from './production-atmosphere';
+import {distantAir,ProductionAtmosphere} from './production-atmosphere';
 import {Night24} from './night24';
+import {parts24} from './environment24-assets';
+import {Buildings24} from './environment24-buildings';
+import {patchAerial24} from './aerial24';
 
 test('runtime ground normals avoid signed-byte accumulation overflow without moving a vertex',()=>{
  for(const depth of [2,4,10]){
@@ -48,4 +51,18 @@ test('shared distant materials attach window and atmospheric code once',()=>{
 
 test('mapped bollards emit near the path without inventing a tall fixture or changing physics',()=>{
  const n=new Night24(()=>10);n.configure([{id:'verified-path-light',kind:'bollard_light',xz:[140,69],status:'observed',source:'existing photographic evidence'}],{buildings:[]}as any);n.setEnabled(true);n.update(.1,new T.PerspectiveCamera(),1);const s=n.snapshot();assert.equal(s.fixtures.length,1);assert.deepEqual(s.fixtures[0].position,[140,10.8,69]);assert.equal(s.physics,false);assert.equal(n.group.children.length,1);n.dispose();
+});
+
+test('graphics presets reach both water and maritime budgets',()=>{
+ const calls:string[]=[];const fixture:any={optics:{setQuality:(q:string)=>calls.push('water:'+q)},traffic:{setQuality:(q:string)=>calls.push('traffic:'+q)},micro:{value:0}};
+ for(const q of ['low','medium','high','ultra']as const)ProductionAtmosphere.prototype.setQuality.call(fixture,q);
+ assert.deepEqual(calls,['water:low','traffic:low','water:medium','traffic:medium','water:high','traffic:high','water:ultra','traffic:ultra']);assert.equal(fixture.micro.value,1.5);
+});
+
+test('24A packed pivots are restored in model metres after quantized node deprojection',()=>{
+ const geometry=new T.BufferGeometry().setAttribute('position',new T.Int16BufferAttribute([32767,0,0],3,true)).setAttribute('normal',new T.Float32BufferAttribute([0,1,0],3)).setAttribute('color_1',new T.Uint8BufferAttribute([255,0,0,255],4,true)).setAttribute('uv1',new T.Float32BufferAttribute([0,1],2));const root=new T.Group();root.userData.windPivots=[[0,0,0]];const source=new T.Mesh(geometry,new T.MeshStandardMaterial());source.scale.setScalar(10);source.position.set(-5,0,-6);root.add(source);const [part]=parts24(root);assert.equal(part.geometry.attributes.position.getX(0),5);assert.equal(part.geometry.attributes._branch.getX(0),0);assert.equal(part.geometry.attributes._branch.getZ(0),0);part.geometry.dispose();part.material.dispose();
+});
+
+test('24A material batching restores the atmosphere callback lost by Material.clone',()=>{
+ const source=new T.MeshStandardMaterial();patchAerial24(source);const owner=new Buildings24({}as any,{}as any,new T.Scene(),new T.PerspectiveCamera(),'high');const material=(owner as any).material(source,false,true)as T.MeshStandardMaterial;const shader:any={uniforms:{},vertexShader:'#include <worldpos_vertex>',fragmentShader:'#include <opaque_fragment>\n#include <fog_fragment>'};material.onBeforeCompile(shader,{}as T.WebGLRenderer);assert.ok(shader.fragmentShader.includes('outgoingLight=air24Apply'));assert.ok(!shader.fragmentShader.includes('#include <fog_fragment>'));assert.equal(material.vertexColors,false);owner.dispose();source.dispose();
 });

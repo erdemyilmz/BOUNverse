@@ -49,6 +49,12 @@ try {
   );
   assert.equal((await state()).reconstruction.splatVisible,false,"spawn outside captured viewing region");
   assert.equal((await state()).reconstruction.damagedMeshVisible,false,"damaged mesh cannot obscure spawn");
+  // Physics can be grounded while the visual preparation cover is still active.
+  await page.waitForFunction(
+    () => !window.bounverse.getState().transition?.busy,
+    null,
+    { timeout: 180000 },
+  );
   await page.click("#settings-open");
   await page.selectOption("#reconstruction-mode", "mesh");
   await page.click("#visit-passage");
