@@ -98,7 +98,7 @@ export class ProductionLibrary {
   }
   return true;
  }
- private covered(p:PlacedLibrary){
+ private external24:string[]=[];setExternalProps24(ids:string[]){if(this.external24.join('|')===ids.join('|'))return;this.external24=[...ids];this.elapsed=1;this.changed();}private covered(p:PlacedLibrary){if(this.external24.some(id=>p.id===id||p.id.startsWith(id+'-')))return true;
   if(p.kind==='landscape'||p.kind==='ground-accent'||!this.entries.has('hedge_box21'))return false;
   if(/^gm-(036|037|038|hedge-stepler)-/.test(p.id)||p.id.startsWith('anderson-hedge-'))return this.has('and-terrace-hedge-00');
   if(p.kind==='context-pine')return this.has('court-pine-1')&&this.has('court-pine-2')&&this.has('court-pine-3');
@@ -160,3 +160,4 @@ export class ProductionLibrary {
  snapshot(){return {lod24:{enabled:rendering24,durationSeconds:.8,shadowRadius:canopyRange(this.quality),transitions:this.placements.filter(p=>p.transition24).length,passes:['colour','depth','distance']},residency:this.retained.snapshot(),registered:this.entries.size,placed:this.placements.length,revision:this.revision,assets:[...this.entries.values()].map(e=>({id:e.asset.id,placements:e.placements.length,nativeBounds:Object.values(e.levels)[0]?.meshes[0]?.userData.nativeSize?.toArray(),variantBand:Object.values(e.levels)[0]?.meshes[0]?.userData.productionVariantBand,loaded:Object.keys(e.levels),loading:[...e.loading],error:e.error,instances:Object.values(e.levels).reduce((n,p)=>n+(p?.meshes[0]?.count??0),0)}))};}
  dispose(){this.active=false;this.retained.trim(0);for(const e of this.entries.values())for(const p of Object.values(e.levels))p?.meshes.forEach(disposeProductionObject);this.group.removeFromParent();}
 }
+
