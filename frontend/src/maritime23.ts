@@ -114,8 +114,9 @@ export class Maritime23{
   }
   this.trail?.update(enabled);
  }
- snapshot(){return {trail24:this.trail?.snapshot(),source:this.publication,development:this.publication==='temporary-development',simulated:true,liveTraffic:false,ready:this.started&&this.vessels.length>0&&!this.error,count:this.vessels.length,visible:this.visible,rejectedRoutes:this.rejected,routes:this.routeAudit,lods:this.vessels.map(v=>({id:v.source?.id,lod:v.lod,pending:v.pending,position:v.root.position.toArray()})),bytes:this.sourceBytes,error:this.error,physics:false,simulationHz:{near:'per frame',beyond2km:4,beyond4km:1},policy:'sparse visual civilian traffic; geographic-water clearance checks; bounded presets; no AIS or physical colliders'};}
+ snapshot(){return {quality:this.quality,trail24:this.trail?.snapshot(),source:this.publication,development:this.publication==='temporary-development',simulated:true,liveTraffic:false,ready:this.started&&this.vessels.length>0&&!this.error,count:this.vessels.length,visible:this.visible,rejectedRoutes:this.rejected,routes:this.routeAudit,lods:this.vessels.map(v=>({id:v.source?.id,lod:v.lod,pending:v.pending,position:v.root.position.toArray()})),bytes:this.sourceBytes,error:this.error,physics:false,simulationHz:{near:'per frame',beyond2km:4,beyond4km:1},policy:'sparse visual civilian traffic; geographic-water clearance checks; bounded presets; no AIS or physical colliders'};}
  private disposeRoot(root:T.Object3D){const g=new Set<T.BufferGeometry>(),m=new Set<T.Material>(),textures=new Set<T.Texture>();root.traverse(o=>{if(o instanceof T.Mesh||o instanceof T.Points){if(o instanceof T.InstancedMesh)o.dispose();g.add(o.geometry);for(const mat of Array.isArray(o.material)?o.material:[o.material]){m.add(mat);Object.values(mat).forEach(v=>{if(v instanceof T.Texture)textures.add(v);});}}});g.forEach(v=>v.dispose());m.forEach(v=>v.dispose());textures.forEach(v=>v.dispose());root.removeFromParent();}
  dispose(){this.trail?.dispose();this.active=false;this.vessels.forEach(v=>this.disposeRoot(v.root));this.vessels=[];this.buffers.clear();this.group.removeFromParent();}
 }
+
 
