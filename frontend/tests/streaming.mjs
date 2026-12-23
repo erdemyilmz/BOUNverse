@@ -80,7 +80,10 @@ try {
     el.dispatchEvent(new Event("input", { bubbles: true }));
   });
   await page.click("#settings-close");
+  // Await the event that clears stale keys before injecting continuous WASD.
+  await page.evaluate(()=>{window.__testLockEvent=new Promise(resolve=>document.addEventListener('pointerlockchange',resolve,{once:true}));});
   await page.click("#explore");
+  await page.evaluate(()=>window.__testLockEvent);
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.keyboard.down("ShiftLeft");
   await page.keyboard.down("KeyW");
@@ -126,7 +129,10 @@ try {
   await page.reload();
   await page.waitForFunction(() => window.bounverse?.getState().grounded);
   await page.waitForFunction(()=>{const e=window.bounverse.getState().environment;return !e||(e.materials.pending===0&&e.lighting.hdrReady);});
+  // Await the event that clears stale keys before injecting continuous WASD.
+  await page.evaluate(()=>{window.__testLockEvent=new Promise(resolve=>document.addEventListener('pointerlockchange',resolve,{once:true}));});
   await page.click("#explore");
+  await page.evaluate(()=>window.__testLockEvent);
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.keyboard.down("KeyW");
   await page.waitForTimeout(2200);

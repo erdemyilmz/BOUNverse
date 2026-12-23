@@ -50,7 +50,11 @@ try {
   await mkdir("test-results", { recursive: true });
   await page.screenshot({ path: "test-results/demo.png" });
   await page.bringToFront();
+  // pointerLockElement updates before pointerlockchange dispatch in Chromium.
+  // The application clears stale keys on that event; await it before injecting WASD.
+  await page.evaluate(()=>{window.__testLockEvent=new Promise(resolve=>document.addEventListener('pointerlockchange',resolve,{once:true}));});
   await page.click("#explore");
+  await page.evaluate(()=>window.__testLockEvent);
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.waitForFunction(() => !!document.pointerLockElement);
   const before = await state();
@@ -147,7 +151,11 @@ try {
   assert.ok(glbRequests > 0, "GLTF requested automatically");
   assert.equal((await state()).grounded, true);
   await page.bringToFront();
+  // pointerLockElement updates before pointerlockchange dispatch in Chromium.
+  // The application clears stale keys on that event; await it before injecting WASD.
+  await page.evaluate(()=>{window.__testLockEvent=new Promise(resolve=>document.addEventListener('pointerlockchange',resolve,{once:true}));});
   await page.click("#explore");
+  await page.evaluate(()=>window.__testLockEvent);
   await page.waitForFunction(() => !!document.pointerLockElement);
   await page.keyboard.down("KeyW");
   await page.waitForTimeout(4500);
