@@ -1,0 +1,1239 @@
+{
+ "schema": "bounverse.character.v25",
+ "version": "25A",
+ "status": "final",
+ "generated": "2026-12-23",
+ "id": "student_male_01",
+ "stability": "Skeleton (bone names, hierarchy, rest pose), clip names, node names, axes and scale are frozen as of the preliminary contract. Final.",
+ "units": "metres",
+ "axes": {
+  "up": "+Y",
+  "forward": "+Z",
+  "character_left": "+X"
+ },
+ "origin": "ground, between the feet; soles touch y=0 in every grounded clip",
+ "height_m": {
+  "barefoot": 1.78,
+  "with_shoes_and_hair": 1.82
+ },
+ "suggested_capsule": {
+  "radius_m": 0.3,
+  "total_height_m": 1.8
+ },
+ "files": {
+  "character": {
+   "url": "student_male_01.glb",
+   "bytes": 4714164,
+   "sha256": "980c7146c9b80993574ade31a54cded3a020cbb9ff7ba2aa3e7be693db7f4c06"
+  },
+  "animations_only": {
+   "url": "locomotion_25.glb",
+   "bytes": 636472,
+   "sha256": "a29c35ba6f0e6f6a4d4dbe5cfe88f40c9dda412ad2138abccd673c887e082c30"
+  }
+ },
+ "requires": {
+  "gltf_extensions": [
+   "KHR_mesh_quantization",
+   "EXT_meshopt_compression",
+   "KHR_texture_basisu"
+  ],
+  "decoders": [
+   "MeshoptDecoder",
+   "KTX2Loader"
+  ],
+  "three_revision_tested": "0.182.0"
+ },
+ "skeleton": {
+  "root": "Root",
+  "motion_bone": "pelvis",
+  "bone_count": 56,
+  "bones": [
+   {
+    "name": "Root",
+    "parent": null
+   },
+   {
+    "name": "pelvis",
+    "parent": "Root"
+   },
+   {
+    "name": "spine_01",
+    "parent": "pelvis"
+   },
+   {
+    "name": "spine_02",
+    "parent": "spine_01"
+   },
+   {
+    "name": "spine_03",
+    "parent": "spine_02"
+   },
+   {
+    "name": "clavicle_l",
+    "parent": "spine_03"
+   },
+   {
+    "name": "upperarm_l",
+    "parent": "clavicle_l"
+   },
+   {
+    "name": "lowerarm_l",
+    "parent": "upperarm_l"
+   },
+   {
+    "name": "hand_l",
+    "parent": "lowerarm_l"
+   },
+   {
+    "name": "index_01_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "index_02_l",
+    "parent": "index_01_l"
+   },
+   {
+    "name": "index_03_l",
+    "parent": "index_02_l"
+   },
+   {
+    "name": "middle_01_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "middle_02_l",
+    "parent": "middle_01_l"
+   },
+   {
+    "name": "middle_03_l",
+    "parent": "middle_02_l"
+   },
+   {
+    "name": "pinky_01_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "pinky_02_l",
+    "parent": "pinky_01_l"
+   },
+   {
+    "name": "pinky_03_l",
+    "parent": "pinky_02_l"
+   },
+   {
+    "name": "ring_01_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "ring_02_l",
+    "parent": "ring_01_l"
+   },
+   {
+    "name": "ring_03_l",
+    "parent": "ring_02_l"
+   },
+   {
+    "name": "thumb_01_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "thumb_02_l",
+    "parent": "thumb_01_l"
+   },
+   {
+    "name": "thumb_03_l",
+    "parent": "thumb_02_l"
+   },
+   {
+    "name": "socket_hand_l",
+    "parent": "hand_l"
+   },
+   {
+    "name": "clavicle_r",
+    "parent": "spine_03"
+   },
+   {
+    "name": "upperarm_r",
+    "parent": "clavicle_r"
+   },
+   {
+    "name": "lowerarm_r",
+    "parent": "upperarm_r"
+   },
+   {
+    "name": "hand_r",
+    "parent": "lowerarm_r"
+   },
+   {
+    "name": "index_01_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "index_02_r",
+    "parent": "index_01_r"
+   },
+   {
+    "name": "index_03_r",
+    "parent": "index_02_r"
+   },
+   {
+    "name": "middle_01_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "middle_02_r",
+    "parent": "middle_01_r"
+   },
+   {
+    "name": "middle_03_r",
+    "parent": "middle_02_r"
+   },
+   {
+    "name": "pinky_01_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "pinky_02_r",
+    "parent": "pinky_01_r"
+   },
+   {
+    "name": "pinky_03_r",
+    "parent": "pinky_02_r"
+   },
+   {
+    "name": "ring_01_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "ring_02_r",
+    "parent": "ring_01_r"
+   },
+   {
+    "name": "ring_03_r",
+    "parent": "ring_02_r"
+   },
+   {
+    "name": "thumb_01_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "thumb_02_r",
+    "parent": "thumb_01_r"
+   },
+   {
+    "name": "thumb_03_r",
+    "parent": "thumb_02_r"
+   },
+   {
+    "name": "socket_hand_r",
+    "parent": "hand_r"
+   },
+   {
+    "name": "neck_01",
+    "parent": "spine_03"
+   },
+   {
+    "name": "head",
+    "parent": "neck_01"
+   },
+   {
+    "name": "backpack",
+    "parent": "spine_03"
+   },
+   {
+    "name": "thigh_l",
+    "parent": "pelvis"
+   },
+   {
+    "name": "calf_l",
+    "parent": "thigh_l"
+   },
+   {
+    "name": "foot_l",
+    "parent": "calf_l"
+   },
+   {
+    "name": "ball_l",
+    "parent": "foot_l"
+   },
+   {
+    "name": "thigh_r",
+    "parent": "pelvis"
+   },
+   {
+    "name": "calf_r",
+    "parent": "thigh_r"
+   },
+   {
+    "name": "foot_r",
+    "parent": "calf_r"
+   },
+   {
+    "name": "ball_r",
+    "parent": "foot_r"
+   }
+  ],
+  "attachments": {
+   "backpack": "backpack",
+   "right_hand": "socket_hand_r",
+   "left_hand": "socket_hand_l"
+  },
+  "max_influences_per_vertex": 4
+ },
+ "lods": [
+  {
+   "node_suffix": "_lod0",
+   "min_distance_m": 0,
+   "triangles": 68458,
+   "draw_calls": 5
+  },
+  {
+   "node_suffix": "_lod1",
+   "min_distance_m": 9,
+   "triangles": 26380,
+   "draw_calls": 5
+  },
+  {
+   "node_suffix": "_lod2",
+   "min_distance_m": 25,
+   "triangles": 9023,
+   "draw_calls": 5
+  }
+ ],
+ "clips": [
+  {
+   "name": "walk",
+   "duration_s": 1.0667,
+   "loop": true,
+   "fade_in_s": 0.2,
+   "source": "CMU 07_01",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.567
+     ],
+     [
+      1.067,
+      1.067
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      0.033
+     ],
+     [
+      0.533,
+      1.067
+     ]
+    ]
+   },
+   "authored_speed_mps": 1.516,
+   "stride_length_m": 1.617,
+   "direction_local": [
+    0,
+    0,
+    1
+   ],
+   "recommended_speed_range_mps": [
+    0.7,
+    2.1
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0082,
+    "right": 0.0
+   }
+  },
+  {
+   "name": "jog",
+   "duration_s": 0.7333,
+   "loop": true,
+   "fade_in_s": 0.2,
+   "source": "CMU 16_36",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.167
+     ],
+     [
+      0.733,
+      0.733
+     ]
+    ],
+    "right": [
+     [
+      0.367,
+      0.5
+     ]
+    ]
+   },
+   "authored_speed_mps": 3.049,
+   "stride_length_m": 2.236,
+   "direction_local": [
+    0,
+    0,
+    1
+   ],
+   "recommended_speed_range_mps": [
+    2.1,
+    3.9
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0,
+    "right": 0.0
+   }
+  },
+  {
+   "name": "sprint",
+   "duration_s": 0.5333,
+   "loop": true,
+   "fade_in_s": 0.18,
+   "source": "CMU 127_06",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.133
+     ],
+     [
+      0.533,
+      0.533
+     ]
+    ],
+    "right": [
+     [
+      0.267,
+      0.367
+     ]
+    ]
+   },
+   "authored_speed_mps": 4.983,
+   "stride_length_m": 2.658,
+   "direction_local": [
+    0,
+    0,
+    1
+   ],
+   "recommended_speed_range_mps": [
+    3.9,
+    6.5
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0,
+    "right": 0.0
+   }
+  },
+  {
+   "name": "walk_back",
+   "duration_s": 1.0333,
+   "loop": true,
+   "fade_in_s": 0.22,
+   "source": "100STYLE Neutral_BW",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.6
+     ],
+     [
+      1.033,
+      1.033
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      0.1
+     ],
+     [
+      0.533,
+      1.033
+     ]
+    ]
+   },
+   "authored_speed_mps": 0.782,
+   "stride_length_m": 0.808,
+   "direction_local": [
+    0,
+    0,
+    -1
+   ],
+   "recommended_speed_range_mps": [
+    0.4,
+    1.3
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0002,
+    "right": 0.0
+   }
+  },
+  {
+   "name": "strafe_left",
+   "duration_s": 0.9,
+   "loop": true,
+   "fade_in_s": 0.2,
+   "source": "100STYLE Neutral_SW",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.433
+     ],
+     [
+      0.9,
+      0.9
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      0.067
+     ],
+     [
+      0.4,
+      0.9
+     ]
+    ]
+   },
+   "authored_speed_mps": 0.653,
+   "stride_length_m": 0.587,
+   "direction_local": [
+    1,
+    0,
+    0
+   ],
+   "recommended_speed_range_mps": [
+    0.35,
+    1.1
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0,
+    "right": 0.0
+   }
+  },
+  {
+   "name": "strafe_right",
+   "duration_s": 0.9,
+   "loop": true,
+   "fade_in_s": 0.2,
+   "source": "100STYLE Neutral_SW",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.567
+     ],
+     [
+      0.9,
+      0.9
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      0.133
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ]
+   },
+   "authored_speed_mps": 0.69,
+   "stride_length_m": 0.621,
+   "direction_local": [
+    -1,
+    0,
+    0
+   ],
+   "recommended_speed_range_mps": [
+    0.35,
+    1.1
+   ],
+   "phase0": "left foot strike",
+   "residual_slide_mps": {
+    "left": 0.0,
+    "right": 0.0009
+   }
+  },
+  {
+   "name": "idle",
+   "duration_s": 8.5,
+   "loop": true,
+   "fade_in_s": 0.25,
+   "source": "100STYLE Neutral_ID",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      8.5
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "name": "idle_shift",
+   "duration_s": 5.2,
+   "loop": true,
+   "fade_in_s": 0.35,
+   "source": "CMU 77_02",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      5.2
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      5.2
+     ]
+    ]
+   }
+  },
+  {
+   "name": "look_around",
+   "duration_s": 5.0,
+   "loop": true,
+   "fade_in_s": 0.35,
+   "source": "100STYLE Neutral_ID + authored head and spine layer",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      5.0
+     ]
+    ],
+    "right": [
+     [
+      0.0,
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "name": "jump_start",
+   "duration_s": 0.4333,
+   "loop": false,
+   "fade_in_s": 0.08,
+   "source": "CMU 16_02",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.333
+     ]
+    ],
+    "right": [
+     [
+      0.133,
+      0.333
+     ]
+    ]
+   },
+   "takeoff_time_s": 0.433
+  },
+  {
+   "name": "jump_rise",
+   "duration_s": 0.2333,
+   "loop": false,
+   "fade_in_s": 0.06,
+   "source": "CMU 16_02",
+   "foot_contacts_s": {
+    "left": [],
+    "right": []
+   }
+  },
+  {
+   "name": "fall_loop",
+   "duration_s": 1.0,
+   "loop": true,
+   "fade_in_s": 0.18,
+   "source": "CMU 16_02 airborne pose + authored sway",
+   "foot_contacts_s": {
+    "left": [],
+    "right": []
+   }
+  },
+  {
+   "name": "land",
+   "duration_s": 0.7667,
+   "loop": false,
+   "fade_in_s": 0.06,
+   "source": "CMU 16_02",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.1,
+      0.767
+     ]
+    ],
+    "right": [
+     [
+      0.1,
+      0.433
+     ],
+     [
+      0.733,
+      0.767
+     ]
+    ]
+   }
+  },
+  {
+   "name": "turn_left_90",
+   "duration_s": 1.3,
+   "loop": false,
+   "fade_in_s": 0.12,
+   "source": "cmu/69_17.bvh",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.033
+     ],
+     [
+      0.567,
+      1.133
+     ],
+     [
+      1.233,
+      1.3
+     ]
+    ],
+    "right": [
+     [
+      0.233,
+      0.533
+     ],
+     [
+      1.033,
+      1.3
+     ]
+    ]
+   },
+   "yaw_degrees": 90,
+   "yaw_curve_deg_30fps": [
+    0.0,
+    0.4,
+    1.21,
+    2.43,
+    4.07,
+    6.15,
+    8.64,
+    11.54,
+    14.83,
+    18.45,
+    22.36,
+    26.48,
+    30.74,
+    35.08,
+    39.42,
+    43.71,
+    47.9,
+    51.96,
+    55.86,
+    59.58,
+    63.11,
+    66.42,
+    69.52,
+    72.4,
+    75.04,
+    77.45,
+    79.61,
+    81.53,
+    83.21,
+    84.65,
+    85.87,
+    86.88,
+    87.7,
+    88.35,
+    88.87,
+    89.27,
+    89.57,
+    89.79,
+    89.93,
+    90.0
+   ],
+   "yaw_sign": "positive = counter-clockwise seen from above = +rotation.y"
+  },
+  {
+   "name": "turn_right_90",
+   "duration_s": 1.3667,
+   "loop": false,
+   "fade_in_s": 0.12,
+   "source": "cmu/69_18.bvh",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.7
+     ],
+     [
+      1.0,
+      1.033
+     ],
+     [
+      1.2,
+      1.367
+     ]
+    ],
+    "right": [
+     [
+      0.2,
+      0.3
+     ],
+     [
+      0.633,
+      1.2
+     ],
+     [
+      1.3,
+      1.367
+     ]
+    ]
+   },
+   "yaw_degrees": -90,
+   "yaw_curve_deg_30fps": [
+    0.0,
+    -0.41,
+    -1.23,
+    -2.45,
+    -4.09,
+    -6.12,
+    -8.54,
+    -11.32,
+    -14.43,
+    -17.82,
+    -21.45,
+    -25.24,
+    -29.12,
+    -33.01,
+    -36.83,
+    -40.51,
+    -44.0,
+    -47.24,
+    -50.22,
+    -52.94,
+    -55.41,
+    -57.67,
+    -59.76,
+    -61.7,
+    -63.53,
+    -65.27,
+    -66.93,
+    -68.51,
+    -70.03,
+    -71.48,
+    -72.91,
+    -74.34,
+    -75.83,
+    -77.41,
+    -79.12,
+    -80.97,
+    -82.9,
+    -84.85,
+    -86.68,
+    -88.24,
+    -89.39,
+    -90.0
+   ],
+   "yaw_sign": "positive = counter-clockwise seen from above = +rotation.y"
+  },
+  {
+   "name": "turn_left_180",
+   "duration_s": 1.9667,
+   "loop": false,
+   "fade_in_s": 0.12,
+   "source": "cmu/69_17.bvh",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.033
+     ],
+     [
+      0.467,
+      1.133
+     ],
+     [
+      1.467,
+      1.767
+     ],
+     [
+      1.9,
+      1.967
+     ]
+    ],
+    "right": [
+     [
+      0.233,
+      0.5
+     ],
+     [
+      0.9,
+      1.4
+     ],
+     [
+      1.933,
+      1.967
+     ]
+    ]
+   },
+   "yaw_degrees": 180,
+   "yaw_curve_deg_30fps": [
+    0.0,
+    0.56,
+    1.69,
+    3.38,
+    5.64,
+    8.45,
+    11.78,
+    15.6,
+    19.82,
+    24.39,
+    29.19,
+    34.15,
+    39.16,
+    44.13,
+    49.0,
+    53.71,
+    58.21,
+    62.47,
+    66.45,
+    70.14,
+    73.53,
+    76.59,
+    79.33,
+    81.75,
+    83.86,
+    85.68,
+    87.26,
+    88.65,
+    89.94,
+    91.23,
+    92.63,
+    94.27,
+    96.29,
+    98.78,
+    101.83,
+    105.49,
+    109.75,
+    114.56,
+    119.84,
+    125.46,
+    131.29,
+    137.17,
+    142.95,
+    148.49,
+    153.68,
+    158.43,
+    162.68,
+    166.38,
+    169.53,
+    172.14,
+    174.26,
+    175.94,
+    177.22,
+    178.17,
+    178.86,
+    179.33,
+    179.65,
+    179.84,
+    179.95,
+    180.0
+   ],
+   "yaw_sign": "positive = counter-clockwise seen from above = +rotation.y"
+  },
+  {
+   "name": "turn_right_180",
+   "duration_s": 1.8333,
+   "loop": false,
+   "fade_in_s": 0.12,
+   "source": "cmu/69_18.bvh",
+   "foot_contacts_s": {
+    "left": [
+     [
+      0.0,
+      0.6
+     ],
+     [
+      0.867,
+      1.433
+     ],
+     [
+      1.633,
+      1.833
+     ]
+    ],
+    "right": [
+     [
+      0.2,
+      0.267
+     ],
+     [
+      0.533,
+      0.967
+     ],
+     [
+      1.4,
+      1.567
+     ],
+     [
+      1.8,
+      1.833
+     ]
+    ]
+   },
+   "yaw_degrees": -180,
+   "yaw_curve_deg_30fps": [
+    0.0,
+    -0.59,
+    -1.78,
+    -3.55,
+    -5.89,
+    -8.77,
+    -12.16,
+    -16.0,
+    -20.21,
+    -24.7,
+    -29.37,
+    -34.11,
+    -38.79,
+    -43.32,
+    -47.62,
+    -51.63,
+    -55.32,
+    -58.69,
+    -61.76,
+    -64.57,
+    -67.15,
+    -69.54,
+    -71.79,
+    -73.91,
+    -75.95,
+    -77.95,
+    -79.97,
+    -82.08,
+    -84.39,
+    -86.99,
+    -90.0,
+    -93.48,
+    -97.49,
+    -102.05,
+    -107.1,
+    -112.56,
+    -118.32,
+    -124.24,
+    -130.16,
+    -135.97,
+    -141.53,
+    -146.79,
+    -151.68,
+    -156.18,
+    -160.28,
+    -163.97,
+    -167.26,
+    -170.14,
+    -172.62,
+    -174.68,
+    -176.36,
+    -177.68,
+    -178.66,
+    -179.35,
+    -179.79,
+    -180.0
+   ],
+   "yaw_sign": "positive = counter-clockwise seen from above = +rotation.y"
+  }
+ ],
+ "blending": {
+  "locomotion": "1D blend by ground speed between idle, walk, jog and sprint; share one normalised phase between walk, jog and sprint (all start at left foot strike)",
+  "time_scale": "ground speed / blended authored_speed_mps, clamp 0.7..1.35",
+  "root_motion": "none; the controller owns position, height and yaw",
+  "jump": "jump_start -> (takeoff_time_s) jump_rise -> fall_loop -> land"
+ },
+ "credits": [
+  "Jeans: 'M_Trousers_01' by Mindfront, CC BY 4.0 (makehumancommunity.org), modified",
+  "Sneakers: 'Running shoes' by punkduck, CC BY 3.0 (makehumancommunity.org), modified",
+  "Socks: from 'Tennis shoes' by punkduck, CC BY 3.0 (makehumancommunity.org), modified",
+  "Motion: The 100STYLE Dataset - Ian Mason, CC BY 4.0, retargeted",
+  "Motion: CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), created with funding from NSF EIA-0196217",
+  "Body, skin and eyes: MakeHuman community assets, CC0"
+ ],
+ "budgets": {
+  "character_glb_bytes": 4714164,
+  "textures_download_bytes": 3239727,
+  "geometry_and_animation_bytes": 1474437,
+  "animation_library_glb_bytes": 636472,
+  "gpu_texture_bytes_estimate": 35302055,
+  "triangles_by_part": [
+   {
+    "top": 26062,
+    "bottom": 16284,
+    "skin": 15804,
+    "eyes": 1060,
+    "hair": 9248
+   },
+   {
+    "top": 8339,
+    "bottom": 9443,
+    "skin": 5056,
+    "eyes": 318,
+    "hair": 3224
+   },
+   {
+    "top": 2554,
+    "bottom": 3582,
+    "skin": 1580,
+    "eyes": 127,
+    "hair": 1180
+   }
+  ],
+  "cpu_ms_per_character_mixer_update": 0.0272,
+  "textures": [
+   {
+    "name": "bottom_normal",
+    "size": [
+     2048,
+     2048
+    ],
+    "download_bytes": 517133,
+    "gpu_bytes_bc7_with_mips": 5592405
+   },
+   {
+    "name": "bottom_basecolor",
+    "size": [
+     2048,
+     2048
+    ],
+    "download_bytes": 549884,
+    "gpu_bytes_bc7_with_mips": 5592405
+   },
+   {
+    "name": "bottom_orm",
+    "size": [
+     1024,
+     1024
+    ],
+    "download_bytes": 72783,
+    "gpu_bytes_bc7_with_mips": 1398101
+   },
+   {
+    "name": "eyes_basecolor",
+    "size": [
+     512,
+     512
+    ],
+    "download_bytes": 38811,
+    "gpu_bytes_bc7_with_mips": 349525
+   },
+   {
+    "name": "hair_atlas",
+    "size": [
+     1024,
+     1024
+    ],
+    "download_bytes": 161107,
+    "gpu_bytes_bc7_with_mips": 1398101
+   },
+   {
+    "name": "skin_normal",
+    "size": [
+     1024,
+     1024
+    ],
+    "download_bytes": 120349,
+    "gpu_bytes_bc7_with_mips": 1398101
+   },
+   {
+    "name": "skin_basecolor",
+    "size": [
+     2048,
+     2048
+    ],
+    "download_bytes": 462437,
+    "gpu_bytes_bc7_with_mips": 5592405
+   },
+   {
+    "name": "skin_orm",
+    "size": [
+     1024,
+     1024
+    ],
+    "download_bytes": 95708,
+    "gpu_bytes_bc7_with_mips": 1398101
+   },
+   {
+    "name": "top_normal",
+    "size": [
+     2048,
+     2048
+    ],
+    "download_bytes": 499698,
+    "gpu_bytes_bc7_with_mips": 5592405
+   },
+   {
+    "name": "top_basecolor",
+    "size": [
+     2048,
+     2048
+    ],
+    "download_bytes": 630692,
+    "gpu_bytes_bc7_with_mips": 5592405
+   },
+   {
+    "name": "top_orm",
+    "size": [
+     1024,
+     1024
+    ],
+    "download_bytes": 91125,
+    "gpu_bytes_bc7_with_mips": 1398101
+   }
+  ]
+ },
+ "materials": [
+  {
+   "name": "student_bottom",
+   "alpha_mode": "OPAQUE",
+   "double_sided": false
+  },
+  {
+   "name": "student_eyes",
+   "alpha_mode": "OPAQUE",
+   "double_sided": false
+  },
+  {
+   "name": "student_hair",
+   "alpha_mode": "MASK",
+   "double_sided": true
+  },
+  {
+   "name": "student_skin",
+   "alpha_mode": "OPAQUE",
+   "double_sided": false
+  },
+  {
+   "name": "student_top",
+   "alpha_mode": "OPAQUE",
+   "double_sided": true
+  }
+ ]
+}
