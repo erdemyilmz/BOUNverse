@@ -1,0 +1,44 @@
+[
+  {
+    "file": "frontend/public/campus/campus.json",
+    "expected": "030f3d84fea9d07b707b3fb685a8d86d22f14c5f4be76f645801a64c469fd766",
+    "actual": "030f3d84fea9d07b707b3fb685a8d86d22f14c5f4be76f645801a64c469fd766",
+    "pass": true
+  },
+  {
+    "file": "frontend/public/campus/production/manifest.json",
+    "expected": "a433da0be639cd301fc1f2ed353081f967478c2a44d75cce5264dc5fe52e8c2f",
+    "actual": "a433da0be639cd301fc1f2ed353081f967478c2a44d75cce5264dc5fe52e8c2f",
+    "pass": true
+  },
+  {
+    "file": "frontend/public/campus/production/LICENSES.md",
+    "expected": "c98aeb5afc82930d052e8162c0bfa42b702e4f54130ba937b087da611da6a610",
+    "actual": "c98aeb5afc82930d052e8162c0bfa42b702e4f54130ba937b087da611da6a610",
+    "pass": true
+  },
+  {
+    "file": "frontend/deploy/review.json",
+    "expected": "2f6b852292ebb30b2700244881e44d90fa6e4069d28365ca4c3e7c5628fb48b6",
+    "actual": "2f6b852292ebb30b2700244881e44d90fa6e4069d28365ca4c3e7c5628fb48b6",
+    "pass": true
+  },
+  {
+    "file": "DEPLOYMENT.md",
+    "expected": "5d4a9a8aabf53aad5056fadc99b35b4d7897fc651a9040259a009e5f352c1881",
+    "actual": "5d4a9a8aabf53aad5056fadc99b35b4d7897fc651a9040259a009e5f352c1881",
+    "pass": true
+  },
+  {
+    "file": "frontend/public/environment/distant23/index.json",
+    "expected": "4364a69fdd985fc9921342f1d2af4869a95884ed7297fa9dd439393c32d3c7e4",
+    "actual": "4364a69fdd985fc9921342f1d2af4869a95884ed7297fa9dd439393c32d3c7e4",
+    "pass": true
+  },
+  {
+    "file": "frontend/public/environment/maritime23/registry.json",
+    "expected": "f7d8ad0db03a8f92ed3be22127a01071375e90af1c1d743c30ee2eb6a2182a3d",
+    "actual": "f7d8ad0db03a8f92ed3be22127a01071375e90af1c1d743c30ee2eb6a2182a3d",
+    "pass": true
+  }
+]
