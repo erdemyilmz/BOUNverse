@@ -1,0 +1,28 @@
+ frontend/src/atmosphere23.ts             |  5 +++--
+ frontend/src/distant23.ts                | 17 ++++++++++-------
+ frontend/src/environment-lighting.ts     |  6 ++++--
+ frontend/src/environment24-assets.ts     |  5 +++--
+ frontend/src/environment24-buildings.ts  | 12 +++++++-----
+ frontend/src/environment24-props.ts      |  3 ++-
+ frontend/src/environment24-terrain.ts    | 29 ++++++++++++++++++++---------
+ frontend/src/environment24-vegetation.ts | 19 ++++++++++---------
+ frontend/src/environment24.ts            |  6 +++---
+ frontend/src/main.ts                     |  9 ++++++++-
+ frontend/src/night24.ts                  | 21 +++++++++++----------
+ frontend/src/production-assets.ts        |  5 +++--
+ frontend/tests/smoke.mjs                 |  8 ++++++++
+ frontend/tests/streaming.mjs             |  6 ++++++
+ 14 files changed, 98 insertions(+), 53 deletions(-)
+
+warning: in the working copy of 'frontend/src/atmosphere23.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/distant23.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment-lighting.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24-assets.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24-buildings.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24-props.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24-terrain.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24-vegetation.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/environment24.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/main.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/night24.ts', CRLF will be replaced by LF the next time Git touches it
+warning: in the working copy of 'frontend/src/production-assets.ts', CRLF will be replaced by LF the next time Git touches it

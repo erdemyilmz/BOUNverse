@@ -1,0 +1,23 @@
+{
+  "completedAt": "2026-12-23T15:13:45.919928+00:00",
+  "functionalRegressionPass": true,
+  "performanceTargetsMet": false,
+  "nightVisualTargetFullyMet": false,
+  "nearPhotorealismComplete": false,
+  "published": false,
+  "tests": {
+    "unit": true,
+    "build": true,
+    "browser": true,
+    "campus": true,
+    "splats": true
+  },
+  "runtimeSourceHashCount": 116,
+  "runtimeSourceMismatches": [],
+  "matchedCameras": 24,
+  "brokenGalleryLinks": [],
+  "mediaPass": true,
+  "publisherIntegrityReport": "integrity.json",
+  "performanceCaveat": "Fresh final paired improvement is not consistent across final runs; p95 and worst stalls remain open.",
+  "documentation": "Original handoff chronology restored from saved document changes and backed up as PROJECT_HANDOFF-before.md; UTF-8 verified. Root Markdown remains ignored by the existing rule."
+}

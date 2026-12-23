@@ -1,0 +1,18 @@
+@'
+from pathlib import Path
+d=Path('frontend/src')
+q=Path('qa_review/iteration_21b')
+p=Path('PROJECT_HANDOFF.md')
+s=p.read_text(encoding='utf-8')
+i=s.index('## Current state | Step 20B')
+p.write_text(s[:i]+"""## Current state | Step 21B on 21A | 17 December 2026
+
+Read [21B QA](qa_review/iteration_21b/QA_REPORT.md), [matched gallery](qa_review/iteration_21b/index.html), [support analysis](qa_review/iteration_21b/SUPPORT.md), [21A contract](ENVIRONMENT_ASSETS_HANDOFF_21A.md) and the latest [publisher coordination](NEXTGEN_RENDERING_HANDOFF.md). Preserve the independent working tree and start future captures in a new directory.
+
+- [Production daylight](http://127.0.0.1:5173/?production=1) keeps the Step 20B physical world and 62° gameplay camera. The current publication uses v21 compression, Theodorus and lightmaps. Optional landscape21.ts and production-library.ts load 36 plantings, 900 cover records and the four world-space mesh entries. Retain the functional court gate and only show the 21A hoops until the new perimeter has an opening. Existing stairs and tier colliders remain. Garden walls and handrails are visual only.
+- Keep both v21 candidate ground LODs inactive. [Raw samples](qa_review/iteration_21b/support21.json) show 647 and 394 over 2 cm. Runtime priority support and Rapier sometimes disagree. Neither legacy grading nor the passage return runs on the diagnostic masters. Do not suppress the gate or bind the v21 bake to adapted v18 geometry.
+- Canopy shading and profile motion share the existing WebGL2 pipeline. Evening uses the sun shadow slot for a stair lamp. An additional sampler failed on the grass material. Preserve the ground coverage shader's texture budget. Campus binaries revalidate with weak ETags on Vite. Reload gains depended on a disk cache.
+- Final 21A evidence uses landscape, current, hall21, south21 and square21 in iteration_21b. Earlier unnumbered walks used the prior publication. All six directions passed. All p95 values regressed versus 20B. The worst frame was 314 ms. Measure repeated LOD decoding and texture uploads before increasing residency. [North video](qa_review/iteration_21b/hall21/walk.mp4) and [square video](qa_review/iteration_21b/square21/walk.mp4) are separate from timing. 78 unit tests and the production build passed.
+
+"""+s[i:].replace('## Current state | Step 20B','## Previous state | Step 20B',1),encoding='utf-8')
+'@ | pipeline/.venv/Scripts/python.exe -B -

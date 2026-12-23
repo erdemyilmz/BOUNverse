@@ -1,0 +1,2140 @@
+{
+  "walks": [
+    {
+      "phase": "walk-before",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 2924,
+        "seconds": 61.462899999999976,
+        "fps": 47.57341420596817,
+        "meanMs": 21.020143638850882,
+        "p95": 33.40000000002328,
+        "p99": 66.69999999999709,
+        "worst": 166.8000000000029,
+        "over50": 62
+      },
+      "samples": 287,
+      "grounded": 287,
+      "inside": 287,
+      "peakSampledHeap": 1239063132
+    },
+    {
+      "phase": "walk-before",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1404,
+        "seconds": 33.89769999999998,
+        "fps": 41.41873932449696,
+        "meanMs": 24.143660968660956,
+        "p95": 33.5,
+        "p99": 66.89999999999418,
+        "worst": 166.70000000001164,
+        "over50": 35
+      },
+      "samples": 288,
+      "grounded": 288,
+      "inside": 288,
+      "peakSampledHeap": 1300822871
+    },
+    {
+      "phase": "walk-before-uncapped",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 4453,
+        "seconds": 63.39950000000002,
+        "fps": 70.2371469806544,
+        "meanMs": 14.237480350325626,
+        "p95": 33,
+        "p99": 52.19999999999709,
+        "worst": 202.1999999999971,
+        "over50": 56
+      },
+      "samples": 313,
+      "grounded": 313,
+      "inside": 313,
+      "peakSampledHeap": 1306053284
+    },
+    {
+      "phase": "walk-before-uncapped",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1950,
+        "seconds": 33.58429999999999,
+        "fps": 58.062844841190696,
+        "meanMs": 17.222717948717943,
+        "p95": 34.20000000001164,
+        "p99": 53.90000000002328,
+        "worst": 156,
+        "over50": 26
+      },
+      "samples": 305,
+      "grounded": 305,
+      "inside": 305,
+      "peakSampledHeap": 1272404414
+    },
+    {
+      "phase": "walk-after-uncapped",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 4704,
+        "seconds": 60.775,
+        "fps": 77.40024681201152,
+        "meanMs": 12.919855442176871,
+        "p95": 31.60000000000582,
+        "p99": 49.69999999999709,
+        "worst": 341.6000000000058,
+        "over50": 45
+      },
+      "samples": 301,
+      "grounded": 301,
+      "inside": 301,
+      "peakSampledHeap": 1342883688
+    },
+    {
+      "phase": "walk-after-uncapped",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 2218,
+        "seconds": 33.466100000000004,
+        "fps": 66.27602260197632,
+        "meanMs": 15.088412984670878,
+        "p95": 33.39999999999418,
+        "p99": 46.70000000001164,
+        "worst": 135.29999999998836,
+        "over50": 15
+      },
+      "samples": 310,
+      "grounded": 310,
+      "inside": 310,
+      "peakSampledHeap": 1273613565
+    },
+    {
+      "phase": "walk-after-lod-final",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 3826,
+        "seconds": 70.4051,
+        "fps": 54.34265415431552,
+        "meanMs": 18.401751176163096,
+        "p95": 44.40000000002328,
+        "p99": 77.39999999999418,
+        "worst": 1355.3999999999942,
+        "over50": 82
+      },
+      "samples": 316,
+      "grounded": 316,
+      "inside": 316,
+      "peakSampledHeap": 1300780371
+    },
+    {
+      "phase": "walk-after-lod-final",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1984,
+        "seconds": 33.681400000000025,
+        "fps": 58.904914878835164,
+        "meanMs": 16.976512096774204,
+        "p95": 41.39999999999418,
+        "p99": 47.5,
+        "worst": 169.79999999998836,
+        "over50": 16
+      },
+      "samples": 303,
+      "grounded": 303,
+      "inside": 303,
+      "peakSampledHeap": 1312426518
+    },
+    {
+      "phase": "walk-after",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 3254,
+        "seconds": 61.32929999999999,
+        "fps": 53.05783695558242,
+        "meanMs": 18.84735709895513,
+        "p95": 33.30000000000291,
+        "p99": 50.099999999998545,
+        "worst": 350,
+        "over50": 39
+      },
+      "samples": 302,
+      "grounded": 302,
+      "inside": 302,
+      "peakSampledHeap": 1332268798
+    },
+    {
+      "phase": "walk-after",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1744,
+        "seconds": 33.631,
+        "fps": 51.856917724718265,
+        "meanMs": 19.28383027522936,
+        "p95": 33.39999999999418,
+        "p99": 50,
+        "worst": 133.19999999998254,
+        "over50": 16
+      },
+      "samples": 311,
+      "grounded": 311,
+      "inside": 311,
+      "peakSampledHeap": 1314463707
+    },
+    {
+      "phase": "walk-night-after",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 3266,
+        "seconds": 60.445899999999966,
+        "fps": 54.031787102185625,
+        "meanMs": 18.507624004898947,
+        "p95": 33.30000000000291,
+        "p99": 50.09999999999127,
+        "worst": 166.6999999999971,
+        "over50": 34
+      },
+      "samples": 306,
+      "grounded": 306,
+      "inside": 306,
+      "peakSampledHeap": 1371412771
+    },
+    {
+      "phase": "walk-night-after",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1809,
+        "seconds": 33.764399999999995,
+        "fps": 53.57714042008744,
+        "meanMs": 18.66467661691542,
+        "p95": 33.30000000001746,
+        "p99": 50.10000000000582,
+        "worst": 150,
+        "over50": 22
+      },
+      "samples": 317,
+      "grounded": 317,
+      "inside": 317,
+      "peakSampledHeap": 1327300580
+    },
+    {
+      "phase": "walk-before-repeat",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 3528,
+        "seconds": 61.319800000000015,
+        "fps": 57.53443422842212,
+        "meanMs": 17.380895691609982,
+        "p95": 36.19999999999709,
+        "p99": 57.60000000000582,
+        "worst": 177.59999999999127,
+        "over50": 53
+      },
+      "samples": 290,
+      "grounded": 290,
+      "inside": 290,
+      "peakSampledHeap": 1246719214
+    },
+    {
+      "phase": "walk-before-repeat",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1875,
+        "seconds": 36.56519999999998,
+        "fps": 51.27826457943621,
+        "meanMs": 19.50143999999999,
+        "p95": 40.90000000002328,
+        "p99": 62.20000000001164,
+        "worst": 148.5,
+        "over50": 41
+      },
+      "samples": 314,
+      "grounded": 314,
+      "inside": 314,
+      "peakSampledHeap": 1292827011
+    },
+    {
+      "phase": "walk-after-repeat",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 5023,
+        "seconds": 61.25759999999999,
+        "fps": 81.99798882097896,
+        "meanMs": 12.195421063109693,
+        "p95": 30.5,
+        "p99": 47.89999999999418,
+        "worst": 301,
+        "over50": 44
+      },
+      "samples": 306,
+      "grounded": 306,
+      "inside": 306,
+      "peakSampledHeap": 1381509169
+    },
+    {
+      "phase": "walk-after-repeat",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 2333,
+        "seconds": 33.551899999999996,
+        "fps": 69.5340651349104,
+        "meanMs": 14.381440205743676,
+        "p95": 32.60000000000582,
+        "p99": 51.30000000001746,
+        "worst": 135.39999999999418,
+        "over50": 26
+      },
+      "samples": 310,
+      "grounded": 310,
+      "inside": 310,
+      "peakSampledHeap": 1320272198
+    },
+    {
+      "phase": "video-day-final",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 2757,
+        "seconds": 61.69569999999999,
+        "fps": 44.68706895294162,
+        "meanMs": 22.377838229960098,
+        "p95": 33.5,
+        "p99": 66.69999999999709,
+        "worst": 150,
+        "over50": 63
+      },
+      "samples": 274,
+      "grounded": 274,
+      "inside": 274,
+      "peakSampledHeap": 1307821664
+    },
+    {
+      "phase": "video-day-final",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1349,
+        "seconds": 34.781,
+        "fps": 38.7855438314022,
+        "meanMs": 25.782802075611563,
+        "p95": 49.89999999999418,
+        "p99": 66.80000000001746,
+        "worst": 133.39999999999418,
+        "over50": 40
+      },
+      "samples": 284,
+      "grounded": 284,
+      "inside": 284,
+      "peakSampledHeap": 1326186536
+    },
+    {
+      "phase": "video-night-final",
+      "direction": "forward",
+      "passRoute": true,
+      "stats": {
+        "n": 2703,
+        "seconds": 61.896,
+        "fps": 43.67002714230322,
+        "meanMs": 22.899001109877915,
+        "p95": 33.5,
+        "p99": 66.69999999999709,
+        "worst": 200,
+        "over50": 63
+      },
+      "samples": 276,
+      "grounded": 276,
+      "inside": 276,
+      "peakSampledHeap": 1349959402
+    },
+    {
+      "phase": "video-night-final",
+      "direction": "return",
+      "passRoute": true,
+      "stats": {
+        "n": 1259,
+        "seconds": 34.297699999999985,
+        "fps": 36.70800082804388,
+        "meanMs": 27.242017474185847,
+        "p95": 50,
+        "p99": 83.29999999998836,
+        "worst": 150,
+        "over50": 43
+      },
+      "samples": 279,
+      "grounded": 279,
+      "inside": 279,
+      "peakSampledHeap": 1339837021
+    }
+  ],
+  "profiles": [
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "all",
+      "frames": {
+        "n": 536,
+        "seconds": 9.016099999999991,
+        "fps": 59.44920752875417,
+        "meanMs": 16.821082089552224,
+        "p95": 16.80000000000291,
+        "p99": 16.90000000000873,
+        "worst": 33.30000000000291,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.853713300561658,
+      "gpuRenderCallMeanMs": 11.74158615916955,
+      "gpuTimedSumPerRafMs": 12.661635820895523,
+      "gpuSamples": 578,
+      "calls": 619,
+      "triangles": 4765830
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "vegetation24",
+      "frames": {
+        "n": 540,
+        "seconds": 8.999300000000003,
+        "fps": 60.004667029657845,
+        "meanMs": 16.665370370370375,
+        "p95": 16.80000000000291,
+        "p99": 16.89999999999418,
+        "worst": 16.90000000000873,
+        "over50": 0
+      },
+      "cpuMeanMs": 10.42585616364871,
+      "gpuRenderCallMeanMs": 10.852452116638078,
+      "gpuTimedSumPerRafMs": 11.71662885925926,
+      "gpuSamples": 583,
+      "calls": 545,
+      "triangles": 3964158
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "buildings24",
+      "frames": {
+        "n": 526,
+        "seconds": 9.016100000000005,
+        "fps": 58.34008052262061,
+        "meanMs": 17.14087452471484,
+        "p95": 16.80000000000291,
+        "p99": 33.20000000001164,
+        "worst": 149.5,
+        "over50": 1
+      },
+      "cpuMeanMs": 10.961754385002873,
+      "gpuRenderCallMeanMs": 11.472744563380283,
+      "gpuTimedSumPerRafMs": 12.388819224334602,
+      "gpuSamples": 568,
+      "calls": 441,
+      "triangles": 4666410
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "terrain24",
+      "frames": {
+        "n": 533,
+        "seconds": 9.016,
+        "fps": 59.11712511091393,
+        "meanMs": 16.915572232645403,
+        "p95": 16.80000000000291,
+        "p99": 33.30000000000291,
+        "worst": 33.40000000000873,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.610069441712564,
+      "gpuRenderCallMeanMs": 11.261900354782608,
+      "gpuTimedSumPerRafMs": 12.149329651031895,
+      "gpuSamples": 575,
+      "calls": 600,
+      "triangles": 4732588
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "campusPlants",
+      "frames": {
+        "n": 500,
+        "seconds": 9.016099999999977,
+        "fps": 55.45635030667376,
+        "meanMs": 18.032199999999953,
+        "p95": 33.29999999998836,
+        "p99": 33.5,
+        "worst": 49.90000000002328,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.533761471564617,
+      "gpuRenderCallMeanMs": 11.448768825046042,
+      "gpuTimedSumPerRafMs": 12.433362944,
+      "gpuSamples": 543,
+      "calls": 613,
+      "triangles": 4679154
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "grass",
+      "frames": {
+        "n": 538,
+        "seconds": 9.016100000000005,
+        "fps": 59.671032929980775,
+        "meanMs": 16.758550185873617,
+        "p95": 16.800000000017462,
+        "p99": 16.900000000023283,
+        "worst": 33.39999999999418,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.371649486297594,
+      "gpuRenderCallMeanMs": 11.044613728055078,
+      "gpuTimedSumPerRafMs": 11.92736166542751,
+      "gpuSamples": 581,
+      "calls": 562,
+      "triangles": 3639500
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "city23",
+      "frames": {
+        "n": 540,
+        "seconds": 8.99929999999999,
+        "fps": 60.00466702965794,
+        "meanMs": 16.665370370370347,
+        "p95": 16.800000000017462,
+        "p99": 16.89999999999418,
+        "worst": 17,
+        "over50": 0
+      },
+      "cpuMeanMs": 10.582363016597212,
+      "gpuRenderCallMeanMs": 9.919104878216125,
+      "gpuTimedSumPerRafMs": 10.708959525925927,
+      "gpuSamples": 583,
+      "calls": 455,
+      "triangles": 3988426
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "shadows",
+      "frames": {
+        "n": 540,
+        "seconds": 9.015799999999988,
+        "fps": 59.89485126111945,
+        "meanMs": 16.695925925925906,
+        "p95": 16.89999999999418,
+        "p99": 16.900000000023283,
+        "worst": 33.29999999998836,
+        "over50": 0
+      },
+      "cpuMeanMs": 9.639041092501929,
+      "gpuRenderCallMeanMs": 10.322899430531733,
+      "gpuTimedSumPerRafMs": 11.144908088888888,
+      "gpuSamples": 583,
+      "calls": 598,
+      "triangles": 4761474
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "terrace",
+      "feature": "reflections",
+      "frames": {
+        "n": 541,
+        "seconds": 9.016,
+        "fps": 60.004436557231585,
+        "meanMs": 16.66543438077634,
+        "p95": 16.800000000017462,
+        "p99": 16.900000000023283,
+        "worst": 17,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.632656828943654,
+      "gpuRenderCallMeanMs": 10.801309101663586,
+      "gpuTimedSumPerRafMs": 10.801309101663586,
+      "gpuSamples": 541,
+      "calls": 598,
+      "triangles": 4760322
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "all",
+      "frames": {
+        "n": 483,
+        "seconds": 9.016,
+        "fps": 53.57142857142857,
+        "meanMs": 18.666666666666668,
+        "p95": 33.30000000001746,
+        "p99": 33.5,
+        "worst": 50,
+        "over50": 0
+      },
+      "cpuMeanMs": 15.312190079984585,
+      "gpuRenderCallMeanMs": 13.336501134575569,
+      "gpuTimedSumPerRafMs": 13.336501134575569,
+      "gpuSamples": 483,
+      "calls": 681,
+      "triangles": 9344128
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "vegetation24",
+      "frames": {
+        "n": 529,
+        "seconds": 9.016100000000005,
+        "fps": 58.672818624460646,
+        "meanMs": 17.0436672967864,
+        "p95": 16.89999999999418,
+        "p99": 33.30000000001746,
+        "worst": 33.5,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.526226416173971,
+      "gpuRenderCallMeanMs": 12.213042812854441,
+      "gpuTimedSumPerRafMs": 12.213042812854441,
+      "gpuSamples": 529,
+      "calls": 633,
+      "triangles": 8348722
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "buildings24",
+      "frames": {
+        "n": 529,
+        "seconds": 8.999399999999994,
+        "fps": 58.78169655754832,
+        "meanMs": 17.012098298676737,
+        "p95": 16.89999999999418,
+        "p99": 33.29999999998836,
+        "worst": 33.40000000002328,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.348867921334392,
+      "gpuRenderCallMeanMs": 12.655322253308128,
+      "gpuTimedSumPerRafMs": 12.655322253308128,
+      "gpuSamples": 529,
+      "calls": 407,
+      "triangles": 9089448
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "terrain24",
+      "frames": {
+        "n": 509,
+        "seconds": 9.016,
+        "fps": 56.45519077196096,
+        "meanMs": 17.713163064833005,
+        "p95": 33.29999999998836,
+        "p99": 33.39999999999418,
+        "worst": 33.5,
+        "over50": 0
+      },
+      "cpuMeanMs": 14.504117644300647,
+      "gpuRenderCallMeanMs": 12.967099347740668,
+      "gpuTimedSumPerRafMs": 12.967099347740668,
+      "gpuSamples": 509,
+      "calls": 659,
+      "triangles": 9295788
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "campusPlants",
+      "frames": {
+        "n": 523,
+        "seconds": 9.032600000000006,
+        "fps": 57.90137944777801,
+        "meanMs": 17.27074569789676,
+        "p95": 16.89999999999418,
+        "p99": 33.39999999999418,
+        "worst": 33.5,
+        "over50": 0
+      },
+      "cpuMeanMs": 14.00820610677923,
+      "gpuRenderCallMeanMs": 11.464378982791587,
+      "gpuTimedSumPerRafMs": 11.464378982791587,
+      "gpuSamples": 523,
+      "calls": 634,
+      "triangles": 8308726
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "grass",
+      "frames": {
+        "n": 507,
+        "seconds": 9.016099999999977,
+        "fps": 56.232739210967196,
+        "meanMs": 17.7832347140039,
+        "p95": 33.29999999998836,
+        "p99": 33.40000000002328,
+        "worst": 66.70000000001164,
+        "over50": 1
+      },
+      "cpuMeanMs": 14.364370078083098,
+      "gpuRenderCallMeanMs": 13.177981222879684,
+      "gpuTimedSumPerRafMs": 13.177981222879684,
+      "gpuSamples": 507,
+      "calls": 666,
+      "triangles": 6064312
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "city23",
+      "frames": {
+        "n": 525,
+        "seconds": 8.999300000000018,
+        "fps": 58.337870723278364,
+        "meanMs": 17.141523809523843,
+        "p95": 16.89999999999418,
+        "p99": 33.39999999999418,
+        "worst": 33.69999999998254,
+        "over50": 0
+      },
+      "cpuMeanMs": 12.7382129269861,
+      "gpuRenderCallMeanMs": 13.169595611428573,
+      "gpuTimedSumPerRafMs": 13.169595611428573,
+      "gpuSamples": 525,
+      "calls": 583,
+      "triangles": 8941866
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "shadows",
+      "frames": {
+        "n": 538,
+        "seconds": 9.016200000000012,
+        "fps": 59.6703711097801,
+        "meanMs": 16.758736059479574,
+        "p95": 16.800000000046566,
+        "p99": 16.900000000023283,
+        "worst": 33.600000000034925,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.861595546823265,
+      "gpuRenderCallMeanMs": 12.04153005204461,
+      "gpuTimedSumPerRafMs": 12.04153005204461,
+      "gpuSamples": 538,
+      "calls": 681,
+      "triangles": 9346096
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "anderson",
+      "feature": "reflections",
+      "frames": {
+        "n": 531,
+        "seconds": 8.999399999999966,
+        "fps": 59.003933595573265,
+        "meanMs": 16.94802259886999,
+        "p95": 16.800000000046566,
+        "p99": 33.29999999998836,
+        "worst": 33.40000000002328,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.165225565881657,
+      "gpuRenderCallMeanMs": 12.686619480225989,
+      "gpuTimedSumPerRafMs": 12.686619480225989,
+      "gpuSamples": 531,
+      "calls": 681,
+      "triangles": 9346048
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "all",
+      "frames": {
+        "n": 492,
+        "seconds": 8.999400000000023,
+        "fps": 54.67031135409013,
+        "meanMs": 18.291463414634194,
+        "p95": 33.29999999998836,
+        "p99": 33.40000000002328,
+        "worst": 33.5,
+        "over50": 0
+      },
+      "cpuMeanMs": 15.548275859796009,
+      "gpuRenderCallMeanMs": 13.950368260162602,
+      "gpuTimedSumPerRafMs": 13.950368260162602,
+      "gpuSamples": 492,
+      "calls": 896,
+      "triangles": 4924177
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "vegetation24",
+      "frames": {
+        "n": 515,
+        "seconds": 9.016,
+        "fps": 57.120674356699205,
+        "meanMs": 17.506796116504855,
+        "p95": 33.100000000034925,
+        "p99": 33.399999999965075,
+        "worst": 33.40000000002328,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.837596901165423,
+      "gpuRenderCallMeanMs": 12.692515790291262,
+      "gpuTimedSumPerRafMs": 12.692515790291262,
+      "gpuSamples": 515,
+      "calls": 822,
+      "triangles": 3926503
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "buildings24",
+      "frames": {
+        "n": 515,
+        "seconds": 9.016099999999977,
+        "fps": 57.12004081587397,
+        "meanMs": 17.506990291262092,
+        "p95": 33.09999999997672,
+        "p99": 33.399999999965075,
+        "worst": 33.70000000001164,
+        "over50": 0
+      },
+      "cpuMeanMs": 13.838565890179124,
+      "gpuRenderCallMeanMs": 13.655073801941748,
+      "gpuTimedSumPerRafMs": 13.655073801941748,
+      "gpuSamples": 515,
+      "calls": 582,
+      "triangles": 4648348
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "terrain24",
+      "frames": {
+        "n": 417,
+        "seconds": 9.032800000000046,
+        "fps": 46.16508723762265,
+        "meanMs": 21.66139088729028,
+        "p95": 33.40000000002328,
+        "p99": 33.5,
+        "worst": 50,
+        "over50": 0
+      },
+      "cpuMeanMs": 19.099760766519886,
+      "gpuRenderCallMeanMs": 15.917335942446044,
+      "gpuTimedSumPerRafMs": 15.917335942446044,
+      "gpuSamples": 417,
+      "calls": 875,
+      "triangles": 4873146
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "campusPlants",
+      "frames": {
+        "n": 361,
+        "seconds": 9.016,
+        "fps": 40.0399290150843,
+        "meanMs": 24.975069252077564,
+        "p95": 33.40000000002328,
+        "p99": 50,
+        "worst": 83.30000000004657,
+        "over50": 3
+      },
+      "cpuMeanMs": 21.398342540580266,
+      "gpuRenderCallMeanMs": 16.42289214404432,
+      "gpuTimedSumPerRafMs": 16.42289214404432,
+      "gpuSamples": 361,
+      "calls": 843,
+      "triangles": 4002861
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "grass",
+      "frames": {
+        "n": 341,
+        "seconds": 9.016099999999977,
+        "fps": 37.8212309091515,
+        "meanMs": 26.44017595307911,
+        "p95": 33.40000000002328,
+        "p99": 49.90000000002328,
+        "worst": 50.09999999997672,
+        "over50": 1
+      },
+      "cpuMeanMs": 23.197660821571684,
+      "gpuRenderCallMeanMs": 18.284961407624632,
+      "gpuTimedSumPerRafMs": 18.284961407624632,
+      "gpuSamples": 341,
+      "calls": 890,
+      "triangles": 4909913
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "city23",
+      "frames": {
+        "n": 402,
+        "seconds": 9.016,
+        "fps": 44.58740017746229,
+        "meanMs": 22.427860696517413,
+        "p95": 33.40000000002328,
+        "p99": 50,
+        "worst": 50.100000000034925,
+        "over50": 1
+      },
+      "cpuMeanMs": 19.4905707197213,
+      "gpuRenderCallMeanMs": 15.593227462686567,
+      "gpuTimedSumPerRafMs": 15.593227462686567,
+      "gpuSamples": 402,
+      "calls": 782,
+      "triangles": 4439229
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "shadows",
+      "frames": {
+        "n": 404,
+        "seconds": 9.016,
+        "fps": 44.809228039041706,
+        "meanMs": 22.316831683168317,
+        "p95": 33.40000000002328,
+        "p99": 49.90000000002328,
+        "worst": 50.20000000001164,
+        "over50": 1
+      },
+      "cpuMeanMs": 19.383456788533998,
+      "gpuRenderCallMeanMs": 14.794029623762375,
+      "gpuTimedSumPerRafMs": 14.794029623762375,
+      "gpuSamples": 404,
+      "calls": 896,
+      "triangles": 4922737
+    },
+    {
+      "phase": "baseline-retry",
+      "pose": "court",
+      "feature": "reflections",
+      "frames": {
+        "n": 501,
+        "seconds": 9.016200000000012,
+        "fps": 55.566646702601915,
+        "meanMs": 17.996407185628765,
+        "p95": 33.29999999998836,
+        "p99": 33.40000000002328,
+        "worst": 50,
+        "over50": 0
+      },
+      "cpuMeanMs": 15.121912353304753,
+      "gpuRenderCallMeanMs": 13.804153612774451,
+      "gpuTimedSumPerRafMs": 13.804153612774451,
+      "gpuSamples": 501,
+      "calls": 896,
+      "triangles": 4923361
+    },
+    {
+      "phase": "before-uncapped",
+      "pose": "terrace",
+      "feature": "all",
+      "frames": {
+        "n": 650,
+        "seconds": 9.024800000000003,
+        "fps": 72.02375675915253,
+        "meanMs": 13.884307692307697,
+        "p95": 32.90000000000873,
+        "p99": 34.69999999999709,
+        "worst": 52.80000000000291,
+        "over50": 2
+      },
+      "cpuMeanMs": 11.207204611397614,
+      "gpuRenderCallMeanMs": 9.404090920634921,
+      "gpuTimedSumPerRafMs": 10.026207704615384,
+      "gpuSamples": 693,
+      "calls": 619,
+      "triangles": 4765734
+    },
+    {
+      "phase": "before-uncapped",
+      "pose": "anderson",
+      "feature": "all",
+      "frames": {
+        "n": 622,
+        "seconds": 9.019199999999998,
+        "fps": 68.96398793684587,
+        "meanMs": 14.500321543408356,
+        "p95": 33.39999999999418,
+        "p99": 35.39999999999418,
+        "worst": 102.39999999999418,
+        "over50": 1
+      },
+      "cpuMeanMs": 12.60995184475882,
+      "gpuRenderCallMeanMs": 11.548607794212218,
+      "gpuTimedSumPerRafMs": 11.548607794212218,
+      "gpuSamples": 622,
+      "calls": 681,
+      "triangles": 9348496
+    },
+    {
+      "phase": "before-uncapped",
+      "pose": "court",
+      "feature": "all",
+      "frames": {
+        "n": 564,
+        "seconds": 9.013600000000006,
+        "fps": 62.5721132510872,
+        "meanMs": 15.981560283687953,
+        "p95": 32.80000000001746,
+        "p99": 35.09999999997672,
+        "worst": 36,
+        "over50": 0
+      },
+      "cpuMeanMs": 14.075044245424523,
+      "gpuRenderCallMeanMs": 12.5091495035461,
+      "gpuTimedSumPerRafMs": 12.5091495035461,
+      "gpuSamples": 564,
+      "calls": 896,
+      "triangles": 4926529
+    },
+    {
+      "phase": "after-uncapped",
+      "pose": "terrace",
+      "feature": "all",
+      "frames": {
+        "n": 915,
+        "seconds": 9.013100000000005,
+        "fps": 101.51890026738852,
+        "meanMs": 9.85038251366121,
+        "p95": 15.30000000000291,
+        "p99": 26.89999999999418,
+        "worst": 34.20000000001164,
+        "over50": 0
+      },
+      "cpuMeanMs": 8.053125001490116,
+      "gpuRenderCallMeanMs": 6.638170027111575,
+      "gpuTimedSumPerRafMs": 6.957382574863388,
+      "gpuSamples": 959,
+      "calls": 501,
+      "triangles": 4812180
+    },
+    {
+      "phase": "after-uncapped",
+      "pose": "anderson",
+      "feature": "all",
+      "frames": {
+        "n": 720,
+        "seconds": 9.0125,
+        "fps": 79.8890429958391,
+        "meanMs": 12.51736111111111,
+        "p95": 21.39999999999418,
+        "p99": 34.39999999999418,
+        "worst": 63.30000000000291,
+        "over50": 1
+      },
+      "cpuMeanMs": 10.859223301797568,
+      "gpuRenderCallMeanMs": 10.406652122562674,
+      "gpuTimedSumPerRafMs": 10.377744755555556,
+      "gpuSamples": 718,
+      "calls": 480,
+      "triangles": 9373944
+    },
+    {
+      "phase": "after-uncapped",
+      "pose": "court",
+      "feature": "all",
+      "frames": {
+        "n": 549,
+        "seconds": 9.002199999999982,
+        "fps": 60.98509253293651,
+        "meanMs": 16.397449908925285,
+        "p95": 32.29999999998836,
+        "p99": 34.69999999999709,
+        "worst": 36.10000000000582,
+        "over50": 0
+      },
+      "cpuMeanMs": 14.480181816924702,
+      "gpuRenderCallMeanMs": 12.778193836065574,
+      "gpuTimedSumPerRafMs": 12.778193836065574,
+      "gpuSamples": 549,
+      "calls": 683,
+      "triangles": 4989929
+    },
+    {
+      "phase": "static-control",
+      "pose": "anderson",
+      "feature": "reference-a",
+      "frames": {
+        "n": 856,
+        "seconds": 9.013899999999994,
+        "fps": 94.96444380345916,
+        "meanMs": 10.530257009345787,
+        "p95": 16.69999999999709,
+        "p99": 33.30000000000291,
+        "worst": 35.40000000000873,
+        "over50": 0
+      },
+      "cpuMeanMs": 9.117736289771045,
+      "gpuRenderCallMeanMs": 8.974206803738317,
+      "gpuTimedSumPerRafMs": 8.974206803738317,
+      "gpuSamples": 856,
+      "calls": 480,
+      "triangles": 9173154
+    },
+    {
+      "phase": "static-control",
+      "pose": "anderson",
+      "feature": "static-matrices",
+      "frames": {
+        "n": 876,
+        "seconds": 9.014199999999997,
+        "fps": 97.18000488118749,
+        "meanMs": 10.290182648401823,
+        "p95": 16.19999999999709,
+        "p99": 18.40000000000873,
+        "worst": 34.80000000000291,
+        "over50": 0
+      },
+      "cpuMeanMs": 8.897149374031015,
+      "gpuRenderCallMeanMs": 8.931940529680366,
+      "gpuTimedSumPerRafMs": 8.931940529680366,
+      "gpuSamples": 876,
+      "calls": 480,
+      "triangles": 9173298
+    },
+    {
+      "phase": "static-control",
+      "pose": "anderson",
+      "feature": "reference-b",
+      "frames": {
+        "n": 667,
+        "seconds": 9.018399999999994,
+        "fps": 73.95990419586627,
+        "meanMs": 13.520839580209886,
+        "p95": 29.80000000000291,
+        "p99": 34.40000000000873,
+        "worst": 35.30000000000291,
+        "over50": 0
+      },
+      "cpuMeanMs": 11.756437124606379,
+      "gpuRenderCallMeanMs": 10.663097763118442,
+      "gpuTimedSumPerRafMs": 10.663097763118442,
+      "gpuSamples": 667,
+      "calls": 480,
+      "triangles": 9173298
+    },
+    {
+      "phase": "multidraw-control",
+      "pose": "court",
+      "feature": "reference-a",
+      "frames": {
+        "n": 781,
+        "seconds": 9.024399999999995,
+        "fps": 86.54314968308148,
+        "meanMs": 11.554929577464781,
+        "p95": 26.79999999998836,
+        "p99": 33.80000000000291,
+        "worst": 35.40000000000873,
+        "over50": 0
+      },
+      "cpuMeanMs": 10.309590794088896,
+      "gpuRenderCallMeanMs": 8.93861400256082,
+      "gpuTimedSumPerRafMs": 8.93861400256082,
+      "gpuSamples": 781,
+      "calls": 683,
+      "triangles": 4768777
+    },
+    {
+      "phase": "multidraw-control",
+      "pose": "court",
+      "feature": "native-multidraw",
+      "frames": {
+        "n": 770,
+        "seconds": 9.0225,
+        "fps": 85.34220005541701,
+        "meanMs": 11.717532467532468,
+        "p95": 25.39999999999418,
+        "p99": 33.5,
+        "worst": 35.09999999999127,
+        "over50": 0
+      },
+      "cpuMeanMs": 10.457976654809736,
+      "gpuRenderCallMeanMs": 9.294859968831169,
+      "gpuTimedSumPerRafMs": 9.294859968831169,
+      "gpuSamples": 770,
+      "calls": 579,
+      "triangles": 4718080
+    },
+    {
+      "phase": "multidraw-control",
+      "pose": "court",
+      "feature": "reference-b",
+      "frames": {
+        "n": 739,
+        "seconds": 9.012699999999997,
+        "fps": 81.99540648196437,
+        "meanMs": 12.195805142083893,
+        "p95": 26.90000000000873,
+        "p99": 33.59999999999127,
+        "worst": 51.19999999999709,
+        "over50": 1
+      },
+      "cpuMeanMs": 10.88891891885448,
+      "gpuRenderCallMeanMs": 9.2881649797023,
+      "gpuTimedSumPerRafMs": 9.2881649797023,
+      "gpuSamples": 739,
+      "calls": 683,
+      "triangles": 4768777
+    }
+  ],
+  "startup": [
+    {
+      "phase": "baseline-retry",
+      "localMs": 37034.799999952316,
+      "backgroundMs": 83107.19999992847
+    },
+    {
+      "phase": "before-uncapped",
+      "localMs": 44072,
+      "backgroundMs": 94866
+    },
+    {
+      "phase": "after-uncapped",
+      "localMs": 36132.5,
+      "backgroundMs": 87845.09999990463
+    },
+    {
+      "phase": "static-control",
+      "localMs": 34923.39999997616,
+      "backgroundMs": 82683.19999992847
+    },
+    {
+      "phase": "multidraw-control",
+      "localMs": 31619.899999976158,
+      "backgroundMs": 79531.19999992847
+    },
+    {
+      "phase": "modes-final",
+      "localMs": 31941.899999976158,
+      "backgroundMs": 58647.200000047684
+    }
+  ],
+  "checks": {
+    "accepted": true,
+    "fixture-final": true,
+    "modes-final": true,
+    "fallback-final": true,
+    "integrity": true
+  },
+  "cameraParity": [
+    {
+      "name": "production-square",
+      "pass": true,
+      "before": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-passage",
+      "pass": true,
+      "before": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-court",
+      "pass": true,
+      "before": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-terrace",
+      "pass": true,
+      "before": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-overlook",
+      "pass": true,
+      "before": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-anderson",
+      "pass": true,
+      "before": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-woodland",
+      "pass": true,
+      "before": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-istanbul",
+      "pass": true,
+      "before": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-square",
+      "pass": true,
+      "before": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-passage",
+      "pass": true,
+      "before": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-court",
+      "pass": true,
+      "before": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-terrace",
+      "pass": true,
+      "before": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-overlook",
+      "pass": true,
+      "before": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-anderson",
+      "pass": true,
+      "before": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-woodland",
+      "pass": true,
+      "before": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-sunset-istanbul",
+      "pass": true,
+      "before": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-square",
+      "pass": true,
+      "before": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          140.94,
+          -12.258967285156249,
+          63.19
+        ],
+        "rotation": [
+          0.08,
+          -2.26,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-passage",
+      "pass": true,
+      "before": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          178.53,
+          -12.034708862304687,
+          64.61
+        ],
+        "rotation": [
+          -0.055,
+          -1.57,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-court",
+      "pass": true,
+      "before": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          226.8,
+          -16.854990844726565,
+          77.5
+        ],
+        "rotation": [
+          -0.12,
+          1.55,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-terrace",
+      "pass": true,
+      "before": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          204.5,
+          -16.39298522949219,
+          86.335
+        ],
+        "rotation": [
+          0.025,
+          -1.68,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-overlook",
+      "pass": true,
+      "before": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          218.69,
+          -16.30308044433594,
+          98.64
+        ],
+        "rotation": [
+          -0.04,
+          -1.6,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-anderson",
+      "pass": true,
+      "before": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          98,
+          -13.304865722656249,
+          53.5
+        ],
+        "rotation": [
+          0.14,
+          1.7,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-woodland",
+      "pass": true,
+      "before": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          110,
+          -13.075907592773437,
+          56
+        ],
+        "rotation": [
+          0.1,
+          0.8,
+          0
+        ],
+        "fov": 62
+      }
+    },
+    {
+      "name": "production-bosphorus-night-istanbul",
+      "pass": true,
+      "before": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      },
+      "after": {
+        "position": [
+          895,
+          -95.28,
+          75
+        ],
+        "rotation": [
+          -0.14,
+          -1.58,
+          0
+        ],
+        "fov": 62
+      }
+    }
+  ],
+  "finalResources": {
+    "estimate": {
+      "bufferBytes": 487430846,
+      "textureBytes": 3484246142,
+      "totalEstimatedBytes": 3971676988,
+      "textureStorageVariants": 751,
+      "drawables": 7520,
+      "driverVramAvailable": false,
+      "scope": "resident scene geometry/instances and material/custom-uniform textures; excludes driver padding, dormant caches and render targets"
+    },
+    "calls": 476,
+    "triangles": 4850506,
+    "programs": 290,
+    "resources": {
+      "geometries": 1144,
+      "textures": 616
+    },
+    "waterTarget": 2764800
+  },
+  "networkAtReady": {
+    "requests": 2929,
+    "finished": 2925,
+    "encodedDataLength": 365605864,
+    "cacheHits": 0,
+    "categories": {
+      "application-and-other": 15364542,
+      "environment": 80145841,
+      "campus": 242035968,
+      "maritime23": 137069,
+      "distant23": 27922444
+    }
+  },
+  "memory": {
+    "heap": {
+      "usedSize": 215478840,
+      "totalSize": 275431424,
+      "embedderHeapUsedSize": 18123296,
+      "backingStorageSize": 1267103239
+    },
+    "cpuMemory": [
+      {
+        "Id": 4164,
+        "ProcessName": "chrome",
+        "WorkingSet64": 4796317696,
+        "PrivateMemorySize64": 4749004800
+      },
+      {
+        "Id": 5320,
+        "ProcessName": "chrome",
+        "WorkingSet64": 21831680,
+        "PrivateMemorySize64": 8671232
+      },
+      {
+        "Id": 12484,
+        "ProcessName": "chrome",
+        "WorkingSet64": 32440320,
+        "PrivateMemorySize64": 14995456
+      },
+      {
+        "Id": 15040,
+        "ProcessName": "chrome",
+        "WorkingSet64": 26435584,
+        "PrivateMemorySize64": 9170944
+      },
+      {
+        "Id": 34992,
+        "ProcessName": "chrome",
+        "WorkingSet64": 68235264,
+        "PrivateMemorySize64": 28217344
+      },
+      {
+        "Id": 36012,
+        "ProcessName": "chrome",
+        "WorkingSet64": 85401600,
+        "PrivateMemorySize64": 58576896
+      },
+      {
+        "Id": 44072,
+        "ProcessName": "chrome",
+        "WorkingSet64": 402554880,
+        "PrivateMemorySize64": 309628928
+      },
+      {
+        "Id": 44860,
+        "ProcessName": "chrome",
+        "WorkingSet64": 1511866368,
+        "PrivateMemorySize64": 3791384576
+      }
+    ],
+    "vendorGPU": {
+      "time": "2026-12-22T21:36:36.499Z",
+      "scope": "global device reading, not browser allocation",
+      "csv": "name, temperature.gpu, power.draw [W], clocks.current.graphics [MHz], utilization.gpu [%], memory.used [MiB], memory.total [MiB]\r\nNVIDIA GeForce RTX 4080 Laptop GPU, 61, 25.51 W, 690 MHz, 35 %, 5077 MiB, 12282 MiB\r\n"
+    }
+  },
+  "nightPool": {
+    "stable": true,
+    "programsBefore": 706,
+    "programsAfter": 706,
+    "frames": {
+      "n": 481,
+      "seconds": 8.016100000000005,
+      "fps": 60.00424146405355,
+      "meanMs": 16.665488565488577,
+      "p95": 16.800000000017462,
+      "p99": 16.89999999999418,
+      "worst": 16.900000000023283,
+      "over50": 0
+    }
+  },
+  "media": [
+    {
+      "phase": "video-day-final",
+      "decodeExit": 0,
+      "meanDb": "-40.5",
+      "maxDb": "-16.5",
+      "bytes": 141653836,
+      "encoding": {
+        "duration": 143.01682209968567,
+        "encodedFps": 15,
+        "captured": 1481,
+        "distinctUsed": 1480,
+        "distinctPerSecond": 10.348432990410103,
+        "firstFrameOffset": -0.023537874221801758,
+        "rotations": [
+          [
+            12.707000017166138,
+            11.132,
+            6.282
+          ],
+          [
+            43.812999963760376,
+            10.675,
+            6.283999999999985
+          ]
+        ]
+      },
+      "routePass": true,
+      "frames": 1481,
+      "captureErrors": [],
+      "pass": true
+    },
+    {
+      "phase": "video-night-final",
+      "decodeExit": 0,
+      "meanDb": "-40.5",
+      "maxDb": "-17.0",
+      "bytes": 139886172,
+      "encoding": {
+        "duration": 143.33829307556152,
+        "encodedFps": 15,
+        "captured": 1458,
+        "distinctUsed": 1457,
+        "distinctPerSecond": 10.164764549218784,
+        "firstFrameOffset": 0.03126716613769531,
+        "rotations": [
+          [
+            13.050000190734863,
+            11.084,
+            6.282
+          ],
+          [
+            43.9760000705719,
+            11.021,
+            6.283999999999984
+          ]
+        ]
+      },
+      "routePass": true,
+      "frames": 1458,
+      "captureErrors": [],
+      "pass": true
+    }
+  ]
+}

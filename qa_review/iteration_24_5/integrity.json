@@ -1,0 +1,7386 @@
+{
+  "protected": [
+    {
+      "file": "frontend/public/campus/campus.json",
+      "expected": "030f3d84fea9d07b707b3fb685a8d86d22f14c5f4be76f645801a64c469fd766",
+      "actual": "030f3d84fea9d07b707b3fb685a8d86d22f14c5f4be76f645801a64c469fd766",
+      "pass": true
+    },
+    {
+      "file": "frontend/public/campus/production/manifest.json",
+      "expected": "a433da0be639cd301fc1f2ed353081f967478c2a44d75cce5264dc5fe52e8c2f",
+      "actual": "a433da0be639cd301fc1f2ed353081f967478c2a44d75cce5264dc5fe52e8c2f",
+      "pass": true
+    },
+    {
+      "file": "frontend/public/campus/production/LICENSES.md",
+      "expected": "c98aeb5afc82930d052e8162c0bfa42b702e4f54130ba937b087da611da6a610",
+      "actual": "c98aeb5afc82930d052e8162c0bfa42b702e4f54130ba937b087da611da6a610",
+      "pass": true
+    },
+    {
+      "file": "frontend/deploy/review.json",
+      "expected": "2f6b852292ebb30b2700244881e44d90fa6e4069d28365ca4c3e7c5628fb48b6",
+      "actual": "2f6b852292ebb30b2700244881e44d90fa6e4069d28365ca4c3e7c5628fb48b6",
+      "pass": true
+    },
+    {
+      "file": "DEPLOYMENT.md",
+      "expected": "5d4a9a8aabf53aad5056fadc99b35b4d7897fc651a9040259a009e5f352c1881",
+      "actual": "5d4a9a8aabf53aad5056fadc99b35b4d7897fc651a9040259a009e5f352c1881",
+      "pass": true
+    },
+    {
+      "file": "frontend/public/environment/distant23/index.json",
+      "expected": "4364a69fdd985fc9921342f1d2af4869a95884ed7297fa9dd439393c32d3c7e4",
+      "actual": "4364a69fdd985fc9921342f1d2af4869a95884ed7297fa9dd439393c32d3c7e4",
+      "pass": true
+    },
+    {
+      "file": "frontend/public/environment/maritime23/registry.json",
+      "expected": "f7d8ad0db03a8f92ed3be22127a01071375e90af1c1d743c30ee2eb6a2182a3d",
+      "actual": "f7d8ad0db03a8f92ed3be22127a01071375e90af1c1d743c30ee2eb6a2182a3d",
+      "pass": true
+    }
+  ],
+  "distant": [
+    {
+      "url": "/campus/production/distant/v23/environment23.json",
+      "bytes": 254965,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridges23.json",
+      "bytes": 58446,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_15july_lod0.glb",
+      "bytes": 83568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_15july_lod1.glb",
+      "bytes": 40428,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_15july_lod2.glb",
+      "bytes": 37484,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_fsm_lod0.glb",
+      "bytes": 73452,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_fsm_lod1.glb",
+      "bytes": 36144,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_fsm_lod2.glb",
+      "bytes": 34808,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_yss_lod0.glb",
+      "bytes": 87612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_yss_lod1.glb",
+      "bytes": 39688,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/bridges/bridge_yss_lod2.glb",
+      "bytes": 38092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/buildings23.json",
+      "bytes": 65270,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/canopy23.json",
+      "bytes": 72797,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-1_lod0.glb",
+      "bytes": 42228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-1_lod1.glb",
+      "bytes": 9460,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-1_lod2.glb",
+      "bytes": 4424,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-2_lod0.glb",
+      "bytes": 40932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-2_lod1.glb",
+      "bytes": 11472,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-2_lod2.glb",
+      "bytes": 4392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-3_lod0.glb",
+      "bytes": 47720,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-3_lod1.glb",
+      "bytes": 10920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-3_lod2.glb",
+      "bytes": 4248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-4_lod0.glb",
+      "bytes": 49968,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-4_lod1.glb",
+      "bytes": 12668,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-4_lod2.glb",
+      "bytes": 4748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-5_lod1.glb",
+      "bytes": 4568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-5_lod2.glb",
+      "bytes": 2936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-6_lod1.glb",
+      "bytes": 12644,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-6_lod2.glb",
+      "bytes": 4652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-7_lod2.glb",
+      "bytes": 6260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-8_lod2.glb",
+      "bytes": 4328,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_-9_lod2.glb",
+      "bytes": 4844,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_0_lod0.glb",
+      "bytes": 40160,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_0_lod1.glb",
+      "bytes": 11316,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_0_lod2.glb",
+      "bytes": 4100,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_1_lod0.glb",
+      "bytes": 51484,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_1_lod1.glb",
+      "bytes": 13040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_1_lod2.glb",
+      "bytes": 4556,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_2_lod0.glb",
+      "bytes": 14364,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_2_lod1.glb",
+      "bytes": 5436,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_2_lod2.glb",
+      "bytes": 2976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_4_lod1.glb",
+      "bytes": 15372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_4_lod2.glb",
+      "bytes": 4892,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_5_lod1.glb",
+      "bytes": 23236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_5_lod2.glb",
+      "bytes": 6256,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_6_lod2.glb",
+      "bytes": 4288,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_7_lod2.glb",
+      "bytes": 5512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-1_8_lod2.glb",
+      "bytes": 2692,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-1_lod0.glb",
+      "bytes": 25016,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-1_lod1.glb",
+      "bytes": 7256,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-1_lod2.glb",
+      "bytes": 3396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-2_lod0.glb",
+      "bytes": 48420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-2_lod1.glb",
+      "bytes": 11132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-2_lod2.glb",
+      "bytes": 4204,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-3_lod0.glb",
+      "bytes": 86308,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-3_lod1.glb",
+      "bytes": 18336,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-3_lod2.glb",
+      "bytes": 5484,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-4_lod1.glb",
+      "bytes": 15208,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-4_lod2.glb",
+      "bytes": 5096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-5_lod1.glb",
+      "bytes": 19316,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-5_lod2.glb",
+      "bytes": 5936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-6_lod1.glb",
+      "bytes": 35652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-6_lod2.glb",
+      "bytes": 7800,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-7_lod2.glb",
+      "bytes": 5848,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-8_lod2.glb",
+      "bytes": 7444,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_-9_lod2.glb",
+      "bytes": 5072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_0_lod0.glb",
+      "bytes": 27168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_0_lod1.glb",
+      "bytes": 7320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_0_lod2.glb",
+      "bytes": 3384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_1_lod0.glb",
+      "bytes": 35580,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_1_lod1.glb",
+      "bytes": 10420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_1_lod2.glb",
+      "bytes": 4280,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_2_lod0.glb",
+      "bytes": 62264,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_2_lod1.glb",
+      "bytes": 16260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_2_lod2.glb",
+      "bytes": 4956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_3_lod0.glb",
+      "bytes": 61924,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_3_lod1.glb",
+      "bytes": 15604,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_3_lod2.glb",
+      "bytes": 4704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_4_lod1.glb",
+      "bytes": 3952,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_4_lod2.glb",
+      "bytes": 2656,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_5_lod1.glb",
+      "bytes": 19740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_5_lod2.glb",
+      "bytes": 5584,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_6_lod2.glb",
+      "bytes": 2600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_7_lod2.glb",
+      "bytes": 2948,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-2_8_lod2.glb",
+      "bytes": 4420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-1_lod0.glb",
+      "bytes": 11028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-1_lod1.glb",
+      "bytes": 4496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-1_lod2.glb",
+      "bytes": 2812,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-2_lod0.glb",
+      "bytes": 20216,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-2_lod1.glb",
+      "bytes": 5984,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-2_lod2.glb",
+      "bytes": 3192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-3_lod0.glb",
+      "bytes": 44664,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-3_lod1.glb",
+      "bytes": 11632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-3_lod2.glb",
+      "bytes": 4448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-4_lod1.glb",
+      "bytes": 5532,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-4_lod2.glb",
+      "bytes": 3180,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-5_lod1.glb",
+      "bytes": 36804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-5_lod2.glb",
+      "bytes": 7868,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-6_lod1.glb",
+      "bytes": 33524,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-6_lod2.glb",
+      "bytes": 7804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-7_lod2.glb",
+      "bytes": 7904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-8_lod2.glb",
+      "bytes": 7844,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_-9_lod2.glb",
+      "bytes": 4028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_1_lod0.glb",
+      "bytes": 22048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_1_lod1.glb",
+      "bytes": 6920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_1_lod2.glb",
+      "bytes": 3408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_2_lod0.glb",
+      "bytes": 39944,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_2_lod1.glb",
+      "bytes": 10780,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_2_lod2.glb",
+      "bytes": 4136,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_3_lod1.glb",
+      "bytes": 15212,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_3_lod2.glb",
+      "bytes": 4888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_4_lod1.glb",
+      "bytes": 11048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_4_lod2.glb",
+      "bytes": 4120,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_5_lod1.glb",
+      "bytes": 8652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_5_lod2.glb",
+      "bytes": 3588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_6_lod2.glb",
+      "bytes": 4976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_7_lod2.glb",
+      "bytes": 4812,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-3_8_lod2.glb",
+      "bytes": 4884,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-1_lod0.glb",
+      "bytes": 7588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-1_lod1.glb",
+      "bytes": 3520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-1_lod2.glb",
+      "bytes": 2532,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-2_lod1.glb",
+      "bytes": 12856,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-2_lod2.glb",
+      "bytes": 4532,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-3_lod1.glb",
+      "bytes": 22800,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-3_lod2.glb",
+      "bytes": 5992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-4_lod1.glb",
+      "bytes": 19368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-4_lod2.glb",
+      "bytes": 5700,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-5_lod1.glb",
+      "bytes": 33632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-5_lod2.glb",
+      "bytes": 7692,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-6_lod2.glb",
+      "bytes": 8360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-7_lod2.glb",
+      "bytes": 8012,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-8_lod2.glb",
+      "bytes": 8132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_-9_lod2.glb",
+      "bytes": 3556,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_0_lod0.glb",
+      "bytes": 12300,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_0_lod1.glb",
+      "bytes": 4540,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_0_lod2.glb",
+      "bytes": 3096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_1_lod1.glb",
+      "bytes": 11688,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_1_lod2.glb",
+      "bytes": 4224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_2_lod1.glb",
+      "bytes": 3576,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_2_lod2.glb",
+      "bytes": 2748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_3_lod1.glb",
+      "bytes": 13396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_3_lod2.glb",
+      "bytes": 4888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_4_lod1.glb",
+      "bytes": 13324,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_4_lod2.glb",
+      "bytes": 4432,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_6_lod2.glb",
+      "bytes": 2740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_7_lod2.glb",
+      "bytes": 4792,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-4_8_lod2.glb",
+      "bytes": 3300,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-1_lod1.glb",
+      "bytes": 5032,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-1_lod2.glb",
+      "bytes": 2840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-2_lod1.glb",
+      "bytes": 2612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-2_lod2.glb",
+      "bytes": 2384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-3_lod1.glb",
+      "bytes": 10928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-3_lod2.glb",
+      "bytes": 3968,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-4_lod1.glb",
+      "bytes": 8536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-4_lod2.glb",
+      "bytes": 3560,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-5_lod2.glb",
+      "bytes": 6396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-6_lod2.glb",
+      "bytes": 7152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-7_lod2.glb",
+      "bytes": 7624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_-8_lod2.glb",
+      "bytes": 6324,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_1_lod1.glb",
+      "bytes": 3956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_1_lod2.glb",
+      "bytes": 2616,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_3_lod1.glb",
+      "bytes": 3696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_3_lod2.glb",
+      "bytes": 2524,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_4_lod2.glb",
+      "bytes": 4288,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-5_5_lod2.glb",
+      "bytes": 2716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_-5_lod2.glb",
+      "bytes": 2940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_-6_lod2.glb",
+      "bytes": 7796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_-7_lod2.glb",
+      "bytes": 7668,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_-8_lod2.glb",
+      "bytes": 2784,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_4_lod2.glb",
+      "bytes": 4924,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-6_5_lod2.glb",
+      "bytes": 2796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-7_-6_lod2.glb",
+      "bytes": 3840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-7_-7_lod2.glb",
+      "bytes": 3008,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-7_4_lod2.glb",
+      "bytes": 5384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-7_5_lod2.glb",
+      "bytes": 2760,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-8_4_lod2.glb",
+      "bytes": 4340,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_-8_5_lod2.glb",
+      "bytes": 2632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-1_lod0.glb",
+      "bytes": 37776,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-1_lod1.glb",
+      "bytes": 10060,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-1_lod2.glb",
+      "bytes": 3700,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-2_lod0.glb",
+      "bytes": 30820,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-2_lod1.glb",
+      "bytes": 8444,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-2_lod2.glb",
+      "bytes": 3496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-3_lod0.glb",
+      "bytes": 85780,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-3_lod1.glb",
+      "bytes": 18536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-3_lod2.glb",
+      "bytes": 5016,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-4_lod0.glb",
+      "bytes": 59224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-4_lod1.glb",
+      "bytes": 15944,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-4_lod2.glb",
+      "bytes": 4928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-5_lod1.glb",
+      "bytes": 12460,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-5_lod2.glb",
+      "bytes": 4416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-6_lod1.glb",
+      "bytes": 31108,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-6_lod2.glb",
+      "bytes": 7376,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-7_lod2.glb",
+      "bytes": 4400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_-9_lod2.glb",
+      "bytes": 2456,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_0_lod0.glb",
+      "bytes": 4740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_0_lod1.glb",
+      "bytes": 2932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_0_lod2.glb",
+      "bytes": 2388,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_1_lod0.glb",
+      "bytes": 53244,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_1_lod1.glb",
+      "bytes": 13420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_1_lod2.glb",
+      "bytes": 4544,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_2_lod0.glb",
+      "bytes": 108536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_2_lod1.glb",
+      "bytes": 22568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_2_lod2.glb",
+      "bytes": 6064,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_3_lod0.glb",
+      "bytes": 72504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_3_lod1.glb",
+      "bytes": 18004,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_3_lod2.glb",
+      "bytes": 5368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_4_lod1.glb",
+      "bytes": 17280,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_4_lod2.glb",
+      "bytes": 5504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_5_lod1.glb",
+      "bytes": 7296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_5_lod2.glb",
+      "bytes": 3516,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_6_lod2.glb",
+      "bytes": 3196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_7_lod2.glb",
+      "bytes": 4064,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_0_8_lod2.glb",
+      "bytes": 3092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-1_lod0.glb",
+      "bytes": 98080,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-1_lod1.glb",
+      "bytes": 20684,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-1_lod2.glb",
+      "bytes": 5684,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-2_lod0.glb",
+      "bytes": 69416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-2_lod1.glb",
+      "bytes": 17860,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-2_lod2.glb",
+      "bytes": 5400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-3_lod0.glb",
+      "bytes": 25392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-3_lod1.glb",
+      "bytes": 7240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-3_lod2.glb",
+      "bytes": 3216,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-4_lod1.glb",
+      "bytes": 6624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-4_lod2.glb",
+      "bytes": 3320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-5_lod1.glb",
+      "bytes": 21332,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-5_lod2.glb",
+      "bytes": 5912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-6_lod1.glb",
+      "bytes": 4128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-6_lod2.glb",
+      "bytes": 2652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-7_lod2.glb",
+      "bytes": 3044,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_-9_lod2.glb",
+      "bytes": 2704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_0_lod0.glb",
+      "bytes": 54820,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_0_lod1.glb",
+      "bytes": 14992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_0_lod2.glb",
+      "bytes": 4756,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_1_lod0.glb",
+      "bytes": 45820,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_1_lod1.glb",
+      "bytes": 11676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_1_lod2.glb",
+      "bytes": 4144,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_2_lod0.glb",
+      "bytes": 23632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_2_lod1.glb",
+      "bytes": 7068,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_2_lod2.glb",
+      "bytes": 3468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_3_lod0.glb",
+      "bytes": 24680,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_3_lod1.glb",
+      "bytes": 7816,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_3_lod2.glb",
+      "bytes": 3684,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_4_lod1.glb",
+      "bytes": 7280,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_4_lod2.glb",
+      "bytes": 3380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_5_lod1.glb",
+      "bytes": 7804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_5_lod2.glb",
+      "bytes": 3676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_6_lod2.glb",
+      "bytes": 4916,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_7_lod2.glb",
+      "bytes": 4688,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_1_8_lod2.glb",
+      "bytes": 3384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-1_lod0.glb",
+      "bytes": 37696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-1_lod1.glb",
+      "bytes": 9492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-1_lod2.glb",
+      "bytes": 3696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-2_lod0.glb",
+      "bytes": 32744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-2_lod1.glb",
+      "bytes": 8944,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-2_lod2.glb",
+      "bytes": 3828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-3_lod0.glb",
+      "bytes": 61620,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-3_lod1.glb",
+      "bytes": 14800,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-3_lod2.glb",
+      "bytes": 4620,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-6_lod1.glb",
+      "bytes": 5972,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-6_lod2.glb",
+      "bytes": 2964,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-7_lod2.glb",
+      "bytes": 6236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-8_lod2.glb",
+      "bytes": 6568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_-9_lod2.glb",
+      "bytes": 5860,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_0_lod0.glb",
+      "bytes": 62372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_0_lod1.glb",
+      "bytes": 13448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_0_lod2.glb",
+      "bytes": 4588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_1_lod0.glb",
+      "bytes": 23912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_1_lod1.glb",
+      "bytes": 6664,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_1_lod2.glb",
+      "bytes": 3220,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_2_lod0.glb",
+      "bytes": 25072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_2_lod1.glb",
+      "bytes": 6976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_2_lod2.glb",
+      "bytes": 3372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_3_lod1.glb",
+      "bytes": 6712,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_3_lod2.glb",
+      "bytes": 3224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_4_lod1.glb",
+      "bytes": 5388,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_4_lod2.glb",
+      "bytes": 3084,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_5_lod1.glb",
+      "bytes": 3248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_5_lod2.glb",
+      "bytes": 2496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_6_lod2.glb",
+      "bytes": 2788,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_2_7_lod2.glb",
+      "bytes": 2492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-1_lod0.glb",
+      "bytes": 65576,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-1_lod1.glb",
+      "bytes": 14428,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-1_lod2.glb",
+      "bytes": 4816,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-2_lod0.glb",
+      "bytes": 3504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-2_lod1.glb",
+      "bytes": 2632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-3_lod1.glb",
+      "bytes": 5724,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-3_lod2.glb",
+      "bytes": 2960,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-4_lod1.glb",
+      "bytes": 10988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-4_lod2.glb",
+      "bytes": 4284,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-5_lod1.glb",
+      "bytes": 5396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-5_lod2.glb",
+      "bytes": 3096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-6_lod2.glb",
+      "bytes": 4552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-7_lod2.glb",
+      "bytes": 3556,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-8_lod2.glb",
+      "bytes": 3232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_-9_lod2.glb",
+      "bytes": 3316,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_0_lod0.glb",
+      "bytes": 145860,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_0_lod1.glb",
+      "bytes": 26912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_0_lod2.glb",
+      "bytes": 6772,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_1_lod0.glb",
+      "bytes": 141256,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_1_lod1.glb",
+      "bytes": 27796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_1_lod2.glb",
+      "bytes": 7172,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_2_lod1.glb",
+      "bytes": 18716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_2_lod2.glb",
+      "bytes": 5668,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_3_lod1.glb",
+      "bytes": 9816,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_3_lod2.glb",
+      "bytes": 4060,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_4_lod1.glb",
+      "bytes": 5852,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_4_lod2.glb",
+      "bytes": 3076,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_3_5_lod2.glb",
+      "bytes": 3244,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-1_lod1.glb",
+      "bytes": 36240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-1_lod2.glb",
+      "bytes": 7924,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-2_lod1.glb",
+      "bytes": 19808,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-2_lod2.glb",
+      "bytes": 5496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-3_lod1.glb",
+      "bytes": 6552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-3_lod2.glb",
+      "bytes": 2992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-4_lod1.glb",
+      "bytes": 4296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-4_lod2.glb",
+      "bytes": 2544,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-5_lod2.glb",
+      "bytes": 3340,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-6_lod2.glb",
+      "bytes": 6636,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-7_lod2.glb",
+      "bytes": 7588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-8_lod2.glb",
+      "bytes": 6980,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_-9_lod2.glb",
+      "bytes": 2376,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_0_lod1.glb",
+      "bytes": 37756,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_0_lod2.glb",
+      "bytes": 8260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_1_lod1.glb",
+      "bytes": 36576,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_1_lod2.glb",
+      "bytes": 8392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_2_lod1.glb",
+      "bytes": 26512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_2_lod2.glb",
+      "bytes": 6764,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_3_lod1.glb",
+      "bytes": 12884,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_3_lod2.glb",
+      "bytes": 4400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_4_7_lod2.glb",
+      "bytes": 2920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-1_lod1.glb",
+      "bytes": 32528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-1_lod2.glb",
+      "bytes": 7728,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-2_lod1.glb",
+      "bytes": 38796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-2_lod2.glb",
+      "bytes": 8132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-3_lod1.glb",
+      "bytes": 14988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-3_lod2.glb",
+      "bytes": 4612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-5_lod2.glb",
+      "bytes": 3932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-6_lod2.glb",
+      "bytes": 7580,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-7_lod2.glb",
+      "bytes": 7436,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_-8_lod2.glb",
+      "bytes": 3416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_0_lod1.glb",
+      "bytes": 33652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_0_lod2.glb",
+      "bytes": 7676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_1_lod1.glb",
+      "bytes": 36848,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_1_lod2.glb",
+      "bytes": 7920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_2_lod1.glb",
+      "bytes": 36856,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_2_lod2.glb",
+      "bytes": 7828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_3_lod2.glb",
+      "bytes": 6236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_4_lod2.glb",
+      "bytes": 6124,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_5_lod2.glb",
+      "bytes": 4236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_6_lod2.glb",
+      "bytes": 2824,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_5_7_lod2.glb",
+      "bytes": 2560,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-1_lod2.glb",
+      "bytes": 6936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-2_lod2.glb",
+      "bytes": 7608,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-3_lod2.glb",
+      "bytes": 5088,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-5_lod2.glb",
+      "bytes": 5260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-6_lod2.glb",
+      "bytes": 6572,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_-7_lod2.glb",
+      "bytes": 3112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_0_lod2.glb",
+      "bytes": 8104,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_1_lod2.glb",
+      "bytes": 7608,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_2_lod2.glb",
+      "bytes": 8152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_3_lod2.glb",
+      "bytes": 8228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_4_lod2.glb",
+      "bytes": 7988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_5_lod2.glb",
+      "bytes": 7796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_6_6_lod2.glb",
+      "bytes": 2588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-1_lod2.glb",
+      "bytes": 4728,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-2_lod2.glb",
+      "bytes": 5012,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-3_lod2.glb",
+      "bytes": 7072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-4_lod2.glb",
+      "bytes": 3380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-5_lod2.glb",
+      "bytes": 5828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_-6_lod2.glb",
+      "bytes": 4008,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_0_lod2.glb",
+      "bytes": 6148,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_1_lod2.glb",
+      "bytes": 6380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_2_lod2.glb",
+      "bytes": 6580,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_3_lod2.glb",
+      "bytes": 7424,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_4_lod2.glb",
+      "bytes": 7740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_7_5_lod2.glb",
+      "bytes": 4492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_-1_lod2.glb",
+      "bytes": 3940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_-2_lod2.glb",
+      "bytes": 6616,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_-3_lod2.glb",
+      "bytes": 6324,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_-4_lod2.glb",
+      "bytes": 4248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_-5_lod2.glb",
+      "bytes": 2400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_0_lod2.glb",
+      "bytes": 4992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_1_lod2.glb",
+      "bytes": 4892,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_2_lod2.glb",
+      "bytes": 5748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_3_lod2.glb",
+      "bytes": 5468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_8_4_lod2.glb",
+      "bytes": 2784,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_9_-1_lod2.glb",
+      "bytes": 2520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_9_-2_lod2.glb",
+      "bytes": 2680,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/canopy/c_9_0_lod2.glb",
+      "bytes": 3292,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/034799d431d01305d28d2fbf6a74973eb448bea1d618e448633c4ca1f13b12ec.jpg",
+      "bytes": 7771,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/1b878f706872df3fed92e65209b93c30b0fdb01a49d9741f290b187ee0cddf4a.jpg",
+      "bytes": 8636,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/1f9ad1c7ff42b82d27c32f039d2ef9679f10c6cb0422daa60336a136f2c3d8fc.jpg",
+      "bytes": 45773,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/2032daf8b5f19291a9ef0f28f5a02f9df0b2e1c240b6ddd8dbf15e96deb6da26.jpg",
+      "bytes": 6575,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/297fd2f72658a0bf3ee6b03b82cc5faa626826aab1939b2952b4c93b5ee54970.jpg",
+      "bytes": 40988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/3de0bda5b23750d7cf7f737106336ff6c5879a169bf294510125f14686661858.jpg",
+      "bytes": 4096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/47fe69e54d868089bbfab16c3359ed1fb89fc38ee6de56f87a080fbe850c89d1.jpg",
+      "bytes": 48995,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/4dd2ed1ffcfb3f77256050e5a44ff846096dca5a34f0980d47ba10c1892946f7.jpg",
+      "bytes": 7803,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/57f627298579b48f1dec892423cca21f892197a3a5c3fb8362473358528d77f2.jpg",
+      "bytes": 9153,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/5b65138d07040b0567012f007c7c05601fc99759d97798910ed669d0ec243adf.jpg",
+      "bytes": 2252,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/61b41b5c8ca15211ec2f6d70615cce0f4bf94f6e09979d46a01d507f12ff00ea.jpg",
+      "bytes": 1651,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/68aa0d4c40bad337a900bbda1bc52c3a5059d03a41f0c8b4ded3fd34c433f4d0.jpg",
+      "bytes": 7341,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/736964a75bf4702e3a417fb63134a2def7c377c3b39af1bc47cc432ed6ed91d8.jpg",
+      "bytes": 4954,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/854edfb2d8b16b956d33cc384fa5c5970dd0138a8fc75f14e17f1f251c8a0803.jpg",
+      "bytes": 39191,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/866c1e1ffcad10e9be6192e9ffa1abc1b188f6f2030f25eb8a45cfa870033944.jpg",
+      "bytes": 15070,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/889e537d936d47ba3460c06b2b5ab807d5e782b679542e525509dd42ae8b637b.jpg",
+      "bytes": 20786,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/96f976f27d0870169c0e646aa147e341ceddff8dcb3deae57a7ca766f49fed18.jpg",
+      "bytes": 7579,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/9b8965d74f2860a6b425f4e39bce1cc0883ac2b07168303e12cfcc75388f75ef.jpg",
+      "bytes": 5029,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/b53a6ec16764a8731c08fddecb6b7c68e389f9c44cbc3f73ac197e2bf15a514b.jpg",
+      "bytes": 8552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/b93e30629801910dd5c4f447ce79d2713822852c000b1216abf795d617827277.jpg",
+      "bytes": 33012,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/c4d9452db0845a4da3054f84bbbe47cfb01b957faa6cf179c0b0bc865db6c2c8.jpg",
+      "bytes": 8696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/tex/e2a8b2d7dc254c4e9d4c4bc1eee6800c6f2aa6c38a12ee8af478fe88118b2847.jpg",
+      "bytes": 9679,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_0_5.bin",
+      "bytes": 36240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_0_6.bin",
+      "bytes": 125520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_0_7.bin",
+      "bytes": 15960,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_1_5.bin",
+      "bytes": 55040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_1_6.bin",
+      "bytes": 137000,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_1_7.bin",
+      "bytes": 73880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_1_8.bin",
+      "bytes": 49520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_1_9.bin",
+      "bytes": 18320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_4.bin",
+      "bytes": 18240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_5.bin",
+      "bytes": 118560,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_6.bin",
+      "bytes": 105040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_7.bin",
+      "bytes": 132880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_8.bin",
+      "bytes": 121520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_2_9.bin",
+      "bytes": 75360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_4.bin",
+      "bytes": 360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_5.bin",
+      "bytes": 920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_6.bin",
+      "bytes": 161200,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_7.bin",
+      "bytes": 182920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_8.bin",
+      "bytes": 105640,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_3_9.bin",
+      "bytes": 6160,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_4_6.bin",
+      "bytes": 156800,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_4_7.bin",
+      "bytes": 251040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/crowns_4_8.bin",
+      "bytes": 244320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/vegetation/vegetation.json",
+      "bytes": 4916,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/waterfront23.json",
+      "bytes": 3376,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-1_-5.glb",
+      "bytes": 3676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-1_0.glb",
+      "bytes": 11904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-1_1.glb",
+      "bytes": 7352,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-1_2.glb",
+      "bytes": 11156,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-2_2.glb",
+      "bytes": 12812,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-2_3.glb",
+      "bytes": 4724,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_-3_2.glb",
+      "bytes": 6608,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_-1.glb",
+      "bytes": 10572,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_-2.glb",
+      "bytes": 17980,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_-3.glb",
+      "bytes": 9676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_-4.glb",
+      "bytes": 7920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_0.glb",
+      "bytes": 17004,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_1.glb",
+      "bytes": 8088,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_0_2.glb",
+      "bytes": 3356,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_1_-2.glb",
+      "bytes": 12568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_1_-3.glb",
+      "bytes": 14916,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_1_-4.glb",
+      "bytes": 4588,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/waterfront/w_2_-7.glb",
+      "bytes": 4568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-1_lod0.glb",
+      "bytes": 532164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-1_lod1.glb",
+      "bytes": 297360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-1_lod2.glb",
+      "bytes": 167092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-2_lod0.glb",
+      "bytes": 814036,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-2_lod1.glb",
+      "bytes": 483232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-2_lod2.glb",
+      "bytes": 266976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-3_lod0.glb",
+      "bytes": 777232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-3_lod1.glb",
+      "bytes": 419704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-3_lod2.glb",
+      "bytes": 234036,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-4_lod0.glb",
+      "bytes": 102052,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-4_lod1.glb",
+      "bytes": 63932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-4_lod2.glb",
+      "bytes": 38392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-5_lod1.glb",
+      "bytes": 166764,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-5_lod2.glb",
+      "bytes": 94224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-6_lod1.glb",
+      "bytes": 86844,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-6_lod2.glb",
+      "bytes": 49368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-7_lod2.glb",
+      "bytes": 48908,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_-8_lod2.glb",
+      "bytes": 14224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_0_lod0.glb",
+      "bytes": 426424,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_0_lod1.glb",
+      "bytes": 242260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_0_lod2.glb",
+      "bytes": 145908,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_1_lod0.glb",
+      "bytes": 597220,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_1_lod1.glb",
+      "bytes": 363288,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_1_lod2.glb",
+      "bytes": 206920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_2_lod0.glb",
+      "bytes": 67256,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_2_lod1.glb",
+      "bytes": 43216,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_2_lod2.glb",
+      "bytes": 25624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_4_lod1.glb",
+      "bytes": 217148,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_4_lod2.glb",
+      "bytes": 125364,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_5_lod1.glb",
+      "bytes": 168148,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_5_lod2.glb",
+      "bytes": 91708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_6_lod2.glb",
+      "bytes": 104416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-1_7_lod2.glb",
+      "bytes": 18312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-1_lod0.glb",
+      "bytes": 377088,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-1_lod1.glb",
+      "bytes": 186572,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-1_lod2.glb",
+      "bytes": 108232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-2_lod0.glb",
+      "bytes": 550484,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-2_lod1.glb",
+      "bytes": 322344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-2_lod2.glb",
+      "bytes": 194772,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-3_lod0.glb",
+      "bytes": 294348,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-3_lod1.glb",
+      "bytes": 139652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-3_lod2.glb",
+      "bytes": 77368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-4_lod1.glb",
+      "bytes": 27236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-4_lod2.glb",
+      "bytes": 17108,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-5_lod1.glb",
+      "bytes": 15380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-5_lod2.glb",
+      "bytes": 11120,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-6_lod1.glb",
+      "bytes": 18964,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-6_lod2.glb",
+      "bytes": 12404,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-7_lod2.glb",
+      "bytes": 87408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_-8_lod2.glb",
+      "bytes": 26544,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_0_lod0.glb",
+      "bytes": 505076,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_0_lod1.glb",
+      "bytes": 251920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_0_lod2.glb",
+      "bytes": 160664,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_1_lod0.glb",
+      "bytes": 303600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_1_lod1.glb",
+      "bytes": 152636,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_1_lod2.glb",
+      "bytes": 86228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_2_lod0.glb",
+      "bytes": 293796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_2_lod1.glb",
+      "bytes": 173596,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_2_lod2.glb",
+      "bytes": 95656,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_3_lod0.glb",
+      "bytes": 106784,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_3_lod1.glb",
+      "bytes": 63100,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_3_lod2.glb",
+      "bytes": 36276,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_4_lod1.glb",
+      "bytes": 24212,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_4_lod2.glb",
+      "bytes": 15660,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_5_lod1.glb",
+      "bytes": 302880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_5_lod2.glb",
+      "bytes": 169612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_6_lod2.glb",
+      "bytes": 256392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-2_7_lod2.glb",
+      "bytes": 15744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-1_lod0.glb",
+      "bytes": 201048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-1_lod1.glb",
+      "bytes": 100768,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-1_lod2.glb",
+      "bytes": 57060,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-2_lod0.glb",
+      "bytes": 193124,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-2_lod1.glb",
+      "bytes": 103208,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-2_lod2.glb",
+      "bytes": 62168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-3_lod0.glb",
+      "bytes": 152424,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-3_lod1.glb",
+      "bytes": 63244,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-3_lod2.glb",
+      "bytes": 38236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-4_lod1.glb",
+      "bytes": 21640,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-4_lod2.glb",
+      "bytes": 14296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-5_lod1.glb",
+      "bytes": 17388,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-5_lod2.glb",
+      "bytes": 12324,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-6_lod1.glb",
+      "bytes": 43344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-6_lod2.glb",
+      "bytes": 26480,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_-7_lod2.glb",
+      "bytes": 11188,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_0_lod0.glb",
+      "bytes": 417356,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_0_lod1.glb",
+      "bytes": 193320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_0_lod2.glb",
+      "bytes": 116612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_1_lod0.glb",
+      "bytes": 28004,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_1_lod1.glb",
+      "bytes": 17920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_1_lod2.glb",
+      "bytes": 12396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_5_lod1.glb",
+      "bytes": 56180,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_5_lod2.glb",
+      "bytes": 32168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_6_lod2.glb",
+      "bytes": 108444,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-3_7_lod2.glb",
+      "bytes": 11716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-1_lod0.glb",
+      "bytes": 460912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-1_lod1.glb",
+      "bytes": 241928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-1_lod2.glb",
+      "bytes": 136796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-2_lod1.glb",
+      "bytes": 149868,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-2_lod2.glb",
+      "bytes": 88120,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-3_lod1.glb",
+      "bytes": 27728,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-3_lod2.glb",
+      "bytes": 18048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-4_lod1.glb",
+      "bytes": 21888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-4_lod2.glb",
+      "bytes": 15016,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-5_lod1.glb",
+      "bytes": 15152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_-5_lod2.glb",
+      "bytes": 10692,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_0_lod0.glb",
+      "bytes": 242988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_0_lod1.glb",
+      "bytes": 126880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_0_lod2.glb",
+      "bytes": 73724,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_1_lod1.glb",
+      "bytes": 12516,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_1_lod2.glb",
+      "bytes": 10500,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_6_lod2.glb",
+      "bytes": 58456,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-4_7_lod2.glb",
+      "bytes": 22236,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-1_lod1.glb",
+      "bytes": 50300,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-1_lod2.glb",
+      "bytes": 28744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-2_lod1.glb",
+      "bytes": 134836,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-2_lod2.glb",
+      "bytes": 73792,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-3_lod1.glb",
+      "bytes": 18988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-3_lod2.glb",
+      "bytes": 12932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-4_lod1.glb",
+      "bytes": 40084,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-4_lod2.glb",
+      "bytes": 24536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_-5_lod2.glb",
+      "bytes": 45888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_0_lod1.glb",
+      "bytes": 91444,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_-5_0_lod2.glb",
+      "bytes": 55496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-1_lod0.glb",
+      "bytes": 185600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-1_lod1.glb",
+      "bytes": 119688,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-1_lod2.glb",
+      "bytes": 66380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-2_lod0.glb",
+      "bytes": 132060,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-2_lod1.glb",
+      "bytes": 81828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-2_lod2.glb",
+      "bytes": 45684,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-3_lod0.glb",
+      "bytes": 228500,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-3_lod1.glb",
+      "bytes": 137408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-3_lod2.glb",
+      "bytes": 75272,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-4_lod0.glb",
+      "bytes": 246168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-4_lod1.glb",
+      "bytes": 153396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-4_lod2.glb",
+      "bytes": 84772,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-5_lod1.glb",
+      "bytes": 260064,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-5_lod2.glb",
+      "bytes": 146540,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-6_lod1.glb",
+      "bytes": 36752,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_-6_lod2.glb",
+      "bytes": 22132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_0_lod0.glb",
+      "bytes": 36520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_0_lod1.glb",
+      "bytes": 24956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_0_lod2.glb",
+      "bytes": 15736,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_1_lod0.glb",
+      "bytes": 297600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_1_lod1.glb",
+      "bytes": 169308,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_1_lod2.glb",
+      "bytes": 95564,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_2_lod0.glb",
+      "bytes": 191044,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_2_lod1.glb",
+      "bytes": 115488,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_2_lod2.glb",
+      "bytes": 70400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_3_lod0.glb",
+      "bytes": 291968,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_3_lod1.glb",
+      "bytes": 175552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_3_lod2.glb",
+      "bytes": 105904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_4_lod1.glb",
+      "bytes": 314172,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_4_lod2.glb",
+      "bytes": 172028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_5_lod1.glb",
+      "bytes": 231680,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_5_lod2.glb",
+      "bytes": 128976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_6_lod2.glb",
+      "bytes": 164848,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_0_7_lod2.glb",
+      "bytes": 15504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-1_lod0.glb",
+      "bytes": 245568,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-1_lod1.glb",
+      "bytes": 148204,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-1_lod2.glb",
+      "bytes": 92288,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-2_lod0.glb",
+      "bytes": 254948,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-2_lod1.glb",
+      "bytes": 159432,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-2_lod2.glb",
+      "bytes": 90512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-3_lod0.glb",
+      "bytes": 59292,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-3_lod1.glb",
+      "bytes": 39152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-3_lod2.glb",
+      "bytes": 23260,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-4_lod1.glb",
+      "bytes": 86100,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-4_lod2.glb",
+      "bytes": 50196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-5_lod1.glb",
+      "bytes": 109320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-5_lod2.glb",
+      "bytes": 63128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_-7_lod2.glb",
+      "bytes": 13384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_0_lod0.glb",
+      "bytes": 494520,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_0_lod1.glb",
+      "bytes": 295204,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_0_lod2.glb",
+      "bytes": 183636,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_1_lod0.glb",
+      "bytes": 632732,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_1_lod1.glb",
+      "bytes": 337872,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_1_lod2.glb",
+      "bytes": 194552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_2_lod0.glb",
+      "bytes": 351136,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_2_lod1.glb",
+      "bytes": 166676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_2_lod2.glb",
+      "bytes": 92528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_3_lod0.glb",
+      "bytes": 50112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_3_lod1.glb",
+      "bytes": 30524,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_3_lod2.glb",
+      "bytes": 18548,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_4_lod1.glb",
+      "bytes": 262788,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_4_lod2.glb",
+      "bytes": 142196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_5_lod1.glb",
+      "bytes": 255228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_5_lod2.glb",
+      "bytes": 136940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_6_lod2.glb",
+      "bytes": 63040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_1_7_lod2.glb",
+      "bytes": 12584,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-1_lod0.glb",
+      "bytes": 387128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-1_lod1.glb",
+      "bytes": 206804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-1_lod2.glb",
+      "bytes": 117268,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-2_lod0.glb",
+      "bytes": 474964,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-2_lod1.glb",
+      "bytes": 268888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-2_lod2.glb",
+      "bytes": 149860,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-3_lod0.glb",
+      "bytes": 47536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-3_lod1.glb",
+      "bytes": 31352,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-3_lod2.glb",
+      "bytes": 19448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-4_lod1.glb",
+      "bytes": 18272,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-4_lod2.glb",
+      "bytes": 12936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-6_lod1.glb",
+      "bytes": 42112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-6_lod2.glb",
+      "bytes": 26600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-7_lod2.glb",
+      "bytes": 148932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_-8_lod2.glb",
+      "bytes": 64296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_0_lod0.glb",
+      "bytes": 488624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_0_lod1.glb",
+      "bytes": 269112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_0_lod2.glb",
+      "bytes": 152784,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_1_lod0.glb",
+      "bytes": 902876,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_1_lod1.glb",
+      "bytes": 510472,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_1_lod2.glb",
+      "bytes": 279512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_2_lod0.glb",
+      "bytes": 644524,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_2_lod1.glb",
+      "bytes": 363412,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_2_lod2.glb",
+      "bytes": 199004,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_3_lod1.glb",
+      "bytes": 47792,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_3_lod2.glb",
+      "bytes": 28244,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_4_lod1.glb",
+      "bytes": 154680,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_4_lod2.glb",
+      "bytes": 85808,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_5_lod1.glb",
+      "bytes": 511928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_5_lod2.glb",
+      "bytes": 277956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_2_6_lod2.glb",
+      "bytes": 13028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-1_lod0.glb",
+      "bytes": 194484,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-1_lod1.glb",
+      "bytes": 100508,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-1_lod2.glb",
+      "bytes": 58440,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-2_lod0.glb",
+      "bytes": 578852,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-2_lod1.glb",
+      "bytes": 308976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-2_lod2.glb",
+      "bytes": 180704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-3_lod1.glb",
+      "bytes": 284296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-3_lod2.glb",
+      "bytes": 159304,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-4_lod1.glb",
+      "bytes": 145864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-4_lod2.glb",
+      "bytes": 86680,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-5_lod1.glb",
+      "bytes": 62024,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-5_lod2.glb",
+      "bytes": 35832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-6_lod2.glb",
+      "bytes": 239548,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-7_lod2.glb",
+      "bytes": 375292,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_-8_lod2.glb",
+      "bytes": 95052,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_0_lod0.glb",
+      "bytes": 247404,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_0_lod1.glb",
+      "bytes": 134700,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_0_lod2.glb",
+      "bytes": 72336,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_1_lod0.glb",
+      "bytes": 300832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_1_lod1.glb",
+      "bytes": 177344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_1_lod2.glb",
+      "bytes": 102164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_2_lod1.glb",
+      "bytes": 351752,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_2_lod2.glb",
+      "bytes": 199384,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_3_lod1.glb",
+      "bytes": 454364,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_3_lod2.glb",
+      "bytes": 253104,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_4_lod1.glb",
+      "bytes": 493312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_4_lod2.glb",
+      "bytes": 273772,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_5_lod2.glb",
+      "bytes": 141156,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_3_6_lod2.glb",
+      "bytes": 148732,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-1_lod1.glb",
+      "bytes": 38512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-1_lod2.glb",
+      "bytes": 24468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-2_lod1.glb",
+      "bytes": 245404,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-2_lod2.glb",
+      "bytes": 137948,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-3_lod1.glb",
+      "bytes": 294928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-3_lod2.glb",
+      "bytes": 163340,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-4_lod1.glb",
+      "bytes": 438160,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-4_lod2.glb",
+      "bytes": 240968,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-5_lod2.glb",
+      "bytes": 343956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-6_lod2.glb",
+      "bytes": 139728,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-7_lod2.glb",
+      "bytes": 14264,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_-8_lod2.glb",
+      "bytes": 10128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_1_lod1.glb",
+      "bytes": 45008,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_1_lod2.glb",
+      "bytes": 28128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_2_lod1.glb",
+      "bytes": 219036,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_2_lod2.glb",
+      "bytes": 130932,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_3_lod1.glb",
+      "bytes": 393768,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_3_lod2.glb",
+      "bytes": 220756,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_4_lod1.glb",
+      "bytes": 355400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_4_lod2.glb",
+      "bytes": 208992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_5_lod2.glb",
+      "bytes": 155420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_6_lod2.glb",
+      "bytes": 140000,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_4_7_lod2.glb",
+      "bytes": 10952,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-1_lod1.glb",
+      "bytes": 83108,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-1_lod2.glb",
+      "bytes": 46820,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-2_lod1.glb",
+      "bytes": 23428,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-2_lod2.glb",
+      "bytes": 15044,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-3_lod1.glb",
+      "bytes": 142192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-3_lod2.glb",
+      "bytes": 79464,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-4_lod2.glb",
+      "bytes": 249500,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-5_lod2.glb",
+      "bytes": 132380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-6_lod2.glb",
+      "bytes": 26164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_-7_lod2.glb",
+      "bytes": 12796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_1_lod1.glb",
+      "bytes": 15564,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_1_lod2.glb",
+      "bytes": 11872,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_2_lod1.glb",
+      "bytes": 15648,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_2_lod2.glb",
+      "bytes": 11368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_3_lod2.glb",
+      "bytes": 37672,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_4_lod2.glb",
+      "bytes": 33468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_5_lod2.glb",
+      "bytes": 11696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_6_lod2.glb",
+      "bytes": 59164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_5_7_lod2.glb",
+      "bytes": 34240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_-1_lod2.glb",
+      "bytes": 10924,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_-2_lod2.glb",
+      "bytes": 10464,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_-3_lod2.glb",
+      "bytes": 62836,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_-4_lod2.glb",
+      "bytes": 63704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_-5_lod2.glb",
+      "bytes": 41956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_1_lod2.glb",
+      "bytes": 9880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_4_lod2.glb",
+      "bytes": 12376,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_6_lod2.glb",
+      "bytes": 36104,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/distant/v23/buildings/chunks/b_6_7_lod2.glb",
+      "bytes": 38308,
+      "pass": true
+    }
+  ],
+  "maritime": [
+    {
+      "url": "maritime/v23/routes.json",
+      "bytes": 57292,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod0.glb",
+      "bytes": 42424,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod1.glb",
+      "bytes": 17856,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_bosphorus_lod2.glb",
+      "bytes": 12188,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod0.glb",
+      "bytes": 34140,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod1.glb",
+      "bytes": 20832,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/ferry_catamaran_lod2.glb",
+      "bytes": 15848,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod0.glb",
+      "bytes": 24512,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod1.glb",
+      "bytes": 17008,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/motor_passenger_lod2.glb",
+      "bytes": 12032,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tug_lod0.glb",
+      "bytes": 19284,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tug_lod1.glb",
+      "bytes": 15624,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tug_lod2.glb",
+      "bytes": 10804,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod0.glb",
+      "bytes": 22620,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod1.glb",
+      "bytes": 17300,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/fishing_purse_lod2.glb",
+      "bytes": 11428,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod0.glb",
+      "bytes": 22528,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod1.glb",
+      "bytes": 16580,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_motor_lod2.glb",
+      "bytes": 11460,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod0.glb",
+      "bytes": 23164,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod1.glb",
+      "bytes": 17296,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/yacht_sail_lod2.glb",
+      "bytes": 12752,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod0.glb",
+      "bytes": 30104,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod1.glb",
+      "bytes": 19372,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_bulk_lod2.glb",
+      "bytes": 12600,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod0.glb",
+      "bytes": 35848,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod1.glb",
+      "bytes": 19944,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_container_lod2.glb",
+      "bytes": 14148,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod0.glb",
+      "bytes": 29172,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod1.glb",
+      "bytes": 18076,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/tanker_product_lod2.glb",
+      "bytes": 11776,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod0.glb",
+      "bytes": 23164,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod1.glb",
+      "bytes": 17800,
+      "pass": true
+    },
+    {
+      "url": "maritime/v23/cargo_general_lod2.glb",
+      "bytes": 12280,
+      "pass": true
+    }
+  ],
+  "assets24": [
+    {
+      "url": "/campus/production/env/v24/buildings/buildings24.json",
+      "bytes": 57233,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-1_lod0.glb",
+      "bytes": 972184,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-1_lod1.glb",
+      "bytes": 158808,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-2_lod0.glb",
+      "bytes": 589460,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-2_lod1.glb",
+      "bytes": 157676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-3_lod0.glb",
+      "bytes": 616864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-3_lod1.glb",
+      "bytes": 222420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-4_lod0.glb",
+      "bytes": 660740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_-4_lod1.glb",
+      "bytes": 186696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_0_lod0.glb",
+      "bytes": 232868,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_0_lod1.glb",
+      "bytes": 92980,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_1_lod0.glb",
+      "bytes": 127072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_1_lod1.glb",
+      "bytes": 46248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_3_lod0.glb",
+      "bytes": 53052,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-1_3_lod1.glb",
+      "bytes": 33912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-1_lod0.glb",
+      "bytes": 1656144,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-1_lod1.glb",
+      "bytes": 90512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-2_lod0.glb",
+      "bytes": 795868,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-2_lod1.glb",
+      "bytes": 190148,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-3_lod0.glb",
+      "bytes": 1893832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-3_lod1.glb",
+      "bytes": 379796,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-4_lod0.glb",
+      "bytes": 506140,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_-4_lod1.glb",
+      "bytes": 119584,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_0_lod0.glb",
+      "bytes": 535040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_0_lod1.glb",
+      "bytes": 174252,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_1_lod0.glb",
+      "bytes": 635084,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_1_lod1.glb",
+      "bytes": 201888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_2_lod0.glb",
+      "bytes": 445748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_2_lod1.glb",
+      "bytes": 169612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_3_lod0.glb",
+      "bytes": 865044,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-2_3_lod1.glb",
+      "bytes": 483832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-1_lod0.glb",
+      "bytes": 2136196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-1_lod1.glb",
+      "bytes": 111276,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-2_lod0.glb",
+      "bytes": 1103392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-2_lod1.glb",
+      "bytes": 139368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-3_lod0.glb",
+      "bytes": 1537652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-3_lod1.glb",
+      "bytes": 380896,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-4_lod0.glb",
+      "bytes": 257080,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_-4_lod1.glb",
+      "bytes": 42668,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_0_lod0.glb",
+      "bytes": 1427092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_0_lod1.glb",
+      "bytes": 139788,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_1_lod0.glb",
+      "bytes": 512448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_1_lod1.glb",
+      "bytes": 147132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_2_lod0.glb",
+      "bytes": 375744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_2_lod1.glb",
+      "bytes": 94988,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_3_lod0.glb",
+      "bytes": 298420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-3_3_lod1.glb",
+      "bytes": 101228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-1_lod0.glb",
+      "bytes": 1299732,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-1_lod1.glb",
+      "bytes": 82948,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-2_lod0.glb",
+      "bytes": 623556,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-2_lod1.glb",
+      "bytes": 68016,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-3_lod0.glb",
+      "bytes": 773124,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-3_lod1.glb",
+      "bytes": 149092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-4_lod0.glb",
+      "bytes": 173220,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_-4_lod1.glb",
+      "bytes": 36344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_0_lod0.glb",
+      "bytes": 1675000,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_0_lod1.glb",
+      "bytes": 104228,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_1_lod0.glb",
+      "bytes": 1395256,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_1_lod1.glb",
+      "bytes": 129956,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_2_lod0.glb",
+      "bytes": 1112080,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_2_lod1.glb",
+      "bytes": 95332,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_3_lod0.glb",
+      "bytes": 745452,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_-4_3_lod1.glb",
+      "bytes": 59996,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-1_lod0.glb",
+      "bytes": 213616,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-1_lod1.glb",
+      "bytes": 95188,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-2_lod0.glb",
+      "bytes": 284624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-2_lod1.glb",
+      "bytes": 119372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-3_lod0.glb",
+      "bytes": 138156,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-3_lod1.glb",
+      "bytes": 57068,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-4_lod0.glb",
+      "bytes": 318508,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_-4_lod1.glb",
+      "bytes": 101968,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_0_lod0.glb",
+      "bytes": 95888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_0_lod1.glb",
+      "bytes": 29412,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_2_lod0.glb",
+      "bytes": 97340,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_2_lod1.glb",
+      "bytes": 47624,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_3_lod0.glb",
+      "bytes": 14804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_0_3_lod1.glb",
+      "bytes": 13760,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_-1_lod0.glb",
+      "bytes": 28060,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_-1_lod1.glb",
+      "bytes": 16268,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_-2_lod0.glb",
+      "bytes": 19576,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_-2_lod1.glb",
+      "bytes": 16712,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_1_lod0.glb",
+      "bytes": 23884,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_1_lod1.glb",
+      "bytes": 20944,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_2_lod0.glb",
+      "bytes": 367196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_2_lod1.glb",
+      "bytes": 179716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_3_lod0.glb",
+      "bytes": 408504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_1_3_lod1.glb",
+      "bytes": 134464,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-1_lod0.glb",
+      "bytes": 103688,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-1_lod1.glb",
+      "bytes": 62276,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-2_lod0.glb",
+      "bytes": 75168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-2_lod1.glb",
+      "bytes": 44980,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-3_lod0.glb",
+      "bytes": 99348,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-3_lod1.glb",
+      "bytes": 51464,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-4_lod0.glb",
+      "bytes": 279904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_-4_lod1.glb",
+      "bytes": 116940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_0_lod0.glb",
+      "bytes": 160760,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_0_lod1.glb",
+      "bytes": 101628,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_1_lod0.glb",
+      "bytes": 148240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_1_lod1.glb",
+      "bytes": 56820,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_2_lod0.glb",
+      "bytes": 470304,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_2_lod1.glb",
+      "bytes": 139684,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_3_lod0.glb",
+      "bytes": 1105164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_2_3_lod1.glb",
+      "bytes": 145928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-1_lod0.glb",
+      "bytes": 282108,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-1_lod1.glb",
+      "bytes": 161528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-2_lod0.glb",
+      "bytes": 81632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-2_lod1.glb",
+      "bytes": 49596,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-3_lod0.glb",
+      "bytes": 127544,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-3_lod1.glb",
+      "bytes": 51864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-4_lod0.glb",
+      "bytes": 321744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_-4_lod1.glb",
+      "bytes": 106132,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_0_lod0.glb",
+      "bytes": 401072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_0_lod1.glb",
+      "bytes": 141468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_1_lod0.glb",
+      "bytes": 616552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_1_lod1.glb",
+      "bytes": 283908,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_2_lod0.glb",
+      "bytes": 1086736,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_2_lod1.glb",
+      "bytes": 257840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_3_lod0.glb",
+      "bytes": 1494476,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/chunks/n_3_3_lod1.glb",
+      "bytes": 147392,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_ground_albedo.jpg",
+      "bytes": 24233,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_ground_arm.jpg",
+      "bytes": 11295,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_ground_night.jpg",
+      "bytes": 3202,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_ground_normal.jpg",
+      "bytes": 10160,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_upper_albedo.jpg",
+      "bytes": 103824,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_upper_arm.jpg",
+      "bytes": 34652,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_upper_night.jpg",
+      "bytes": 4229,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_modern_upper_normal.jpg",
+      "bytes": 46366,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_ground_albedo.jpg",
+      "bytes": 24309,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_ground_arm.jpg",
+      "bytes": 11190,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_ground_night.jpg",
+      "bytes": 3322,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_ground_normal.jpg",
+      "bytes": 10191,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_upper_albedo.jpg",
+      "bytes": 139499,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_upper_arm.jpg",
+      "bytes": 27853,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_upper_night.jpg",
+      "bytes": 4155,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/apartment_old_upper_normal.jpg",
+      "bytes": 46202,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_ground_albedo.jpg",
+      "bytes": 20847,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_ground_arm.jpg",
+      "bytes": 7823,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_ground_night.jpg",
+      "bytes": 1783,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_ground_normal.jpg",
+      "bytes": 9636,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_upper_albedo.jpg",
+      "bytes": 146270,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_upper_arm.jpg",
+      "bytes": 34199,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_upper_night.jpg",
+      "bytes": 4287,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/civic_upper_normal.jpg",
+      "bytes": 52749,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/facades24.json",
+      "bytes": 4240,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/railing_rgba.png",
+      "bytes": 12996,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_flat_albedo.jpg",
+      "bytes": 109626,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_flat_arm.jpg",
+      "bytes": 40850,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_flat_normal.jpg",
+      "bytes": 38811,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_tile_albedo.jpg",
+      "bytes": 80477,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_tile_arm.jpg",
+      "bytes": 57174,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/roof_tile_normal.jpg",
+      "bytes": 117090,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/stone_albedo.jpg",
+      "bytes": 75976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/stone_arm.jpg",
+      "bytes": 44841,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/stone_normal.jpg",
+      "bytes": 144031,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_ground_albedo.jpg",
+      "bytes": 34922,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_ground_arm.jpg",
+      "bytes": 7405,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_ground_night.jpg",
+      "bytes": 1354,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_ground_normal.jpg",
+      "bytes": 13404,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_upper_albedo.jpg",
+      "bytes": 166292,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_upper_arm.jpg",
+      "bytes": 32156,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_upper_night.jpg",
+      "bytes": 2877,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/traditional_upper_normal.jpg",
+      "bytes": 60180,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_ground_albedo.jpg",
+      "bytes": 37316,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_ground_arm.jpg",
+      "bytes": 7961,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_ground_night.jpg",
+      "bytes": 883,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_ground_normal.jpg",
+      "bytes": 13762,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_upper_albedo.jpg",
+      "bytes": 210762,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_upper_arm.jpg",
+      "bytes": 33198,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_upper_night.jpg",
+      "bytes": 3742,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/buildings/tex/yali_upper_normal.jpg",
+      "bytes": 72457,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/env24.json",
+      "bytes": 1209,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bench_slat_lod0.glb",
+      "bytes": 24088,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bench_slat_lod1.glb",
+      "bytes": 10896,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bin_post_lod0.glb",
+      "bytes": 13740,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bin_post_lod1.glb",
+      "bytes": 9080,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bollard_light_lod0.glb",
+      "bytes": 9164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/bollard_light_lod1.glb",
+      "bytes": 8336,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1059_lod0.glb",
+      "bytes": 28600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1059_lod1.glb",
+      "bytes": 15864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1060_lod0.glb",
+      "bytes": 28840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1060_lod1.glb",
+      "bytes": 15912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1061_lod0.glb",
+      "bytes": 28544,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1061_lod1.glb",
+      "bytes": 15832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1062_lod0.glb",
+      "bytes": 28804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1062_lod1.glb",
+      "bytes": 15904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1063_lod0.glb",
+      "bytes": 28804,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/cafe_set_1063_lod1.glb",
+      "bytes": 15868,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/dumpster_1100_lod0.glb",
+      "bytes": 19992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/dumpster_1100_lod1.glb",
+      "bytes": 11112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/flagpole_lod0.glb",
+      "bytes": 9864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/flagpole_lod1.glb",
+      "bytes": 8908,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/globe_lamp_lod0.glb",
+      "bytes": 12284,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/globe_lamp_lod1.glb",
+      "bytes": 9012,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/hoop_lod0.glb",
+      "bytes": 14604,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/hoop_lod1.glb",
+      "bytes": 9640,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/lamp_banner_lod0.glb",
+      "bytes": 10900,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/lamp_banner_lod1.glb",
+      "bytes": 9552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/picnic_table_lod0.glb",
+      "bytes": 20200,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/picnic_table_lod1.glb",
+      "bytes": 10928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/planter_lod0.glb",
+      "bytes": 11272,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/planter_lod1.glb",
+      "bytes": 7832,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/railing_gm-rail-162852684-r_lod0.glb",
+      "bytes": 16040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/models/railing_gm-rail-162852684-r_lod1.glb",
+      "bytes": 10864,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/props24.json",
+      "bytes": 27312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/backboard_albedo.jpg",
+      "bytes": 39630,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/banner_albedo.jpg",
+      "bytes": 5021,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/cast_iron_albedo.jpg",
+      "bytes": 24842,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/cast_iron_arm.jpg",
+      "bytes": 51085,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/cast_iron_normal.jpg",
+      "bytes": 131580,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/concrete_albedo.jpg",
+      "bytes": 138276,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/concrete_arm.jpg",
+      "bytes": 58136,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/concrete_normal.jpg",
+      "bytes": 79658,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/flag_albedo.jpg",
+      "bytes": 10357,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/galvanised_albedo.jpg",
+      "bytes": 36605,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/galvanised_arm.jpg",
+      "bytes": 53778,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/galvanised_normal.jpg",
+      "bytes": 51657,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/hdpe_green_albedo.jpg",
+      "bytes": 17672,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/hdpe_green_arm.jpg",
+      "bytes": 9235,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/hdpe_green_normal.jpg",
+      "bytes": 157507,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/net_albedo.png",
+      "bytes": 11326,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/opal_albedo.jpg",
+      "bytes": 4723,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/opal_arm.jpg",
+      "bytes": 4726,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/perforated_green_albedo.jpg",
+      "bytes": 116458,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/perforated_green_arm.jpg",
+      "bytes": 96865,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/perforated_green_normal.jpg",
+      "bytes": 174981,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/powder_green_albedo.jpg",
+      "bytes": 42443,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/powder_green_arm.jpg",
+      "bytes": 80513,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/powder_green_normal.jpg",
+      "bytes": 150328,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/timber_albedo.jpg",
+      "bytes": 59809,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/timber_arm.jpg",
+      "bytes": 47876,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/props/tex/timber_normal.jpg",
+      "bytes": 29727,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-1500.png",
+      "bytes": 21665,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-2500.png",
+      "bytes": 46879,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-3500.png",
+      "bytes": 51468,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-4500.png",
+      "bytes": 42452,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-500.png",
+      "bytes": 53009,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-5500.png",
+      "bytes": 30476,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-6500.png",
+      "bytes": 58527,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-7500.png",
+      "bytes": 60561,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-8500.png",
+      "bytes": 58230,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_-9500.png",
+      "bytes": 101525,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_1500.png",
+      "bytes": 56460,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_2500.png",
+      "bytes": 29092,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_3500.png",
+      "bytes": 8186,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_4500.png",
+      "bytes": 54811,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_500.png",
+      "bytes": 64077,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_5500.png",
+      "bytes": 37576,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_6500.png",
+      "bytes": 26710,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-1500_7500.png",
+      "bytes": 31548,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-1500.png",
+      "bytes": 25280,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-2500.png",
+      "bytes": 47697,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-3500.png",
+      "bytes": 36510,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-4500.png",
+      "bytes": 37528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-500.png",
+      "bytes": 31839,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-5500.png",
+      "bytes": 41685,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-6500.png",
+      "bytes": 52337,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-7500.png",
+      "bytes": 44637,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-8500.png",
+      "bytes": 50177,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_-9500.png",
+      "bytes": 76501,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_1500.png",
+      "bytes": 43110,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_2500.png",
+      "bytes": 35113,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_3500.png",
+      "bytes": 30408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_4500.png",
+      "bytes": 8389,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_500.png",
+      "bytes": 48660,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_5500.png",
+      "bytes": 27727,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_6500.png",
+      "bytes": 10994,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-2500_7500.png",
+      "bytes": 48333,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-1500.png",
+      "bytes": 21017,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-2500.png",
+      "bytes": 26446,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-3500.png",
+      "bytes": 29758,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-4500.png",
+      "bytes": 21917,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-500.png",
+      "bytes": 33763,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-5500.png",
+      "bytes": 39117,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-6500.png",
+      "bytes": 27750,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-7500.png",
+      "bytes": 33628,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-8500.png",
+      "bytes": 32084,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_-9500.png",
+      "bytes": 41717,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_1500.png",
+      "bytes": 44367,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_2500.png",
+      "bytes": 58298,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_3500.png",
+      "bytes": 54404,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_4500.png",
+      "bytes": 10741,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_500.png",
+      "bytes": 48536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_5500.png",
+      "bytes": 13778,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_6500.png",
+      "bytes": 33450,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-3500_7500.png",
+      "bytes": 68895,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-1500.png",
+      "bytes": 18843,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-2500.png",
+      "bytes": 36008,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-3500.png",
+      "bytes": 44823,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-4500.png",
+      "bytes": 30198,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-500.png",
+      "bytes": 14726,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-5500.png",
+      "bytes": 32609,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-6500.png",
+      "bytes": 41814,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-7500.png",
+      "bytes": 40650,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-8500.png",
+      "bytes": 38007,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_-9500.png",
+      "bytes": 58828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_1500.png",
+      "bytes": 24308,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_3500.png",
+      "bytes": 40135,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_4500.png",
+      "bytes": 26935,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_500.png",
+      "bytes": 28152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-4500_6500.png",
+      "bytes": 12342,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-1500.png",
+      "bytes": 58373,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-2500.png",
+      "bytes": 55669,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-3500.png",
+      "bytes": 39816,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-4500.png",
+      "bytes": 48312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-5500.png",
+      "bytes": 41429,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-6500.png",
+      "bytes": 63990,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-7500.png",
+      "bytes": 39265,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-8500.png",
+      "bytes": 5829,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_-9500.png",
+      "bytes": 64917,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_1500.png",
+      "bytes": 13773,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_2500.png",
+      "bytes": 25699,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_3500.png",
+      "bytes": 34676,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_4500.png",
+      "bytes": 40091,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_500.png",
+      "bytes": 14476,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_5500.png",
+      "bytes": 32352,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_6500.png",
+      "bytes": 27086,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/-500_7500.png",
+      "bytes": 22953,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-1500.png",
+      "bytes": 69096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-2500.png",
+      "bytes": 62818,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-3500.png",
+      "bytes": 7478,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-4500.png",
+      "bytes": 15759,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-500.png",
+      "bytes": 59358,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-5500.png",
+      "bytes": 11333,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-6500.png",
+      "bytes": 17947,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-7500.png",
+      "bytes": 31743,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-8500.png",
+      "bytes": 24065,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_-9500.png",
+      "bytes": 55585,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_1500.png",
+      "bytes": 47309,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_2500.png",
+      "bytes": 29224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_3500.png",
+      "bytes": 13028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_4500.png",
+      "bytes": 14716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_500.png",
+      "bytes": 54679,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_5500.png",
+      "bytes": 20686,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_6500.png",
+      "bytes": 30333,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/1500_7500.png",
+      "bytes": 14545,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-1500.png",
+      "bytes": 48888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-2500.png",
+      "bytes": 47977,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-3500.png",
+      "bytes": 46319,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-4500.png",
+      "bytes": 6257,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-500.png",
+      "bytes": 49831,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-5500.png",
+      "bytes": 5332,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-6500.png",
+      "bytes": 44562,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-7500.png",
+      "bytes": 50288,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-8500.png",
+      "bytes": 49803,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_-9500.png",
+      "bytes": 74606,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_1500.png",
+      "bytes": 38170,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_2500.png",
+      "bytes": 49531,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_3500.png",
+      "bytes": 26255,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_4500.png",
+      "bytes": 18574,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_500.png",
+      "bytes": 55280,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_5500.png",
+      "bytes": 13724,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_6500.png",
+      "bytes": 11010,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/2500_7500.png",
+      "bytes": 12748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-1500.png",
+      "bytes": 45593,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-2500.png",
+      "bytes": 53009,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-3500.png",
+      "bytes": 47380,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-4500.png",
+      "bytes": 36114,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-500.png",
+      "bytes": 41612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-5500.png",
+      "bytes": 55824,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-6500.png",
+      "bytes": 56197,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-7500.png",
+      "bytes": 52232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-8500.png",
+      "bytes": 43354,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_-9500.png",
+      "bytes": 77427,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_1500.png",
+      "bytes": 43344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_2500.png",
+      "bytes": 54518,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_3500.png",
+      "bytes": 5696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_4500.png",
+      "bytes": 8426,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_500.png",
+      "bytes": 56037,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_5500.png",
+      "bytes": 20044,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_6500.png",
+      "bytes": 8466,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/3500_7500.png",
+      "bytes": 15890,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-1500.png",
+      "bytes": 52893,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-2500.png",
+      "bytes": 37940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-3500.png",
+      "bytes": 39760,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-4500.png",
+      "bytes": 48755,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-500.png",
+      "bytes": 27951,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-5500.png",
+      "bytes": 50078,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-6500.png",
+      "bytes": 40828,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-7500.png",
+      "bytes": 59861,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-8500.png",
+      "bytes": 45508,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_-9500.png",
+      "bytes": 91883,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_1500.png",
+      "bytes": 46551,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_2500.png",
+      "bytes": 45013,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_3500.png",
+      "bytes": 26552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_4500.png",
+      "bytes": 17146,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_500.png",
+      "bytes": 41344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_5500.png",
+      "bytes": 19028,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_6500.png",
+      "bytes": 18225,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/4500_7500.png",
+      "bytes": 22451,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-1500.png",
+      "bytes": 25871,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-2500.png",
+      "bytes": 17879,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-3500.png",
+      "bytes": 24271,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-4500.png",
+      "bytes": 58777,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-500.png",
+      "bytes": 20582,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-5500.png",
+      "bytes": 47722,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-6500.png",
+      "bytes": 16961,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_-9500.png",
+      "bytes": 4110,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_1500.png",
+      "bytes": 51314,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_2500.png",
+      "bytes": 38906,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_3500.png",
+      "bytes": 36320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_4500.png",
+      "bytes": 18164,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_500.png",
+      "bytes": 51292,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_5500.png",
+      "bytes": 28982,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_6500.png",
+      "bytes": 42268,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/500_7500.png",
+      "bytes": 37396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-1500.png",
+      "bytes": 47606,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-2500.png",
+      "bytes": 41003,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-3500.png",
+      "bytes": 57750,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-4500.png",
+      "bytes": 51234,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-500.png",
+      "bytes": 35651,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-5500.png",
+      "bytes": 45817,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-6500.png",
+      "bytes": 49780,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-7500.png",
+      "bytes": 53812,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-8500.png",
+      "bytes": 53030,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_-9500.png",
+      "bytes": 75069,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_1500.png",
+      "bytes": 37967,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_2500.png",
+      "bytes": 41372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_3500.png",
+      "bytes": 49333,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_4500.png",
+      "bytes": 41523,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_500.png",
+      "bytes": 39174,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_5500.png",
+      "bytes": 38607,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_6500.png",
+      "bytes": 15648,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/5500_7500.png",
+      "bytes": 23286,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-1500.png",
+      "bytes": 38161,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-2500.png",
+      "bytes": 52819,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-3500.png",
+      "bytes": 33391,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-4500.png",
+      "bytes": 26495,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-500.png",
+      "bytes": 37226,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-5500.png",
+      "bytes": 43904,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-6500.png",
+      "bytes": 42427,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-7500.png",
+      "bytes": 38489,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-8500.png",
+      "bytes": 57198,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_-9500.png",
+      "bytes": 32226,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_1500.png",
+      "bytes": 45476,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_2500.png",
+      "bytes": 38773,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_3500.png",
+      "bytes": 41960,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_4500.png",
+      "bytes": 32416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_500.png",
+      "bytes": 38327,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_5500.png",
+      "bytes": 34917,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_6500.png",
+      "bytes": 16016,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/6500_7500.png",
+      "bytes": 8237,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-1500.png",
+      "bytes": 42625,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-2500.png",
+      "bytes": 41764,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-3500.png",
+      "bytes": 40844,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-4500.png",
+      "bytes": 43099,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-500.png",
+      "bytes": 25079,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-5500.png",
+      "bytes": 44710,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-6500.png",
+      "bytes": 20184,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-7500.png",
+      "bytes": 30461,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-8500.png",
+      "bytes": 36772,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_-9500.png",
+      "bytes": 28713,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_1500.png",
+      "bytes": 40478,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_2500.png",
+      "bytes": 39087,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_3500.png",
+      "bytes": 47936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_4500.png",
+      "bytes": 38841,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_500.png",
+      "bytes": 44603,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_5500.png",
+      "bytes": 25582,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_6500.png",
+      "bytes": 9197,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/7500_7500.png",
+      "bytes": 8694,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-1500.png",
+      "bytes": 44655,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-2500.png",
+      "bytes": 58805,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-3500.png",
+      "bytes": 40722,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-4500.png",
+      "bytes": 39387,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-500.png",
+      "bytes": 15175,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-5500.png",
+      "bytes": 33833,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-6500.png",
+      "bytes": 26912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-7500.png",
+      "bytes": 19329,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-8500.png",
+      "bytes": 34725,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_-9500.png",
+      "bytes": 26007,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_1500.png",
+      "bytes": 26896,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_2500.png",
+      "bytes": 38336,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_3500.png",
+      "bytes": 45945,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_4500.png",
+      "bytes": 35733,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_500.png",
+      "bytes": 40276,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_5500.png",
+      "bytes": 9699,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_6500.png",
+      "bytes": 9299,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/8500_7500.png",
+      "bytes": 12774,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/control/campus_rect.png",
+      "bytes": 655783,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/forest/albedo.jpg",
+      "bytes": 428569,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/forest/normal.jpg",
+      "bytes": 691077,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/grass/albedo.jpg",
+      "bytes": 343644,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/grass/normal.jpg",
+      "bytes": 621878,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/rock/albedo.jpg",
+      "bytes": 376225,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/rock/normal.jpg",
+      "bytes": 486940,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/soil/albedo.jpg",
+      "bytes": 184293,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/materials/soil/normal.jpg",
+      "bytes": 447063,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/terrain/terrain24.json",
+      "bytes": 106492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/bark_broadleaf.jpg",
+      "bytes": 269741,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/bark_broadleaf_normal.jpg",
+      "bytes": 424524,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/bark_pine.jpg",
+      "bytes": 246566,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/bark_pine_normal.jpg",
+      "bytes": 347744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/foliage_albedo.png",
+      "bytes": 4778338,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/foliage_normal.png",
+      "bytes": 1462950,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/impostors_albedo.png",
+      "bytes": 4666131,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/tex/impostors_normal.png",
+      "bytes": 3761596,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_a_lod0.glb",
+      "bytes": 271708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_a_lod1.glb",
+      "bytes": 29788,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_a_lod2.glb",
+      "bytes": 9316,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_a_lod3.glb",
+      "bytes": 2716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_b_lod0.glb",
+      "bytes": 275800,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_b_lod1.glb",
+      "bytes": 28604,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_b_lod2.glb",
+      "bytes": 10192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/blackpine_b_lod3.glb",
+      "bytes": 2716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_a_lod0.glb",
+      "bytes": 210584,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_a_lod1.glb",
+      "bytes": 22396,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_a_lod2.glb",
+      "bytes": 7080,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_a_lod3.glb",
+      "bytes": 2716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_b_lod0.glb",
+      "bytes": 210856,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_b_lod1.glb",
+      "bytes": 21824,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_b_lod2.glb",
+      "bytes": 7036,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/cypress_b_lod3.glb",
+      "bytes": 2716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_a_lod0.glb",
+      "bytes": 156496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_a_lod1.glb",
+      "bytes": 13880,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_a_lod2.glb",
+      "bytes": 5040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_a_lod3.glb",
+      "bytes": 2712,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_b_lod0.glb",
+      "bytes": 154048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_b_lod1.glb",
+      "bytes": 14116,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_b_lod2.glb",
+      "bytes": 5036,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/laurel_b_lod3.glb",
+      "bytes": 2712,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_a_lod0.glb",
+      "bytes": 331140,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_a_lod1.glb",
+      "bytes": 30492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_a_lod2.glb",
+      "bytes": 10192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_a_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_b_lod0.glb",
+      "bytes": 323872,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_b_lod1.glb",
+      "bytes": 29372,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_b_lod2.glb",
+      "bytes": 10308,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/linden_b_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_a_lod0.glb",
+      "bytes": 383656,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_a_lod1.glb",
+      "bytes": 33200,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_a_lod2.glb",
+      "bytes": 10204,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_a_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_b_lod0.glb",
+      "bytes": 384564,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_b_lod1.glb",
+      "bytes": 32492,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_b_lod2.glb",
+      "bytes": 10188,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_b_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_c_lod0.glb",
+      "bytes": 393420,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_c_lod1.glb",
+      "bytes": 33400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_c_lod2.glb",
+      "bytes": 11064,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/oak_c_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_a_lod0.glb",
+      "bytes": 514748,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_a_lod1.glb",
+      "bytes": 53908,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_a_lod2.glb",
+      "bytes": 15148,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_a_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_b_lod0.glb",
+      "bytes": 510716,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_b_lod1.glb",
+      "bytes": 52448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_b_lod2.glb",
+      "bytes": 13612,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/plane_b_lod3.glb",
+      "bytes": 2708,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_a_lod0.glb",
+      "bytes": 32592,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_a_lod1.glb",
+      "bytes": 6196,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_a_lod2.glb",
+      "bytes": 4168,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_a_lod3.glb",
+      "bytes": 2704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_b_lod0.glb",
+      "bytes": 32604,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_b_lod1.glb",
+      "bytes": 6248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_b_lod2.glb",
+      "bytes": 4172,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/shrub_b_lod3.glb",
+      "bytes": 2704,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_a_lod0.glb",
+      "bytes": 308928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_a_lod1.glb",
+      "bytes": 30552,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_a_lod2.glb",
+      "bytes": 10124,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_a_lod3.glb",
+      "bytes": 2720,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_b_lod0.glb",
+      "bytes": 315112,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_b_lod1.glb",
+      "bytes": 30348,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_b_lod2.glb",
+      "bytes": 9556,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_b_lod3.glb",
+      "bytes": 2720,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_c_lod0.glb",
+      "bytes": 321976,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_c_lod1.glb",
+      "bytes": 31296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_c_lod2.glb",
+      "bytes": 10308,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/stonepine_c_lod3.glb",
+      "bytes": 2720,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/trees/trees24.json",
+      "bytes": 21294,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/campus_species_map24.json",
+      "bytes": 1943,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/vegetation24.json",
+      "bytes": 29943,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_-1.bin",
+      "bytes": 12448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_-2.bin",
+      "bytes": 35200,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_-3.bin",
+      "bytes": 18656,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_-4.bin",
+      "bytes": 128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_0.bin",
+      "bytes": 10528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_1.bin",
+      "bytes": 5632,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_2.bin",
+      "bytes": 4768,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-1_3.bin",
+      "bytes": 2304,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-2_-1.bin",
+      "bytes": 8000,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-2_-2.bin",
+      "bytes": 12736,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-2_0.bin",
+      "bytes": 12928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-2_1.bin",
+      "bytes": 24416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-2_2.bin",
+      "bytes": 28320,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-3_-2.bin",
+      "bytes": 1600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-3_0.bin",
+      "bytes": 1600,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-3_1.bin",
+      "bytes": 15584,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_-3_2.bin",
+      "bytes": 1952,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_-1.bin",
+      "bytes": 23456,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_-2.bin",
+      "bytes": 33312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_-3.bin",
+      "bytes": 26400,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_-4.bin",
+      "bytes": 128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_0.bin",
+      "bytes": 19072,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_1.bin",
+      "bytes": 192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_0_2.bin",
+      "bytes": 928,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_-1.bin",
+      "bytes": 2656,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_-2.bin",
+      "bytes": 448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_0.bin",
+      "bytes": 1504,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_1.bin",
+      "bytes": 1696,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_2.bin",
+      "bytes": 35936,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_1_3.bin",
+      "bytes": 3744,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_-1.bin",
+      "bytes": 15840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_-2.bin",
+      "bytes": 17248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_-3.bin",
+      "bytes": 32,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_0.bin",
+      "bytes": 9472,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_1.bin",
+      "bytes": 21024,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_2_2.bin",
+      "bytes": 25792,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_3_-1.bin",
+      "bytes": 17344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_3_-2.bin",
+      "bytes": 1152,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_3_0.bin",
+      "bytes": 6496,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_3_1.bin",
+      "bytes": 3104,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-1_-1.bin",
+      "bytes": 45408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-1_-2.bin",
+      "bytes": 91648,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-1_0.bin",
+      "bytes": 16608,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-1_1.bin",
+      "bytes": 37472,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-1_2.bin",
+      "bytes": 28768,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-2_-1.bin",
+      "bytes": 69888,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-2_-2.bin",
+      "bytes": 91360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-2_-3.bin",
+      "bytes": 11712,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-2_0.bin",
+      "bytes": 6048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-3_-1.bin",
+      "bytes": 1248,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_-3_-2.bin",
+      "bytes": 2528,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_-1.bin",
+      "bytes": 59840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_-2.bin",
+      "bytes": 80192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_-3.bin",
+      "bytes": 31808,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_0.bin",
+      "bytes": 21088,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_1.bin",
+      "bytes": 88096,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_0_2.bin",
+      "bytes": 44192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_1_-1.bin",
+      "bytes": 94336,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_1_-2.bin",
+      "bytes": 21952,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_1_0.bin",
+      "bytes": 218784,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_1_1.bin",
+      "bytes": 100192,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_1_2.bin",
+      "bytes": 416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_2_-1.bin",
+      "bytes": 189408,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_2_0.bin",
+      "bytes": 124736,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_trees_far_2_1.bin",
+      "bytes": 53184,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_-1.bin",
+      "bytes": 37184,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_-2.bin",
+      "bytes": 96128,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_-3.bin",
+      "bytes": 76512,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_-4.bin",
+      "bytes": 416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_0.bin",
+      "bytes": 40960,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_1.bin",
+      "bytes": 28032,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_2.bin",
+      "bytes": 11264,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-1_3.bin",
+      "bytes": 5376,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-2_-1.bin",
+      "bytes": 18912,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-2_-2.bin",
+      "bytes": 43840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-2_0.bin",
+      "bytes": 62048,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-2_1.bin",
+      "bytes": 53312,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-2_2.bin",
+      "bytes": 48736,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-3_-2.bin",
+      "bytes": 6720,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-3_0.bin",
+      "bytes": 6144,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-3_1.bin",
+      "bytes": 33920,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_-3_2.bin",
+      "bytes": 8224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_-1.bin",
+      "bytes": 66368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_-2.bin",
+      "bytes": 80992,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_-3.bin",
+      "bytes": 47232,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_-4.bin",
+      "bytes": 1536,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_0.bin",
+      "bytes": 66368,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_1.bin",
+      "bytes": 1472,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_2.bin",
+      "bytes": 4448,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_0_3.bin",
+      "bytes": 224,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_-1.bin",
+      "bytes": 11360,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_-2.bin",
+      "bytes": 2592,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_0.bin",
+      "bytes": 3296,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_1.bin",
+      "bytes": 7136,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_2.bin",
+      "bytes": 77664,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_1_3.bin",
+      "bytes": 11040,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_-1.bin",
+      "bytes": 25824,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_-2.bin",
+      "bytes": 33664,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_-3.bin",
+      "bytes": 416,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_0.bin",
+      "bytes": 35840,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_1.bin",
+      "bytes": 81344,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_2_2.bin",
+      "bytes": 37184,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_3_-1.bin",
+      "bytes": 31488,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_3_-2.bin",
+      "bytes": 12608,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_3_0.bin",
+      "bytes": 37792,
+      "pass": true
+    },
+    {
+      "url": "/campus/production/env/v24/vegetation/v_understory_3_1.bin",
+      "bytes": 19104,
+      "pass": true
+    }
+  ],
+  "publication24": {
+    "ENVIRONMENT_HANDOFF_24A.md": true,
+    "VEGETATION_HANDOFF_24A.md": true,
+    "PERFORMANCE_ASSETS_24A.md": true,
+    "GEOGRAPHIC_EVIDENCE_24A.md": true,
+    "frontend/public/campus/production/env/v24/env24.json": true
+  },
+  "time": "2026-12-22T21:47:06.809Z",
+  "pass": true
+}

@@ -1,0 +1,25 @@
+@'
+from pathlib import Path
+d=Path('frontend/src')
+q=Path('qa_review/iteration_22b')
+p=Path('PROJECT_HANDOFF.md')
+s=p.read_text(encoding='utf8')
+marker='## Current state | Step 21B on 21A'
+assert s.count(marker)==1
+intro="""## Current state | Step 22B on 22A | 17 December 2026
+
+Read [22B QA](qa_review/iteration_22b/QA_REPORT.md), [gallery](qa_review/iteration_22b/index.html), [rendering investigation](qa_review/iteration_22b/RENDERING.md), [22A publication](ENVIRONMENT_ASSETS_HANDOFF_22A.md) and the final 22A binding in [renderer coordination](NEXTGEN_RENDERING_HANDOFF.md). Use a new output directory for further tests. The working tree includes concurrent publisher changes. Preserve untracked files.
+
+Open http://127.0.0.1:5173/?production=1 for daylight. The loader in frontend/src/scene-transition.ts gates local readiness, applies settings under cover and restores the last committed configuration on failure. Movement pauses. Compression changes rebuild visual resources independently of Rapier. Rapid requests supersede earlier work. Local startup on the live Chromium run took 29.33 s cold and 17.77 s warm. First evening took 30.78 s, then around 1.1 s. The long first switch and intermittent upload stalls are open issues.
+
+22A Hamlin and its lightmap contract are live. The fragmented reference was Washburn with an obsolete lightmap in an offline comparison. No systemic PBR changes were justified. The candidate ground.step22 remains inactive. Retain v18 correction, bake exclusion and review flag until both candidate LODs and paired bakes are verified. Do not alter pavement, navigation or colliders to conceal a mismatch.
+
+The geographic layer in strait22.ts uses the published distant22 digest to select the derivative under frontend/public/environment/strait22. The verified pack 568cb137 is 19.67 MB, loads after local priority, uses fixed campus-centred terrain bands and excludes nearby crowns. It never supplies collision. Append &legacyHorizon=1 to retain the earlier context. Keep the packet, its index and sources together. The draft snapshot in qa_review/iteration_22b/draft22 is historical. Daylight remains the benchmark. Simplified near slopes, wave repetition, evening darkness and limited window depth remain visible.
+
+All 944 walk samples across six legs stayed grounded and in bounds. Worst walking frame improved from 313.9 to 141.6 ms, but p95 increased on all legs. Measured p95 was 19.5 to 30.5 ms, p99 was 33.4 to 58.4 ms and peak sampled JS heap was 1,166 MB. Do not promote higher cache budgets based on the smaller maximum. Dormant LOD budgets total 0/56/88/120 MiB from Low to Ultra. Keep shared texture sources and bounded prefetch. Instrument the first evening and high-latency uploads next.
+
+For rollback compare only affected renderer files with qa_review/iteration_22b/snapshot and start.txt. That snapshot is a selective pre-change copy, not a clean checkout. Do not restore the entire tree or overwrite publisher files. Read the earlier implementation history below.
+
+## Previous state | Step 21B on 21A"""
+p.write_text(s.replace(marker,intro),encoding='utf8')
+'@ | pipeline/.venv/Scripts/python.exe -B -

@@ -1,0 +1,31 @@
+$env:PYTHONUTF8='1';@'
+from pathlib import Path
+d=Path('frontend/src')
+f=Path('frontend')
+import json,shutil,hashlib
+q=Path('qa_review/iteration_22c')
+for name in ['site-root','site-project']:
+ old=json.loads((q/(name+'.audit.json')).read_bytes())
+ new=json.loads((f/(name+'.audit.json')).read_bytes())
+ print(name,[k for k in new['output'] if new['output'][k]!=old['output'].get(k)])
+ shutil.copy2(f/(name+'.audit.json'),q/(name+'-final.audit.json'))
+ print('staging OK',all(hashlib.sha256((f/(name+'-pages-'+new['digest'][:12])/k).read_bytes()).hexdigest()==v['sha256'] for k,v in new['output'].items()))
+for p in [q/'QA_REPORT.md',q/'index.html',Path('DEPLOYMENT.md')]:
+ s=p.read_text(encoding='utf8').replace('organization-source','release-source').replace('unsupported/unsupported.png','contrast/unsupported.png').replace('unsupported/report.json','contrast/report.json').replace('63,822,312','63,822,392').replace('63,822,402','63,822,482').replace('site-root.audit.json','site-root-final.audit.json').replace('site-project.audit.json','site-project-final.audit.json')
+ p.write_text(s,encoding='utf8')
+p=Path('PROJECT_HANDOFF.md')
+s=p.read_text(encoding='utf8')
+assert s.count('## Current state | Step 22B')==1
+s=s.replace('## Current state | Step 22B',"""## Current state | Step 22C deployment preparation | 18 December 2026
+
+Read [deployment gates and steps](DEPLOYMENT.md), [readiness and asset audit](qa_review/iteration_22c/QA_REPORT.md) and [static browser evidence](qa_review/iteration_22c/index.html). The development app and the 22A/22B tests below remain separate. Preserve the dirty working tree. The public release is disabled pending explicit approval and redistribution review. No repository or service was activated. GitHub's profile, organization and user endpoints returned 404 for bounverse on 18 December. Availability is provisional.
+
+Use a separate bounverse/bounverse.github.io organization site at / if available. Fallback is erdemyilmz/BOUNverse at /BOUNverse/. The [clean source export](qa_review/iteration_22c/release-source/) has its own SHA ledger. It avoids copying publisher and QA trees. The existing public repository's local remote-tracking branch contains SPZ paths requiring separate review. Do not transfer the project, rewrite history or push a working-tree snapshot.
+
+Run npm run build:pages under frontend with PAGES_BASE set to the target path. This creates site-root or site-project from hash-locked pages-input. Never deploy ordinary dist (2.74 GB). The 63.82 MB public preview uses procedural architectural geometry without photographic materials, supports daylight and evening, and excludes full Production, reconstruction assets and distant skyline. Keep Step 22B in the normal build. The asset version is d260c55b9348575a3423. The deployment workflow requires manual dispatch, matching digest, default branch and repository enable flag. No real Actions or CDN execution was authorized.
+
+All 84 development tests passed. Plain HTTP Chromium, Edge and Firefox checks covered actual gameplay, project subpaths, settings and lighting. Additional Chromium checks covered throttling, unavailable data, unsupported WebGL and cross-origin assets. Recheck after changes, and never run the local curator in CI. Use new QA directories for future evidence.
+
+## Previous state | Step 22B""")
+p.write_text(s,encoding='utf8')
+'@|pipeline/.venv/Scripts/python.exe -B -

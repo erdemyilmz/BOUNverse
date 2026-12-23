@@ -79,3 +79,12 @@ web_assets/v22d/web/
 # Internal handoffs, reports and agent notes stay local (not published in the public repo).
 /*.md
 !/README.md
+
+# Local instruction/handoff backups and generated verification output.
+/test-results/
+/qa_review/instruction_updates/
+/qa_review/iteration_24_5/AGENTS-before.md
+/qa_review/iteration_24_5/PROJECT_HANDOFF*.md
+/qa_review/iteration_24_5/handoff-new-section.txt
+/qa_review/iteration_24_5/experiment-build/
+/qa_review/iteration_24_5/PAUSE_QA
