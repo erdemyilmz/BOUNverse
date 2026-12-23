@@ -1,3 +1,6 @@
+import {performance245} from './rendering245';
+import {visibleCompilationRoot} from './visible-compilation';
+import {CharacterVisualBridge,type CharacterVisualAdapter} from './character-bridge';
 import {estimateResources24} from './render-diagnostics24';
 import {rendering24} from './rendering24';
 import {publicSite,siteAsset,recommend,siteFetch} from "./site";
@@ -85,6 +88,7 @@ async function start() {
   renderer.toneMapping = T.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   const scene = new T.Scene();
+  const characterVisual=new CharacterVisualBridge(scene);
   scene.background = new T.Color(0xb8d2dc);
   scene.fog = new T.FogExp2(0xb8d2dc, 0.0028);
   const camera = new T.PerspectiveCamera(
@@ -654,6 +658,7 @@ async function start() {
     if(pendingAnderson&&world.infrastructure.active&&grounded){
       pendingAnderson=false;andersonView();
     }
+    characterVisual.update(dt,{feet:[current.x,current.y-.9,current.z],velocity:[horizontal.x,velocityY,horizontal.z],heading:yaw,grounded,flying:fly});
     lighting.update(camera);
     if(world.production){
       world.production.evening.value=lighting.nightAmount;world.production.setAtmosphericAir(lighting.direction,(scene.fog as T.FogExp2).color,lighting.nightAmount);
@@ -759,7 +764,7 @@ async function start() {
    async()=>{
     if(publicSite&&world.production?.enabled)post.render(true,[world.vegetation.group,collisionDebug.group]);
     // Precompile remaining variants without polling disposed material handles.
-    renderer.compile(scene,camera);
+    renderer.compile(performance245?visibleCompilationRoot(scene,camera):scene,camera,scene);
     await waitForScene(renderer.getContext() as WebGL2RenderingContext);
    },()=>{keys.clear();horizontal.set(0,0,0);jumpBuffer=0;previous.copy(current);},
    e=>notify('Scene unavailable. '+e));
@@ -806,6 +811,8 @@ async function start() {
       samplePhotographicCoverage:()=>world.native?.sampleCoverage(renderer),setPreview:(value:boolean)=>setVisualMode(value?"preview":"architectural"),setVisualMode,releaseUnusedPhotography:()=>world.native?.releaseUnusedCandidates(),visitPhotographicWalk,selectPreviewVariant:(id:string)=>{$<HTMLSelectElement>('preview-variant').value=id;return setPreview(true);},
       saveCamera,restoreCamera,listSavedCameras:()=>savedCameras.map(p=>({...p})),
       setPhotographicMode:(mode:string)=>{if(developerMode)setPhotoMode(mode);},
+      getCharacterIntegration:()=>characterVisual.snapshot(),
+      attachCharacterVisual:(adapter?:CharacterVisualAdapter)=>developerMode&&characterVisual.attach(adapter),
       getRenderDiagnostics:()=>developerMode?{estimate:estimateResources24(scene,renderer),calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,programs:renderer.info.programs?.length??0,resources:{...renderer.info.memory},waterTarget:world.production?.snapshot().atmosphere.water23?.gpuTargetBytes}:undefined,
       setWaterReflections:(value:boolean)=>developerMode&&world.production?.setWaterReflections(value),setEnvironmentalWind:configureWind,loadProductionLightmaps:(url:string)=>world.production?.lightmaps.publish(url),setProductionWind:(enabled:boolean)=>world.production?.setWind(enabled),
       setNextGenMode:(enabled:boolean)=>setVisualMode(enabled?'nextgen':'architectural'),
