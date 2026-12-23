@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#888}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/frontend/node_modules/three/build/three.module.js","three/addons/":"/frontend/node_modules/three/examples/jsm/"}}</script>
+<script type=module>
+// Step 25A character QA: production-daylight lighting (Neutral, sun-suppressed IBL 1.15, sun 2.8), deterministic clip sampling.
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {HDRLoader} from 'three/addons/loaders/HDRLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';import {KTX2Loader} from 'three/addons/loaders/KTX2Loader.js';
+const Q=new URLSearchParams(location.search),r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});document.body.append(r.domElement);
+r.toneMapping=T.NeutralToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;const s=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.05,3000);
+const sun=new T.DirectionalLight(0xfff0dc,2.8);sun.position.set(-4,7,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-3,right:3,top:3,bottom:-3,near:.1,far:25});sun.shadow.bias=-.00004;sun.shadow.radius=2.5;sun.shadow.normalBias=.012;s.add(sun,sun.target);
+const hdr=await new HDRLoader().loadAsync('/frontend/public/campus/production/lighting/v18/sky_sunfree.hdr');hdr.mapping=T.EquirectangularReflectionMapping;s.environment=hdr;s.environmentIntensity=1.15;
+s.background=new T.Color(Q.get('bg')||'#b9bfc4');const floor=new T.Mesh(new T.PlaneGeometry(60,60),new T.MeshStandardMaterial({color:0x8d8f8c,roughness:.95}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;s.add(floor);
+const grid=new T.GridHelper(60,60,0x555555,0x777777);grid.position.y=.002;grid.visible=false;s.add(grid);
+const k=new KTX2Loader().setTranscoderPath('/frontend/node_modules/three/examples/jsm/libs/basis/').detectSupport(r),L=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).setKTX2Loader(k);
+const g=await L.loadAsync(Q.get('src'));const root=g.scene;s.add(root);root.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;o.frustumCulled=false}});
+const mixer=new T.AnimationMixer(root),A={};for(const c of g.animations)A[c.name]=mixer.clipAction(c);
+if(Q.get('campus')){const m=(await L.loadAsync(Q.get('campus'))).scene;s.add(m);window.campus=m}
+const setLod=n=>root.traverse(o=>{const m=/lod(\d)/i.exec(o.name);if(m&&n!=null)o.visible=+m[1]===n});
+Object.assign(window,{T,s,cam,r,root,mixer,A,g,sun,floor,grid,setLod});
+// weights: [{clip,t,w}] sampled exactly; pos/yaw move the character like the controller does
+window.pose=(layers,pos=[0,0,0],yaw=0)=>{mixer.stopAllAction();for(const l of layers){const a=A[l.clip];if(!a)throw Error('no clip '+l.clip);a.reset().play();a.setEffectiveWeight(l.w??1);const d=a.getClip().duration;a.time=l.hold?Math.min(l.t,d-1e-4):((l.t%d)+d)%d;a.paused=true}mixer.update(0);root.position.set(...pos);root.rotation.y=yaw;root.updateMatrixWorld(true)};
+window.view=(p,t,fov=35,w=800,h=1000,pr=1)=>{r.setPixelRatio(pr);r.setSize(w,h);cam.fov=fov;cam.aspect=w/h;cam.position.set(...p);cam.lookAt(...t);cam.updateProjectionMatrix();sun.target.position.copy(root.position);sun.position.copy(root.position).add(new T.Vector3(...(window.sunDir||[-4,7,5])));r.render(s,cam);return r.info.render.triangles};
+setLod(+(Q.get('lod')??0));window.ready=true;
+</script>

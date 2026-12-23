@@ -1,0 +1,235 @@
+{
+ "clips": {
+  "walk": {
+   "duration": 1.067,
+   "manifest": 1.0667,
+   "slide_left": [
+    0.0406,
+    0.281
+   ],
+   "slide_right": [
+    0.0494,
+    0.389
+   ],
+   "seamDeg": 0.014
+  },
+  "jog": {
+   "duration": 0.733,
+   "manifest": 0.7333,
+   "slide_left": [
+    0.1095,
+    0.293
+   ],
+   "slide_right": [
+    0.0886,
+    0.213
+   ],
+   "seamDeg": 0.024
+  },
+  "sprint": {
+   "duration": 0.533,
+   "manifest": 0.5333,
+   "slide_left": [
+    0.1491,
+    0.489
+   ],
+   "slide_right": [
+    0.1109,
+    0.179
+   ],
+   "seamDeg": 0.037
+  },
+  "walk_back": {
+   "duration": 1.033,
+   "manifest": 1.0333,
+   "slide_left": [
+    0.0159,
+    0.134
+   ],
+   "slide_right": [
+    0.0255,
+    0.143
+   ],
+   "seamDeg": 0.017
+  },
+  "strafe_left": {
+   "duration": 0.9,
+   "manifest": 0.9,
+   "slide_left": [
+    0.0236,
+    0.12
+   ],
+   "slide_right": [
+    0.0107,
+    0.093
+   ],
+   "seamDeg": 0.016
+  },
+  "strafe_right": {
+   "duration": 0.9,
+   "manifest": 0.9,
+   "slide_left": [
+    0.0125,
+    0.036
+   ],
+   "slide_right": [
+    0.0278,
+    0.142
+   ],
+   "seamDeg": 0.009
+  },
+  "idle": {
+   "duration": 8.5,
+   "manifest": 8.5,
+   "slide_left": [
+    0.0039,
+    0.011
+   ],
+   "slide_right": [
+    0.0039,
+    0.012
+   ],
+   "seamDeg": 0.001
+  },
+  "idle_shift": {
+   "duration": 5.2,
+   "manifest": 5.2,
+   "slide_left": [
+    0.0088,
+    0.036
+   ],
+   "slide_right": [
+    0.0066,
+    0.03
+   ],
+   "seamDeg": 0.001
+  },
+  "look_around": {
+   "duration": 5,
+   "manifest": 5,
+   "slide_left": [
+    0.0034,
+    0.008
+   ],
+   "slide_right": [
+    0.0036,
+    0.01
+   ],
+   "seamDeg": 0.001
+  },
+  "jump_start": {
+   "duration": 0.433,
+   "manifest": 0.4333,
+   "slide_left": [
+    0.0309,
+    0.131
+   ],
+   "slide_right": [
+    0.0141,
+    0.034
+   ]
+  },
+  "jump_rise": {
+   "duration": 0.233,
+   "manifest": 0.2333
+  },
+  "fall_loop": {
+   "duration": 1,
+   "manifest": 1,
+   "seamDeg": 0.002
+  },
+  "land": {
+   "duration": 0.767,
+   "manifest": 0.7667,
+   "slide_left": [
+    0.0093,
+    0.055
+   ],
+   "slide_right": [
+    0.0204,
+    0.042
+   ]
+  },
+  "turn_left_90": {
+   "duration": 1.3,
+   "manifest": 1.3,
+   "slide_left": [
+    0.0153,
+    0.072
+   ],
+   "slide_right": [
+    0.201,
+    1.512
+   ]
+  },
+  "turn_right_90": {
+   "duration": 1.367,
+   "manifest": 1.3667,
+   "slide_left": [
+    0.0828,
+    0.825
+   ],
+   "slide_right": [
+    0.0139,
+    0.186
+   ]
+  },
+  "turn_left_180": {
+   "duration": 1.967,
+   "manifest": 1.9667,
+   "slide_left": [
+    0.0142,
+    0.083
+   ],
+   "slide_right": [
+    0.0163,
+    0.051
+   ]
+  },
+  "turn_right_180": {
+   "duration": 1.833,
+   "manifest": 1.8333,
+   "slide_left": [
+    0.0616,
+    0.959
+   ],
+   "slide_right": [
+    0.0165,
+    0.124
+   ]
+  }
+ },
+ "lods": [
+  {
+   "triangles": 68472,
+   "calls": 7
+  },
+  {
+   "triangles": 26382,
+   "calls": 6
+  },
+  {
+   "triangles": 9021,
+   "calls": 6
+  }
+ ],
+ "console": [],
+ "skinned": 15,
+ "skeletonsShared": true,
+ "bones": 56,
+ "missingBones": [],
+ "missingClips": [],
+ "libraryClips": 17,
+ "clonesIndependent": 12,
+ "memoryAfter12Clones": {
+  "geometries": [
+   27,
+   27
+  ],
+  "textures": [
+   16,
+   76
+  ]
+ },
+ "cpuMsPerCharacterUpdate": 0.0357
+}
