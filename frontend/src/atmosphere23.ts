@@ -1,3 +1,4 @@
+import {night245} from './rendering245';
 import {rendering24} from './rendering24';
 import * as T from 'three';
 import {Sky} from 'three/addons/objects/Sky.js';
@@ -50,11 +51,11 @@ export class Atmosphere23{
  update(camera:T.Camera,sun:T.DirectionalLight,hemi:T.HemisphereLight,direction:T.Vector3){
   this.clock=performance.now()*.001;const e=this.entry,id=this.requested;if(!e||!id)return;const p=atmospherePresets[id];
   e.sky.position.copy(camera.position);e.sky.material.uniforms.cloudTime.value=this.clock;
-  direction.copy(sunDirection(p.azimuth,p.altitude));sun.intensity=p.sun;sun.color.set(p.colour);hemi.intensity=0;if(rendering24&&id==='night'){direction.copy(sunDirection(60,35));sun.intensity=.018;sun.color.set(0xc4d2e8);}
+  direction.copy(sunDirection(p.azimuth,p.altitude));sun.intensity=p.sun;sun.color.set(p.colour);hemi.intensity=0;if(rendering24&&id==='night'){direction.copy(sunDirection(60,35));sun.intensity=night245?.12:.018;if(night245){hemi.color.set(0xa4b7d4);hemi.groundColor.set(0x70644f);hemi.intensity=.14;}sun.color.set(0xc4d2e8);}
   this.scene.background=null;this.scene.environment=e.environment.texture;this.scene.environmentIntensity=p.environment;this.scene.environmentRotation.set(0,0,0);
   const fog=this.scene.fog as T.FogExp2;fog.color.set(p.horizon);fog.density=id==='night'?.0002:.00014;
   this.air.colour.value.set(p.horizon);this.air.night.value=p.night;this.air.sun.value.copy(direction);
  }
- snapshot(){return {preset:this.requested??'daylight',ready:!this.preparing,error:this.error,cached:this.owned.length,night:this.requested?atmospherePresets[this.requested].night:0,solarDisc:this.requested?{azimuth:atmospherePresets[this.requested].azimuth,altitude:atmospherePresets[this.requested].altitude}:undefined,nightKey:rendering24?{type:'illustrative moon key',azimuth:60,altitude:35,intensity:.018,photometricallyCalibrated:false}:undefined,method:'Rayleigh/Mie analytic sky, sparse procedural clouds, sun-free PMREM; illustrative seasonal directions, not live ephemerides',daytimeBakeAllowed:!this.requested};}
+ snapshot(){return {preset:this.requested??'daylight',ready:!this.preparing,error:this.error,cached:this.owned.length,night:this.requested?atmospherePresets[this.requested].night:0,solarDisc:this.requested?{azimuth:atmospherePresets[this.requested].azimuth,altitude:atmospherePresets[this.requested].altitude}:undefined,nightKey:rendering24?{type:'illustrative moon key',azimuth:60,altitude:35,intensity:night245?.12:.018,skyFill:night245?.14:0,photometricallyCalibrated:false}:undefined,method:'Rayleigh/Mie analytic sky, sparse procedural clouds, sun-free PMREM; illustrative seasonal directions, not live ephemerides',daytimeBakeAllowed:!this.requested};}
  dispose(){this.active=false;this.entry?.sky.removeFromParent();for(const e of this.owned){e.sky.geometry.dispose();e.sky.material.dispose();e.environment.dispose();}this.owned=[];}
 }

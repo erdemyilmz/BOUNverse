@@ -1,3 +1,4 @@
+import {night245} from './rendering245';
 import {aerial24} from './aerial24';
 import {rendering24} from './rendering24';
 import {Atmosphere23,type AtmospherePreset} from './atmosphere23';
@@ -22,7 +23,7 @@ export class EnvironmentLighting {
   private fallback=new Sky();private pmrem?:T.WebGLRenderTarget;private skyTexture?:T.DataTexture;
   quality:Quality='medium';ready=false;error='';loadMs=0;
   readonly direction=new T.Vector3(-55,100,-65).normalize();private peakRadiance=0;
-  private ultraDiffuse?:T.WebGLRenderTarget;private ultraTexture?:T.DataTexture;private ultraLoading=false;private ultraError='';private ultraRequest=0;private active=true;private skyDiffuse?:T.WebGLRenderTarget;private sunSuppressionTexels=0;private nextgen=false;private production:'off'|'reference'|'daylight'='off';
+  private ultraDiffuse?:T.WebGLRenderTarget;private ultraTexture?:T.DataTexture;private ultraLoading=false;private ultraError='';private ultraRequest=0;private active=true;private skyDiffuse?:T.WebGLRenderTarget;private sunSuppressionTexels=0;private nextgen=false;private production:'off'|'reference'|'daylight'='off';private adaptation245=0;private last245=performance.now();
   constructor(private renderer:T.WebGLRenderer,private scene:T.Scene){
     renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.AgXToneMapping;renderer.toneMappingExposure=1;
     renderer.shadowMap.type=T.PCFShadowMap;
@@ -73,7 +74,8 @@ export class EnvironmentLighting {
   update(camera:T.Camera){
     // Exchange the daylight shadow sampler for the landing lamp on 16-unit GPUs.
     this.sun.castShadow=!this.evening.active.value;
-    this.evening.update(this.sun,this.hemisphere,this.fallback);this.atmosphere23.update(camera,this.sun,this.hemisphere,this.direction);if(rendering24){this.sun.castShadow=this.sun.intensity>.05&&!this.evening.active.value;aerial24.colour.value.copy((this.scene.fog as T.FogExp2).color);aerial24.sun.value.copy(this.direction);aerial24.night.value=this.nightAmount;}
+    this.evening.update(this.sun,this.hemisphere,this.fallback);this.atmosphere23.update(camera,this.sun,this.hemisphere,this.direction);if(rendering24){this.sun.castShadow=this.sun.intensity>.05&&!this.evening.active.value&&this.atmosphere23.snapshot().preset!=='night';aerial24.colour.value.copy((this.scene.fog as T.FogExp2).color);aerial24.sun.value.copy(this.direction);aerial24.night.value=this.nightAmount;}
+    if(night245){const now=performance.now(),dt=Math.min(.1,(now-this.last245)/1000),night=this.atmosphere23.snapshot().preset==='night';this.last245=now;this.adaptation245=T.MathUtils.damp(this.adaptation245,night?1:0,night?.65:3,dt);if(this.production==='daylight')this.renderer.toneMappingExposure=1+.45*this.adaptation245;}
     const s=qualitySettings[this.quality],texel=2*s.shadowRadius/s.shadowSize;
     // Stable texel-sized target steps reduce crawling contact shadows.
     this.sun.target.position.copy(camera.position);this.sun.target.position.x=Math.round(camera.position.x/texel)*texel;this.sun.target.position.z=Math.round(camera.position.z/texel)*texel;
